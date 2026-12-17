@@ -1,0 +1,1923 @@
+{
+  "discipline": "Inglês Técnico",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q13",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q13)",
+      "support_text_html": "<p><strong>Here’s why we’ll never be able to build a brain in a computer</strong></p><p>It’s easy to equate brains and computers – they’re both thinking machines, after all. But the comparison doesn’t really stand up to closer inspection, as Dr. Lisa Feldman Barrett reveals.</p><p>People often describe the brain as a computer, as if neurons are like hardware and the mind is software. But this metaphor is deeply flawed.</p><p>A computer is built from static parts, whereas your brain constantly rewires itself as you age and learn. A computer stores information in files that are retrieved exactly, but brains don’t store information in any literal sense. Your memory is a constant construction of electrical pulses and swirling chemicals, and the same remembrance can be reassembled in different ways at different times.</p><p>Brains also do something critical that computers today can’t. A computer can be trained with thousands of photographs to recognise a dandelion as a plant with green leaves and yellow petals. You, however, can look at a dandelion and understand that in different situations it belongs to different categories. A dandelion in your vegetable garden is a weed, but in a bouquet from your child it’s a delightful flower. A dandelion in a salad is food, but people also consume dandelions as herbal medicine.</p><p>In other words, your brain effortlessly categorises objects by their function, not just their physical form. Some scientists believe that this incredible ability of the brain, called ad hoc category construction, may be fundamental to the way brains work.</p><p>Also, unlike a computer, your brain isn’t a bunch of parts in an empty case. Your brain inhabits a body, a complex web of systems that include over 600 muscles in motion, internal organs, a heart that pumps 7,500 litres of blood per day, and dozens of hormones and other chemicals, all of which must be coordinated, continually, to digest food, excrete waste, provide energy and fight illness. […]</p><p>If we want a computer that thinks, feels, sees or acts like us, it must regulate a body – or something like a body – with a complex collection of systems that it must keep in balance to continue operating, and with sensations to keep that regulation in check. Today’s computers don’t work this way, but perhaps some engineers can come up with something that’s enough like a body to provide this necessary ingredient.</p><p>For now, ‘brain as computer’ remains just a metaphor. Metaphors can be wonderful for explaining complex topics in simple terms, but they fail when people treat the metaphor as an explanation. Metaphors provide the illusion of knowledge.</p><p><em>(Adapted from https://www.sciencefocus.com/future-technology/can-we-build-brain-computer/ Published: 24th October, 2021, retrieved on February 9th, 2022)</em></p>",
+      "statement_html": "<p>According to the author, explaining the brain as a computer is:</p>",
+      "general_comment_html": "<p>No texto de divulgação científica sobre neurociência e computação, a autora afirma explicitamente no 2º parágrafo que a metáfora do cérebro como computador é <strong><em>deeply flawed</em></strong> (profundamente falha) e conclui no último parágrafo que metáforas falham quando tratadas como explicação, gerando apenas <em>the illusion of knowledge</em>. Logo, explicar o cérebro como um computador é considerado <strong><em>inaccurate</em></strong> (impreciso/inexato).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Compreensão de Texto",
+          "Vocabulário e Sinônimos em Contexto"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "inaccurate;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O texto classifica a metáfora do cérebro como computador como 'deeply flawed' (profundamente falha) e diz que ela falha ao ser tomada como explicação, isto é, mostra-se imprecisa ('inaccurate').",
+          "assunto_revisao": "Vocabulário em contexto: sinônimos de 'flawed' (inaccurate, imprecise)"
+        },
+        {
+          "label": "B",
+          "content_html": "impartial;",
+          "is_correct": false,
+          "motivo_erro": "O adjetivo 'impartial' significa imparcial ou neutro, mas o texto não debate neutralidade ideológica da comparação, e sim sua incorreção científica e estrutural.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('inaccurate'), pois o texto sustenta que descrever o cérebro como um computador é uma metáfora profundamente falha ('deeply flawed').",
+          "assunto_revisao": "Diferenciação semântica de adjetivos avaliativos (impartial vs. inaccurate)"
+        },
+        {
+          "label": "C",
+          "content_html": "faultless;",
+          "is_correct": false,
+          "motivo_erro": "'Faultless' (impecável, sem falhas) expressa o antônimo exato da tese defendida no texto, que chama a comparação de 'deeply flawed' (cheia de falhas).",
+          "justificativa_correta": "O gabarito oficial é a letra A ('inaccurate'), já que a autora aponta diversas diferenças fundamentais entre cérebros e computadores que invalidam a analogia.",
+          "assunto_revisao": "Antônimos e sufixo privativo '-less' em inglês técnico"
+        },
+        {
+          "label": "D",
+          "content_html": "reliable;",
+          "is_correct": false,
+          "motivo_erro": "'Reliable' significa confiável ou fidedigno, contradizendo diretamente a conclusão de que a metáfora fornece apenas a 'ilusão de conhecimento' ('illusion of knowledge').",
+          "justificativa_correta": "O gabarito oficial é a letra A ('inaccurate'), pois o texto demonstra que a comparação não resiste a um exame mais atento ('doesn't really stand up to closer inspection').",
+          "assunto_revisao": "Compreensão de posicionamento autoral e adjetivos de avaliação"
+        },
+        {
+          "label": "E",
+          "content_html": "precise.",
+          "is_correct": false,
+          "motivo_erro": "'Precise' (preciso, exato) opõe-se diretamente à argumentação central da autora, que rejeita a equivalência literal entre hardware/software e neurônios/mente.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('inaccurate'), visto que o prefixo 'in-' traduz a imprecisão apontada pela neurocientista na comparação entre cérebro e computador.",
+          "assunto_revisao": "Prefixos negativos em inglês (in-, un-, im-) e leitura inferencial"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q14",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q14)",
+      "support_text_html": "<p><strong>Here’s why we’ll never be able to build a brain in a computer</strong></p><p>It’s easy to equate brains and computers – they’re both thinking machines, after all. But the comparison doesn’t really stand up to closer inspection, as Dr. Lisa Feldman Barrett reveals.</p><p>People often describe the brain as a computer, as if neurons are like hardware and the mind is software. But this metaphor is deeply flawed.</p><p>A computer is built from static parts, whereas your brain constantly rewires itself as you age and learn. A computer stores information in files that are retrieved exactly, but brains don’t store information in any literal sense. Your memory is a constant construction of electrical pulses and swirling chemicals, and the same remembrance can be reassembled in different ways at different times.</p><p>Brains also do something critical that computers today can’t. A computer can be trained with thousands of photographs to recognise a dandelion as a plant with green leaves and yellow petals. You, however, can look at a dandelion and understand that in different situations it belongs to different categories. A dandelion in your vegetable garden is a weed, but in a bouquet from your child it’s a delightful flower. A dandelion in a salad is food, but people also consume dandelions as herbal medicine.</p><p>In other words, your brain effortlessly categorises objects by their function, not just their physical form. Some scientists believe that this incredible ability of the brain, called ad hoc category construction, may be fundamental to the way brains work.</p><p>Also, unlike a computer, your brain isn’t a bunch of parts in an empty case. Your brain inhabits a body, a complex web of systems that include over 600 muscles in motion, internal organs, a heart that pumps 7,500 litres of blood per day, and dozens of hormones and other chemicals, all of which must be coordinated, continually, to digest food, excrete waste, provide energy and fight illness. […]</p><p>If we want a computer that thinks, feels, sees or acts like us, it must regulate a body – or something like a body – with a complex collection of systems that it must keep in balance to continue operating, and with sensations to keep that regulation in check. Today’s computers don’t work this way, but perhaps some engineers can come up with something that’s enough like a body to provide this necessary ingredient.</p><p>For now, ‘brain as computer’ remains just a metaphor. Metaphors can be wonderful for explaining complex topics in simple terms, but they fail when people treat the metaphor as an explanation. Metaphors provide the illusion of knowledge.</p><p><em>(Adapted from https://www.sciencefocus.com/future-technology/can-we-build-brain-computer/ Published: 24th October, 2021, retrieved on February 9th, 2022)</em></p>",
+      "statement_html": "<p>“Whereas” in “A computer is built from static parts, whereas your brain constantly rewires itself as you age and learn” introduces a(n):</p>",
+      "general_comment_html": "<p>A conjunção subordinativa <strong><em>whereas</em></strong> (enquanto que / ao passo que) é um dos conectivos de <strong>contraste</strong> mais cobrados em provas de inglês técnico. Na frase, ela contrapõe as peças estáticas do computador (<em>static parts</em>) à plasticidade contínua do cérebro (<em>constantly rewires itself</em>), cumprindo função semelhante a <em>while</em> (com valor adversativo).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Conectivos e Marcadores Discursivos",
+          "Conjunções de Contraste"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "cause;",
+          "is_correct": false,
+          "motivo_erro": "'Whereas' não expressa relação de causa; para introduzir causa, o inglês emprega conectivos como 'because', 'since' ou 'due to', ausentes nessa relação de oposição.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('contrast'), pois 'whereas' equivale a 'ao passo que' e contrapõe as partes estáticas do computador à plasticidade cerebral.",
+          "assunto_revisao": "Conjunções causais (because, since) vs. contrastivas (whereas, while)"
+        },
+        {
+          "label": "B",
+          "content_html": "contrast;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Whereas' significa 'ao passo que / enquanto que' e estabelece contraste direto entre um computador feito de peças estáticas e um cérebro que se reconecta continuamente.",
+          "assunto_revisao": "Conectivos de contraste em inglês (whereas, while, although, however)"
+        },
+        {
+          "label": "C",
+          "content_html": "condition;",
+          "is_correct": false,
+          "motivo_erro": "A oração iniciada por 'whereas' não impõe hipótese nem requisito condicional, papel típico de conjunções como 'if', 'unless' ou 'provided that'.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('contrast'), uma vez que 'whereas' destaca a diferença estrutural entre computadores e cérebros humanos.",
+          "assunto_revisao": "Conjunções condicionais (if, unless) vs. contrastivas (whereas)"
+        },
+        {
+          "label": "D",
+          "content_html": "illustration;",
+          "is_correct": false,
+          "motivo_erro": "'Whereas' não introduz exemplo ou ilustração de algo afirmado anteriormente; para exemplificar, utilizam-se expressões como 'for example', 'for instance' ou 'such as'.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('contrast'), pois a segunda oração apresenta uma característica oposta à da primeira, e não um exemplo dela.",
+          "assunto_revisao": "Marcadores de exemplificação (such as, for instance) vs. contraste"
+        },
+        {
+          "label": "E",
+          "content_html": "explanation.",
+          "is_correct": false,
+          "motivo_erro": "A cláusula com 'whereas' não esclarece nem justifica por que o computador tem partes estáticas; ela apenas coloca em confronto o funcionamento do cérebro.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('contrast'), pois 'whereas' funciona como marcador típico de comparação por oposição entre dois elementos.",
+          "assunto_revisao": "Marcadores explicativos (that is, in other words) vs. contrastivos"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q11",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q11)",
+      "support_text_html": "<p><strong>Here’s why we’ll never be able to build a brain in a computer</strong></p><p>It’s easy to equate brains and computers – they’re both thinking machines, after all. But the comparison doesn’t really stand up to closer inspection, as Dr. Lisa Feldman Barrett reveals.</p><p>People often describe the brain as a computer, as if neurons are like hardware and the mind is software. But this metaphor is deeply flawed.</p><p>A computer is built from static parts, whereas your brain constantly rewires itself as you age and learn. A computer stores information in files that are retrieved exactly, but brains don’t store information in any literal sense. Your memory is a constant construction of electrical pulses and swirling chemicals, and the same remembrance can be reassembled in different ways at different times.</p><p>Brains also do something critical that computers today can’t. A computer can be trained with thousands of photographs to recognise a dandelion as a plant with green leaves and yellow petals. You, however, can look at a dandelion and understand that in different situations it belongs to different categories. A dandelion in your vegetable garden is a weed, but in a bouquet from your child it’s a delightful flower. A dandelion in a salad is food, but people also consume dandelions as herbal medicine.</p><p>In other words, your brain effortlessly categorises objects by their function, not just their physical form. Some scientists believe that this incredible ability of the brain, called ad hoc category construction, may be fundamental to the way brains work.</p><p>Also, unlike a computer, your brain isn’t a bunch of parts in an empty case. Your brain inhabits a body, a complex web of systems that include over 600 muscles in motion, internal organs, a heart that pumps 7,500 litres of blood per day, and dozens of hormones and other chemicals, all of which must be coordinated, continually, to digest food, excrete waste, provide energy and fight illness. […]</p><p>If we want a computer that thinks, feels, sees or acts like us, it must regulate a body – or something like a body – with a complex collection of systems that it must keep in balance to continue operating, and with sensations to keep that regulation in check. Today’s computers don’t work this way, but perhaps some engineers can come up with something that’s enough like a body to provide this necessary ingredient.</p><p>For now, ‘brain as computer’ remains just a metaphor. Metaphors can be wonderful for explaining complex topics in simple terms, but they fail when people treat the metaphor as an explanation. Metaphors provide the illusion of knowledge.</p><p><em>(Adapted from https://www.sciencefocus.com/future-technology/can-we-build-brain-computer/ Published: 24th October, 2021, retrieved on February 9th, 2022)</em></p>",
+      "statement_html": "<p>The title of the text implies that the author will:</p>",
+      "general_comment_html": "<p>O título <em>“Here’s why we’ll never be able to build a brain in a computer”</em> anuncia explicitamente uma tese (jamais conseguiremos construir um cérebro em um computador) acompanhada das razões que a fundamentam (<em>Here’s why...</em>). Trata-se, portanto, de um texto de caráter argumentativo-expositivo cujo objetivo é <strong>sustentar um argumento</strong> (<em>support an argument</em>) com evidências da neurociência.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Compreensão de Texto",
+          "Propósito Comunicativo e Gênero Textual"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "report an event;",
+          "is_correct": false,
+          "motivo_erro": "O título 'Here's why...' não anuncia o relato jornalístico de um acontecimento ocorrido no tempo, mas sim a apresentação de razões que justificam uma tese científica.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('support an argument'), porque a fórmula 'Here's why...' indica que o autor apresentará argumentos para defender a afirmação do título.",
+          "assunto_revisao": "Identificação de gênero textual e propósito comunicativo pelo título"
+        },
+        {
+          "label": "B",
+          "content_html": "provide some advice;",
+          "is_correct": false,
+          "motivo_erro": "Não há no título nenhum tom prescritivo ou de aconselhamento prático ao leitor (como 'How to...' ou 'Tips for...'), apenas uma afirmação categórica acompanhada de justificativas.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('support an argument'), já que o título promete expor os motivos que sustentam a impossibilidade de replicar um cérebro em computador.",
+          "assunto_revisao": "Estruturas de títulos em inglês: tese argumentativa vs. texto instrucional"
+        },
+        {
+          "label": "C",
+          "content_html": "support an argument;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A expressão 'Here’s why...' ('Eis o porquê de...') antecipa que o texto reunirá razões e evidências para sustentar o argumento de que não construiremos um cérebro em um computador.",
+          "assunto_revisao": "Interpretação de títulos e reconhecimento de estrutura argumentativa"
+        },
+        {
+          "label": "D",
+          "content_html": "give a few instructions;",
+          "is_correct": false,
+          "motivo_erro": "O texto não é um tutorial nem um manual passo a passo ('instructions'); ao contrário, explica por que certa empreitada tecnológica não funciona da maneira imaginada.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('support an argument'), pois o foco do título é fundamentar uma posição técnica e científica com argumentos.",
+          "assunto_revisao": "Tipologia textual em inglês técnico: texto argumentativo vs. injuntivo"
+        },
+        {
+          "label": "E",
+          "content_html": "complain about a proposal.",
+          "is_correct": false,
+          "motivo_erro": "O título não expressa reclamação ou queixa pessoal contra uma proposta específica ('complain about a proposal'), mas apresenta uma tese explicativa baseada em pesquisa científica.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('support an argument'), visto que 'Here's why...' sinaliza a defesa fundamentada de um ponto de vista.",
+          "assunto_revisao": "Tom do autor e verbos de propósito comunicativo (report, support, complain)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q12",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q12)",
+      "support_text_html": "<p><strong>Here’s why we’ll never be able to build a brain in a computer</strong></p><p>It’s easy to equate brains and computers – they’re both thinking machines, after all. But the comparison doesn’t really stand up to closer inspection, as Dr. Lisa Feldman Barrett reveals.</p><p>People often describe the brain as a computer, as if neurons are like hardware and the mind is software. But this metaphor is deeply flawed.</p><p>A computer is built from static parts, whereas your brain constantly rewires itself as you age and learn. A computer stores information in files that are retrieved exactly, but brains don’t store information in any literal sense. Your memory is a constant construction of electrical pulses and swirling chemicals, and the same remembrance can be reassembled in different ways at different times.</p><p>Brains also do something critical that computers today can’t. A computer can be trained with thousands of photographs to recognise a dandelion as a plant with green leaves and yellow petals. You, however, can look at a dandelion and understand that in different situations it belongs to different categories. A dandelion in your vegetable garden is a weed, but in a bouquet from your child it’s a delightful flower. A dandelion in a salad is food, but people also consume dandelions as herbal medicine.</p><p>In other words, your brain effortlessly categorises objects by their function, not just their physical form. Some scientists believe that this incredible ability of the brain, called ad hoc category construction, may be fundamental to the way brains work.</p><p>Also, unlike a computer, your brain isn’t a bunch of parts in an empty case. Your brain inhabits a body, a complex web of systems that include over 600 muscles in motion, internal organs, a heart that pumps 7,500 litres of blood per day, and dozens of hormones and other chemicals, all of which must be coordinated, continually, to digest food, excrete waste, provide energy and fight illness. […]</p><p>If we want a computer that thinks, feels, sees or acts like us, it must regulate a body – or something like a body – with a complex collection of systems that it must keep in balance to continue operating, and with sensations to keep that regulation in check. Today’s computers don’t work this way, but perhaps some engineers can come up with something that’s enough like a body to provide this necessary ingredient.</p><p>For now, ‘brain as computer’ remains just a metaphor. Metaphors can be wonderful for explaining complex topics in simple terms, but they fail when people treat the metaphor as an explanation. Metaphors provide the illusion of knowledge.</p><p><em>(Adapted from https://www.sciencefocus.com/future-technology/can-we-build-brain-computer/ Published: 24th October, 2021, retrieved on February 9th, 2022)</em></p>",
+      "statement_html": "<p>Based on the text, mark the statements below as TRUE (T) or FALSE (F).</p><p>( ) Unlike a computer, it is hard for our brain to classify objects according to a specific purpose.<br>( ) The author rules out the possibility that computers may emulate the human brain someday.<br>( ) The brain adapts as one both matures and becomes more knowledgeable.</p><p>The statements are, respectively:</p>",
+      "general_comment_html": "<p>A questão avalia leitura detalhada e reconhecimento de paráfrases: (1) <strong>Falsa</strong>, pois o 5º parágrafo afirma que o cérebro categoriza objetos por função <em>effortlessly</em> (sem esforço), e não com dificuldade (<em>hard</em>); (2) <strong>Falsa</strong>, pois no 7º parágrafo a autora admite que <em>perhaps some engineers can come up with something that’s enough like a body</em>, não descartando (<em>rules out</em>) totalmente a possibilidade futura; (3) <strong>Verdadeira</strong>, pois o 3º parágrafo diz que <em>your brain constantly rewires itself as you age and learn</em> (amadurece e aprende). Sequência correta: <strong>F – F – T</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Compreensão de Texto",
+          "Leitura Detalhada (Scanning) e Paráfrase"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F – T – T;",
+          "is_correct": false,
+          "motivo_erro": "Erra ao classificar a segunda afirmativa como verdadeira: no 7º parágrafo, o uso de 'perhaps some engineers can come up with something...' mostra que a autora não descarta ('rules out') a possibilidade no futuro.",
+          "justificativa_correta": "O gabarito oficial é a letra D (F – F – T), pois a 1ª afirmação contradiz 'effortlessly', a 2ª ignora o 'perhaps' do 7º parágrafo e a 3ª parafraseia 'as you age and learn'.",
+          "assunto_revisao": "Modalizadores de possibilidade ('perhaps') e phrasal verb 'rule out'"
+        },
+        {
+          "label": "B",
+          "content_html": "T – F – F;",
+          "is_correct": false,
+          "motivo_erro": "Inverte a 1ª e a 3ª afirmativas: classificar por função é feito 'effortlessly' (sem esforço, logo a 1ª é F) e o cérebro se reconecta ao envelhecer e aprender (logo a 3ª é T).",
+          "justificativa_correta": "O gabarito oficial é a letra D (F – F – T), refletindo com precisão o que o texto declara nos parágrafos 3, 5 e 7.",
+          "assunto_revisao": "Advérbios de modo ('effortlessly') e paráfrase lexical em provas FGV"
+        },
+        {
+          "label": "C",
+          "content_html": "F – T – F;",
+          "is_correct": false,
+          "motivo_erro": "Erra tanto na 2ª (a autora admite com 'perhaps' que engenheiros podem criar algo semelhante a um corpo) quanto na 3ª (parafraseia corretamente 'constantly rewires itself as you age and learn').",
+          "justificativa_correta": "O gabarito oficial é a letra D (F – F – T), porque apenas a terceira proposição corresponde fielmente às afirmações do texto.",
+          "assunto_revisao": "Verificação de afirmações True/False por localização textual (scanning)"
+        },
+        {
+          "label": "D",
+          "content_html": "F – F – T;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! (1) Falsa: o cérebro categoriza por função 'effortlessly', não com dificuldade; (2) Falsa: a autora não descarta ('rules out') o futuro, dizendo 'perhaps some engineers can come up with something'; (3) Verdadeira: 'rewires itself as you age and learn' equivale a adaptar-se ao amadurecer e adquirir conhecimento.",
+          "assunto_revisao": "Compreensão detalhada, paráfrases e modalização em textos técnico-científicos"
+        },
+        {
+          "label": "E",
+          "content_html": "T – T – F.",
+          "is_correct": false,
+          "motivo_erro": "Atribui valores opostos a todas as três sentenças, confundindo 'effortlessly' com 'hard', ignorando a ressalva 'perhaps' no 7º parágrafo e negando a plasticidade descrita no 3º parágrafo.",
+          "justificativa_correta": "O gabarito oficial é a letra D (F – F – T), já que somente a terceira afirmativa reproduz corretamente a ideia expressa pelo texto.",
+          "assunto_revisao": "Estratégias de checagem de itens True/False em leitura instrumental"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q15",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q15)",
+      "support_text_html": "<p><strong>Here’s why we’ll never be able to build a brain in a computer</strong></p><p>It’s easy to equate brains and computers – they’re both thinking machines, after all. But the comparison doesn’t really stand up to closer inspection, as Dr. Lisa Feldman Barrett reveals.</p><p>People often describe the brain as a computer, as if neurons are like hardware and the mind is software. But this metaphor is deeply flawed.</p><p>A computer is built from static parts, whereas your brain constantly rewires itself as you age and learn. A computer stores information in files that are retrieved exactly, but brains don’t store information in any literal sense. Your memory is a constant construction of electrical pulses and swirling chemicals, and the same remembrance can be reassembled in different ways at different times.</p><p>Brains also do something critical that computers today can’t. A computer can be trained with thousands of photographs to recognise a dandelion as a plant with green leaves and yellow petals. You, however, can look at a dandelion and understand that in different situations it belongs to different categories. A dandelion in your vegetable garden is a weed, but in a bouquet from your child it’s a delightful flower. A dandelion in a salad is food, but people also consume dandelions as herbal medicine.</p><p>In other words, your brain effortlessly categorises objects by their function, not just their physical form. Some scientists believe that this incredible ability of the brain, called ad hoc category construction, may be fundamental to the way brains work.</p><p>Also, unlike a computer, your brain isn’t a bunch of parts in an empty case. Your brain inhabits a body, a complex web of systems that include over 600 muscles in motion, internal organs, a heart that pumps 7,500 litres of blood per day, and dozens of hormones and other chemicals, all of which must be coordinated, continually, to digest food, excrete waste, provide energy and fight illness. […]</p><p>If we want a computer that thinks, feels, sees or acts like us, it must regulate a body – or something like a body – with a complex collection of systems that it must keep in balance to continue operating, and with sensations to keep that regulation in check. Today’s computers don’t work this way, but perhaps some engineers can come up with something that’s enough like a body to provide this necessary ingredient.</p><p>For now, ‘brain as computer’ remains just a metaphor. Metaphors can be wonderful for explaining complex topics in simple terms, but they fail when people treat the metaphor as an explanation. Metaphors provide the illusion of knowledge.</p><p><em>(Adapted from https://www.sciencefocus.com/future-technology/can-we-build-brain-computer/ Published: 24th October, 2021, retrieved on February 9th, 2022)</em></p>",
+      "statement_html": "<p>The passage in which the verb phrase indicates a necessity is:</p>",
+      "general_comment_html": "<p>Os verbos modais em inglês expressam diferentes matizes semânticos: <strong><em>must</em></strong> (e <em>have to</em>) indicam <strong>necessidade ou obrigação</strong> (<em>it must regulate a body</em> = precisa/deve regular um corpo); <em>may</em> indica possibilidade/probabilidade; <em>can</em> expressa capacidade ou possibilidade; e <em>don’t + verbo</em> apenas formula negação factual no <em>Simple Present</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Verbos Modais",
+          "Expressão de Necessidade e Obrigação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "“this incredible ability of the brain […] may be fundamental”;",
+          "is_correct": false,
+          "motivo_erro": "O verbo modal 'may' em 'may be fundamental' expressa possibilidade ou hipótese científica ('pode ser fundamental'), e não necessidade ou exigência.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('it must regulate a body'), pois o modal 'must' traduz uma condição necessária para que o computador aja como um ser humano.",
+          "assunto_revisao": "Verbos modais de possibilidade (may, might) vs. necessidade (must)"
+        },
+        {
+          "label": "B",
+          "content_html": "“some engineers can come up with something”;",
+          "is_correct": false,
+          "motivo_erro": "O modal 'can' indica capacidade ou possibilidade futura ('podem vir a conceber/criar algo'), sem exprimir obrigação nem necessidade.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('it must regulate a body'), uma vez que 'must' é o modal canônico para expressar necessidade lógica ou prática.",
+          "assunto_revisao": "Verbos modais de capacidade/possibilidade (can, could) vs. necessidade"
+        },
+        {
+          "label": "C",
+          "content_html": "“computers don’t work this way”;",
+          "is_correct": false,
+          "motivo_erro": "A locução 'don’t work' utiliza o auxiliar 'do' no Simple Present apenas para declarar um fato negativo sobre computadores atuais, sem modalização de necessidade.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('it must regulate a body'), única alternativa que contém um modal indicador de necessidade ('must').",
+          "assunto_revisao": "Auxiliares verbais no Simple Present vs. verbos modais"
+        },
+        {
+          "label": "D",
+          "content_html": "“brains don’t store information”;",
+          "is_correct": false,
+          "motivo_erro": "Assim como na letra C, 'don’t store' é uma declaração factual negativa no Simple Present e não carrega noção de obrigatoriedade ou necessidade.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('it must regulate a body'), onde 'must' estabelece um requisito indispensável para o funcionamento semelhante ao humano.",
+          "assunto_revisao": "Valores semânticos de verbos modais em textos técnicos"
+        },
+        {
+          "label": "E",
+          "content_html": "“it must regulate a body”.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O verbo modal 'must' indica necessidade indispensável ('precisa regular um corpo') como condição para que um computador pense, sinta ou aja como nós.",
+          "assunto_revisao": "Verbos modais: 'must' e 'have to' para necessidade e obrigação"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q14",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q14)",
+      "support_text_html": "<p><strong>TEXT I</strong></p><p><strong>AI is getting better at writing. Humans must get better at editing.</strong></p><p>Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.</p><p>For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]</p><p>If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.</p><p>First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”</p><p>Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi-directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.</p><p>Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.</p><p>“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.</p><p><em>Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting-better-at-writing-humans-must-get-better-at-editing</em></p>",
+      "statement_html": "<p>In the expression “bout of some painful illness” (1st paragraph), “bout” can be replaced, without significant change in meaning, by</p>",
+      "general_comment_html": "<p>O substantivo <strong><em>bout</em></strong> designa um <strong>período curto ou episódio</strong> de uma atividade intensa ou de uma doença (<em>a bout of flu</em>, <em>a long bout of some painful illness</em>). No contexto da citação de George Orwell, o termo pode ser substituído sem alteração significativa de sentido por <strong><em>period</em></strong> (período/episódio).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Vocabulário e Semântica",
+          "Sinonímia Contextual"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "cause.",
+          "is_correct": false,
+          "motivo_erro": "'Cause' significa causa ou origem, sentido incompatível com o adjetivo 'long' em 'a long bout of some painful illness' (não se diz uma 'longa causa' de doença).",
+          "justificativa_correta": "O gabarito oficial é a letra B ('period'), pois 'bout of illness' significa um episódio ou período de enfermidade.",
+          "assunto_revisao": "Colocações nominais em inglês: 'a bout of' + doença/atividade"
+        },
+        {
+          "label": "B",
+          "content_html": "period.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Bout' refere-se a um episódio ou período determinado de uma doença ('a long period of some painful illness'), encaixando-se perfeitamente com o adjetivo 'long'.",
+          "assunto_revisao": "Vocabulário avançado e sinonímia contextual ('bout' = period/spell/episode)"
+        },
+        {
+          "label": "C",
+          "content_html": "recovery.",
+          "is_correct": false,
+          "motivo_erro": "'Recovery' significa recuperação ou restabelecimento, o que inverte o sentido da metáfora de Orwell, que associa escrever ao sofrimento da própria doença.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('period'), pois o escritor compara o ato de escrever a atravessar um longo período de doença dolorosa.",
+          "assunto_revisao": "Inferência lexical pelo contexto imediato e modificadores ('long', 'painful')"
+        },
+        {
+          "label": "D",
+          "content_html": "symptom.",
+          "is_correct": false,
+          "motivo_erro": "'Symptom' designa um sinal clínico específico de uma enfermidade, não o intervalo ou surto durante o qual o paciente sofre a doença.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('period'), já que 'bout' denota duração/episódio ('a long bout') e não um sintoma isolado.",
+          "assunto_revisao": "Precisão semântica em inglês: episode/bout vs. symptom/diagnosis"
+        },
+        {
+          "label": "E",
+          "content_html": "diagnosis.",
+          "is_correct": false,
+          "motivo_erro": "'Diagnosis' refere-se à identificação médica da enfermidade, não guardando equivalência semântica com a vivência prolongada expressa em 'a long bout'.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('period'), única opção que preserva o sentido temporal de 'episódio/período' de doença dolorosa.",
+          "assunto_revisao": "Vocabulário de leitura acadêmica e substituição lexical sem perda de sentido"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q15",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q15)",
+      "support_text_html": "<p><strong>TEXT I</strong></p><p><strong>AI is getting better at writing. Humans must get better at editing.</strong></p><p>Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.</p><p>For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]</p><p>If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.</p><p>First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”</p><p>Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi-directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.</p><p>Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.</p><p>“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.</p><p><em>Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting-better-at-writing-humans-must-get-better-at-editing</em></p>",
+      "statement_html": "<p>In the first paragraph, the sentence “Now AI has come to the rescue” means that LLMs can</p>",
+      "general_comment_html": "<p>A expressão idiomática <strong><em>come to the rescue</em></strong> significa literalmente \"vir ao resgate / socorrer\", ou seja, <strong>fornecer ajuda considerável</strong> (<em>provide considerable help</em>) diante de uma dificuldade. No 1º parágrafo, após listar como escritores consideravam a escrita árdua, o autor afirma que a IA chega para ajudar, oferecendo grandes volumes de texto sem esforço nem tormento.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Expressões Idiomáticas",
+          "Compreensão de Texto"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "reduce memory loss.",
+          "is_correct": false,
+          "motivo_erro": "O primeiro parágrafo trata da dificuldade de escrever ('Writing is hard', 'writer's block'), sem fazer nenhuma menção a perda de memória humana ou cognitiva.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('provide considerable help'), pois 'come to the rescue' é um idioma que indica socorro ou auxílio expressivo.",
+          "assunto_revisao": "Expressões idiomáticas frequentes em inglês ('come to the rescue')"
+        },
+        {
+          "label": "B",
+          "content_html": "discard important data.",
+          "is_correct": false,
+          "motivo_erro": "Descartar dados importantes tem conotação negativa e oposta à ideia de resgate/socorro expressa por 'come to the rescue' e à produção rápida de texto pelos LLMs.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('provide considerable help'), refletindo o auxílio oferecido pelos LLMs para superar a dificuldade de redigir.",
+          "assunto_revisao": "Interpretação de expressões idiomáticas pelo contexto"
+        },
+        {
+          "label": "C",
+          "content_html": "win literary competitions.",
+          "is_correct": false,
+          "motivo_erro": "O texto sequer menciona concursos literários e, pelo contrário, ressalva que bots escrevem prosa longa apenas de modo razoável ('passably') e poesia mal ('poorly').",
+          "justificativa_correta": "O gabarito oficial é a letra D ('provide considerable help'), traduzindo fielmente o valor idiomático de 'come to the rescue'.",
+          "assunto_revisao": "Leitura crítica e descarte de extrapolações não sustentadas no texto"
+        },
+        {
+          "label": "D",
+          "content_html": "provide considerable help.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Come to the rescue' é uma expressão idiomática equivalente a 'vir em socorro / prestar grande ajuda', referindo-se ao fato de os LLMs gerarem texto rapidamente sem o tormento descrito pelos autores.",
+          "assunto_revisao": "Idioms e linguagem figurada em artigos de tecnologia"
+        },
+        {
+          "label": "E",
+          "content_html": "avoid using personal input.",
+          "is_correct": false,
+          "motivo_erro": "O texto não afirma que os LLMs dispensam comandos ou intervenção humana; ao contrário, nos parágrafos seguintes enfatiza que o humano precisa instruir e editar rigorosamente a IA.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('provide considerable help'), que corresponde diretamente ao sentido de 'vir ao resgate' no contexto da escrita.",
+          "assunto_revisao": "Compreensão global vs. inferência indevida em inglês técnico"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q16",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q16)",
+      "support_text_html": "<p><strong>TEXT I</strong></p><p><strong>AI is getting better at writing. Humans must get better at editing.</strong></p><p>Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.</p><p>For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]</p><p>If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.</p><p>First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”</p><p>Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi-directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.</p><p>Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.</p><p>“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.</p><p><em>Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting-better-at-writing-humans-must-get-better-at-editing</em></p>",
+      "statement_html": "<p>“For human writers this is a blessing and a curse” (2nd paragraph) contains a(n)</p>",
+      "general_comment_html": "<p>A expressão <em>“a blessing and a curse”</em> (uma bênção e uma maldição) aproxima dois termos de sentidos diametralmente opostos na mesma estrutura coordenada, configurando uma <strong>antítese</strong> (<strong><em>antithesis</em></strong>). O recurso sintetiza o caráter ambivalente da IA generativa para escritores: facilita a produção, mas expõe o risco de parecer fraude.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Figuras de Linguagem",
+          "Recursos Estilísticos em Inglês"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "personification.",
+          "is_correct": false,
+          "motivo_erro": "Personificação atribui ações ou sentimentos humanos a seres inanimados ou abstratos, o que não ocorre na coordenação dos substantivos opostos 'blessing' e 'curse'.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('antithesis'), porque 'blessing' (bênção) e 'curse' (maldição) formam um contraste direto de ideias opostas.",
+          "assunto_revisao": "Figuras de linguagem em inglês: antithesis vs. personification"
+        },
+        {
+          "label": "B",
+          "content_html": "repetition.",
+          "is_correct": false,
+          "motivo_erro": "Não há reiteração enfática da mesma palavra ou estrutura lexical para produzir reforço semântico; os núcleos 'blessing' e 'curse' são antônimos, não repetições.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('antithesis'), figura caracterizada pela aproximação de termos de significado oposto.",
+          "assunto_revisao": "Recursos retóricos em textos jornalísticos: antítese e repetição"
+        },
+        {
+          "label": "C",
+          "content_html": "command.",
+          "is_correct": false,
+          "motivo_erro": "A frase é declarativa no presente simples ('this is...') e não apresenta verbo no modo imperativo nem ordem dirigida ao leitor.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('antithesis'), pois o trecho contrapõe os efeitos positivos ('blessing') e negativos ('curse') da IA.",
+          "assunto_revisao": "Tipos de frases (declarativa vs. imperativa) e figuras de estilo"
+        },
+        {
+          "label": "D",
+          "content_html": "antithesis.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A justaposição de 'a blessing' (uma bênção) e 'a curse' (uma maldição) estabelece uma oposição explícita de ideias, definição clássica de antítese ('antithesis').",
+          "assunto_revisao": "Figuras de pensamento em inglês: antithesis, paradox, irony"
+        },
+        {
+          "label": "E",
+          "content_html": "solution.",
+          "is_correct": false,
+          "motivo_erro": "A sentença diagnostica um dilema ambivalente enfrentado por escritores humanos, e não apresenta qualquer resolução ou remédio para o problema.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('antithesis'), já que a expressão 'blessing and curse' evidencia o contraste entre benefício e prejuízo.",
+          "assunto_revisao": "Identificação de recursos retóricos e relações de oposição"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q17",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q17)",
+      "support_text_html": "<p><strong>TEXT I</strong></p><p><strong>AI is getting better at writing. Humans must get better at editing.</strong></p><p>Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.</p><p>For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]</p><p>If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.</p><p>First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”</p><p>Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi-directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.</p><p>Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.</p><p>“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.</p><p><em>Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting-better-at-writing-humans-must-get-better-at-editing</em></p>",
+      "statement_html": "<p>The word “like” in “bot-busting tools like Pangram are good at spotting” (2nd paragraph) is used in the same way as in</p>",
+      "general_comment_html": "<p>A palavra <strong><em>like</em></strong> é altamente polissêmica em inglês. No enunciado (<em>bot-busting tools like Pangram</em>), ela atua como <strong>preposição de exemplificação</strong> equivalente a <strong><em>such as</em></strong> (\"tais como\"). O mesmo emprego ocorre na letra C (<em>words like “leveraging”</em> = palavras tais como \"leveraging\"). Nas demais opções, <em>like</em> funciona como verbo (A e E), substantivo plural <em>the likes of</em> (B) ou preposição de semelhança/aparência com <em>look like</em> (D).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Morfossintaxe e Classes Gramaticais",
+          "Polissemia da Palavra 'Like'"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "AI writers like to indulge in words that come from Latin.",
+          "is_correct": false,
+          "motivo_erro": "Nesta frase, 'like' é um verbo principal seguido de infinitivo ('like to indulge' = gostam de abusar/se entregar), diferindo da preposição exemplificativa do enunciado.",
+          "justificativa_correta": "O gabarito oficial é a letra C, onde 'like' atua como preposição que introduz um exemplo ('words like \"leveraging\"'), equivalendo a 'such as'.",
+          "assunto_revisao": "Usos gramaticais de 'like': verbo (gostar) vs. preposição exemplificativa (such as)"
+        },
+        {
+          "label": "B",
+          "content_html": "The likes of AI bots are changing the way humans write.",
+          "is_correct": false,
+          "motivo_erro": "Na locução 'the likes of', 'likes' é um substantivo (precedido pelo artigo 'the') significando 'coisas/entidades do tipo de', não uma preposição de exemplificação.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois 'words like \"leveraging\"' reproduz exatamente o uso preposicional de 'tools like Pangram' (= such as).",
+          "assunto_revisao": "Funções sintáticas de 'like': substantivo ('the likes of') vs. preposição"
+        },
+        {
+          "label": "C",
+          "content_html": "Some AI programs tend to use words like “leveraging”.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Tanto em 'tools like Pangram' quanto em 'words like \"leveraging\"', a palavra 'like' é uma preposição com valor de exemplificação, substituível por 'such as' ('tais como').",
+          "assunto_revisao": "Polissemia e classes gramaticais da palavra 'like' em inglês"
+        },
+        {
+          "label": "D",
+          "content_html": "Editors know what texts written by AI tools look like.",
+          "is_correct": false,
+          "motivo_erro": "Na expressão 'what ... look like', 'like' integra a estrutura de aparência/semelhança ('com o que se parecem'), e não introduz um exemplo de categoria.",
+          "justificativa_correta": "O gabarito oficial é a letra C, única alternativa em que 'like' introduz um exemplar de um conjunto ('words like \"leveraging\"'), como em 'tools like Pangram'.",
+          "assunto_revisao": "Diferença entre 'look like' (aparência/semelhança) e 'like' (= such as)"
+        },
+        {
+          "label": "E",
+          "content_html": "LLMs like to use predictable figurative expressions.",
+          "is_correct": false,
+          "motivo_erro": "Aqui 'like' desempenha novamente a função de verbo ('gostam de usar' / têm predileção por), não sendo preposição de exemplificação.",
+          "justificativa_correta": "O gabarito oficial é a letra C, na qual 'like' liga o termo geral ('words') a um exemplo específico ('leveraging'), tal qual 'tools like Pangram'.",
+          "assunto_revisao": "Reconhecimento de classe gramatical pelo contexto sintático"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q18",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q18)",
+      "support_text_html": "<p><strong>TEXT I</strong></p><p><strong>AI is getting better at writing. Humans must get better at editing.</strong></p><p>Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.</p><p>For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]</p><p>If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.</p><p>First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”</p><p>Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi-directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.</p><p>Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.</p><p>“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.</p><p><em>Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting-better-at-writing-humans-must-get-better-at-editing</em></p>",
+      "statement_html": "<p>In the sentence “Anglo-Saxon words are often punchier” (5th paragraph), “punchier” indicates that these words tend to be more</p>",
+      "general_comment_html": "<p>O adjetivo <strong><em>punchy</em></strong> (comparativo: <strong><em>punchier</em></strong>) descreve uma escrita ou vocabulário direto, vigoroso, de forte impacto e eficaz (<strong><em>powerful and effective</em></strong>). No 5º parágrafo, o autor contrapõe esse estilo conciso ao excesso de palavras latinas pomposas e prolixas usadas por LLMs (como <em>expedite grid enhancements</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Vocabulário e Semântica",
+          "Adjetivos e Grau Comparativo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "complex and obscure.",
+          "is_correct": false,
+          "motivo_erro": "'Complex and obscure' caracteriza justamente o defeito das expressões latinas prolixas criticadas antes no parágrafo, e não a qualidade das palavras anglo-saxônicas.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('powerful and effective'), pois 'punchier' indica linguagem mais contundente, direta e eficaz.",
+          "assunto_revisao": "Vocabulário de estilo editorial em inglês: 'punchy', 'concise', 'verbose'"
+        },
+        {
+          "label": "B",
+          "content_html": "powerful and effective.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Punchy' (de 'punch', impacto/força) significa incisivo, vigoroso e eficaz; no comparativo, 'punchier' indica que palavras anglo-saxônicas tendem a ser mais diretas, fortes e eficientes que termos latinos rebuscados.",
+          "assunto_revisao": "Formação de adjetivos (-y) e comparativo (-ier) em inglês"
+        },
+        {
+          "label": "C",
+          "content_html": "mysterious and intricate.",
+          "is_correct": false,
+          "motivo_erro": "O texto recomenda lembrar a IA de preferir palavras 'punchier' para melhorar a clareza do texto; palavras misteriosas e intrincadas iriam na direção contrária.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('powerful and effective'), sentido positivo que justifica a recomendação editorial do texto.",
+          "assunto_revisao": "Inferência de polaridade semântica (positiva vs. negativa) pelo contexto"
+        },
+        {
+          "label": "D",
+          "content_html": "formal and sophisticated.",
+          "is_correct": false,
+          "motivo_erro": "Em inglês, os vocábulos de origem latina (Latinate words) é que costumam soar mais formais e rebuscados, enquanto os anglo-saxônicos são mais curtos, diretos e incisivos.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('powerful and effective'), refletindo o impacto direto que o editor da The Economist recomenda priorizar.",
+          "assunto_revisao": "Registro linguístico em inglês: vocabulário anglo-saxônico vs. latino"
+        },
+        {
+          "label": "E",
+          "content_html": "ambiguous and confusing.",
+          "is_correct": false,
+          "motivo_erro": "Seria contraditório orientar a IA a adotar palavras mais ambíguas e confusas numa seção dedicada a cortar frases vazias ('phrases that sound good but mean nothing').",
+          "justificativa_correta": "O gabarito oficial é a letra B ('powerful and effective'), único par de adjetivos coerente com o conselho de aprimorar a força comunicativa do texto.",
+          "assunto_revisao": "Semântica lexical e coerência argumentativa na interpretação de texto"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q19",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q19)",
+      "support_text_html": "<p><strong>TEXT I</strong></p><p><strong>AI is getting better at writing. Humans must get better at editing.</strong></p><p>Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.</p><p>For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]</p><p>If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.</p><p>First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”</p><p>Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi-directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.</p><p>Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.</p><p>“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.</p><p><em>Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting-better-at-writing-humans-must-get-better-at-editing</em></p>",
+      "statement_html": "<p>The action mentioned in “skip the exclamation marks” (6th paragraph) is semantically equivalent to</p>",
+      "general_comment_html": "<p>No 6º parágrafo, ao orientar o usuário a dizer ao bot <em>“to skip the exclamation marks”</em> em um e-mail com más notícias para o chefe, o verbo <strong><em>skip</em></strong> significa pular, omitir ou deixar de fora. O <em>phrasal verb</em> semanticamente equivalente é <strong><em>leave out</em></strong> (omitir/excluir).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Phrasal Verbs",
+          "Sinonímia Verbal"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "bring in.",
+          "is_correct": false,
+          "motivo_erro": "'Bring in' significa introduzir, trazer para dentro ou gerar receita, o oposto da recomendação de suprimir os pontos de exclamação em um e-mail sério.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('leave out'), pois 'skip' significa omitir ou deixar de fora os pontos de exclamação.",
+          "assunto_revisao": "Phrasal verbs essenciais: 'leave out' vs. 'bring in'"
+        },
+        {
+          "label": "B",
+          "content_html": "carry on.",
+          "is_correct": false,
+          "motivo_erro": "'Carry on' significa continuar ou prosseguir fazendo algo, não expressando a ideia de omitir ou dispensar um elemento da escrita.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('leave out'), equivalente direto de 'skip' no sentido de omitir/excluir.",
+          "assunto_revisao": "Phrasal verbs com 'carry' ('carry on', 'carry out') vs. 'leave out'"
+        },
+        {
+          "label": "C",
+          "content_html": "put back.",
+          "is_correct": false,
+          "motivo_erro": "'Put back' significa recolocar no lugar ou adiar um evento, sentido incompatível com a instrução de não usar exclamações no e-mail.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('leave out'), que traduz corretamente a omissão intencional expressa por 'skip'.",
+          "assunto_revisao": "Phrasal verbs com 'put' ('put back', 'put off') vs. 'leave out'"
+        },
+        {
+          "label": "D",
+          "content_html": "leave out.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O phrasal verb 'leave out' significa omitir ou deixar de fora, sendo sinônimo exato de 'skip' em 'skip the exclamation marks' (dispensar os pontos de exclamação).",
+          "assunto_revisao": "Equivalência entre verbos simples e phrasal verbs ('skip'/'omit' = 'leave out')"
+        },
+        {
+          "label": "E",
+          "content_html": "move around.",
+          "is_correct": false,
+          "motivo_erro": "'Move around' significa movimentar-se ou deslocar algo de posição, não eliminar ou deixar de incluir sinais de pontuação.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('leave out'), pois o contexto exige retirar os pontos de exclamação inadequados ao tom do e-mail.",
+          "assunto_revisao": "Phrasal verbs de movimento vs. phrasal verbs de omissão/exclusão"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q20",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q20)",
+      "support_text_html": "",
+      "statement_html": "<p>As regards the pros and cons of cloud computing, analyse the assertions below:</p><p>I. It may adjust resources depending on the needs.<br>II. It can reduce spending according to usage.<br>III. It is immune to all types of cyberattacks.</p><p>Choose the correct answer.</p>",
+      "general_comment_html": "<p>A questão cobra compreensão de vocabulário técnico aplicado aos prós e contras da <strong>computação em nuvem</strong> (<em>cloud computing</em>). O item <strong>I</strong> está correto ao descrever a elasticidade/escalabilidade (<em>adjust resources depending on the needs</em>). O item <strong>II</strong> está correto ao refletir o modelo sob demanda (<em>pay-as-you-go</em>), que pode reduzir gastos conforme o uso (<em>reduce spending according to usage</em>). Já o item <strong>III</strong> é falso, pois nenhum ambiente computacional é imune a todos os tipos de ciberataques (<em>immune to all types of cyberattacks</em>), sendo a segurança justamente um ponto crítico de atenção na nuvem.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Inglês Técnico para TI",
+          "Computação em Nuvem (Cloud Computing)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Only I is correct.",
+          "is_correct": false,
+          "motivo_erro": "Desconsidera erroneamente a assertiva II, que é verdadeira: o modelo de cobrança conforme o uso ('according to usage') é uma das principais vantagens de redução de custos da nuvem.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois tanto a elasticidade de recursos (I) quanto a redução de gastos conforme o uso (II) são benefícios reais do cloud computing.",
+          "assunto_revisao": "Vocabulário técnico de Cloud Computing: elasticity, pay-as-you-go, spending"
+        },
+        {
+          "label": "B",
+          "content_html": "Both I and II are correct.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A computação em nuvem permite ajustar recursos conforme a demanda (elasticidade — I) e reduzir custos pagando conforme o consumo (II), mas jamais é imune a todos os ciberataques (III é falsa).",
+          "assunto_revisao": "Terminologia em inglês de Cloud Computing e segurança da informação"
+        },
+        {
+          "label": "C",
+          "content_html": "Both I and III are correct.",
+          "is_correct": false,
+          "motivo_erro": "Aceita indevidamente a assertiva III ('immune to all types of cyberattacks'), afirmação absolutista e tecnicamente incorreta, além de excluir a assertiva II correta.",
+          "justificativa_correta": "O gabarito oficial é a letra B, uma vez que apenas I e II apresentam características válidas da computação em nuvem.",
+          "assunto_revisao": "Identificação de termos absolutistas ('all', 'immune') em provas de TI"
+        },
+        {
+          "label": "D",
+          "content_html": "Both II and III are correct.",
+          "is_correct": false,
+          "motivo_erro": "Exclui a assertiva I (elasticidade de recursos, característica essencial definida pelo NIST) e valida erroneamente a assertiva III sobre imunidade total a ataques cibernéticos.",
+          "justificativa_correta": "O gabarito oficial é a letra B, visto que I e II são corretas e III é falsa por atribuir invulnerabilidade absoluta à nuvem.",
+          "assunto_revisao": "Características essenciais da nuvem em inglês: rapid elasticity e measured service"
+        },
+        {
+          "label": "E",
+          "content_html": "All three assertions are correct.",
+          "is_correct": false,
+          "motivo_erro": "Invalida-se por incluir o item III: ambientes em nuvem continuam sujeitos a ataques cibernéticos, falhas de configuração, sequestro de credenciais e vazamentos de dados.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois somente as assertivas I e II estão corretas quanto aos prós e contras do cloud computing.",
+          "assunto_revisao": "Riscos e desvantagens de Cloud Computing em documentação técnica"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q21",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q21)",
+      "support_text_html": "",
+      "statement_html": "<p>The term “vendor lock-in” indicates the customer is in a situation that is</p>",
+      "general_comment_html": "<p><strong><em>Vendor lock-in</em></strong> (aprisionamento tecnológico ou dependência de fornecedor) é um termo clássico de TI e computação em nuvem que descreve a situação em que o cliente fica fortemente <strong>vinculado/preso</strong> (<strong><em>binding</em></strong>) a um provedor específico, tornando a migração para outro fornecedor excessivamente custosa ou tecnicamente difícil devido a tecnologias proprietárias ou contratos restritivos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Inglês Técnico para TI",
+          "Computação em Nuvem e Arquitetura de Sistemas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "binding.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Binding' significa vinculativo ou que prende/amarra o cliente, traduzindo com precisão o conceito de 'vendor lock-in' (aprisionamento a um único fornecedor).",
+          "assunto_revisao": "Vocabulário técnico de arquitetura e nuvem: 'vendor lock-in' e 'binding'"
+        },
+        {
+          "label": "B",
+          "content_html": "negligible.",
+          "is_correct": false,
+          "motivo_erro": "'Negligible' significa desprezível ou insignificante, o que contradiz o impacto estratégico e financeiro relevante causado pelo aprisionamento a um fornecedor.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('binding'), pois 'lock-in' remete à ideia de ficar trancado ou vinculado a determinado provedor.",
+          "assunto_revisao": "Vocabulário técnico em inglês: 'negligible' vs. 'binding'"
+        },
+        {
+          "label": "C",
+          "content_html": "forbidden.",
+          "is_correct": false,
+          "motivo_erro": "'Forbidden' quer dizer proibido ou ilegal; o 'vendor lock-in' não é uma condição juridicamente proibida, mas sim uma dependência técnica ou contratual que prende o cliente.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('binding'), que exprime vínculo restritivo entre cliente e fornecedor.",
+          "assunto_revisao": "Precisão lexical em contratos e serviços de TI em inglês"
+        },
+        {
+          "label": "D",
+          "content_html": "disengaged.",
+          "is_correct": false,
+          "motivo_erro": "'Disengaged' significa desvinculado ou desconectado, representando exatamente o oposto do aprisionamento indicado por 'lock-in'.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('binding'), visto que no 'vendor lock-in' o cliente não consegue desvincular-se facilmente do provedor.",
+          "assunto_revisao": "Prefixos negativos (dis-) e antônimos em inglês técnico"
+        },
+        {
+          "label": "E",
+          "content_html": "unrestricted.",
+          "is_correct": false,
+          "motivo_erro": "'Unrestricted' significa irrestrito ou livre de limitações, contrariando diretamente a perda de liberdade de migração característica do 'vendor lock-in'.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('binding'), pois o cliente em 'vendor lock-in' fica preso por restrições técnicas, operacionais ou contratuais.",
+          "assunto_revisao": "Portabilidade, interoperabilidade e 'vendor lock-in' em inglês"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q23",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q23)",
+      "support_text_html": "",
+      "statement_html": "<p>The phrasal verb “looking for” can be replaced, without significant change of meaning, by</p>",
+      "general_comment_html": "<p>O <em>phrasal verb</em> <strong><em>look for</em></strong> significa \"procurar / buscar\" algo que ainda não se possui ou não foi encontrado. Seu sinônimo formal mais direto em inglês é o verbo <strong><em>seek</em></strong> (na forma gerúndio/particípio presente: <strong><em>seeking</em></strong>). Atenção para não confundir o processo de procurar (<em>looking for / seeking</em>) com o resultado de encontrar (<em>finding</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Phrasal Verbs",
+          "Sinonímia Verbal"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "seeking.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Seeking' (de 'to seek', buscar/procurar) mantém exatamente o mesmo significado e o mesmo aspecto verbal contínuo de 'looking for'.",
+          "assunto_revisao": "Phrasal verbs com 'look' ('look for' = seek, 'look after', 'look up')"
+        },
+        {
+          "label": "B",
+          "content_html": "finding.",
+          "is_correct": false,
+          "motivo_erro": "'Finding' significa encontrar ou achar, indicando o resultado bem-sucedido da busca, e não a ação de procurar expressa por 'looking for'.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('seeking'), pois 'looking for' designa o ato de procurar, não o de já ter encontrado.",
+          "assunto_revisao": "Diferença semântica entre 'look for / seek' (procurar) e 'find' (encontrar)"
+        },
+        {
+          "label": "C",
+          "content_html": "picking.",
+          "is_correct": false,
+          "motivo_erro": "'Picking' equivale a escolher, selecionar ou colher, o que altera o sentido original de busca ou procura contido em 'looking for'.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('seeking'), sinônimo direto de 'looking for' em registros formais e técnicos.",
+          "assunto_revisao": "Sinonímia verbal em inglês: 'seek', 'pick', 'acquire'"
+        },
+        {
+          "label": "D",
+          "content_html": "acquiring.",
+          "is_correct": false,
+          "motivo_erro": "'Acquiring' significa adquirir ou obter, denotando posse efetiva em vez da etapa anterior de busca expressa por 'looking for'.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('seeking'), pois substitui 'looking for' preservando fielmente o sentido de procura.",
+          "assunto_revisao": "Equivalência entre phrasal verbs e verbos de origem formal"
+        },
+        {
+          "label": "E",
+          "content_html": "surveying.",
+          "is_correct": false,
+          "motivo_erro": "'Surveying' significa inspecionar, vistoriar ou realizar levantamento estatístico, sentido distinto da simples busca traduzida por 'looking for'.",
+          "justificativa_correta": "O gabarito oficial é a letra A ('seeking'), único verbo que equivale diretamente a 'procurar/buscar' sem mudança de sentido.",
+          "assunto_revisao": "Falsos equivalentes e precisão de verbos em inglês técnico"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q24",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q24)",
+      "support_text_html": "",
+      "statement_html": "<p>In the cartoon, the adjective “non-hackable” refers to a system that cannot be</p>",
+      "general_comment_html": "<p>O adjetivo composto <strong><em>non-hackable</em></strong> combina o prefixo negativo <em>non-</em> (não), a raiz <em>hack</em> (invadir/acessar ilicitamente um sistema) e o sufixo <em>-able</em> (passível de). Logo, um sistema <em>non-hackable</em> é aquele que não pode ser invadido — ação expressa em inglês pelo <em>phrasal verb</em> <strong><em>break into</em></strong> (na voz passiva: <strong><em>cannot be broken into</em></strong>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Inglês Técnico para TI",
+          "Phrasal Verbs e Formação de Palavras"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "set up.",
+          "is_correct": false,
+          "motivo_erro": "'Set up' significa configurar, instalar ou montar um sistema, não tendo relação com invasão ou violação de segurança ('hacking').",
+          "justificativa_correta": "O gabarito oficial é a letra D ('broken into'), pois 'break into' significa invadir ilicitamente, correspondendo ao sentido de 'hack'.",
+          "assunto_revisao": "Phrasal verbs em TI: 'set up' (configurar) vs. 'break into' (invadir)"
+        },
+        {
+          "label": "B",
+          "content_html": "turned off.",
+          "is_correct": false,
+          "motivo_erro": "'Turned off' significa desligado (cortar energia ou desativar), o que difere do conceito de invadir ou comprometer um sistema ('hack').",
+          "justificativa_correta": "O gabarito oficial é a letra D ('broken into'), já que 'non-hackable' define um sistema que não pode sofrer invasão.",
+          "assunto_revisao": "Formação de palavras (prefixo 'non-' + sufixo '-able') e phrasal verbs"
+        },
+        {
+          "label": "C",
+          "content_html": "shut down.",
+          "is_correct": false,
+          "motivo_erro": "'Shut down' significa encerrar ou desligar completamente o sistema operacional/servidor, não equivalendo a invadir por ataque cibernético.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('broken into'), pois 'break into a system' é o phrasal verb clássico para invasão não autorizada.",
+          "assunto_revisao": "Vocabulário de segurança da informação em inglês: 'hack' e 'break into'"
+        },
+        {
+          "label": "D",
+          "content_html": "broken into.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Break into' significa arrombar ou invadir sem autorização (inclusive sistemas computacionais); logo, 'non-hackable' refere-se a um sistema que não pode ser invadido ('cannot be broken into').",
+          "assunto_revisao": "Phrasal verbs de segurança cibernética e afixos de negação/possibilidade"
+        },
+        {
+          "label": "E",
+          "content_html": "brought back.",
+          "is_correct": false,
+          "motivo_erro": "'Brought back' significa trazido de volta ou restaurado, sem conexão semântica com a ação de hackear ou invadir um sistema.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('broken into'), que traduz com exatidão a ideia de invasão negada pelo prefixo 'non-' em 'non-hackable'.",
+          "assunto_revisao": "Phrasal verbs frequentes em provas de inglês técnico"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q13",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q13)",
+      "support_text_html": "<p><strong>TEXT I</strong></p><p><strong>AI is getting better at writing. Humans must get better at editing.</strong></p><p>Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life.</p><p>For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […]</p><p>If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose.</p><p>First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were “the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!”</p><p>Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bi-directional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively.</p><p>Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.</p><p>“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun.</p><p><em>Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-getting-better-at-writing-humans-must-get-better-at-editing</em></p>",
+      "statement_html": "<p>Based on Text I, mark the statements below as true (T) or false (F).</p><p>( ) The first paragraph refers to authors who assert that writing is an easy task.<br>( ) At times, the tone of LLM-generated prose can be rather inappropriate.<br>( ) It is argued that nowadays editing has lost its relevance.</p><p>The statements are, respectively,</p>",
+      "general_comment_html": "<p>A análise das três afirmações com base no Texto I revela: (1) <strong>Falsa</strong>, pois o 1º parágrafo começa com <em>“Writing is hard”</em> e cita Kafka (<em>unending torments</em>), Orwell (<em>painful illness</em>) e Thompson (<em>only good when it’s over</em>), todos retratando a escrita como difícil; (2) <strong>Verdadeira</strong>, pois o 6º parágrafo afirma que <em>“LLMs are sycophants and their smarmy tone is often off-key”</em> (tom bajulador frequentemente desafinado/inadequado); (3) <strong>Falsa</strong>, pois tanto o título (<em>Humans must get better at editing</em>) quanto o 3º parágrafo (<em>puts a premium on editing skills</em>) defendem que a edição ficou ainda mais valiosa. Sequência: <strong>F – T – F</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Compreensão de Texto",
+          "Leitura Detalhada e Ideia Central"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F – F – T.",
+          "is_correct": false,
+          "motivo_erro": "Inverte a 2ª e a 3ª assertivas: o texto afirma explicitamente que o tom dos LLMs costuma ser inadequado ('off-key' — 2ª é T) e que a edição se tornou ainda mais valorizada ('puts a premium' — 3ª é F).",
+          "justificativa_correta": "O gabarito oficial é a letra E (F – T – F), pois apenas a segunda assertiva corresponde ao posicionamento defendido no texto.",
+          "assunto_revisao": "Expressões idiomáticas em avaliação de texto ('off-key', 'put a premium on')"
+        },
+        {
+          "label": "B",
+          "content_html": "T – F – T.",
+          "is_correct": false,
+          "motivo_erro": "Erra nas três afirmações: o 1º parágrafo diz 'Writing is hard' (não 'easy'), o 6º critica o tom 'off-key' dos LLMs e a tese central valoriza a edição humana.",
+          "justificativa_correta": "O gabarito oficial é a letra E (F – T – F), refletindo corretamente a dificuldade da escrita, o tom inadequado dos LLMs e a importância crescente da edição.",
+          "assunto_revisao": "Identificação da tese central e verificação True/False em textos de opinião"
+        },
+        {
+          "label": "C",
+          "content_html": "F – T – T.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente a 3ª assertiva como verdadeira: 'puts a premium on editing skills' significa valorizar muito as habilidades de edição, jamais afirmar que perderam relevância.",
+          "justificativa_correta": "O gabarito oficial é a letra E (F – T – F), já que o artigo inteiro defende justamente que os humanos precisam melhorar na edição.",
+          "assunto_revisao": "Interpretação da expressão 'put a premium on' e coerência com o título"
+        },
+        {
+          "label": "D",
+          "content_html": "T – T – F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente a 1ª afirmação como verdadeira: Kafka, Orwell e Thompson são citados no 1º parágrafo justamente para ilustrar o quão difícil e penosa é a escrita.",
+          "justificativa_correta": "O gabarito oficial é a letra E (F – T – F), pois a 1ª contradiz 'Writing is hard', a 2ª confirma o tom 'off-key' e a 3ª contradiz o título do artigo.",
+          "assunto_revisao": "Leitura de citações exemplificativas e antônimos contextuais (hard vs. easy)"
+        },
+        {
+          "label": "E",
+          "content_html": "F – T – F.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! (1) Falsa: os autores citados no 1º parágrafo afirmam que escrever é árduo ('Writing is hard'); (2) Verdadeira: o 6º parágrafo aponta que o tom bajulador dos LLMs é frequentemente inadequado ('often off-key'); (3) Falsa: o texto argumenta que a edição está mais valorizada do que nunca ('puts a premium on editing skills').",
+          "assunto_revisao": "Compreensão global e detalhada de artigos técnicos em inglês"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q15",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q15)",
+      "support_text_html": "<p><strong>Technology Consultant Fast Track: How to Get Your Dream Job in IT Consulting (IT Consulting Career Guide).</strong> (English Edition) eBook Kindle only.</p><p>Jumpstart your IT job search and land your dream job while your peers are still \"freshening up\" their resumes!</p><p>Proven techniques to land your dream job as a high-paid IT consultant—you don’t want to miss these, if you are serious about a career in IT!</p><p>Answers to IT consulting career questions most people fail to ask; actionable advice and real-life stories from seasoned IT consultants!</p><p>As a fresh graduate looking for your first job, if you just do what almost everybody else is doing… you will land a hellhole job with lousy pay, long hours, nasty coworkers, and exclusively clients from hell (because you thought it was your only option to go forward in your career). If you are serious and can apply simple instructions, this book can help you become a high-paid IT consultant in your dream job by the end of the month!</p><p>If you already have your first or second job in the field of IT, or even have 20 years of work experience, this book will tell you what a great option a career in IT consulting can be. With this book, you can find out why your current job is not satisfying your career aspirations and turn your career around for the better!</p><p>Containing lessons from a PhD with 12 years of experience and 15,000 billable hours from Accenture and Coala, this is the book movers and shakers in the IT industry are talking about.</p><p>Recommended by university professors, last-year students, as well as seasoned consultants. Even my mom says you have to read this book, or you have to answer to her!</p><p><strong>By reading this book, you will learn:</strong></p><p>What your college professor didn't tell you about the consulting business.<br>The Pro’s and Con’s of a career in technology consulting.<br>What other options do you have besides working for one of the global consulting giants such as Accenture, Capgemini, Deloitte, Ernst &amp; Young (EY), KPMG, or PricewaterhouseCoopers (PwC).<br>The must-have characteristics to succeed in IT consulting (if you don't have these, you are doomed to FAIL!).<br>How to find your money-making niche in IT consulting.<br>How to get the best results with the least possible effort in your job search.<br>Best ways to prepare for the job interview in 30 minutes or less.<br>What questions to ask in the interview to avoid nasty surprises when you are selected.</p><p><strong>Hear what others are saying:</strong></p><p>★★★★★ “The book gives a strong and realistic description of IT consultancy. Thus, every IT student should read the book before they graduate as it will increase their probability of landing a dream job.” — Samuli Pekkola, Professor, PhD, in Information Systems Sciences, Tampere University</p><p>★★★★★ “The book gives insight into technology consulting and provides great tips for job search. I believe it will be very valuable when I start looking for a position in IT. The section on how to stand out as a candidate for a job was an eyeopener.” — Saku Sikiö, Information Systems Student, University of Jyväskylä</p><p>★★★★★ “This is the book I would have needed on the verge of graduation!” — Teijo Kelander, MSc, Quality Consultant and Agile Coach</p><p>★★★★★ “If you are serious about IT consultancy as a profession, this book is a must-read! As a recruiter, I would prefer that applicants would better understand what this is all about.” — Petteri Laamanen, MSc, CEO &amp; Founder, Coala</p><p>★★★★★ “This book gave me valuable insights into the IT consultant’s working life, making it easier to consider the pros and cons in relation to my own values and goals.” — Janita Kingelin, MSc, Marketing Manager, SoulCore</p><p>★ If you want great results in your technology consultant job search, get this book right now!</p><p><em>https://www.amazon.com.br/Technology-Consultant-Fast-Track-Consulting-ebook/dp/B0918JB48D</em></p>",
+      "statement_html": "<p>In the excerpt in TEXT “Recommended by university professors, last-year students, as well as seasoned consultants. Even my mom says you have to read this book, or you have to answer to her!” The pronoun <em>her</em> refers to</p>",
+      "general_comment_html": "<p>Em inglês, os pronomes pessoais objetivos concordam em gênero e número com seu antecedente. Na frase <em>“Even my mom says you have to read this book, or you have to answer to <strong>her</strong>!”</em>, o pronome objeto feminino singular <strong><em>her</em></strong> retoma inequivocamente o sujeito feminino singular <strong><em>mom</em></strong> (mãe), na brincadeira do autor de que o leitor terá de prestar contas a ela se não ler o livro.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Referência Pronominal",
+          "Coesão Referencial"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "consultants.",
+          "is_correct": false,
+          "motivo_erro": "'Consultants' está no plural e exigiria o pronome objeto plural 'them', e não o pronome feminino singular 'her'.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('mom'), único antecedente feminino singular capaz de ser retomado pelo pronome 'her'.",
+          "assunto_revisao": "Concordância em gênero e número na referência pronominal (her vs. them)"
+        },
+        {
+          "label": "B",
+          "content_html": "book.",
+          "is_correct": false,
+          "motivo_erro": "'Book' é um objeto inanimado singular, cuja retomada pronominal em inglês exige o pronome neutro 'it', jamais 'her'.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('mom'), pois 'her' substitui um referente humano feminino no singular.",
+          "assunto_revisao": "Pronomes pessoais objetos em inglês: 'it' para coisas vs. 'her' para pessoas"
+        },
+        {
+          "label": "C",
+          "content_html": "students.",
+          "is_correct": false,
+          "motivo_erro": "'Students' é um substantivo no plural da frase anterior e seria retomado pelo pronome 'them', não por 'her'.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('mom'), antecedente imediato na mesma oração que concorda em gênero feminino e número singular com 'her'.",
+          "assunto_revisao": "Coesão referencial anafórica em textos em inglês"
+        },
+        {
+          "label": "D",
+          "content_html": "professors.",
+          "is_correct": false,
+          "motivo_erro": "'Professors' encontra-se no plural e sem marca de gênero feminino, sendo gramaticalmente incompatível com o pronome singular 'her'.",
+          "justificativa_correta": "O gabarito oficial é a letra E ('mom'), pois o trecho diz humoristicamente que até a mãe do autor manda ler o livro ou responder a ela ('her').",
+          "assunto_revisao": "Referência pronominal: identificação de antecedentes no texto"
+        },
+        {
+          "label": "E",
+          "content_html": "mom.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O pronome objeto feminino singular 'her' retoma o antecedente 'my mom' ('Até minha mãe diz que você precisa ler este livro, ou terá de se acertar com ela!').",
+          "assunto_revisao": "Pronomes pessoais (subject e object pronouns) e coesão textual"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q16",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q16)",
+      "support_text_html": "<p><strong>Technology Consultant Fast Track: How to Get Your Dream Job in IT Consulting (IT Consulting Career Guide).</strong> (English Edition) eBook Kindle only.</p><p>Jumpstart your IT job search and land your dream job while your peers are still \"freshening up\" their resumes!</p><p>Proven techniques to land your dream job as a high-paid IT consultant—you don’t want to miss these, if you are serious about a career in IT!</p><p>Answers to IT consulting career questions most people fail to ask; actionable advice and real-life stories from seasoned IT consultants!</p><p>As a fresh graduate looking for your first job, if you just do what almost everybody else is doing… you will land a hellhole job with lousy pay, long hours, nasty coworkers, and exclusively clients from hell (because you thought it was your only option to go forward in your career). If you are serious and can apply simple instructions, this book can help you become a high-paid IT consultant in your dream job by the end of the month!</p><p>If you already have your first or second job in the field of IT, or even have 20 years of work experience, this book will tell you what a great option a career in IT consulting can be. With this book, you can find out why your current job is not satisfying your career aspirations and turn your career around for the better!</p><p>Containing lessons from a PhD with 12 years of experience and 15,000 billable hours from Accenture and Coala, this is the book movers and shakers in the IT industry are talking about.</p><p>Recommended by university professors, last-year students, as well as seasoned consultants. Even my mom says you have to read this book, or you have to answer to her!</p><p><strong>By reading this book, you will learn:</strong></p><p>What your college professor didn't tell you about the consulting business.<br>The Pro’s and Con’s of a career in technology consulting.<br>What other options do you have besides working for one of the global consulting giants such as Accenture, Capgemini, Deloitte, Ernst &amp; Young (EY), KPMG, or PricewaterhouseCoopers (PwC).<br>The must-have characteristics to succeed in IT consulting (if you don't have these, you are doomed to FAIL!).<br>How to find your money-making niche in IT consulting.<br>How to get the best results with the least possible effort in your job search.<br>Best ways to prepare for the job interview in 30 minutes or less.<br>What questions to ask in the interview to avoid nasty surprises when you are selected.</p><p><strong>Hear what others are saying:</strong></p><p>★★★★★ “The book gives a strong and realistic description of IT consultancy. Thus, every IT student should read the book before they graduate as it will increase their probability of landing a dream job.” — Samuli Pekkola, Professor, PhD, in Information Systems Sciences, Tampere University</p><p>★★★★★ “The book gives insight into technology consulting and provides great tips for job search. I believe it will be very valuable when I start looking for a position in IT. The section on how to stand out as a candidate for a job was an eyeopener.” — Saku Sikiö, Information Systems Student, University of Jyväskylä</p><p>★★★★★ “This is the book I would have needed on the verge of graduation!” — Teijo Kelander, MSc, Quality Consultant and Agile Coach</p><p>★★★★★ “If you are serious about IT consultancy as a profession, this book is a must-read! As a recruiter, I would prefer that applicants would better understand what this is all about.” — Petteri Laamanen, MSc, CEO &amp; Founder, Coala</p><p>★★★★★ “This book gave me valuable insights into the IT consultant’s working life, making it easier to consider the pros and cons in relation to my own values and goals.” — Janita Kingelin, MSc, Marketing Manager, SoulCore</p><p>★ If you want great results in your technology consultant job search, get this book right now!</p><p><em>https://www.amazon.com.br/Technology-Consultant-Fast-Track-Consulting-ebook/dp/B0918JB48D</em></p>",
+      "statement_html": "<p>In the sentence taken from TEXT “The book gives a strong and realistic description of IT consultancy. <u>Thus</u>, every IT student should read the book before they graduate as it will increase their probability of landing a dream job.” The underlined linker introduces</p>",
+      "general_comment_html": "<p>O advérbio conjuntivo <strong><em>Thus</em></strong> (\"assim\", \"portanto\", \"consequentemente\") pertence ao grupo dos conectivos conclusivos/consecutivos, junto com <em>therefore</em>, <em>hence</em> e <em>consequently</em>. No trecho, ele introduz a <strong>consequência ou efeito</strong> (<strong><em>an effect</em></strong>) decorrente do fato de o livro oferecer uma descrição sólida e realista da consultoria de TI.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Conectivos e Marcadores Discursivos",
+          "Conjunções Conclusivas e de Resultado"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a condition.",
+          "is_correct": false,
+          "motivo_erro": "'Thus' não estabelece condição nem hipótese; conectivos condicionais em inglês são 'if', 'unless', 'as long as' ou 'provided that'.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('an effect'), pois 'thus' equivale a 'portanto/consequentemente' e introduz o resultado lógico da frase anterior.",
+          "assunto_revisao": "Conectivos conclusivos ('thus', 'therefore', 'hence') vs. condicionais"
+        },
+        {
+          "label": "B",
+          "content_html": "an example.",
+          "is_correct": false,
+          "motivo_erro": "'Thus' não introduz exemplificação de uma categoria geral (função exercida por 'for example', 'for instance' ou 'such as'), mas sim uma conclusão decorrente da premissa.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('an effect'), visto que a recomendação de leitura surge como consequência direta da qualidade descrita antes.",
+          "assunto_revisao": "Marcadores discursivos de conclusão/efeito vs. exemplificação"
+        },
+        {
+          "label": "C",
+          "content_html": "an effect.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O conectivo 'thus' ('portanto / consequentemente') introduz o efeito ou conclusão lógica da afirmação anterior: como o livro descreve bem a consultoria de TI, todo estudante deve lê-lo.",
+          "assunto_revisao": "Conectivos de causa e efeito em inglês ('thus', 'therefore', 'consequently')"
+        },
+        {
+          "label": "D",
+          "content_html": "an order.",
+          "is_correct": false,
+          "motivo_erro": "'Thus' é um marcador lógico de conclusão, não um indicador de ordem ou comando; ademais, o modal 'should' expressa recomendação suave, não ordem imperativa.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('an effect'), pois 'thus' conecta a premissa (qualidade do livro) ao seu desdobramento lógico.",
+          "assunto_revisao": "Valores semânticos de conectivos e modais ('thus' + 'should')"
+        },
+        {
+          "label": "E",
+          "content_html": "a reason.",
+          "is_correct": false,
+          "motivo_erro": "Quem introduz a razão/causa na frase é a conjunção 'as' ('as it will increase...'), ao passo que 'thus' no início da sentença introduz a consequência/efeito.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('an effect'), porque 'thus' marca o resultado conclusivo e não a justificativa causal.",
+          "assunto_revisao": "Distinção entre conectivos de causa ('as', 'because') e de efeito ('thus', 'so')"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q17",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q17)",
+      "support_text_html": "<p><strong>Technology Consultant Fast Track: How to Get Your Dream Job in IT Consulting (IT Consulting Career Guide).</strong> (English Edition) eBook Kindle only.</p><p>Jumpstart your IT job search and land your dream job while your peers are still \"freshening up\" their resumes!</p><p>Proven techniques to land your dream job as a high-paid IT consultant—you don’t want to miss these, if you are serious about a career in IT!</p><p>Answers to IT consulting career questions most people fail to ask; actionable advice and real-life stories from seasoned IT consultants!</p><p>As a fresh graduate looking for your first job, if you just do what almost everybody else is doing… you will land a hellhole job with lousy pay, long hours, nasty coworkers, and exclusively clients from hell (because you thought it was your only option to go forward in your career). If you are serious and can apply simple instructions, this book can help you become a high-paid IT consultant in your dream job by the end of the month!</p><p>If you already have your first or second job in the field of IT, or even have 20 years of work experience, this book will tell you what a great option a career in IT consulting can be. With this book, you can find out why your current job is not satisfying your career aspirations and turn your career around for the better!</p><p>Containing lessons from a PhD with 12 years of experience and 15,000 billable hours from Accenture and Coala, this is the book movers and shakers in the IT industry are talking about.</p><p>Recommended by university professors, last-year students, as well as seasoned consultants. Even my mom says you have to read this book, or you have to answer to her!</p><p><strong>By reading this book, you will learn:</strong></p><p>What your college professor didn't tell you about the consulting business.<br>The Pro’s and Con’s of a career in technology consulting.<br>What other options do you have besides working for one of the global consulting giants such as Accenture, Capgemini, Deloitte, Ernst &amp; Young (EY), KPMG, or PricewaterhouseCoopers (PwC).<br>The must-have characteristics to succeed in IT consulting (if you don't have these, you are doomed to FAIL!).<br>How to find your money-making niche in IT consulting.<br>How to get the best results with the least possible effort in your job search.<br>Best ways to prepare for the job interview in 30 minutes or less.<br>What questions to ask in the interview to avoid nasty surprises when you are selected.</p><p><strong>Hear what others are saying:</strong></p><p>★★★★★ “The book gives a strong and realistic description of IT consultancy. Thus, every IT student should read the book before they graduate as it will increase their probability of landing a dream job.” — Samuli Pekkola, Professor, PhD, in Information Systems Sciences, Tampere University</p><p>★★★★★ “The book gives insight into technology consulting and provides great tips for job search. I believe it will be very valuable when I start looking for a position in IT. The section on how to stand out as a candidate for a job was an eyeopener.” — Saku Sikiö, Information Systems Student, University of Jyväskylä</p><p>★★★★★ “This is the book I would have needed on the verge of graduation!” — Teijo Kelander, MSc, Quality Consultant and Agile Coach</p><p>★★★★★ “If you are serious about IT consultancy as a profession, this book is a must-read! As a recruiter, I would prefer that applicants would better understand what this is all about.” — Petteri Laamanen, MSc, CEO &amp; Founder, Coala</p><p>★★★★★ “This book gave me valuable insights into the IT consultant’s working life, making it easier to consider the pros and cons in relation to my own values and goals.” — Janita Kingelin, MSc, Marketing Manager, SoulCore</p><p>★ If you want great results in your technology consultant job search, get this book right now!</p><p><em>https://www.amazon.com.br/Technology-Consultant-Fast-Track-Consulting-ebook/dp/B0918JB48D</em></p>",
+      "statement_html": "<p>“With this book, you can find out why your current job is not satisfying your career aspirations and turn your career around for the better!” The discourse marker <em>and</em> used in TEXT is similar in meaning to</p>",
+      "general_comment_html": "<p>A conjunção coordenativa <strong><em>and</em></strong> expressa <strong>adição</strong> de ideias ou ações (<em>descobrir por que o emprego atual não satisfaz suas aspirações</em> + <em>dar uma guinada positiva na carreira</em>). Entre as opções, apenas <strong><em>moreover</em></strong> (\"além disso\", \"ademais\") possui valor aditivo equivalente (como <em>furthermore</em>, <em>in addition</em> e <em>besides</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Conectivos e Marcadores Discursivos",
+          "Conjunções Aditivas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "hence.",
+          "is_correct": false,
+          "motivo_erro": "'Hence' significa 'portanto / daí / consequentemente', expressando relação conclusiva ou de resultado, e não simples adição de ações como 'and'.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('moreover'), único marcador discursivo da lista com valor semântico de adição, equivalente a 'and'.",
+          "assunto_revisao": "Conectivos de adição ('moreover', 'furthermore') vs. conclusão ('hence')"
+        },
+        {
+          "label": "B",
+          "content_html": "whereas.",
+          "is_correct": false,
+          "motivo_erro": "'Whereas' significa 'enquanto que / ao passo que', introduzindo contraste ou oposição entre dois fatos, sentido incompatível com a ideia aditiva de 'and'.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('moreover'), pois o autor soma dois benefícios obtidos com a leitura do livro.",
+          "assunto_revisao": "Conectivos de adição vs. conectivos de contraste ('whereas')"
+        },
+        {
+          "label": "C",
+          "content_html": "unless.",
+          "is_correct": false,
+          "motivo_erro": "'Unless' significa 'a menos que / salvo se', atuando como conjunção condicional negativa, totalmente distinta do sentido aditivo de 'and'.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('moreover'), que compartilha com 'and' a função discursiva de acrescentar uma nova informação.",
+          "assunto_revisao": "Conectivos condicionais ('unless') vs. marcadores aditivos ('moreover')"
+        },
+        {
+          "label": "D",
+          "content_html": "moreover.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Moreover' ('além disso / ademais') é um marcador discursivo aditivo que, assim como 'and', acrescenta uma segunda ação/benefício ao primeiro.",
+          "assunto_revisao": "Marcadores discursivos de adição em inglês (and, moreover, furthermore, besides)"
+        },
+        {
+          "label": "E",
+          "content_html": "meanwhile.",
+          "is_correct": false,
+          "motivo_erro": "'Meanwhile' significa 'enquanto isso / nesse meio-tempo', indicando simultaneidade temporal entre eventos, e não adição cumulativa de ideias.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('moreover'), única alternativa que preserva o valor de acréscimo/adição do conectivo 'and'.",
+          "assunto_revisao": "Conectivos temporais ('meanwhile') vs. conectivos aditivos ('moreover')"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q18",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q18)",
+      "support_text_html": "<p><strong>Technology Consultant Fast Track: How to Get Your Dream Job in IT Consulting (IT Consulting Career Guide).</strong> (English Edition) eBook Kindle only.</p><p>Jumpstart your IT job search and land your dream job while your peers are still \"freshening up\" their resumes!</p><p>Proven techniques to land your dream job as a high-paid IT consultant—you don’t want to miss these, if you are serious about a career in IT!</p><p>Answers to IT consulting career questions most people fail to ask; actionable advice and real-life stories from seasoned IT consultants!</p><p>As a fresh graduate looking for your first job, if you just do what almost everybody else is doing… you will land a hellhole job with lousy pay, long hours, nasty coworkers, and exclusively clients from hell (because you thought it was your only option to go forward in your career). If you are serious and can apply simple instructions, this book can help you become a high-paid IT consultant in your dream job by the end of the month!</p><p>If you already have your first or second job in the field of IT, or even have 20 years of work experience, this book will tell you what a great option a career in IT consulting can be. With this book, you can find out why your current job is not satisfying your career aspirations and turn your career around for the better!</p><p>Containing lessons from a PhD with 12 years of experience and 15,000 billable hours from Accenture and Coala, this is the book movers and shakers in the IT industry are talking about.</p><p>Recommended by university professors, last-year students, as well as seasoned consultants. Even my mom says you have to read this book, or you have to answer to her!</p><p><strong>By reading this book, you will learn:</strong></p><p>What your college professor didn't tell you about the consulting business.<br>The Pro’s and Con’s of a career in technology consulting.<br>What other options do you have besides working for one of the global consulting giants such as Accenture, Capgemini, Deloitte, Ernst &amp; Young (EY), KPMG, or PricewaterhouseCoopers (PwC).<br>The must-have characteristics to succeed in IT consulting (if you don't have these, you are doomed to FAIL!).<br>How to find your money-making niche in IT consulting.<br>How to get the best results with the least possible effort in your job search.<br>Best ways to prepare for the job interview in 30 minutes or less.<br>What questions to ask in the interview to avoid nasty surprises when you are selected.</p><p><strong>Hear what others are saying:</strong></p><p>★★★★★ “The book gives a strong and realistic description of IT consultancy. Thus, every IT student should read the book before they graduate as it will increase their probability of landing a dream job.” — Samuli Pekkola, Professor, PhD, in Information Systems Sciences, Tampere University</p><p>★★★★★ “The book gives insight into technology consulting and provides great tips for job search. I believe it will be very valuable when I start looking for a position in IT. The section on how to stand out as a candidate for a job was an eyeopener.” — Saku Sikiö, Information Systems Student, University of Jyväskylä</p><p>★★★★★ “This is the book I would have needed on the verge of graduation!” — Teijo Kelander, MSc, Quality Consultant and Agile Coach</p><p>★★★★★ “If you are serious about IT consultancy as a profession, this book is a must-read! As a recruiter, I would prefer that applicants would better understand what this is all about.” — Petteri Laamanen, MSc, CEO &amp; Founder, Coala</p><p>★★★★★ “This book gave me valuable insights into the IT consultant’s working life, making it easier to consider the pros and cons in relation to my own values and goals.” — Janita Kingelin, MSc, Marketing Manager, SoulCore</p><p>★ If you want great results in your technology consultant job search, get this book right now!</p><p><em>https://www.amazon.com.br/Technology-Consultant-Fast-Track-Consulting-ebook/dp/B0918JB48D</em></p>",
+      "statement_html": "<p>By the end of TEXT six people assessed the guide. One of them said that he should have had the opportunity to study on the guide on the brick of graduating. Choose the person who said that.</p>",
+      "general_comment_html": "<p>A questão testa a habilidade de <em>scanning</em> (localização rápida de informação específica) combinada com equivalência idiomática: <strong><em>on the verge of graduation</em></strong> equivale a <em>on the brink of graduating</em> (prestes a se formar — note-se que <em>brick</em> no enunciado original é um lapso gráfico da banca para <em>brink</em>). Na seção de depoimentos do texto, quem afirma <em>“This is the book I would have needed on the verge of graduation!”</em> é <strong>Teijo Kelander</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Compreensão de Texto",
+          "Leitura Seletiva (Scanning) e Expressões Idiomáticas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Saku Sikiö",
+          "is_correct": false,
+          "motivo_erro": "Saku Sikiö é estudante de Sistemas de Informação e afirma que o livro será muito valioso quando começar a procurar emprego, destacando a seção de destaque como candidato, não lamentando não tê-lo tido ao se formar.",
+          "justificativa_correta": "O gabarito oficial é a letra E (Teijo Kelander), autor da frase 'This is the book I would have needed on the verge of graduation!'.",
+          "assunto_revisao": "Técnica de scanning e identificação de falas de diferentes enunciadores"
+        },
+        {
+          "label": "B",
+          "content_html": "Petteri Laamanen",
+          "is_correct": false,
+          "motivo_erro": "Petteri Laamanen fala sob a perspectiva de recrutador e CEO da Coala, dizendo que preferiria que os candidatos entendessem melhor a profissão, sem mencionar sua própria formatura.",
+          "justificativa_correta": "O gabarito oficial é a letra E (Teijo Kelander), pois seu depoimento contém exatamente a expressão 'on the verge of graduation'.",
+          "assunto_revisao": "Leitura seletiva (scanning) em depoimentos e resenhas em inglês"
+        },
+        {
+          "label": "C",
+          "content_html": "Samuli Pekkola",
+          "is_correct": false,
+          "motivo_erro": "Samuli Pekkola é professor universitário e recomenda de modo geral que todo estudante de TI leia o livro antes de se formar, sem afirmar que ele próprio precisaria dele prestes a graduar-se.",
+          "justificativa_correta": "O gabarito oficial é a letra E (Teijo Kelander), que usa o condicional perfeito 'I would have needed on the verge of graduation!'.",
+          "assunto_revisao": "Interpretação de condicional perfeito ('would have needed') e paráfrase"
+        },
+        {
+          "label": "D",
+          "content_html": "Janita Kingelin",
+          "is_correct": false,
+          "motivo_erro": "Janita Kingelin destaca que o livro lhe trouxe insights valiosos para ponderar prós e contras em relação a seus valores e metas, sem mencionar a época de sua formatura.",
+          "justificativa_correta": "O gabarito oficial é a letra E (Teijo Kelander), única pessoa no texto que se refere diretamente ao momento prestes a se graduar ('on the verge of graduation').",
+          "assunto_revisao": "Associação entre paráfrases ('on the verge of' / 'on the brink of')"
+        },
+        {
+          "label": "E",
+          "content_html": "Teijo Kelander",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No terceiro depoimento, Teijo Kelander afirma literalmente: 'This is the book I would have needed on the verge of graduation!' ('Este é o livro de que eu teria precisado às vésperas da formatura!').",
+          "assunto_revisao": "Expressões idiomáticas ('on the verge of') e scanning em provas de inglês"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q19",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q19)",
+      "support_text_html": "<p>It's not often we write about printers here on the Giz, but Brother's new MPrint MW-260 gets honorable mention for being the world's thinnest printer. It can print up to 20 pages per minute from any PC, Pocket PC, or Windows Mobile handheld. Best of all, it also prints over Bluetooth (in addition to your standard USB). No word on pricing or availability, but this is a 1-pound printer we wouldn't mind adding to our travel bag. It’s worth buying!</p><p><em>Louis Ramirez — http://www.gizmodo.com/</em></p>",
+      "statement_html": "<p>The pronoun “it” in “It can print up to 20 pages per minute from any PC, Pocket PC, or Windows Mobile handheld”, taken from TEXT, refers to</p>",
+      "general_comment_html": "<p>A questão cobra coesão referencial em uma resenha técnica de hardware. Na primeira frase do texto, o assunto principal apresentado é a nova impressora mais fina do mundo da Brother: <strong><em>Brother's new MPrint MW-260</em></strong>. Na sentença seguinte, o pronome sujeito <strong><em>It</em></strong> (<em>It can print up to 20 pages per minute...</em>) retoma justamente a impressora <strong>MPrint MW-260</strong>, pois é ela quem realiza a impressão a partir dos demais dispositivos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Referência Pronominal",
+          "Inglês Técnico para TI"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Computer.",
+          "is_correct": false,
+          "motivo_erro": "O computador ('PC') aparece na própria frase como origem dos arquivos enviados para impressão ('from any PC'), não como o dispositivo capaz de imprimir 20 páginas por minuto.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('MPrint MW-260'), pois o pronome 'It' retoma a impressora apresentada na frase imediatamente anterior.",
+          "assunto_revisao": "Referência pronominal ('it') e leitura de especificações de hardware"
+        },
+        {
+          "label": "B",
+          "content_html": "Pocket PC.",
+          "is_correct": false,
+          "motivo_erro": "'Pocket PC' figura após a preposição 'from' como um dos dispositivos móveis que enviam documentos à impressora, não sendo o sujeito que executa a impressão.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('MPrint MW-260'), antecedente nominal da frase anterior cuja capacidade de impressão está sendo descrita.",
+          "assunto_revisao": "Coesão referencial anafórica: sujeito vs. complemento preposicionado"
+        },
+        {
+          "label": "C",
+          "content_html": "Window Mobile handheld.",
+          "is_correct": false,
+          "motivo_erro": "O dispositivo portátil Windows Mobile é listado apenas como fonte de envio de impressão ('from any PC, Pocket PC, or Windows Mobile handheld'), não como o equipamento impressor.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('MPrint MW-260'), já que 'It' substitui o modelo de impressora recém-mencionado no período anterior.",
+          "assunto_revisao": "Identificação de referente pronominal em textos técnicos de TI"
+        },
+        {
+          "label": "D",
+          "content_html": "MPrint MW-260.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na frase imediatamente anterior, o texto apresenta 'Brother's new MPrint MW-260' como a impressora mais fina do mundo; o pronome 'It' retoma exatamente esse equipamento ao informar sua velocidade de impressão.",
+          "assunto_revisao": "Pronome pessoal neutro 'it' e coesão em resenhas de tecnologia"
+        },
+        {
+          "label": "E",
+          "content_html": "Bluetooth.",
+          "is_correct": false,
+          "motivo_erro": "'Bluetooth' só é mencionado na frase seguinte como protocolo de comunicação sem fio ('over Bluetooth'), jamais podendo ser o antecedente do pronome 'It' na frase anterior.",
+          "justificativa_correta": "O gabarito oficial é a letra D ('MPrint MW-260'), único equipamento capaz de imprimir até 20 páginas por minuto conforme o texto.",
+          "assunto_revisao": "Anáfora pronominal e ordem textual em inglês técnico"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q22",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q22)",
+      "support_text_html": "",
+      "statement_html": "<p>In the excerpt “In this work we use AppEco to simulate Apple's iOS app ecosystem and investigate common developer strategies, evaluating them in terms of downloads received, app diversity, and adoption rate.” Choose the correct option according to TEXT.</p>",
+      "general_comment_html": "<p>Em inglês, muitas palavras funcionam tanto como verbo quanto como substantivo (<em>conversion / zero derivation</em>). No sintagma nominal <strong><em>adoption rate</em></strong> (taxa de adoção), o termo <strong><em>rate</em></strong> é o núcleo <strong>substantivo</strong> (<strong><em>noun</em></strong>), modificado pelo substantivo adjetivado <em>adoption</em>, e significa uma <strong>medida/taxa</strong> (<strong><em>a measure</em></strong>) — compondo a enumeração de métricas (<em>downloads received, app diversity, and adoption rate</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Morfossintaxe e Classes Gramaticais",
+          "Vocabulário Técnico e Polissemia"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "The word rate means a measure and it’s a discourse marker.",
+          "is_correct": false,
+          "motivo_erro": "Embora acerte o sentido ('a measure'), erra a classificação gramatical: 'rate' não é um marcador discursivo ('discourse marker' como 'however' ou 'thus'), mas um substantivo.",
+          "justificativa_correta": "O gabarito oficial é a letra E, pois em 'adoption rate' a palavra 'rate' significa medida/taxa ('a measure') e pertence à classe dos substantivos ('noun').",
+          "assunto_revisao": "Classes gramaticais em inglês: substantivo (noun) vs. marcador discursivo"
+        },
+        {
+          "label": "B",
+          "content_html": "The word rate means to quantify and it’s an adjective.",
+          "is_correct": false,
+          "motivo_erro": "Apresenta dupla incorreção: 'to quantify' é uma definição verbal e 'rate' não exerce função de adjetivo em 'adoption rate' (quem atua como modificador é 'adoption', enquanto 'rate' é o núcleo nominal).",
+          "justificativa_correta": "O gabarito oficial é a letra E, visto que 'rate' nomeia uma grandeza métrica ('a measure') na função sintática de substantivo.",
+          "assunto_revisao": "Ordem dos modificadores no grupo nominal em inglês (noun adjunct + head noun)"
+        },
+        {
+          "label": "C",
+          "content_html": "The word rate means to quantify and it’s a subject.",
+          "is_correct": false,
+          "motivo_erro": "Além de atribuir sentido verbal ('to quantify'), erra a função sintática: 'adoption rate' integra o objeto da preposição 'of' ('in terms of ... and adoption rate'), não o sujeito da oração.",
+          "justificativa_correta": "O gabarito oficial é a letra E, pois 'rate' significa taxa/medida ('a measure') e é um substantivo ('noun').",
+          "assunto_revisao": "Análise sintática básica (sujeito vs. objeto de preposição) e classes de palavras"
+        },
+        {
+          "label": "D",
+          "content_html": "The word rate means to charge and it’s a verb.",
+          "is_correct": false,
+          "motivo_erro": "Embora 'rate' possa ser verbo em outros contextos (como 'avaliar/classificar'), na expressão 'adoption rate' não há ação verbal nem sentido de cobrar ('to charge'); trata-se do substantivo 'taxa'.",
+          "justificativa_correta": "O gabarito oficial é a letra E, porque no trecho 'rate' funciona como substantivo com o significado de medida/índice ('a measure').",
+          "assunto_revisao": "Polissemia e conversão categorial (verbo vs. substantivo) em inglês técnico"
+        },
+        {
+          "label": "E",
+          "content_html": "The word rate means a measure and it’s a noun.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Em 'downloads received, app diversity, and adoption rate', a palavra 'rate' é o substantivo núcleo ('noun') de 'adoption rate' (taxa de adoção) e designa uma medida ou índice ('a measure').",
+          "assunto_revisao": "Grupo nominal (noun phrase) e reconhecimento de substantivos em inglês técnico"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q23",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q23)",
+      "support_text_html": "",
+      "statement_html": "<p>In the sentences, “With hundreds of thousands of apps in these online stores, what strategy should a developer use to be successful? Should they innovate, make many similar apps, optimize their own apps or just copy the apps of others?”.</p><p>The modal “should”, used in TEXT, expresses the idea of:</p>",
+      "general_comment_html": "<p>O verbo modal <strong><em>should</em></strong> é empregado classicamente para expressar <strong>conselho, recomendação ou sugestão</strong> (<strong><em>advice / suggestion</em></strong>). Nas perguntas <em>“what strategy should a developer use...?”</em> e <em>“Should they innovate...?”</em>, discute-se qual estratégia seria recomendável ou sugerida para o sucesso do desenvolvedor, sem caráter de obrigação estrita (<em>must</em>) nem de oferta direta.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Verbos Modais",
+          "Expressão de Sugestão e Aconselhamento"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Absence of obligation",
+          "is_correct": false,
+          "motivo_erro": "Ausência de obrigação é expressa em inglês por formas negativas como 'don't have to' ou 'needn't', jamais pelo modal afirmativo/interrogativo 'should'.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('Suggestion'), pois 'should' expressa recomendação, conselho ou sugestão de estratégia.",
+          "assunto_revisao": "Verbos modais: ausência de obrigação ('don't have to') vs. sugestão ('should')"
+        },
+        {
+          "label": "B",
+          "content_html": "Suggestion",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O verbo modal 'should' indica conselho, recomendação ou sugestão ('qual estratégia um desenvolvedor deveria/conviria adotar para ter sucesso?').",
+          "assunto_revisao": "Verbos modais: usos de 'should' e 'ought to' para conselho e sugestão"
+        },
+        {
+          "label": "C",
+          "content_html": "Offer",
+          "is_correct": false,
+          "motivo_erro": "Ofertas em inglês costumam ser formuladas com 'Shall I...?', 'Would you like...?' ou 'Can I help you?', e não com 'should' aplicado a terceiros ('a developer', 'they').",
+          "justificativa_correta": "O gabarito oficial é a letra B ('Suggestion'), visto que as perguntas indagam qual caminho estratégico é recomendável ao desenvolvedor.",
+          "assunto_revisao": "Modais em funções comunicativas: oferta ('shall', 'would') vs. sugestão ('should')"
+        },
+        {
+          "label": "D",
+          "content_html": "Possibility",
+          "is_correct": false,
+          "motivo_erro": "Possibilidade genérica é tipicamente expressa por 'may', 'might' ou 'could'; no trecho, 'should' não pergunta o que é meramente possível, mas o que convém fazer.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('Suggestion'), pois 'should' carrega valor normativo brando de recomendação/sugestão.",
+          "assunto_revisao": "Distinção entre modais de possibilidade ('may/might/could') e de recomendação ('should')"
+        },
+        {
+          "label": "E",
+          "content_html": "Obligation",
+          "is_correct": false,
+          "motivo_erro": "Obrigação forte ou impositiva é expressa por 'must' ou 'have to'; 'should' traduz um grau mais suave de aconselhamento ou sugestão estratégica.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('Suggestion'), porque escolher entre inovar ou otimizar apps envolve recomendação estratégica, não imposição obrigatória.",
+          "assunto_revisao": "Gradação de modais: 'must / have to' (obrigação) vs. 'should' (sugestão)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q24",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q24)",
+      "support_text_html": "",
+      "statement_html": "<p>The word “browse” in “user agents browse the store and download the apps.”, taken from TEXT, is a verb. The same word can also be used as a noun in sentence:</p>",
+      "general_comment_html": "<p>Em inglês, a conversão de verbo em substantivo sem mudança morfológica é muito comum (ex.: <em>to browse</em> -> <em>a browse</em>, \"uma olhada/folheada\"). A pista sintática decisiva para identificar o <strong>substantivo</strong> (<strong><em>noun</em></strong>) na letra C é a presença do artigo indefinido <strong><em>a</em></strong> imediatamente antes da lacuna: <em>“The brochure is well worth <strong>a browse</strong>”</em> (Vale muito a pena dar uma olhada no folheto). Em todas as outras frases, a lacuna ocupa posição estritamente verbal (após <em>to</em> infinitivo ou após sujeito + advérbio de frequência).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Morfossintaxe e Classes Gramaticais",
+          "Conversão Categorial (Verbo vs. Substantivo)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I stopped in several bookstores to ___.",
+          "is_correct": false,
+          "motivo_erro": "A partícula 'to' introduz um infinitivo de finalidade ('para dar uma olhada/navegar'), exigindo que 'browse' funcione como verbo, e não como substantivo.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('The brochure is well worth a browse'), onde o artigo indefinido 'a' marca inequivocamente o uso substantivo.",
+          "assunto_revisao": "Identificação sintática de classes gramaticais: infinitivo ('to + verb') vs. artigo ('a + noun')"
+        },
+        {
+          "label": "B",
+          "content_html": "I usually ___ the internet for a couple of hours each evening.",
+          "is_correct": false,
+          "motivo_erro": "Após o sujeito 'I' e o advérbio de frequência 'usually', seguido do objeto direto 'the internet', a lacuna exige um verbo conjugado no Simple Present.",
+          "justificativa_correta": "O gabarito oficial é a letra C, única sentença em que 'browse' é precedido de artigo indefinido ('a browse'), atuando como substantivo.",
+          "assunto_revisao": "Posição de advérbios de frequência e verbos transitivos em inglês"
+        },
+        {
+          "label": "C",
+          "content_html": "The brochure is well worth a ___.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O artigo indefinido 'a' antes da lacuna ('worth a browse' = digno de uma olhada) determina que 'browse' desempenha função de substantivo ('noun').",
+          "assunto_revisao": "Conversão categorial em inglês (verb/noun homographs) e determinantes nominais"
+        },
+        {
+          "label": "D",
+          "content_html": "There are plenty of biographies for him to ___ over.",
+          "is_correct": false,
+          "motivo_erro": "Na estrutura 'for him to ___ over', a partícula 'to' seguida da preposição 'over' forma o verbo preposicionado no infinitivo ('to browse over'), logo 'browse' é verbo.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois somente 'a ___' solicita um núcleo substantivo após o artigo indefinido.",
+          "assunto_revisao": "Estruturas infinitivas ('for + object + to + verb') vs. sintagmas nominais"
+        },
+        {
+          "label": "E",
+          "content_html": "I always ___ in an up-market antique shop.",
+          "is_correct": false,
+          "motivo_erro": "Entre o sujeito + advérbio ('I always') e o adjunto adverbial de lugar ('in an up-market antique shop'), a lacuna precisa ser preenchida pelo verbo principal da oração.",
+          "justificativa_correta": "O gabarito oficial é a letra C ('The brochure is well worth a browse'), única frase em que a palavra ocupa posição de substantivo.",
+          "assunto_revisao": "Análise posicional de palavras polifuncionais em provas FGV"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q22",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q22)",
+      "support_text_html": "",
+      "statement_html": "<p>The reasoning implied in the sentence “By having music take the place of speeches and peace talks, the hope is that it will succeed where diplomacy has failed” is that:</p>",
+      "general_comment_html": "<p>A questão avalia compreensão inferencial e equivalência por paráfrase. Na sentença original, <em>take the place of</em> (\"ocupar o lugar de / substituir\") equivale ao verbo <strong><em>supplant</em></strong> (suplantar/substituir); <em>speeches and peace talks</em> remete a <em>diplomatic efforts</em>; e <em>where diplomacy has failed</em> corresponde a <em>when these do not work</em>. Assim, o raciocínio implícito é que <strong>a música deveria ter o poder de substituir os esforços diplomáticos quando estes não funcionam</strong> (letra D).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Compreensão de Texto",
+          "Paráfrase e Inferência Lógica"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "musicians may deliver peace talks at United Nation conferences;",
+          "is_correct": false,
+          "motivo_erro": "A frase original não propõe que músicos façam discursos de paz na ONU; pelo contrário, propõe que a música substitua ('take the place of') discursos e negociações.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois 'take the place of' equivale a 'supplant' (substituir) os esforços diplomáticos quando eles falham.",
+          "assunto_revisao": "Leitura inferencial e descarte de extrapolações em paráfrases"
+        },
+        {
+          "label": "B",
+          "content_html": "diplomats may help musicians convey effective messages of peace;",
+          "is_correct": false,
+          "motivo_erro": "O enunciado não descreve parceria em que diplomatas auxiliam músicos, mas sim a substituição dos canais diplomáticos falhos pela música.",
+          "justificativa_correta": "O gabarito oficial é a letra D, que parafraseia fielmente a substituição ('supplant') da diplomacia mal-sucedida pela música.",
+          "assunto_revisao": "Reconhecimento de relações semânticas na paráfrase ('take the place of' = supplant)"
+        },
+        {
+          "label": "C",
+          "content_html": "diplomatic speeches need not succeed in promoting peace between the nations;",
+          "is_correct": false,
+          "motivo_erro": "A sentença não diz que discursos diplomáticos 'não precisam' ('need not') ter sucesso, mas constata que a diplomacia já falhou ('has failed') e espera que a música alcance êxito em seu lugar.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois traduz corretamente a expectativa de que a música substitua esforços diplomáticos ineficazes.",
+          "assunto_revisao": "Modal 'need not' (ausência de necessidade) e leitura precisa de premissas"
+        },
+        {
+          "label": "D",
+          "content_html": "music should have the power to supplant diplomatic efforts when these do not work;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Take the place of speeches and peace talks' equivale a 'supplant diplomatic efforts', e 'succeed where diplomacy has failed' corresponde a atuar quando esses esforços não funcionam ('when these do not work').",
+          "assunto_revisao": "Paráfrase avançada e vocabulário formal em inglês ('supplant', 'succeed')"
+        },
+        {
+          "label": "E",
+          "content_html": "musicologists should help diplomats write their speeches when peace is threatened.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa inventa o papel de 'musicólogos escrevendo discursos para diplomatas', contradizendo a ideia de a música substituir os próprios discursos.",
+          "justificativa_correta": "O gabarito oficial é a letra D, única opção fiel ao raciocínio de substituição da diplomacia pela música nos casos de fracasso diplomático.",
+          "assunto_revisao": "Fidelidade textual em questões de interpretação e paráfrase FGV"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q24",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q24)",
+      "support_text_html": "",
+      "statement_html": "<p>The word that is closer in meaning to “stunt” in the question “Publicity stunt or political act?” is:</p>",
+      "general_comment_html": "<p>A colocação <strong><em>publicity stunt</em></strong> designa uma jogada, ação ou <strong>evento planejado</strong> (<strong><em>event</em></strong>) especificamente para chamar a atenção da mídia e do público. Entre as alternativas apresentadas, <strong><em>event</em></strong> é a que mais se aproxima semanticamente de <em>stunt</em> nesse contexto (em contraste com peças estáticas como <em>poster</em> ou conceitos como <em>tip</em>, <em>brand</em> e <em>story</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Vocabulário e Semântica",
+          "Colocações e Sinônimos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "tip;",
+          "is_correct": false,
+          "motivo_erro": "'Tip' significa dica, conselho ou gorjeta, sem relação semântica com uma ação ou evento midiático encenado para atrair publicidade ('publicity stunt').",
+          "justificativa_correta": "O gabarito oficial é a letra B ('event'), pois 'publicity stunt' refere-se a um evento ou ação planejada para gerar atenção pública.",
+          "assunto_revisao": "Colocações jornalísticas em inglês: 'publicity stunt'"
+        },
+        {
+          "label": "B",
+          "content_html": "event;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Publicity stunt' designa uma ação chamativa ou evento promocional arquitetado para atrair cobertura da imprensa; logo, 'event' é o termo mais próximo de 'stunt' no contexto.",
+          "assunto_revisao": "Vocabulário de mídia e comunicação em inglês ('stunt', 'event', 'act')"
+        },
+        {
+          "label": "C",
+          "content_html": "brand;",
+          "is_correct": false,
+          "motivo_erro": "'Brand' significa marca comercial ou identidade de produto, não designando um acontecimento ou ato realizado para chamar atenção.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('event'), pois o paralelismo 'publicity stunt or political act' indica que ambos são ações/acontecimentos.",
+          "assunto_revisao": "Inferência semântica por paralelismo ('publicity stunt' vs. 'political act')"
+        },
+        {
+          "label": "D",
+          "content_html": "story;",
+          "is_correct": false,
+          "motivo_erro": "'Story' refere-se à narrativa, história ou matéria jornalística escrita sobre um fato, e não à ação ou evento promocional em si.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('event'), visto que 'stunt' nomeia a própria ação/ocorrência planejada para gerar repercussão.",
+          "assunto_revisao": "Sinonímia aproximada em contexto jornalístico"
+        },
+        {
+          "label": "E",
+          "content_html": "poster.",
+          "is_correct": false,
+          "motivo_erro": "'Poster' designa um cartaz impresso (peça gráfica), conceito muito mais restrito e estático que a ação encenada expressa por 'publicity stunt'.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('event'), único substantivo que preserva a natureza de ação/ocorrência pública de 'stunt'.",
+          "assunto_revisao": "Precisão vocabular e campos semânticos em inglês"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q26",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q26)",
+      "support_text_html": "",
+      "statement_html": "<p>In the sentence “Gilberto Gil sings while then UN secretary general Kofi Annan plays”, the word “then” means:</p>",
+      "general_comment_html": "<p>Quando antecede um cargo ou título (<em>the <strong>then</strong> president</em>, <em><strong>then</strong> UN secretary general</em>), a palavra <strong><em>then</em></strong> funciona como modificador com sentido de \"então\" (\"que ocupava o cargo naquela época\"). Do ponto de vista do momento em que a frase é enunciada (no presente histórico), esse uso indica que a pessoa não ocupa mais o cargo — aproximando-se, no contexto da questão, de <strong><em>former</em></strong> (ex- / antigo ocupante do cargo).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Vocabulário e Semântica",
+          "Uso Adjetival de 'Then'"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "late;",
+          "is_correct": false,
+          "motivo_erro": "Antes de nomes de pessoas ou títulos, 'late' significa 'falecido' ('the late Kofi Annan'), sentido distinto de 'then', que apenas situa temporalmente o exercício passado do cargo.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('former'), pois 'then' antes de um cargo indica que o indivíduo ocupava aquela função na época referida e hoje é ex-ocupante.",
+          "assunto_revisao": "Modificadores antepostos a cargos em inglês: 'then', 'former' vs. 'late'"
+        },
+        {
+          "label": "B",
+          "content_html": "former;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Then' diante de um título oficial ('then UN secretary general') significa 'então' (ocupante do cargo à época do episódio narrado), implicando que se trata de um antigo/ex-secretário-geral ('former').",
+          "assunto_revisao": "Uso adjetival de advérbios em inglês: 'then' (= naquela época / former)"
+        },
+        {
+          "label": "C",
+          "content_html": "recent;",
+          "is_correct": false,
+          "motivo_erro": "'Recent' indica algo ocorrido há pouco tempo, sem expressar o sentido específico de 'ocupante do cargo naquele momento passado' próprio de 'then'.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('former'), que reflete o fato de Kofi Annan ter exercido o cargo anteriormente, no período da cena descrita.",
+          "assunto_revisao": "Semântica de expressões temporais em textos jornalísticos em inglês"
+        },
+        {
+          "label": "D",
+          "content_html": "deceased;",
+          "is_correct": false,
+          "motivo_erro": "'Deceased' significa falecido/morto (sinônimo formal de 'late'), o que não é informado pela palavra 'then', que diz respeito apenas ao mandato exercido naquela ocasião.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('former'), pois 'then' remete ao cargo ocupado no passado e não à condição de vida ou morte da pessoa.",
+          "assunto_revisao": "Diferença entre 'then' (à época), 'former' (ex-) e 'late/deceased' (falecido)"
+        },
+        {
+          "label": "E",
+          "content_html": "reinstated.",
+          "is_correct": false,
+          "motivo_erro": "'Reinstated' significa reintegrado ou reconduzido ao cargo após afastamento, significado completamente ausente do uso temporal de 'then'.",
+          "justificativa_correta": "O gabarito oficial é a letra B ('former'), única alternativa compatível com o valor de 'então secretário-geral' na perspectiva do presente.",
+          "assunto_revisao": "Vocabulário institucional e diplomático em inglês"
+        }
+      ]
+    }
+  ]
+}

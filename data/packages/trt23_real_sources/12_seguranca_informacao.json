@@ -1,0 +1,1994 @@
+{
+  "discipline": "Segurança da Informação",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_ana_ti-q37",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q37)",
+      "support_text_html": "",
+      "statement_html": "<p>A Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD) dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado, com o objetivo de proteger os direitos fundamentais de liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural.</p><p>A esse respeito, analise as afirmativas a seguir sobre os fundamentos da disciplina da proteção de dados pessoais.</p><p>I. Entre os fundamentos constam a liberdade de expressão, de informação, de comunicação e de opinião e a inviolabilidade da intimidade, da honra e da imagem</p><p>II. Entre os fundamentos estão presentes o respeito à propriedade privada nos meios digitais e a autodeterminação informativa de interesse público.</p><p>III. Entre os fundamentos incluem-se a livre iniciativa, a livre concorrência e a defesa do consumidor e os direitos humanos, o livre desenvolvimento da personalidade, a dignidade e o exercício da cidadania pelas pessoas naturais.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>art. 2º da Lei nº 13.709/2018 (LGPD)</strong> enumera os sete fundamentos da disciplina da proteção de dados pessoais: (I) o respeito à privacidade; (II) a autodeterminação informativa; (III) a liberdade de expressão, de informação, de comunicação e de opinião; (IV) a inviolabilidade da intimidade, da honra e da imagem; (V) o desenvolvimento econômico e tecnológico e a inovação; (VI) a livre iniciativa, a livre concorrência e a defesa do consumidor; e (VII) os direitos humanos, o livre desenvolvimento da personalidade, a dignidade e o exercício da cidadania pelas pessoas naturais.</p><p>A afirmativa II erra ao trocar <em>respeito à privacidade</em> por \"propriedade privada nos meios digitais\" e ao acrescentar a expressão inexistente \"de interesse público\" à autodeterminação informativa.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Fundamentos da Proteção de Dados"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta porque exclui a afirmativa III, que reproduz literalmente os incisos VI e VII do art. 2º da LGPD sobre livre iniciativa, defesa do consumidor e direitos humanos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e III, apenas), pois os itens I e III reproduzem fielmente os incisos III, IV, VI e VII do art. 2º da Lei nº 13.709/2018.",
+          "assunto_revisao": "LGPD: art. 2º — Fundamentos da proteção de dados pessoais"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque considera verdadeira a afirmativa II, que inventa 'propriedade privada nos meios digitais' e qualifica indevidamente a autodeterminação informativa como 'de interesse público'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e III, apenas), visto que apenas os itens I e III refletem o rol literal de fundamentos do art. 2º da LGPD.",
+          "assunto_revisao": "LGPD: distinção entre privacidade e autodeterminação informativa no art. 2º"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta porque desconsidera a afirmativa I, que traz os incisos III e IV do art. 2º da LGPD (liberdade de expressão/informação e inviolabilidade da intimidade, honra e imagem).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e III, apenas), uma vez que tanto o item I quanto o item III constam expressamente no art. 2º da LGPD.",
+          "assunto_revisao": "LGPD: incisos III e IV do art. 2º (liberdades e direitos da personalidade)"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por incluir a afirmativa II — que distorce os incisos I e II do art. 2º da LGPD — e por omitir a afirmativa III, que é integralmente verdadeira.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e III, apenas), já que a afirmativa II contém alterações indevidas ao texto legal enquanto I e III são literais.",
+          "assunto_revisao": "LGPD: leitura atenta dos incisos I a VII do art. 2º"
+        },
+        {
+          "label": "E",
+          "content_html": "I e III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As afirmativas I (incisos III e IV) e III (incisos VI e VII) reproduzem fielmente os fundamentos do art. 2º da LGPD, enquanto a afirmativa II adultera os incisos I e II.",
+          "assunto_revisao": "LGPD: fundamentos legais da proteção de dados (art. 2º)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q53",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q53)",
+      "support_text_html": "",
+      "statement_html": "<p>O padrão de verificação de segurança de aplicativos OWASP (versão 4.0.3) indica diversos tipos de verificações que devem ser consideradas no desenvolvimento e manutenção de aplicações seguras.</p><p>Com relação à verificação 7 que diz respeito ao tratamento e registro de erros em logs, analise as afirmativas a seguir.</p><p>I. Deve-se proteger logs de alta qualidade, seguindo as leis ou diretrizes locais de privacidade de dados, pois, geralmente, eles contêm dados sensíveis.</p><p>II. Não se deve coletar ou registrar informações confidenciais nos logs, a menos que seja especificamente necessário.</p><p>III. Deve-se garantir que todas as informações registradas nos logs sejam tratadas com segurança e protegidas de acordo com a LGPD.</p><p>IV. Deve-se garantir que os logs não sejam armazenados para sempre, mas tenham uma vida útil o mais longa possível.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>No <strong>OWASP Application Security Verification Standard (ASVS 4.0.3)</strong>, a seção <strong>V7 (Error Handling and Logging)</strong> orienta que logs de alta qualidade frequentemente contêm dados sensíveis e devem ser protegidos conforme leis ou diretrizes locais de privacidade (item I), bem como que informações confidenciais/sensíveis não devem ser coletadas ou registradas em logs, salvo quando estritamente necessário (item II).</p><p>O item III é incorreto porque o OWASP ASVS é um padrão internacional e não prescreve conformidade específica com a LGPD brasileira; o item IV é incorreto porque o padrão preconiza que os logs tenham a <strong>menor vida útil necessária</strong> (curta retenção controlada), e não a mais longa possível.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Segurança de Aplicações (OWASP)",
+          "OWASP ASVS 4.0.3 — Logs e Tratamento de Erros (V7)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "III e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque ambos os itens III e IV estão errados: o OWASP ASVS não cita especificamente a LGPD brasileira e recomenda retenção mínima necessária de logs, não vida útil máxima.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e II, apenas), pois apenas as afirmativas I e II correspondem às diretrizes reais de controle de logs da seção V7 do OWASP ASVS 4.0.3.",
+          "assunto_revisao": "OWASP ASVS 4.0.3 V7: políticas de retenção e privacidade em logs"
+        },
+        {
+          "label": "B",
+          "content_html": "II e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque inclui o item IV, que inverte a boa prática de privacidade do OWASP ASVS: logs não devem ter vida útil o mais longa possível, e sim o mais curta possível para reduzir exposição.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e II, apenas), que combina a proteção dos logs conforme diretrizes locais (I) com a não coleta de dados confidenciais sem necessidade (II).",
+          "assunto_revisao": "OWASP ASVS V7: ciclo de vida e minimização da retenção de logs"
+        },
+        {
+          "label": "C",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por incluir o item III, que atribui equivocadamente ao padrão internacional OWASP ASVS uma referência expressa à LGPD brasileira, além de omitir o item I.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e II, apenas), pois o padrão refere-se genericamente a leis ou diretrizes locais de privacidade (item I), e não diretamente à LGPD.",
+          "assunto_revisao": "OWASP ASVS V7: escopo internacional das diretrizes de privacidade"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque valida o item III (o ASVS 4.0.3 não exige referência específica à LGPD) e descarta o item II, que é requisito central da seção V7 sobre evitar registro de dados confidenciais.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I e II, apenas), refletindo fielmente os requisitos de conteúdo e proteção de registros na verificação V7 do OWASP ASVS 4.0.3.",
+          "assunto_revisao": "OWASP ASVS V7.1: requisitos de conteúdo de log e dados sensíveis"
+        },
+        {
+          "label": "E",
+          "content_html": "I e II, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o OWASP ASVS 4.0.3 (V7), logs de alta qualidade devem ser protegidos segundo leis locais de privacidade (I) e não se deve registrar informações confidenciais sem necessidade específica (II).",
+          "assunto_revisao": "OWASP ASVS 4.0.3 — Seção V7 (Error Handling and Logging)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q57",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q57)",
+      "support_text_html": "",
+      "statement_html": "<p>O anexo II da Portaria 162/2021 do Conselho Nacional de Justiça estabelece um protocolo de gerenciamento de crises cibernéticas do poder judiciário (PGCRC-PJ). O gerenciamento de crises se refere às atividades que devem ser executadas para avaliar o problema e determinar a resposta inicial diante da ocorrência de um evento adverso de segurança da informação.</p><p>O gerenciamento de crises está divido em</p>",
+      "general_comment_html": "<p>A <strong>Portaria CNJ nº 162/2021</strong> aprova protocolos e manuais previstos na Estratégia Nacional de Segurança Cibernética do Poder Judiciário (Resolução CNJ nº 396/2021). Seu <strong>Anexo II</strong> institui o <strong>Protocolo de Gerenciamento de Crises Cibernéticas do Poder Judiciário (PGCRC-PJ)</strong>.</p><p>Segundo o PGCRC-PJ, o gerenciamento de crises cibernéticas está estruturado em <strong>3 fases</strong> sucessivas, voltadas à avaliação inicial do evento adverso, condução coordenada da resposta à crise e encerramento/recuperação pós-crise.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Normativos de Segurança do CNJ",
+          "Portaria CNJ nº 162/2021 (PGCRC-PJ)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "3 fases.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Anexo II da Portaria CNJ nº 162/2021 (PGCRC-PJ) estabelece expressamente que o gerenciamento de crises cibernéticas no Poder Judiciário está dividido em 3 fases.",
+          "assunto_revisao": "Portaria CNJ nº 162/2021 — Anexo II (PGCRC-PJ): fases do gerenciamento de crises"
+        },
+        {
+          "label": "B",
+          "content_html": "4 fases.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque indica 4 fases, número que frequentemente confunde o candidato com ciclos de resposta a incidentes (como o NIST SP 800-61), mas não corresponde ao PGCRC-PJ.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (3 fases), conforme a divisão normativa estabelecida no Anexo II da Portaria CNJ nº 162/2021 para o gerenciamento de crises cibernéticas.",
+          "assunto_revisao": "Diferença entre fases do PGCRC-PJ (3 fases) e modelos de resposta a incidentes"
+        },
+        {
+          "label": "C",
+          "content_html": "5 fases.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque 5 fases não corresponde à estrutura do PGCRC-PJ da Portaria CNJ nº 162/2021 (número usualmente associado às funções do NIST CSF, e não ao protocolo de crises do CNJ).",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (3 fases), que reflete com exatidão o modelo de gerenciamento de crises definido no Anexo II da Portaria CNJ nº 162/2021.",
+          "assunto_revisao": "Portaria CNJ nº 162/2021 — Estrutura do PGCRC-PJ"
+        },
+        {
+          "label": "D",
+          "content_html": "6 fases.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o PGCRC-PJ não divide o gerenciamento de crises em 6 fases; esse número costuma aparecer em frameworks genéricos de tratamento de incidentes (como o SANS), não nesta Portaria.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (3 fases), número expressamente previsto no Anexo II da Portaria CNJ nº 162/2021 para o protocolo de crises cibernéticas.",
+          "assunto_revisao": "Portaria CNJ nº 162/2021 — PGCRC-PJ vs frameworks SANS/NIST"
+        },
+        {
+          "label": "E",
+          "content_html": "7 fases.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Anexo II da Portaria CNJ nº 162/2021 não adota uma segmentação em 7 fases para o gerenciamento de crises cibernéticas do Poder Judiciário.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (3 fases), consoante o Protocolo de Gerenciamento de Crises Cibernéticas do Poder Judiciário (PGCRC-PJ).",
+          "assunto_revisao": "Portaria CNJ nº 162/2021 — Anexo II (PGCRC-PJ)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q59",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q59)",
+      "support_text_html": "",
+      "statement_html": "<p>A Lei Geral de Proteção de Dados (LGPD) é essencial para garantir a privacidade, a segurança e a transparência no uso das informações pessoais, protegendo os direitos dos cidadãos e promovendo a responsabilidade das organizações no tratamento de dados.</p><p>Sobre as situações para as quais a LGPD não se aplica, analise as afirmativas a seguir.</p><p>I. Tratamento de dados pessoais realizado por pessoa natural para fins exclusivamente particulares e não econômicos.</p><p>II. Tratamento de dados pessoais realizado para fins exclusivamente jornalísticos e artísticos.</p><p>III. Tratamento de dados pessoais realizado para fins exclusivos de segurança pública.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>art. 4º da Lei nº 13.709/2018 (LGPD)</strong> lista expressamente as hipóteses às quais a lei <strong>não se aplica</strong>, entre elas o tratamento de dados pessoais realizado: (I) por pessoa natural para fins exclusivamente particulares e não econômicos; (II, 'a') para fins exclusivamente jornalísticos e artísticos; e (III, 'a') para fins exclusivos de segurança pública (além de defesa nacional, segurança do Estado ou atividades de investigação e repressão de infrações penais). Portanto, todas as três afirmativas são corretas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Hipóteses de Não Aplicação (Art. 4º)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta porque omite as afirmativas II e III, que também representam hipóteses literais de não aplicação da LGPD previstas no art. 4º, II, 'a', e III, 'a'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I, II e III), pois todas as três situações constam expressamente no rol de exceções do art. 4º da Lei nº 13.709/2018.",
+          "assunto_revisao": "LGPD: art. 4º — Hipóteses de inaplicabilidade da lei"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta por excluir a afirmativa III: o tratamento para fins exclusivos de segurança pública é expressamente afastado da incidência da LGPD pelo art. 4º, III, 'a'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I, II e III), já que a segurança pública, assim como o uso particular não econômico e o jornalístico/artístico, está fora do escopo da LGPD.",
+          "assunto_revisao": "LGPD: art. 4º, III — Segurança pública, defesa nacional e investigação penal"
+        },
+        {
+          "label": "C",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta por excluir a afirmativa II: fins exclusivamente jornalísticos e artísticos também estão excepcionados da aplicação da LGPD (art. 4º, II, 'a').",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I, II e III), abrangendo os incisos I, II ('a') e III ('a') do art. 4º da Lei nº 13.709/2018.",
+          "assunto_revisao": "LGPD: art. 4º, II — Fins jornalísticos, artísticos e acadêmicos"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III, apenas",
+          "is_correct": false,
+          "motivo_erro": "Incompleta por deixar de fora a afirmativa I, que reproduz o inciso I do art. 4º da LGPD (pessoa natural para fins exclusivamente particulares e não econômicos).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E (I, II e III), uma vez que nenhuma das três situações descritas se submete à disciplina geral da LGPD.",
+          "assunto_revisao": "LGPD: art. 4º, I — Uso doméstico/particular sem finalidade econômica"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As afirmativas I, II e III correspondem exatamente às hipóteses de não aplicação previstas nos incisos I, II ('a') e III ('a') do art. 4º da LGPD.",
+          "assunto_revisao": "LGPD: rol completo de exceções do art. 4º"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q26",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q26)",
+      "support_text_html": "",
+      "statement_html": "<p>A sociedade de economia mista Alfa, que exercia atividade econômica em sentido estrito em regime de concorrência, conforme dispõe o Art. 173 da Constituição de 1988, pretendia realizar o tratamento de dados pessoais a que diariamente tinha acesso. Surgiu, no entanto, a dúvida a respeito das normas que lhe seriam aplicadas, considerando os balizamentos da Lei nº 13.709/2018.</p><p>Instada a se manifestar, a assessoria jurídica esclareceu que a referida sociedade de economia mista está sujeita</p>",
+      "general_comment_html": "<p>De acordo com o <strong>art. 24 da Lei nº 13.709/2018 (LGPD)</strong>, as empresas públicas e as sociedades de economia mista que atuam em <strong>regime de concorrência</strong>, sujeitas ao disposto no art. 173 da Constituição Federal, terão o <strong>mesmo tratamento dispensado às pessoas jurídicas de direito privado particulares</strong> nos termos da LGPD.</p><p>Por outro lado, somente quando estiverem operacionalizando políticas públicas e no âmbito da execução delas é que terão o mesmo tratamento dispensado aos órgãos e às entidades do Poder Público (art. 24, parágrafo único).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Tratamento por Empresas Públicas e Sociedades de Economia Mista"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "à mesma disciplina das pessoas jurídicas de direito privado.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o art. 24, caput, da LGPD, sociedades de economia mista que atuam em regime de concorrência (art. 173 da CF/88) sujeitam-se à mesma disciplina das pessoas jurídicas de direito privado.",
+          "assunto_revisao": "LGPD: art. 24 — Regime jurídico das estatais exploradoras de atividade econômica"
+        },
+        {
+          "label": "B",
+          "content_html": "à mesma disciplina dos órgãos e das entidades do Poder Público.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o regime de órgãos e entidades do Poder Público aplica-se às estatais apenas quando operacionalizam políticas públicas (art. 24, parágrafo único), não em atividade econômica concorrencial.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: atuando em regime de concorrência sob o art. 173 da CF/88, a sociedade de economia mista segue a disciplina das pessoas jurídicas de direito privado.",
+          "assunto_revisao": "LGPD: art. 24, caput vs parágrafo único (concorrência vs políticas públicas)"
+        },
+        {
+          "label": "C",
+          "content_html": "à disciplina prevista no Estatuto das Estatais, não àquela contida na Lei nº 13.709/2018.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Estatuto das Estatais (Lei nº 13.303/2016) não afasta a aplicação da LGPD ao tratamento de dados pessoais realizado por sociedades de economia mista.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: a sociedade de economia mista submete-se sim à LGPD, seguindo a disciplina das pessoas jurídicas de direito privado (art. 24, caput).",
+          "assunto_revisao": "LGPD: abrangência subjetiva sobre empresas estatais (arts. 1º e 24)"
+        },
+        {
+          "label": "D",
+          "content_html": "à disciplina estabelecida na lei que autorizou a sua criação, não àquela contida na Lei nº 13.709/2018.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a lei autorizadora da criação da estatal não exclui a incidência da Lei nº 13.709/2018 sobre suas operações de tratamento de dados pessoais.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: a LGPD disciplina expressamente a matéria em seu art. 24, equiparando a estatal concorrencial às pessoas jurídicas de direito privado.",
+          "assunto_revisao": "LGPD: sujeição obrigatória de pessoas jurídicas de direito privado e estatais"
+        },
+        {
+          "label": "E",
+          "content_html": "a uma disciplina específica, que não se confunde com a disciplina das pessoas jurídicas de direito privado e com a dos órgãos e entidades do Poder Público.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não cria um terceiro regime híbrido ou específico para essas estatais; o art. 24 determina expressamente a aplicação do regime das pessoas jurídicas de direito privado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que reproduz o comando literal do art. 24, caput, da Lei nº 13.709/2018.",
+          "assunto_revisao": "LGPD: art. 24 — Equiparação às pessoas jurídicas de direito privado"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q27",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q27)",
+      "support_text_html": "",
+      "statement_html": "<p>Determinado órgão de segurança pública almejava realizar o tratamento dos dados pessoais de diversos indivíduos, sendo que todos eram pessoas naturais, para um objetivo estritamente relacionado às suas atividades finalísticas.</p><p>Ao tomar conhecimento dessa iniciativa, a organização não governamental “amigos da privacidade” consultou o seu advogado a respeito de sua compatibilidade com a Lei Geral de Proteção de Dados (LGPD), sendo corretamente esclarecido que</p>",
+      "general_comment_html": "<p>Conforme o <strong>art. 4º, inciso III, alínea 'a', e § 1º da LGPD</strong>, a lei <strong>não se aplica</strong> ao tratamento de dados pessoais realizado para fins exclusivos de segurança pública, devendo esse tratamento ser regido por <strong>legislação específica</strong>, que preverá medidas proporcionais e estritamente necessárias ao atendimento do interesse público, observados o devido processo legal, os princípios gerais de proteção e os direitos do titular.</p><p>Ademais, o § 2º do art. 4º veda o tratamento dos dados referidos no inciso III por pessoa de direito privado, salvo em procedimentos sob tutela de pessoa jurídica de direito público.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Exceção de Segurança Pública e Legislação Específica"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a LGPD não é aplicada à referida espécie de tratamento, que deve ser regida por legislação específica.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do art. 4º, III, 'a', e § 1º da LGPD, o tratamento de dados pessoais para fins exclusivos de segurança pública não é regido pela LGPD, mas sim por legislação específica.",
+          "assunto_revisao": "LGPD: art. 4º, III, 'a' e § 1º — Tratamento para fins de segurança pública"
+        },
+        {
+          "label": "B",
+          "content_html": "a LGPD autoriza expressamente essa espécie de tratamento, que pode ser livremente realizado por órgão público ou por pessoa jurídica de direito privado.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não se aplica a essa hipótese e, além disso, o art. 4º, § 2º veda que pessoa jurídica de direito privado realize livremente o tratamento para segurança pública.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: o tratamento para fins exclusivos de segurança pública está excluído da incidência da LGPD e demanda legislação específica.",
+          "assunto_revisao": "LGPD: art. 4º, § 2º — Vedação de tratamento por pessoa jurídica de direito privado"
+        },
+        {
+          "label": "C",
+          "content_html": "a LGPD veda expressamente essa espécie de tratamento, salvo se houver prévia e expressa autorização do titular dos dados pessoais.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não veda o tratamento para fins de segurança pública nem exige consentimento prévio do titular; ela apenas afasta sua aplicação e remete a matéria à legislação específica.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, refletindo que a LGPD não proíbe a atividade estatal de segurança pública, mas remete sua regulação a lei específica (art. 4º, § 1º).",
+          "assunto_revisao": "LGPD: distinção entre não aplicação (art. 4º) e proibição de tratamento"
+        },
+        {
+          "label": "D",
+          "content_html": "a LGPD veda expressamente essa espécie de tratamento, ressalvada, apenas, a possibilidade de ponderação, no caso concreto, à luz dos interesses envolvidos;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque não há vedação expressa na LGPD para tratamento de dados em segurança pública nem condicionamento exclusivo a ponderação judicial no caso concreto.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: o art. 4º, III, 'a' exclui expressamente a aplicação da LGPD, remetendo a disciplina do tema a legislação específica (§ 1º).",
+          "assunto_revisao": "LGPD: escopo de exclusão no art. 4º, inciso III"
+        },
+        {
+          "label": "E",
+          "content_html": "a LGPD somente permite o arquivamento dos dados pessoais, não o tratamento almejado pelo órgão de segurança pública, sem o consentimento do titular dos dados.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque não existe regra na LGPD limitando órgãos de segurança pública ao mero arquivamento ou exigindo consentimento do titular para o exercício de suas atividades finalísticas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: a LGPD sequer incide sobre o tratamento exclusivo de segurança pública, o qual deve observar legislação específica.",
+          "assunto_revisao": "LGPD: art. 4º, III e § 1º — Regime legal da segurança pública"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q28",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q28)",
+      "support_text_html": "",
+      "statement_html": "<p>João, muito ativo nas redes sociais, divulgava, com frequência, dados de natureza pessoal, conforme classificação estabelecida na Lei nº 13.709/2018, o que os tornava manifestamente públicos. Um dos “seguidores” de João decidiu coletar esses dados e classificá-los.</p><p>Considerando a sistemática estabelecida no referido diploma normativo, é correto afirmar que a atividade do seguidor de João é</p>",
+      "general_comment_html": "<p>A questão combina dois dispositivos fundamentais da <strong>Lei nº 13.709/2018 (LGPD)</strong>: primeiro, pelo <strong>art. 5º, X</strong>, tanto a <em>coleta</em> quanto a <em>classificação</em> de dados pessoais constituem operações de <strong>tratamento de dados</strong>; segundo, pelo <strong>art. 7º, § 4º</strong>, é <strong>dispensada a exigência do consentimento</strong> para os dados tornados <strong>manifestamente públicos pelo titular</strong>, resguardados os direitos do titular e os princípios previstos na lei.</p><p>Portanto, a conduta do seguidor caracteriza tratamento de dados, é lícita (observados os princípios da LGPD) e independe de autorização/consentimento do titular.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Dados Tornados Manifestamente Públicos e Conceito de Tratamento"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "lícita, pois não importa em tratamento de dados e independe de autorização do titular da informação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque afirma que a atividade não importa em tratamento de dados, contrariando o art. 5º, X da LGPD, que inclui expressamente 'coleta' e 'classificação' como operações de tratamento.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: coletar e classificar configura tratamento de dados (art. 5º, X), sendo atividade lícita e dispensada de consentimento por serem dados manifestamente públicos (art. 7º, § 4º).",
+          "assunto_revisao": "LGPD: art. 5º, X — Conceito amplo de tratamento de dados"
+        },
+        {
+          "label": "B",
+          "content_html": "lícita e independe de autorização do titular da informação, embora caracterize tratamento de dados.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Coletar e classificar dados são operações de tratamento (art. 5º, X), e o art. 7º, § 4º da LGPD dispensa o consentimento do titular quando os dados foram por ele tornados manifestamente públicos.",
+          "assunto_revisao": "LGPD: art. 7º, § 4º (dados manifestamente públicos) e art. 5º, X (tratamento)"
+        },
+        {
+          "label": "C",
+          "content_html": "ilícita, pois importa em tratamento de dados e depende de autorização do titular da informação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta ao classificar a conduta como ilícita e exigir autorização do titular, ignorando a dispensa expressa de consentimento prevista no art. 7º, § 4º da LGPD para dados tornados manifestamente públicos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: embora seja tratamento de dados, a conduta é lícita e prescinde de consentimento porque João tornou os dados manifestamente públicos.",
+          "assunto_revisao": "LGPD: dispensa de consentimento para dados manifestamente públicos (art. 7º, § 4º)"
+        },
+        {
+          "label": "D",
+          "content_html": "ilícita, dependendo de autorização do titular da informação, embora não caracterize tratamento de dados.",
+          "is_correct": false,
+          "motivo_erro": "Duplamente incorreta: erra ao dizer que a atividade é ilícita e depende de autorização, e erra novamente ao negar que coleta e classificação caracterizem tratamento de dados.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, que reconhece corretamente a natureza de tratamento de dados (art. 5º, X) e a dispensa de consentimento para dados manifestamente públicos (art. 7º, § 4º).",
+          "assunto_revisao": "LGPD: art. 5º, X e art. 7º, § 4º"
+        },
+        {
+          "label": "E",
+          "content_html": "lícita, não dependendo de autorização do titular da informação, salvo se a atividade de tratamento importar em difusão da informação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não estabelece ressalva específica condicionando a dispensa de consentimento de dados manifestamente públicos à ausência de difusão; o limite legal está nos direitos do titular e princípios da lei (art. 7º, §§ 4º e 7º).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a atividade é lícita e independe de consentimento do titular, ainda que caracterize tratamento de dados pessoais.",
+          "assunto_revisao": "LGPD: tratamento posterior de dados públicos (art. 7º, §§ 3º, 4º e 7º)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q29",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q29)",
+      "support_text_html": "",
+      "statement_html": "<p>Maria forneceu os seus dados pessoais para usufruir determinado benefício assistencial ofertado pelo Estado Alfa. Considerando que Maria figurava como parte interessada em um processo administrativo no qual certo órgão da Administração Pública lhe aplicara a sanção de multa, um servidor constatou que as referidas informações poderiam ser utilizadas, neste último processo, para demonstrar que Maria não tinha razão em suas alegações.</p><p>À luz da sistemática estabelecida pela Lei Geral de Proteção de Dados (LGPD), é correto afirmar que</p>",
+      "general_comment_html": "<p>A questão aborda o <strong>princípio da finalidade (art. 6º, I da LGPD)</strong> combinado com a proteção contra desvio de finalidade no tratamento de dados pelo Poder Público (<strong>art. 23</strong> da LGPD). Os dados pessoais fornecidos por Maria tinham propósito legítimo e específico: viabilizar o exercício regular de um direito (obtenção de benefício assistencial).</p><p>Utilizá-los em outro processo administrativo punitivo, em desfavor da própria titular e fora da finalidade informada, viola a finalidade específica e a boa-fé, razão pela qual não poderiam ser usados em seu prejuízo.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Princípio da Finalidade e Tratamento pelo Poder Público"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "é vedado que órgão da Administração Pública, enquanto controlador dos dados pessoais, os utilize para qualquer outro fim que não aquele indicado pelo titular.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta pelo absolutismo: a LGPD não proíbe de forma absoluta que o Poder Público utilize dados para outro fim que não o indicado pelo titular, desde que observada finalidade pública legítima e compatível (arts. 7º, III, e 23).",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: os dados fornecidos por Maria para o exercício regular de um direito (benefício assistencial) não podem sofrer desvio de finalidade para serem usados em seu prejuízo.",
+          "assunto_revisao": "LGPD: tratamento de dados pelo Poder Público (art. 23) e finalidade"
+        },
+        {
+          "label": "B",
+          "content_html": "o princípio da universalidade das provas, contemplado na LGPD, autoriza a utilização dos dados pessoais de Maria para os fins pretendidos pelo servidor.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque não existe um 'princípio da universalidade das provas' contemplado na LGPD que autorize o desvio de finalidade no uso de dados pessoais em processos sancionatórios.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: prevalece a proteção do titular e o princípio da finalidade (art. 6º, I), impedindo que dados apresentados para exercício de direito sejam usados contra ele.",
+          "assunto_revisao": "LGPD: rol taxativo de princípios do art. 6º (finalidade, adequação, necessidade)"
+        },
+        {
+          "label": "C",
+          "content_html": "como os dados pessoais foram apresentados por Maria, para o exercício regular de um direito, não poderiam ser utilizados em seu prejuízo.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! À luz do princípio da finalidade e da boa-fé na LGPD, dados pessoais entregues pela titular para o exercício regular de um direito (benefício assistencial) não podem ser desviados para uso em seu prejuízo.",
+          "assunto_revisao": "LGPD: princípio da finalidade (art. 6º, I) e vedação ao uso prejudicial fora do escopo"
+        },
+        {
+          "label": "D",
+          "content_html": "a Administração Pública, sempre que figure como operadora dos dados pessoais, pode utilizá-los da forma que melhor lhe aprouver.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o operador deve realizar o tratamento estritamente segundo as instruções fornecidas pelo controlador (art. 39 da LGPD), jamais podendo utilizar os dados 'da forma que melhor lhe aprouver'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: nem o controlador nem o operador públicos possuem discricionariedade irrestrita, sendo vedado usar em prejuízo de Maria dados fornecidos para exercício de direito.",
+          "assunto_revisao": "LGPD: limites de atuação do operador (art. 39) e do Poder Público (art. 23)"
+        },
+        {
+          "label": "E",
+          "content_html": "a LGPD autoriza a utilização dos dados fornecidos por Maria caso o bem jurídico a ser tutelado seja de interesse público.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a simples invocação genérica de 'interesse público' não afasta o princípio da finalidade nem autoriza o desvio de uso de dados assistenciais para instruir processo punitivo contra a titular.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: a LGPD veda o desvio de finalidade que transforme dados entregues para o exercício regular de um direito em prova contra a própria titular.",
+          "assunto_revisao": "LGPD: limites do interesse público frente aos princípios do art. 6º"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q32",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q32)",
+      "support_text_html": "",
+      "statement_html": "<p>A sociedade empresária Alfa recebeu dados cadastrais de um consumidor. Ato contínuo, decidiu que esses atos seriam avaliados, para determinados fins da atividade empresarial, por João, pessoa natural.</p><p>Considerando a sistemática estabelecida pela Lei nº 13.709/2018, é correto afirmar que Alfa deve ser considerada</p>",
+      "general_comment_html": "<p>A <strong>LGPD (art. 5º)</strong> define claramente os papéis dos agentes de tratamento:</p><p><strong>Controlador (art. 5º, VI):</strong> pessoa natural ou jurídica, de direito público ou privado, a quem competem as <em>decisões</em> referentes ao tratamento de dados pessoais — no caso, a sociedade empresária Alfa, que decidiu submeter os dados cadastrais a avaliação para fins da atividade empresarial.</p><p><strong>Operador (art. 5º, VII):</strong> pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais <em>em nome do controlador</em> — no caso, João, que executa a avaliação, operação expressamente listada no conceito de tratamento (art. 5º, X).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Agentes de Tratamento: Controlador e Operador"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "controladora, enquanto João é o operador, que realiza uma atividade de tratamento.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Alfa toma as decisões sobre o tratamento, sendo a controladora (art. 5º, VI), enquanto João executa a avaliação em nome de Alfa, atuando como operador (art. 5º, VII) em atividade de tratamento (art. 5º, X).",
+          "assunto_revisao": "LGPD: papéis de controlador, operador e conceito de tratamento (art. 5º, VI, VII e X)"
+        },
+        {
+          "label": "B",
+          "content_html": "operadora, enquanto João é o controlador, que realiza uma atividade de tratamento.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque inverte exatamente os conceitos legais: quem decide as finalidades do tratamento (Alfa) é o controlador, e quem executa a avaliação em seu nome (João) é o operador.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: Alfa detém o poder decisório (controladora) e João realiza a atividade de tratamento sob suas diretrizes (operador).",
+          "assunto_revisao": "LGPD: diferenciação entre controlador (quem decide) e operador (quem executa)"
+        },
+        {
+          "label": "C",
+          "content_html": "repassadora, enquanto João é o controlador da avaliação, que realiza uma atividade de tratamento.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a figura de 'repassadora' não existe na taxonomia da LGPD e João não é o controlador, pois apenas executa a avaliação determinada por Alfa.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: os agentes de tratamento previstos no art. 5º, IX da LGPD são exclusivamente o controlador (Alfa) e o operador (João).",
+          "assunto_revisao": "LGPD: art. 5º, IX — Quem são os agentes de tratamento"
+        },
+        {
+          "label": "D",
+          "content_html": "operadora, enquanto João é o controlador, sendo que ambos realizaram uma atividade de tratamento.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta ao inverter os papéis de controlador e operador: Alfa não é operadora nem João é o controlador, pois foi Alfa quem decidiu a finalidade empresarial da avaliação.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: Alfa é a controladora (decide o tratamento) e João é o operador (realiza a operação de avaliação).",
+          "assunto_revisao": "LGPD: critério decisório para identificar o controlador (art. 5º, VI)"
+        },
+        {
+          "label": "E",
+          "content_html": "receptora, enquanto João é o destinatário, sendo que não há atividade de tratamento por nenhum dos dois.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque 'receptora' e 'destinatário' não definem os agentes de tratamento da LGPD e, além disso, tanto o recebimento/arquivamento quanto a avaliação configuram tratamento de dados (art. 5º, X).",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: Alfa é controladora e João é operador, realizando atividade de avaliação expressamente enquadrada como tratamento no art. 5º, X.",
+          "assunto_revisao": "LGPD: operações enquadradas como tratamento no art. 5º, X"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q39",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q39)",
+      "support_text_html": "",
+      "statement_html": "<p>Maria adquiriu determinado produto junto à sociedade empresária Alfa, que atua na venda de aparelhos eletrodomésticos. Na ocasião, forneceu algumas informações pessoais, mais especificamente o CPF e o respectivo endereço, informações estas que permaneceram arquivadas no âmbito da referida sociedade empresária.</p><p>À luz da narrativa, as informações fornecidas por Maria, nos termos da Lei nº 13.709/2018, devem ser consideradas dados</p>",
+      "general_comment_html": "<p>Segundo o <strong>art. 5º, I da LGPD</strong>, <strong>dado pessoal</strong> é toda informação relacionada a pessoa natural identificada ou identificável — caso típico do CPF e do endereço residencial de Maria. Eles <strong>não</strong> são dados pessoais sensíveis (art. 5º, II), pois não dizem respeito a origem racial ou étnica, convicção religiosa, opinião política, filiação sindical/religiosa, saúde, vida sexual ou dado genético/biométrico.</p><p>Além disso, o <strong>art. 5º, X da LGPD</strong> inclui expressamente o <strong>arquivamento</strong> e o <strong>armazenamento</strong> no rol de operações que caracterizam <strong>tratamento de dados</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Dado Pessoal vs Dado Pessoal Sensível e Arquivamento"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "pessoais sensíveis, que foram objeto de mero armazenamento por Alfa, não de tratamento.",
+          "is_correct": false,
+          "motivo_erro": "Duplamente incorreta: CPF e endereço são dados pessoais comuns (não sensíveis segundo o art. 5º, II), e o armazenamento/arquivamento configura sim tratamento de dados (art. 5º, X).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: CPF e endereço são dados pessoais comuns (art. 5º, I) e o seu arquivamento constitui atividade de tratamento de dados (art. 5º, X).",
+          "assunto_revisao": "LGPD: distinção entre dado pessoal (art. 5º, I) e dado sensível (art. 5º, II)"
+        },
+        {
+          "label": "B",
+          "content_html": "controlados, insuscetíveis de serem utilizados para qualquer finalidade por Alfa.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não cria a categoria 'dados controlados' nem proíbe seu uso para finalidades legítimas amparadas em base legal (como execução de contrato ou cumprimento de obrigação legal).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: trata-se de dados pessoais que foram objeto de tratamento (coleta e arquivamento) pela sociedade empresária Alfa.",
+          "assunto_revisao": "LGPD: categorias de dados previstas no art. 5º e bases legais do art. 7º"
+        },
+        {
+          "label": "C",
+          "content_html": "anonimizáveis, devendo ser eliminados por Alfa em sessenta dias.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não define a categoria 'dados anonimizáveis' nem estabelece prazo fixo de sessenta dias para eliminação obrigatória de dados cadastrais de clientes.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: os dados são pessoais e, pelo arquivamento, já foram submetidos a tratamento nos termos do art. 5º, X da LGPD.",
+          "assunto_revisao": "LGPD: término do tratamento e eliminação de dados (arts. 15 e 16)"
+        },
+        {
+          "label": "D",
+          "content_html": "cadastrais, podendo ser livremente utilizados por Alfa.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não classifica tais informações como 'dados cadastrais' de livre utilização; mesmo dados comuns exigem base legal (art. 7º) e observância aos princípios (art. 6º).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: CPF e endereço enquadram-se como dados pessoais sob tratamento (art. 5º, I e X), sujeitos às regras da LGPD.",
+          "assunto_revisao": "LGPD: sujeição de dados cadastrais às bases legais e princípios da lei"
+        },
+        {
+          "label": "E",
+          "content_html": "pessoais, que foram objeto de tratamento por Alfa.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! CPF e endereço identificam Maria, logo são dados pessoais (art. 5º, I), e o simples arquivamento dessas informações pela empresa já caracteriza operação de tratamento (art. 5º, X).",
+          "assunto_revisao": "LGPD: dado pessoal (art. 5º, I) e arquivamento como tratamento (art. 5º, X)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q42",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q42)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com o OWASP, uma aplicação web fica vulnerável a ataques de Injeção quando</p>",
+      "general_comment_html": "<p>No <strong>OWASP Top 10 (A03:2021 – Injection)</strong>, ataques de injeção como <strong>SQL Injection</strong> ocorrem quando dados não confiáveis fornecidos pelo usuário (por formulários, URLs ou cabeçalhos) são <strong>concatenados diretamente</strong> em comandos ou consultas dinâmicas sem validação adequada ou parametrização, permitindo que o atacante altere a lógica da consulta enviada ao interpretador/SGBD.</p><p>A principal defesa consiste no uso de <em>prepared statements</em> (consultas parametrizadas), APIs seguras (como ORMs usados corretamente sem concatenação direta), validação de entrada e princípio do menor privilégio.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Segurança de Aplicações (OWASP)",
+          "Ataques de Injeção (SQL Injection)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "ocorre uso intenso de expressões regulares em operações de validação dados.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a validação rigorosa de entrada com expressões regulares (como allowlists) ajuda a mitigar ataques de injeção, não sendo a causa que torna a aplicação vulnerável a eles.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: a vulnerabilidade de Injeção surge quando dados de entrada do usuário são concatenados diretamente em consultas SQL dinâmicas.",
+          "assunto_revisao": "OWASP Injection: validação de entrada vs consultas parametrizadas"
+        },
+        {
+          "label": "B",
+          "content_html": "se impõe o menor nível de privilégio para aplicação conectar a bancos de dados ou outros sistemas de suporte.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque aplicar o princípio do menor privilégio nas credenciais de conexão ao banco de dados é uma medida defensiva de mitigação de impacto, jamais uma causa de vulnerabilidade a Injeção.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: concatenar entradas de formulários diretamente em strings SQL permite ao atacante injetar sintaxe SQL arbitrária.",
+          "assunto_revisao": "Princípio do Menor Privilégio em bancos de dados e mitigação de impacto"
+        },
+        {
+          "label": "C",
+          "content_html": "ferramentas de mapeamento objeto-relacional são adotadas para reduzir a impedância da programação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque ferramentas ORM (mapeamento objeto-relacional), quando usadas de forma padrão com métodos parametrizados, tendem a reduzir — e não causar — vulnerabilidades de SQL Injection.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: o risco crítico de SQL Injection decorre da concatenação direta de dados do usuário em consultas SQL.",
+          "assunto_revisao": "OWASP Injection: uso seguro de ORMs e prepared statements"
+        },
+        {
+          "label": "D",
+          "content_html": "se utiliza a cláusula LIMIT para especificar o número de linhas que devem ser retornadas no resultado de uma consulta SQL.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a cláusula LIMIT é recomendada pelo próprio OWASP como controle complementar para restringir a divulgação em massa de registros em caso de SQL Injection, não sendo fonte da falha.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: a vulnerabilidade é introduzida pela concatenação direta de entradas não confiáveis nas instruções SQL enviadas ao banco.",
+          "assunto_revisao": "OWASP Top 10 (A03 Injection): controles preventivos e mitigadores"
+        },
+        {
+          "label": "E",
+          "content_html": "consultas SQL são concatenadas diretamente com os dados fornecidos pelos usuários por meio de formulários web.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Segundo o OWASP, concatenar diretamente dados vindos de formulários web na montagem de consultas SQL permite que entradas maliciosas sejam interpretadas como comandos SQL (SQL Injection).",
+          "assunto_revisao": "OWASP Top 10 — A03: Injection (SQL Injection)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q43",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q43)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD), o controlador é a pessoa natural ou jurídica, de direito público ou privado</p>",
+      "general_comment_html": "<p>O <strong>art. 5º da LGPD</strong> traz definições essenciais cobradas de forma literal em provas:</p><p><strong>Controlador (inciso VI):</strong> pessoa natural ou jurídica, de direito público ou privado, <em>a quem competem as decisões referentes ao tratamento de dados pessoais</em>.<br><strong>Titular (inciso V):</strong> pessoa natural a quem se referem os dados pessoais objeto de tratamento.<br><strong>Operador (inciso VII):</strong> pessoa que realiza o tratamento em nome do controlador.<br><strong>ANPD (inciso XIX):</strong> órgão responsável por zelar, implementar e fiscalizar o cumprimento da lei.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Conceito Legal de Controlador (Art. 5º, VI)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "que realiza o tratamento de dados pessoais em nome dos órgãos setoriais do Poder Público.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque descreve de forma distorcida o papel do operador (quem realiza o tratamento em nome de outrem), e não do controlador, além de restringir indevidamente aos órgãos setoriais do Poder Público.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que reproduz literalmente o art. 5º, VI da LGPD: controlador é quem toma as decisões referentes ao tratamento de dados pessoais.",
+          "assunto_revisao": "LGPD: art. 5º, VI (controlador) vs art. 5º, VII (operador)"
+        },
+        {
+          "label": "B",
+          "content_html": "responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque essa é a definição da Autoridade Nacional de Proteção de Dados (ANPD), prevista no art. 5º, XIX da LGPD, responsável por zelar, implementar e fiscalizar o cumprimento da lei.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: cabe ao controlador tomar as decisões relativas ao tratamento de dados pessoais, conforme o art. 5º, VI da LGPD.",
+          "assunto_revisao": "LGPD: definição e atribuições da ANPD (art. 5º, XIX)"
+        },
+        {
+          "label": "C",
+          "content_html": "a quem competem as decisões referentes ao tratamento de dados pessoais.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Transcrição literal do art. 5º, inciso VI da Lei nº 13.709/2018: controlador é a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais.",
+          "assunto_revisao": "LGPD: art. 5º, VI — Definição legal de controlador"
+        },
+        {
+          "label": "D",
+          "content_html": "responsável por realizar pesquisa aplicada de caráter estatístico para validar a segurança da informação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque se trata de definição inventada que não corresponde ao controlador nem a qualquer outro conceito do art. 5º da LGPD (que menciona 'órgão de pesquisa' em outro contexto, no inciso XVIII).",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que traz a definição exata de controlador constante do inciso VI do art. 5º da Lei nº 13.709/2018.",
+          "assunto_revisao": "LGPD: glossário do art. 5º (controlador, operador, encarregado, órgão de pesquisa)"
+        },
+        {
+          "label": "E",
+          "content_html": "a quem se referem os dados pessoais que são objeto de tratamento.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque essa é a definição legal de 'titular' dos dados pessoais (art. 5º, V da LGPD — sempre pessoa natural), e não de controlador.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: enquanto o titular é a pessoa natural a quem os dados se referem, o controlador é quem decide sobre o tratamento desses dados (art. 5º, VI).",
+          "assunto_revisao": "LGPD: art. 5º, V (titular) vs art. 5º, VI (controlador)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q44",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q44)",
+      "support_text_html": "",
+      "statement_html": "<p>A norma ABNT NBR 27001:2013 especifica os requisitos para estabelecer, implementar, manter e melhorar continuamente um sistema de gestão da segurança da informação dentro do contexto da organização.</p><p>De acordo com essa norma, a organização deve definir e aplicar um processo de avaliação de riscos de segurança da informação que</p>",
+      "general_comment_html": "<p>De acordo com o <strong>item 6.1.2 da ABNT NBR ISO/IEC 27001:2013</strong>, a organização deve definir e aplicar um processo de <strong>avaliação de riscos de segurança da informação</strong> que:</p><p>(a) estabeleça e mantenha critérios de riscos de segurança da informação que <strong>incluam os critérios de aceitação do risco</strong> e critérios para realizar avaliações de riscos; (b) assegure que avaliações repetidas produzam resultados consistentes, válidos e <strong>comparáveis</strong>; (c) identifique os riscos e os proprietários (responsáveis) dos riscos; e (d) analise e avalie os riscos para priorizar seu tratamento.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Normas ISO/IEC 27001 e 27002",
+          "Avaliação de Riscos de Segurança da Informação (ISO 27001 — Item 6.1.2)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "assegure a materialização dos riscos de segurança.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o processo de gestão de riscos visa identificar, avaliar e mitigar riscos para impedir ou reduzir sua ocorrência, jamais 'assegurar a materialização dos riscos de segurança'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: conforme o item 6.1.2 da ISO/IEC 27001, o processo de avaliação de riscos deve estabelecer critérios que incluam os critérios de aceitação do risco.",
+          "assunto_revisao": "ABNT NBR ISO/IEC 27001 — Item 6.1.2: Processo de avaliação de riscos"
+        },
+        {
+          "label": "B",
+          "content_html": "incluam os critérios de aceitação do risco.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O item 6.1.2(a)(1) da ABNT NBR ISO/IEC 27001:2013 exige expressamente que o processo de avaliação de riscos estabeleça e mantenha critérios que incluam os critérios de aceitação do risco.",
+          "assunto_revisao": "ISO/IEC 27001: critérios de aceitação e avaliação de riscos (cláusula 6.1.2)"
+        },
+        {
+          "label": "C",
+          "content_html": "proíba a distinção do grau de criticidade para tratar o risco.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a ISO/IEC 27001 exige justamente a análise da probabilidade, consequências e níveis de risco para priorizar o tratamento conforme a criticidade, e não proibir essa distinção.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a norma exige a definição de critérios de riscos que incluam os critérios de aceitação do risco, além da priorização dos riscos avaliados.",
+          "assunto_revisao": "ISO/IEC 27001: análise, avaliação e priorização de riscos (6.1.2 d/e)"
+        },
+        {
+          "label": "D",
+          "content_html": "desabone aqueles que identificam os responsáveis dos riscos.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a norma determina identificar os proprietários (responsáveis) dos riscos (item 6.1.2.c.2) como parte da governança do SGSI, e não 'desabonar' quem os identifica.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: incluir critérios de aceitação do risco é requisito explícito do processo de avaliação de riscos da ABNT NBR ISO/IEC 27001.",
+          "assunto_revisao": "ISO/IEC 27001: identificação dos proprietários dos riscos"
+        },
+        {
+          "label": "E",
+          "content_html": "produza resultados padronizados e incomparáveis.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque inverte o requisito literal da norma: o item 6.1.2(b) exige que avaliações repetidas produzam resultados consistentes, válidos e 'comparáveis' (e não incomparáveis).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: o processo de avaliação de riscos deve incluir critérios de aceitação do risco e produzir resultados consistentes, válidos e comparáveis.",
+          "assunto_revisao": "ISO/IEC 27001: consistência, validade e comparabilidade na avaliação de riscos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q53",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q53)",
+      "support_text_html": "",
+      "statement_html": "<p>A falha ou quebra de controle de acesso (\"Broken Access Control\") é um risco de segurança crítico para aplicações Web.</p><p>Para prevenir essa vulnerabilidade, o OWASP recomenda que</p>",
+      "general_comment_html": "<p>No <strong>OWASP Top 10 (A01:2021 – Broken Access Control)</strong>, a quebra de controle de acesso ocupa o primeiro lugar entre os riscos críticos de aplicações web. Entre as recomendações oficiais de prevenção do OWASP destacam-se: <strong>desativar a listagem de diretórios do servidor web</strong> (evitando exposição indevida de arquivos e metadados como <code>.git</code>), negar acesso por padrão, reutilizar mecanismos centralizados de controle de acesso, limitar taxa de requisições em APIs (rate limiting), invalidar sessões stateful no servidor após logout e manter tokens JWT stateless com <strong>curta duração</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Segurança de Aplicações (OWASP)",
+          "Broken Access Control (A01:2021)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a listagem de diretórios do servidor web seja desativada.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O OWASP recomenda expressamente desativar a listagem de diretórios do servidor web (directory listing) e remover arquivos de backup ou metadados da raiz web para prevenir Broken Access Control.",
+          "assunto_revisao": "OWASP Top 10 — A01: Broken Access Control (medidas de prevenção)"
+        },
+        {
+          "label": "B",
+          "content_html": "os tokens JWT stateless sejam de longa duração.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o OWASP recomenda exatamente o oposto: tokens JWT stateless devem ter curta duração (short-lived) para minimizar a janela de exploração em caso de comprometimento.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: desativar a listagem de diretórios do servidor web é recomendação direta do OWASP contra Broken Access Control.",
+          "assunto_revisao": "OWASP A01: tempo de expiração de tokens JWT stateless"
+        },
+        {
+          "label": "C",
+          "content_html": "as sessões stateful sejam mantidas no servidor após o logout.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque sessões stateful devem ser imediatamente invalidadas no servidor após o logout, impedindo reutilização indevida de identificadores de sessão (session hijacking/replay).",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: enquanto sessões devem ser destruídas no logout, o servidor web deve ter a listagem de diretórios desativada.",
+          "assunto_revisao": "OWASP A01: invalidação de sessões stateful no logout"
+        },
+        {
+          "label": "D",
+          "content_html": "evite reutilizar os mecanismos de controle de acesso.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o OWASP orienta implementar mecanismos de controle de acesso uma única vez e reutilizá-los em toda a aplicação (padronização), e não evitar sua reutilização.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: desativar a listagem de diretórios impede enumeração indevida de recursos, ao passo que mecanismos de controle de acesso devem ser centralizados e reutilizados.",
+          "assunto_revisao": "OWASP A01: centralização e reutilização de mecanismos de controle de acesso"
+        },
+        {
+          "label": "E",
+          "content_html": "utilize APIs sem taxa limite de requisições.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o OWASP recomenda impor limite de taxa (rate limiting) no acesso a APIs e controladores para minimizar o impacto de ataques automatizados, e não operar sem limites.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: desativar a listagem de diretórios do servidor web integra o guia oficial de prevenção contra Broken Access Control do OWASP.",
+          "assunto_revisao": "OWASP A01: rate limiting em APIs e proteção contra automação"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q62",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q62)",
+      "support_text_html": "",
+      "statement_html": "<p>Os tipos mais sofisticados de ameaças a sistemas de computadores são apresentados por programas que exploram vulnerabilidades. Com relação aos softwares maliciosos, analise os itens a seguir:</p><p>I. Os softwares maliciosos podem ser divididos em duas categorias: aqueles que precisam de um programa hospedeiro e aqueles que são independentes.</p><p>II. Os programas hospedeiros são basicamente fragmentos de programas que não podem existir independentemente de algum programa de aplicação, utilitário ou programa do sistema. São exemplos os worms e zumbis.</p><p>III. Os programas independentes que podem ser programados e executados pelo sistema operacional. São exemplos os vírus, bombas lógicas e backdoors.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>Conforme a classificação clássica de <strong>William Stallings</strong> (<em>Criptografia e Segurança de Redes</em>), os softwares maliciosos dividem-se em duas grandes categorias (item I correto):</p><p><strong>1) Os que precisam de um programa hospedeiro</strong> (fragmentos de código que não existem de forma independente): <em>vírus, bombas lógicas, backdoors (trapdoors) e cavalos de Troia</em>.<br><strong>2) Os independentes</strong> (programas autônomos executados pelo sistema operacional): <em>worms e programas zumbis (bots)</em>.</p><p>Os itens II e III são falsos justamente porque a banca <strong>trocou os exemplos</strong> entre as duas categorias.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Ameaças e Malwares",
+          "Classificação de Softwares Maliciosos (Hospedeiro vs Independentes)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque valida os itens II e III, nos quais os exemplos foram invertidos: worms e zumbis são independentes, enquanto vírus, bombas lógicas e backdoors dependem de programa hospedeiro.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (I apenas), pois apenas a divisão conceitual em duas categorias (com hospedeiro e independentes) está correta.",
+          "assunto_revisao": "Malwares: classificação de Stallings (dependentes de hospedeiro vs independentes)"
+        },
+        {
+          "label": "B",
+          "content_html": "I apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O item I apresenta corretamente as duas categorias de malware segundo Stallings, enquanto II e III invertem os exemplos (worms/zumbis são independentes; vírus/bombas lógicas/backdoors exigem hospedeiro).",
+          "assunto_revisao": "Taxonomia de softwares maliciosos: vírus, worms, bots/zumbis, backdoors e bombas lógicas"
+        },
+        {
+          "label": "C",
+          "content_html": "II apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o item II está errado ao classificar worms e zumbis como exemplos dependentes de hospedeiro (eles são independentes) e ainda descarta o item I, que está correto.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (I apenas): worms e zumbis são programas independentes, não fragmentos dependentes de hospedeiro.",
+          "assunto_revisao": "Diferença estrutural entre vírus (com hospedeiro) e worms (independentes)"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por incluir o item II, que embora descreva bem o conceito de malware com hospedeiro, erra nos exemplos ao citar worms e zumbis (que são softwares maliciosos independentes).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (I apenas), visto que os exemplos do item II pertencem na verdade à categoria de programas independentes.",
+          "assunto_revisao": "Malwares independentes: worms e zumbis (bots)"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque tanto II quanto III têm seus exemplos trocados (além de excluir o item I, o único verdadeiro): vírus, bombas lógicas e backdoors precisam de hospedeiro, não são independentes.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (I apenas), já que apenas a primeira afirmativa apresenta corretamente a classificação geral de malwares.",
+          "assunto_revisao": "Malwares dependentes de hospedeiro: vírus, bombas lógicas e backdoors"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q63",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q63)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação ao padrão criptográfico AES, assinale V para afirmativa verdadeira e F para a falsa.</p><p>I. É uma cifra de bloco cujo objetivo é substituir o DES em aplicações comerciais. Usa um tamanho de bloco de 128 bits e um tamanho de chave de 128, 192 ou 256 bits.</p><p>II. Usa uma estrutura de Feistel a cada rodada completa que consiste em quatro funções distintas: substituição de bytes, permutação, operações aritméticas sobre um corpo finito e operação XOR com uma chave.</p><p>III. Comparada a cifras de chave pública, como o RSA, a estrutura do AES, e da maioria das cifras simétricas, é muito complexa e não pode ser explicada tão facilmente quanto o RSA e os algoritmos semelhantes.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A questão baseia-se diretamente na obra de <strong>William Stallings</strong> sobre o padrão <strong>AES (Advanced Encryption Standard / Rijndael)</strong>:</p><p><strong>I (Verdadeira):</strong> O AES é uma cifra de bloco simétrica criada para substituir o DES em aplicações comerciais, operando com tamanho fixo de <strong>bloco de 128 bits</strong> e chaves de <strong>128, 192 ou 256 bits</strong>.<br><strong>II (Falsa):</strong> O AES <strong>NÃO usa estrutura de Feistel</strong>! Diferentemente do DES, o AES usa uma rede de substituição-permutação (SPN) que processa todo o bloco de dados em paralelo em cada rodada mediante quatro transformações (<em>SubBytes, ShiftRows, MixColumns e AddRoundKey</em>).<br><strong>III (Verdadeira):</strong> Conforme observa Stallings, a estrutura interna das cifras simétricas modernas como o AES é matematicamente mais intricada de explicar de forma concisa do que algoritmos de chave pública como o RSA (cuja base se resume à exponenciação modular).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Criptografia",
+          "Padrão AES (Advanced Encryption Standard)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "V, V e V.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque classifica a afirmativa II como verdadeira: o AES não utiliza uma estrutura de Feistel (característica do DES), e sim uma rede de substituição-permutação (SPN).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (V, F e V), pois apenas a afirmativa II é falsa devido à menção equivocada à estrutura de Feistel no AES.",
+          "assunto_revisao": "AES: ausência de estrutura de Feistel (rede SPN vs rede de Feistel do DES)"
+        },
+        {
+          "label": "B",
+          "content_html": "V, F e V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! I é verdadeira (bloco de 128 bits e chaves de 128/192/256 bits), II é falsa (o AES não usa estrutura de Feistel, operando todo o bloco em paralelo em 4 etapas) e III é verdadeira (segundo Stallings).",
+          "assunto_revisao": "Padrão criptográfico AES: parâmetros, rodadas e comparação com DES/RSA"
+        },
+        {
+          "label": "C",
+          "content_html": "V, V e F.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por marcar II como verdadeira (o AES não usa estrutura de Feistel) e III como falsa (a complexidade descritiva do AES frente ao RSA é observação clássica da bibliografia de Stallings).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (V, F e V), corrigindo o erro clássico sobre a estrutura interna não-Feistel do algoritmo AES.",
+          "assunto_revisao": "AES vs DES: arquitetura interna (SPN vs Feistel)"
+        },
+        {
+          "label": "D",
+          "content_html": "F, F e V.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque marca a afirmativa I como falsa, embora ela descreva com exatidão os parâmetros oficiais do AES: cifra de bloco sucessora do DES, bloco de 128 bits e chaves de 128, 192 ou 256 bits.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (V, F e V), já que a afirmativa I traz exatamente as especificações padronizadas pelo NIST para o AES.",
+          "assunto_revisao": "Especificações do AES: tamanho de bloco (128 bits) e chaves (128/192/256 bits)"
+        },
+        {
+          "label": "E",
+          "content_html": "F, V e V.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta tanto por classificar I como falsa (os parâmetros do AES em I são exatos) quanto por classificar II como verdadeira (o AES não emprega cifra de Feistel).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B (V, F e V): I e III estão corretas e somente II é falsa ao atribuir estrutura de Feistel ao AES.",
+          "assunto_revisao": "Cifras simétricas de bloco: DES (Feistel) vs AES (Rijndael / SPN)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q69",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q69)",
+      "support_text_html": "",
+      "statement_html": "<p>Os firewalls podem ser um meio eficaz de proteger sistemas e redes contra ameaças de segurança. Com relação às suas limitações, analise os itens a seguir.</p><p>I. Não são capazes de proteger contra os ataques que contornam o firewall.</p><p>II. Não protegem contra ameaças internas, como funcionários insatisfeitos ou que cooperam com um atacante externo.</p><p>III. Não protegem contra a transferência de programas ou arquivos infectados com vírus.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>Embora sejam essenciais no controle de perímetro, os <strong>firewalls tradicionais</strong> possuem limitações clássicas amplamente destacadas na literatura (como William Stallings):</p><p><strong>I:</strong> Não protegem contra ataques que <em>contornam o firewall</em> (por exemplo, conexões discadas, modems 4G/5G individuais, pontos de acesso Wi-Fi não autorizados ou mídias removíveis).<br><strong>II:</strong> Não protegem contra <em>ameaças internas</em> (<em>insiders</em> mal-intencionados ou negligentes que já operam dentro do perímetro confiável).<br><strong>III:</strong> Não protegem de forma eficaz contra a transferência de programas ou arquivos infectados com vírus (especialmente em tráfego criptografado ou formatos variados, exigindo soluções dedicadas como antimalware/EDR).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Segurança de Redes",
+          "Firewalls e suas Limitações"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta porque desconsidera as limitações II (ameaças internas dentro do perímetro) e III (arquivos/programas infectados com vírus trafegando por canais permitidos).",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (I, II e III), pois todas as três afirmativas enumeram limitações clássicas reconhecidas de firewalls.",
+          "assunto_revisao": "Firewalls: limitações frente a ameaças internas e malwares em tráfego permitido"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta por omitir as limitações I (tráfego que contorna fisicamente ou logicamente o firewall) e III (transferência de arquivos infectados com vírus).",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (I, II e III), uma vez que o firewall não inspeciona tráfego fora de seu caminho nem substitui soluções antivírus.",
+          "assunto_revisao": "Firewalls: defesa em profundidade e limites do controle de perímetro"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta por excluir as limitações I e II, ignorando que firewalls não controlam acessos que contornam o perímetro nem ações maliciosas originadas internamente na rede.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (I, II e III), já que os três itens reproduzem limitações clássicas de firewalls descritas por Stallings.",
+          "assunto_revisao": "Limitações de firewalls: bypass de perímetro e ameaças internas (insiders)"
+        },
+        {
+          "label": "D",
+          "content_html": "I, II e III.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Todas as três afirmativas (I, II e III) descrevem limitações clássicas dos firewalls: ataques que contornam o perímetro, ameaças internas e transferência de arquivos infectados com vírus.",
+          "assunto_revisao": "Segurança de Redes: limitações dos firewalls e defesa em profundidade"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta porque exclui o item I: qualquer comunicação que contorne o firewall (ex.: tethering celular ou Wi-Fi paralelo) escapa totalmente às suas regras de filtragem.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (I, II e III), pois a incapacidade de bloquear ataques que contornam o firewall é uma de suas limitações mais fundamentais.",
+          "assunto_revisao": "Firewalls: necessidade de ponto único de passagem (choke point)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q73",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q73)",
+      "support_text_html": "",
+      "statement_html": "<p>Os sistemas de chave pública são caracterizados pelo uso de um algoritmo criptográfico com duas chaves, uma privada e uma pública. Com relação às categorias de uso dos criptossistemas de chave pública, analise as afirmativas a seguir:</p><p>I. Criptografia/descriptografia: um emissor criptografa uma mensagem com a chave pública do seu destinatário.</p><p>II. Assinatura digital: um emissor assina uma mensagem com sua chave pública. A assinatura é feita por um algoritmo criptográfico aplicado à mensagem ou a um pequeno bloco de dados que é uma função da mensagem.</p><p>III. Troca de chave: dois lados cooperam para trocar uma chave de sessão. Várias técnicas diferentes são possíveis, envolvendo as chaves públicas de uma ou de ambas as partes.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>A questão cobra literalmente as três categorias de uso de criptossistemas de chave pública definidas por <strong>William Stallings</strong>:</p><p><strong>I (Correta):</strong> <em>Criptografia/descriptografia</em> — o emissor cifra a mensagem com a <strong>chave pública do destinatário</strong> (garantindo confidencialidade, pois apenas o destinatário decifra com sua chave privada).<br><strong>II (Incorreta):</strong> <em>Assinatura digital</em> — o emissor assina a mensagem (ou seu resumo/hash) com sua própria <strong>chave privada</strong> (e não com sua chave pública, que serve apenas para verificação).<br><strong>III (Incorreta):</strong> <em>Troca de chave</em> — segundo o texto clássico de Stallings, os dois lados cooperam para trocar uma chave de sessão empregando técnicas que envolvem a(s) <strong>chave(s) privada(s)</strong> de uma ou de ambas as partes (a banca trocou deliberadamente 'privadas' por 'públicas').</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Criptografia",
+          "Criptossistemas de Chave Pública (Categorias de Uso)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas o item I está certo: na criptografia assimétrica cifra-se com a chave pública do destinatário; em II a assinatura usa chave privada (não pública) e em III a referência de Stallings cita chaves privadas.",
+          "assunto_revisao": "Criptografia de chave pública: confidencialidade, assinatura digital e troca de chaves"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o item II erra o princípio básico da assinatura digital: o emissor assina utilizando sua chave PRIVADA, e nunca sua chave pública (que é usada por terceiros para verificar a assinatura).",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (I, apenas), pois somente o item I descreve corretamente o emprego da chave pública do destinatário para cifrar uma mensagem.",
+          "assunto_revisao": "Assinatura digital: cifragem do hash com a chave privada do emissor"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o item III altera o enunciado clássico de Stallings ao substituir 'chaves privadas' por 'chaves públicas' na troca de chave, além de descartar o item I, que está perfeitamente correto.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (I, apenas), uma vez que I descreve com precisão a categoria de criptografia/descriptografia em sistemas de chave pública.",
+          "assunto_revisao": "Troca de chaves em criptossistemas assimétricos (Stallings)"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por incluir o item II: assinar com a chave pública não prova a autoria do emissor, pois a chave pública é acessível a todos; a assinatura digital exige a chave privada do remetente.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (I, apenas), já que a assinatura digital (item II) depende da chave privada do emissor para garantir autenticidade e não repúdio.",
+          "assunto_revisao": "Uso das chaves pública e privada: confidencialidade vs autenticidade"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque valida justamente os dois itens falsos (II inverte a chave da assinatura digital e III adultera a definição de troca de chave de Stallings) e exclui o único item correto (I).",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (I, apenas), confirmando que a cifragem para confidencialidade utiliza a chave pública do destinatário.",
+          "assunto_revisao": "Criptossistemas de chave pública: tabela de uso das chaves"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q79",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q79)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (Resolução CNJ nº 396/2021), para elevar o nível de segurança das infraestruturas críticas, deve-se</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 396/2021</strong> institui a <strong>Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ)</strong>. Entre as diretrizes voltadas a <strong>elevar o nível de segurança das infraestruturas críticas</strong> dos órgãos do Poder Judiciário está a obrigação de <strong>providenciar a realização de cópias de segurança (backups) atualizadas e segregadas de forma automática em local protegido</strong>, assegurando resiliência e continuidade dos serviços jurisdicionais mesmo diante de incidentes severos como ataques de ransomware.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Normativos de Segurança do CNJ",
+          "Resolução CNJ nº 396/2021 (ENSEC-PJ)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "utilizar tecnologias que inviabilizem a análise consolidada dos registros de auditorias coletados nos ativos de informação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque inverte a diretriz da ENSEC-PJ: devem-se adotar tecnologias que VIABILIZEM (e não inviabilizem) a análise consolidada dos registros de auditoria (logs) coletados nos ativos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: para proteger infraestruturas críticas, a Resolução CNJ nº 396/2021 determina backups atualizados, segregados e automáticos em local protegido.",
+          "assunto_revisao": "Resolução CNJ nº 396/2021 (ENSEC-PJ): gestão de logs e auditoria consolidada"
+        },
+        {
+          "label": "B",
+          "content_html": "elaborar requisitos de segurança cibernética para incentivar o trabalho remoto no âmbito do Supremo Tribunal Federal.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque os requisitos de segurança para trabalho remoto na ENSEC-PJ têm como objetivo proteger os acessos remotos nos órgãos do Poder Judiciário em geral, e não incentivar o teletrabalho exclusivamente no STF.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que reproduz medida concreta da Resolução CNJ nº 396/2021 para elevação da segurança das infraestruturas críticas (backups segregados e protegidos).",
+          "assunto_revisao": "Resolução CNJ nº 396/2021: abrangência no Poder Judiciário e acesso remoto seguro"
+        },
+        {
+          "label": "C",
+          "content_html": "realizar, ao menos anualmente, testes de conformidade em segurança para aferir a eficácia dos controles estabelecidos.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque não corresponde à redação normativa da ENSEC-PJ para o objetivo de elevação de segurança das infraestruturas críticas (que exige controles contínuos e avaliações/testes conforme as diretrizes específicas do normativo, não essa formulação isolada).",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: a realização de cópias de segurança atualizadas e segregadas automaticamente em local protegido é medida expressa para infraestruturas críticas na Resolução CNJ nº 396/2021.",
+          "assunto_revisao": "Resolução CNJ nº 396/2021: ações estratégicas para infraestruturas críticas"
+        },
+        {
+          "label": "D",
+          "content_html": "providenciar a realização de cópias de segurança atualizadas e segregadas de forma automática em local protegido.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (Resolução CNJ nº 396/2021), elevar a segurança das infraestruturas críticas inclui manter cópias de segurança atualizadas, segregadas e automáticas em local protegido.",
+          "assunto_revisao": "Resolução CNJ nº 396/2021 (ENSEC-PJ): backups segregados e resiliência"
+        },
+        {
+          "label": "E",
+          "content_html": "evitar troca de informações com outros membros do poder público em geral e do setor privado.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque contraria diretamente um dos pilares da ENSEC-PJ, que incentiva a cooperação e a troca de informações sobre ameaças cibernéticas com outros órgãos públicos e com o setor privado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: a estratégia do CNJ fomenta o compartilhamento de inteligência de ameaças e exige backups atualizados e segregados em local protegido.",
+          "assunto_revisao": "Resolução CNJ nº 396/2021: cooperação e compartilhamento de informações de segurança"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q22",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q22)",
+      "support_text_html": "",
+      "statement_html": "<p>No cenário atual de ameaças cibernéticas, a dependência exclusiva de senhas (algo que o usuário sabe) tem se mostrado insuficiente para proteger contas corporativas contra ataques de phishing ou vazamentos de dados.</p><p>Para elevar o nível de segurança, as organizações implementam a Autenticação de Dois Fatores (2FA), que exige a combinação de diferentes categorias de evidências para conceder acesso a um sistema.</p><p>Considerando as boas práticas e o funcionamento da 2FA, assinale a afirmativa que descreve corretamente uma implementação válida desse mecanismo.</p>",
+      "general_comment_html": "<p>A <strong>Autenticação de Dois Fatores (2FA)</strong> exige evidências pertencentes a <strong>duas categorias distintas</strong> dentre os três fatores clássicos de autenticação:</p><p><strong>1) Algo que você sabe</strong> (conhecimento): senha, PIN, frase secreta.<br><strong>2) Algo que você tem</strong> (posse): token físico, smartcard, aplicativo autenticador gerador de OTP.<br><strong>3) Algo que você é</strong> (inerência/biometria): impressão digital, reconhecimento facial, íris.</p><p>Combinar senha (conhecimento) com código temporário OTP em aplicativo autenticador ou token físico (posse) configura uma implementação autêntica de 2FA.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Controle de Acesso e Autenticação",
+          "Autenticação de Dois Fatores (2FA / MFA)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O uso de duas senhas diferentes, sendo uma numérica e outra alfanumérica, ambas cadastradas pelo usuário no momento da criação da conta.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque utilizar duas senhas distintas ainda corresponde a um único fator de autenticação ('algo que o usuário sabe'), não constituindo autenticação de dois fatores.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a 2FA exige fatores de categorias distintas, como senha (conhecimento) somada a OTP via app autenticador ou token físico (posse).",
+          "assunto_revisao": "Fatores de autenticação: conhecimento, posse e inerência (biometria)"
+        },
+        {
+          "label": "B",
+          "content_html": "A exigência de uma senha de acesso combinada com o recebimento ou geração de um código temporário (OTP), via aplicativo autenticador ou token físico.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A combinação de senha ('algo que você sabe') com código temporário OTP gerado por aplicativo autenticador ou token físico ('algo que você tem') implementa corretamente a autenticação de dois fatores (2FA).",
+          "assunto_revisao": "Autenticação de Dois Fatores (2FA) e códigos temporários (OTP/TOTP)"
+        },
+        {
+          "label": "C",
+          "content_html": "A configuração de uma pergunta de segurança (como \"nome do pet\"), que deve ser respondida logo após a inserção da senha principal.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a pergunta de segurança ('nome do pet') também pertence ao fator de conhecimento ('algo que o usuário sabe'), repetindo o mesmo fator da senha principal.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: para caracterizar 2FA, é necessário combinar categorias diferentes, como senha (conhecimento) e token/app OTP (posse).",
+          "assunto_revisao": "Diferença entre múltiplos controles de conhecimento e verdadeira 2FA/MFA"
+        },
+        {
+          "label": "D",
+          "content_html": "O bloqueio automático da conta após três tentativas de login malsucedidas, exigindo que o suporte técnico realize o desbloqueio manual.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o bloqueio de conta após tentativas malsucedidas (account lockout) é um mecanismo contra ataques de força bruta, não um segundo fator de autenticação.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, que combina duas categorias independentes de evidência (senha + OTP em dispositivo/token) para autenticar o usuário.",
+          "assunto_revisao": "Controles de login (account lockout) vs autenticação multifator (MFA)"
+        },
+        {
+          "label": "E",
+          "content_html": "A utilização de uma senha complexa que contenha obrigatoriamente letras maiúsculas, minúsculas, números e caracteres especiais.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque exigir complexidade de senha fortalece apenas o único fator de conhecimento ('algo que o usuário sabe'), sem adicionar um segundo fator independente.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a complexidade de senha não substitui a 2FA, que combina conhecimento (senha) com posse (código OTP via autenticador ou token).",
+          "assunto_revisao": "Política de complexidade de senhas vs autenticação de dois fatores (2FA)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q23",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q23)",
+      "support_text_html": "",
+      "statement_html": "<p>No cotidiano de uma instituição, o manuseio de informações de terceiros exige cuidados constantes para garantir a segurança e a confidencialidade.</p><p>Uma prática que protege os dados pessoais e evita o acesso não autorizado é a de</p>",
+      "general_comment_html": "<p>As boas práticas de segurança da informação e de proteção de dados pessoais baseiam-se nos princípios do <strong>menor privilégio</strong> e da <strong>necessidade de conhecer (need-to-know)</strong>, alinhados ao princípio da necessidade da LGPD (art. 6º, III): acessar somente os dados estritamente indispensáveis à execução da tarefa e jamais compartilhá-los com pessoas não autorizadas.</p><p>Por outro lado, deixar estações desbloqueadas, compartilhar senhas individuais, expor documentos impressos em áreas comuns ou trafegar documentos sensíveis em redes Wi-Fi abertas violam diretamente a confidencialidade e a política de mesa limpa/tela limpa.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Boas Práticas de Segurança da Informação",
+          "Proteção de Dados e Controle de Acesso no Cotidiano"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "deixar o computador ligado e com a sessão aberta ao se ausentar da mesa, para facilitar o acesso rápido de outros colegas que precisem de informações.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque abandonar o computador com sessão aberta viola a política de tela limpa e permite que terceiros não autorizados acessem dados usando as credenciais do usuário ausente.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: limitar o acesso aos dados estritamente necessários à tarefa e não compartilhá-los indevidamente protege a confidencialidade e previne acessos não autorizados.",
+          "assunto_revisao": "Política de Mesa Limpa e Tela Limpa (Clear Desk / Clear Screen)"
+        },
+        {
+          "label": "B",
+          "content_html": "acessar apenas os dados estritamente necessários para realizar a tarefa solicitada, e não compartilhar informações com pessoas não autorizadas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Acessar apenas os dados estritamente necessários à tarefa (princípio da necessidade / need-to-know) e não compartilhá-los com pessoas não autorizadas é prática essencial de proteção de dados.",
+          "assunto_revisao": "Princípio da necessidade (need-to-know) e proteção da confidencialidade"
+        },
+        {
+          "label": "C",
+          "content_html": "compartilhar senhas de sistemas de cadastro com colegas de equipe de confiança, para agilizar o fluxo de trabalho em períodos de alta demanda.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque senhas são pessoais e intransferíveis; compartilhá-las com colegas viola o controle de acesso e destrói a rastreabilidade (accountability) e o não repúdio nas auditorias.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: cada usuário deve usar credenciais individuais e acessar apenas os dados estritamente necessários às suas atribuições.",
+          "assunto_revisao": "Gestão de credenciais pessoais, rastreabilidade e accountability"
+        },
+        {
+          "label": "D",
+          "content_html": "imprimir listas de contatos com nomes e telefones e deixá-las em áreas comuns, como balcões ou quadros de avisos, para facilitar a consulta por qualquer pessoa.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque deixar listas impressas com dados pessoais em balcões ou quadros públicos causa vazamento físico de informações e viola a política de mesa limpa e a LGPD.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a segurança de dados exige restringir o acesso ao mínimo necessário e evitar a exposição ou compartilhamento com terceiros não autorizados.",
+          "assunto_revisao": "Segurança física da informação e descarte/guarda de documentos impressos"
+        },
+        {
+          "label": "E",
+          "content_html": "utilizar redes Wi-Fi públicas e sem senha em locais abertos, para enviar arquivos que contenham documentos de identificação de clientes ou usuários.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque redes Wi-Fi públicas e sem criptografia expõem o tráfego a ataques de interceptação (sniffing e Man-in-the-Middle), colocando em risco documentos de identificação de usuários.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: proteger dados pessoais requer acesso restrito ao necessário e canais seguros, jamais exposição em redes abertas sem proteção.",
+          "assunto_revisao": "Riscos em redes Wi-Fi públicas (interceptação/MitM) e uso de VPN"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q25",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q25)",
+      "support_text_html": "",
+      "statement_html": "<p>A Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018, estabelece regras para o tratamento de dados pessoais por pessoas físicas e jurídicas. Um dos conceitos fundamentais da lei é o de “dado pessoal sensível”, que recebe uma camada extra de proteção.</p><p>Com base na LGPD, são exemplos de “dado pessoal sensível”:</p>",
+      "general_comment_html": "<p>Nos termos do <strong>art. 5º, inciso II da Lei nº 13.709/2018 (LGPD)</strong>, considera-se <strong>dado pessoal sensível</strong> o dado pessoal sobre: <em>origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural</em>.</p><p>Documentos civis e cadastrais como nome, CPF, RG, título de eleitor, telefone, endereço e profissão são <strong>dados pessoais comuns</strong>, e não sensíveis (salvo quando vinculados a biometria ou outro atributo do rol).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Dado Pessoal Sensível (Art. 5º, II)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "nome completo; número do CPF; endereço residencial.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque nome completo, CPF e endereço residencial são dados pessoais comuns (cadastrais/identificadores), não integrando o rol de dados pessoais sensíveis do art. 5º, II da LGPD.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: origem racial ou étnica, convicção religiosa e dados referentes à saúde constam expressamente na definição de dado pessoal sensível (art. 5º, II).",
+          "assunto_revisao": "LGPD: distinção entre dados cadastrais comuns e dados pessoais sensíveis"
+        },
+        {
+          "label": "B",
+          "content_html": "número de telefone; e-mail pessoal; histórico de navegação na internet.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque telefone, e-mail pessoal e histórico de navegação são dados pessoais comuns (identificam ou tornam identificável o titular), mas não integram por si sós a definição legal de dado sensível.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que traz três exemplos literais do art. 5º, II da LGPD (origem racial/étnica, convicção religiosa e dados de saúde).",
+          "assunto_revisao": "LGPD: rol legal do art. 5º, inciso II (dados pessoais sensíveis)"
+        },
+        {
+          "label": "C",
+          "content_html": "origem racial ou étnica; convicção religiosa; dados referentes à saúde.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Origem racial ou étnica, convicção religiosa e dados referentes à saúde estão expressamente enumerados como dados pessoais sensíveis no art. 5º, inciso II da Lei nº 13.709/2018.",
+          "assunto_revisao": "LGPD: art. 5º, II — Conceito e exemplos de dado pessoal sensível"
+        },
+        {
+          "label": "D",
+          "content_html": "fotografia de perfil de redes sociais; profissão atual; filiação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque profissão atual, filiação (parentesco/pais) e fotografia comum de perfil não são listados automaticamente como dados sensíveis no art. 5º, II (apenas biometria técnica ou filiação sindical/religiosa/política).",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: origem racial ou étnica, convicção religiosa e saúde representam o núcleo clássico de dados pessoais sensíveis na LGPD.",
+          "assunto_revisao": "LGPD: pegadinha clássica entre filiação familiar vs filiação sindical/religiosa/política"
+        },
+        {
+          "label": "E",
+          "content_html": "registro geral (RG); título de eleitor; local de nascimento.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque RG, título de eleitor e local de nascimento são dados pessoais identificadores comuns, não possuindo o caráter discriminatório ou íntimo tipificado no art. 5º, II da LGPD.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que reúne exatamente categorias protegidas com camada reforçada pelo art. 5º, II e pelo art. 11 da LGPD.",
+          "assunto_revisao": "LGPD: tratamento diferenciado de dados sensíveis (arts. 5º, II e 11)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_ti-q45",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – TI (Q45)",
+      "support_text_html": "",
+      "statement_html": "<p>A governança de dados é um conjunto de práticas, processos e políticas que garantem a disponibilidade, integridade, segurança e usabilidade dos dados dentro de uma organização. Ela envolve a criação de regras e a definição de responsabilidades para a gestão dos dados ao longo de seu ciclo de vida. Diferentes tipos de governança de dados podem ser implementados, dependendo dos objetivos da organização e dos requisitos regulatórios.</p><p>No contexto de Governança de Dados, no modelo de governança de dados colegiado</p>",
+      "general_comment_html": "<p>Na <strong>Governança de Dados</strong> (conforme frameworks como o DAMA-DMBOK), existem diferentes modelos operacionais de estruturação decisória: o <strong>centralizado</strong> (uma única equipe/órgão decide e controla tudo), o <strong>descentralizado</strong> (cada área decide de forma independente, sem coordenação central), o <strong>federado</strong> e o <strong>colegiado</strong>.</p><p>No <strong>modelo colegiado</strong> (ou participativo/por comitê), <strong>múltiplas áreas da organização compartilham a responsabilidade</strong> pelas decisões sobre dados sob a coordenação de um <strong>comitê ou conselho interdepartamental</strong>, equilibrando alinhamento corporativo e representatividade das áreas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Governança de Dados e Segurança",
+          "Modelos Organizacionais de Governança de Dados"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a governança de dados é centralizada em uma única equipe responsável por todas as decisões, garantindo padronização e controle rígido.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque descreve o modelo de governança CENTRALIZADO, no qual uma única equipe concentra todas as decisões com controle rígido, e não o modelo colegiado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: no modelo colegiado, diversas áreas compartilham a responsabilidade decisória por meio de um comitê ou grupo interdepartamental.",
+          "assunto_revisao": "Governança de Dados: modelo centralizado vs modelo colegiado"
+        },
+        {
+          "label": "B",
+          "content_html": "múltiplas áreas da organização compartilham a responsabilidade pelas decisões de dados, com a liderança de um comitê ou grupo interdepartamental.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O modelo de governança de dados colegiado caracteriza-se pelo compartilhamento das decisões entre múltiplas áreas da organização, lideradas por um comitê ou grupo interdepartamental.",
+          "assunto_revisao": "Governança de Dados: modelos operacionais (centralizado, descentralizado, federado e colegiado)"
+        },
+        {
+          "label": "C",
+          "content_html": "todas as decisões são tomadas de forma independente por cada equipe de dados, sem coordenação centralizada.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque descreve o modelo DESCENTRALIZADO (ou replicado sem coordenação central), no qual cada equipe decide isoladamente, sem a atuação conjunta de um comitê colegiado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: no modelo colegiado há coordenação formal por um comitê interdepartamental com responsabilidade compartilhada.",
+          "assunto_revisao": "Governança de Dados: modelo descentralizado vs modelo colegiado"
+        },
+        {
+          "label": "D",
+          "content_html": "a governança de dados é mantida por um único setor que gerencia a coleta, o armazenamento e a análise dos dados de toda a organização.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque concentra coleta, armazenamento e análise em um único setor, característica de uma estrutura centralizada/monolítica, oposta ao compartilhamento colegiado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a essência do modelo colegiado está na governança compartilhada entre múltiplas áreas coordenadas por um comitê.",
+          "assunto_revisao": "Governança de Dados: papéis de comitês de dados e data stewards"
+        },
+        {
+          "label": "E",
+          "content_html": "a responsabilidade de governança é atribuída exclusivamente aos usuários finais dos dados, garantindo maior autonomia para o uso.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque delegar a governança exclusivamente aos usuários finais anularia a padronização e a responsabilidade institucional, não correspondendo ao modelo colegiado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: no modelo colegiado, as decisões são tomadas de forma colaborativa por representantes de múltiplas áreas reunidos em comitê.",
+          "assunto_revisao": "Governança de Dados: estrutura de comitês e responsabilidade compartilhada"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_ti-q53",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – TI (Q53)",
+      "support_text_html": "",
+      "statement_html": "<p>A ISO/IEC 27001 é uma norma internacional que estabelece diretrizes para um Sistema de Gestão da Segurança da Informação (SGSI).</p><p>O principal objetivo da implementação de um SGSI, segundo a ISO/IEC 27001, é</p>",
+      "general_comment_html": "<p>A <strong>ABNT NBR ISO/IEC 27001</strong> estabelece os requisitos para estabelecer, implementar, manter e melhorar continuamente um <strong>Sistema de Gestão da Segurança da Informação (SGSI)</strong>.</p><p>Seu objetivo central é <strong>preservar a confidencialidade, a integridade e a disponibilidade (tríade CID)</strong> das informações da organização por meio da aplicação de um processo estruturado de gestão de riscos, conferindo confiança às partes interessadas de que os riscos são gerenciados adequadamente.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Normas ISO/IEC 27001 e 27002",
+          "Objetivo do SGSI (ISO/IEC 27001)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "gerenciar exclusivamente os riscos financeiros da empresa.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a ISO/IEC 27001 não se limita a riscos financeiros; seu foco é a gestão de riscos relacionados à segurança da informação em toda a organização.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: o principal objetivo do SGSI na ISO/IEC 27001 é proteger a confidencialidade, integridade e disponibilidade das informações.",
+          "assunto_revisao": "ISO/IEC 27001: escopo e objetivos do SGSI"
+        },
+        {
+          "label": "B",
+          "content_html": "garantir que os dados estejam sempre disponíveis para todos os colaboradores.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque disponibilizar dados para TODOS os colaboradores violaria o princípio da confidencialidade e o menor privilégio; o acesso deve ser concedido apenas a indivíduos autorizados.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: o SGSI busca equilibrar e proteger os três pilares da segurança da informação — confidencialidade, integridade e disponibilidade.",
+          "assunto_revisao": "Tríade CID: disponibilidade apenas para usuários autorizados"
+        },
+        {
+          "label": "C",
+          "content_html": "certificar que todos os processos da empresa sejam automatizados.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a ISO/IEC 27001 não tem como finalidade automatizar todos os processos empresariais, abrangendo igualmente controles organizacionais, humanos, físicos e tecnológicos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: o propósito do SGSI é proteger a confidencialidade, integridade e disponibilidade dos ativos de informação por meio de gestão de riscos.",
+          "assunto_revisao": "ISO/IEC 27001: natureza gerencial e baseada em riscos do SGSI"
+        },
+        {
+          "label": "D",
+          "content_html": "proteger a confidencialidade, integridade e disponibilidade das informações.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Segundo a ISO/IEC 27001, o SGSI preserva a confidencialidade, a integridade e a disponibilidade (tríade CID) da informação mediante a aplicação de um processo de gestão de riscos.",
+          "assunto_revisao": "ISO/IEC 27001 — Tríade CID e Sistema de Gestão da Segurança da Informação"
+        },
+        {
+          "label": "E",
+          "content_html": "assegurar que apenas softwares certificados sejam utilizados na empresa.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a certificação ISO/IEC 27001 avalia o sistema de gestão de segurança da informação da organização, não exigindo o uso exclusivo de softwares previamente certificados.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: a ISO/IEC 27001 objetiva proteger a confidencialidade, integridade e disponibilidade das informações dentro do contexto organizacional.",
+          "assunto_revisao": "ISO/IEC 27001: diferença entre certificação de SGSI e certificação de produtos"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_ti-q66",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – TI (Q66)",
+      "support_text_html": "",
+      "statement_html": "<p>A ISO/IEC 27002 é uma norma que complementa a ISO/IEC 27001 e descreve as melhores práticas para implementar controles de segurança da informação. Ela oferece orientações sobre como aplicar esses controles, mas de forma não prescritiva.</p><p>Em relação à abordagem da ISO/IEC 27002, é correto afirmar que</p>",
+      "general_comment_html": "<p>Enquanto a <strong>ISO/IEC 27001</strong> é uma norma de <em>requisitos</em> (auditável e certificável) para o SGSI, a <strong>ISO/IEC 27002</strong> é um <strong>código de prática / conjunto de diretrizes</strong> (não certificável e <strong>não prescritiva</strong>) que detalha controles de segurança da informação de referência.</p><p>Por ser não prescritiva, a ISO/IEC 27002 oferece <strong>flexibilidade</strong> para que cada organização selecione, adapte e implemente os controles mais adequados ao seu contexto, apetite a risco e necessidades específicas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Normas ISO/IEC 27001 e 27002",
+          "Abordagem Não Prescritiva da ISO/IEC 27002"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "fornece uma lista rígida e obrigatória de controles a serem seguidos pelas empresas para obter a certificação ISO/IEC 27001.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque contradiz diretamente o caráter não prescritivo da ISO/IEC 27002: ela não impõe uma lista rígida e obrigatória de controles, sendo referência flexível adaptável aos riscos da organização.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a ISO/IEC 27002 fornece diretrizes flexíveis de controles de segurança da informação, adaptáveis às necessidades específicas de cada organização.",
+          "assunto_revisao": "Diferença entre ISO/IEC 27001 (requisitos/certificável) e ISO/IEC 27002 (diretrizes)"
+        },
+        {
+          "label": "B",
+          "content_html": "apresenta diretrizes para a implementação de controles, permitindo flexibilidade de acordo com as necessidades específicas da organização.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A ISO/IEC 27002 tem natureza orientativa e não prescritiva, apresentando diretrizes para seleção e implementação de controles com flexibilidade conforme as necessidades e riscos da organização.",
+          "assunto_revisao": "ABNT NBR ISO/IEC 27002: controles de segurança da informação e abordagem flexível"
+        },
+        {
+          "label": "C",
+          "content_html": "define um conjunto de requisitos legais que as empresas devem cumprir para proteger dados pessoais.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a ISO/IEC 27002 é uma norma técnica internacional voluntária de boas práticas, não um diploma que define requisitos legais obrigatórios de proteção de dados pessoais (como a LGPD ou a ISO 27701).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a ISO/IEC 27002 fornece diretrizes técnicas e gerenciais flexíveis para controles de segurança da informação.",
+          "assunto_revisao": "Normas da família ISO/IEC 27000: 27001, 27002 e 27701 (privacidade)"
+        },
+        {
+          "label": "D",
+          "content_html": "especifica processos detalhados de auditoria interna para verificar a conformidade com a segurança da informação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque diretrizes detalhadas de auditoria de sistemas de gestão constam na ISO 19011 e na ISO/IEC 27007, não sendo o foco da ISO/IEC 27002.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: o foco da ISO/IEC 27002 são as diretrizes flexíveis para implementação de controles de segurança da informação.",
+          "assunto_revisao": "Família ISO 27000: ISO 27002 (controles) vs ISO 27007 (auditoria de SGSI)"
+        },
+        {
+          "label": "E",
+          "content_html": "foca exclusivamente na criação de políticas de segurança para prevenir ataques cibernéticos.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a ISO/IEC 27002 não se restringe a políticas contra ataques cibernéticos; ela abrange controles organizacionais, de pessoas, físicos e tecnológicos (na versão 2022, 4 temas / 93 controles).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a norma oferece um catálogo abrangente e flexível de diretrizes de controles, ajustável às necessidades específicas da organização.",
+          "assunto_revisao": "ISO/IEC 27002: categorias de controles (organizacionais, pessoas, físicos e tecnológicos)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_ti-q67",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – TI (Q67)",
+      "support_text_html": "",
+      "statement_html": "<p>Em uma empresa, uma equipe de segurança da informação está implementando medidas para garantir que os dados armazenados não sejam alterados de maneira não autorizada ou acidental, mantendo a precisão e consistência das informações ao longo do tempo.</p><p>Esse princípio de segurança da informação é conhecido como</p>",
+      "general_comment_html": "<p>A <strong>Integridade</strong> é o princípio de segurança da informação que garante que os dados permaneçam <strong>exatos, completos e consistentes</strong>, protegidos contra alterações, modificações ou destruições não autorizadas ou acidentais ao longo de todo o seu ciclo de vida.</p><p>Mecanismos clássicos de garantia da integridade incluem funções de <strong>hash criptográfico</strong> (como SHA-256), códigos de autenticação de mensagem (HMAC), assinaturas digitais e controles de versão/acesso.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Princípios de Segurança da Informação",
+          "Integridade vs Tríade CID e Princípios Complementares"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "integridade.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A integridade assegura a exatidão, precisão e consistência das informações, protegendo-as contra modificações não autorizadas ou acidentais ao longo do tempo.",
+          "assunto_revisao": "Princípios da Segurança da Informação: Integridade"
+        },
+        {
+          "label": "B",
+          "content_html": "confidencialidade.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a confidencialidade protege a informação contra divulgação ou acesso por pessoas, entidades ou processos não autorizados, não tratando da prevenção de alterações indevidas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (integridade), que diz respeito à proteção contra alterações não autorizadas ou acidentais e à manutenção da consistência dos dados.",
+          "assunto_revisao": "Tríade CID: diferença entre confidencialidade e integridade"
+        },
+        {
+          "label": "C",
+          "content_html": "disponibilidade.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a disponibilidade garante que a informação e os sistemas estejam acessíveis e utilizáveis sob demanda por entidades autorizadas, não tratando da exatidão do conteúdo.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (integridade), que preserva a precisão e a consistência dos dados contra alterações indevidas ou acidentais.",
+          "assunto_revisao": "Tríade CID: diferença entre disponibilidade e integridade"
+        },
+        {
+          "label": "D",
+          "content_html": "autenticidade.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a autenticidade assegura que a informação, o usuário ou a origem de uma comunicação é genuinamente quem declara ser, e não especificamente a ausência de alteração acidental nos dados.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (integridade): manter a precisão e impedir modificações não autorizadas ou acidentais define exatamente o princípio da integridade.",
+          "assunto_revisao": "Princípios complementares: autenticidade vs integridade"
+        },
+        {
+          "label": "E",
+          "content_html": "não repúdio.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o não repúdio (irretratabilidade) impede que o autor de uma ação ou mensagem negue posteriormente sua autoria, conceito distinto da proteção contra alterações nos dados.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A (integridade), responsável por garantir que os dados não sejam alterados de forma não autorizada ou acidental.",
+          "assunto_revisao": "Princípios complementares: não repúdio (irretratabilidade) vs integridade"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_ti-q68",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – TI (Q68)",
+      "support_text_html": "",
+      "statement_html": "<p>A Lei Geral de Proteção de Dados Pessoais (LGPD) estabelece uma série de regras para o tratamento de dados pessoais no Brasil.</p><p>Assinale a afirmativa correta acerca das bases legais para o tratamento de dados pessoais previstas pela LGPD.</p>",
+      "general_comment_html": "<p>O <strong>art. 7º da Lei nº 13.709/2018 (LGPD)</strong> estabelece <strong>dez bases legais</strong> (hipóteses autorizadoras) para o tratamento de dados pessoais comuns — sendo o <em>consentimento</em> apenas uma delas (inciso I), e não a única. Entre elas destaca-se o <strong>inciso IX</strong>: quando necessário para atender aos <strong>interesses legítimos do controlador ou de terceiro</strong>, exceto no caso de prevalecerem <strong>direitos e liberdades fundamentais do titular</strong> que exijam a proteção dos dados pessoais.</p><p>Ressalte-se ainda que, para <strong>dados pessoais sensíveis (art. 11)</strong>, o legítimo interesse não constitui base legal aplicável, e o consentimento é ele próprio uma base legal (não uma dispensa de base legal).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "LGPD (Lei nº 13.709/2018)",
+          "Bases Legais para Tratamento de Dados (Art. 7º — Legítimo Interesse)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A empresa pode tratar os dados pessoais de um cliente sem a necessidade de qualquer justificativa legal, desde que o cliente tenha fornecido o consentimento.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por contradição conceitual: o consentimento (art. 7º, I) É uma das bases legais (justificativas legais) previstas na LGPD, além de o tratamento sempre exigir observância aos princípios do art. 6º.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que reproduz com exatidão a base legal do legítimo interesse prevista no art. 7º, inciso IX da Lei nº 13.709/2018.",
+          "assunto_revisao": "LGPD: consentimento como base legal (art. 7º, I) e princípios obrigatórios"
+        },
+        {
+          "label": "B",
+          "content_html": "O tratamento de dados pessoais pode ser realizado exclusivamente quando houver um contrato de trabalho formal entre o controlador e o titular dos dados.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o art. 7º da LGPD prevê dez bases legais diversas (consentimento, obrigação legal, execução de contrato em geral, exercício regular de direitos, legítimo interesse etc.), não se limitando a contrato de trabalho.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: o legítimo interesse do controlador é uma das bases legais expressas do art. 7º (inciso IX), desde que respeitados os direitos fundamentais do titular.",
+          "assunto_revisao": "LGPD: rol das dez bases legais do art. 7º"
+        },
+        {
+          "label": "C",
+          "content_html": "O tratamento de dados pessoais pode ser realizado com base em legítimo interesse do controlador, desde que não sobreponha os direitos e liberdades fundamentais do titular.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o art. 7º, IX da LGPD, o tratamento de dados pessoais pode ocorrer para atender aos interesses legítimos do controlador, exceto quando prevalecerem direitos e liberdades fundamentais do titular.",
+          "assunto_revisao": "LGPD: art. 7º, IX e art. 10 — Legítimo interesse do controlador"
+        },
+        {
+          "label": "D",
+          "content_html": "O tratamento de dados pessoais é proibido, exceto quando a autoridade nacional autorizar explicitamente sua coleta e uso.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LGPD não exige autorização prévia da ANPD para coletar ou tratar dados pessoais; basta que a operação se enquadre em uma das bases legais previstas nos arts. 7º ou 11.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: o controlador pode fundamentar o tratamento diretamente em base legal da LGPD, como o legítimo interesse (art. 7º, IX), sem permissão prévia da ANPD.",
+          "assunto_revisao": "LGPD: papel fiscalizador/normativo da ANPD vs autonomia baseada nas hipóteses legais"
+        },
+        {
+          "label": "E",
+          "content_html": "Dados sensíveis podem ser coletados e utilizados sem a necessidade de qualquer base legal, desde que o titular forneça o consentimento explícito.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o consentimento específico e destacado para dados sensíveis (art. 11, I) É justamente a base legal que autoriza o tratamento — não existindo coleta 'sem necessidade de qualquer base legal'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: todo tratamento na LGPD exige enquadramento em base legal, como o legítimo interesse do art. 7º, IX para dados pessoais comuns.",
+          "assunto_revisao": "LGPD: art. 11 — Bases legais específicas para dados pessoais sensíveis"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_ti-q69",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – TI (Q69)",
+      "support_text_html": "",
+      "statement_html": "<p>A criptografia é uma técnica fundamental para garantir a segurança da informação, especialmente na proteção de dados transmitidos pela internet.</p><p>Em relação ao objetivo principal da criptografia assimétrica, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>A <strong>criptografia assimétrica</strong> (ou de chave pública, como RSA e ECC) utiliza um <strong>par de chaves matematicamente relacionadas</strong>: uma <strong>chave pública</strong> (que pode ser livremente distribuída) e uma <strong>chave privada</strong> (mantida em sigilo pelo seu titular).</p><p>Para garantir a <strong>confidencialidade</strong> de uma comunicação, o remetente criptografa os dados com a <strong>chave pública do destinatário</strong>, de modo que somente o destinatário — detentor da <strong>chave privada</strong> correspondente — consegue descriptografá-los.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Segurança da Informação"
+        ],
+        "assunto": [
+          "Criptografia",
+          "Criptografia Assimétrica (Chave Pública e Chave Privada)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Utiliza uma única chave para criptografar e descriptografar os dados, garantindo que apenas o remetente tenha acesso à informação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque descreve o uso de uma única chave compartilhada (característica da criptografia SIMÉTRICA), além de errar ao afirmar que apenas o remetente teria acesso à informação.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a criptografia assimétrica emprega duas chaves distintas (pública para cifrar e privada para decifrar), assegurando confidencialidade na comunicação.",
+          "assunto_revisao": "Criptografia simétrica (chave única) vs criptografia assimétrica (par de chaves)"
+        },
+        {
+          "label": "B",
+          "content_html": "Utiliza duas chaves diferentes: uma pública para criptografar e uma privada para descriptografar, garantindo a confidencialidade da comunicação.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A criptografia assimétrica utiliza um par de chaves distintas — pública para criptografar e privada para descriptografar —, garantindo a confidencialidade da mensagem ao destinatário.",
+          "assunto_revisao": "Criptografia assimétrica: funcionamento do par chave pública / chave privada"
+        },
+        {
+          "label": "C",
+          "content_html": "Utiliza uma chave única que é compartilhada entre as partes, permitindo a troca segura de dados, mas sem garantir a confidencialidade.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque cita chave única compartilhada (criptografia simétrica) e ainda afirma erroneamente que ela não garantiria confidencialidade, quando o objetivo central da cifragem simétrica é justamente a confidencialidade.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: na criptografia assimétrica não há chave única compartilhada, mas sim duas chaves diferentes (pública e privada) para proteger a confidencialidade.",
+          "assunto_revisao": "Criptografia simétrica vs assimétrica e garantia de confidencialidade"
+        },
+        {
+          "label": "D",
+          "content_html": "Garante que os dados sejam criptografados apenas em repouso, não afetando a transmissão de dados.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a criptografia assimétrica é amplamente utilizada justamente na proteção de dados em trânsito na internet (como no handshake do TLS/HTTPS), não se limitando a dados em repouso.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a criptografia assimétrica utiliza chaves pública e privada e é essencial na confidencialidade de comunicações em rede.",
+          "assunto_revisao": "Dados em trânsito vs dados em repouso: uso de criptografia assimétrica em TLS/HTTPS"
+        },
+        {
+          "label": "E",
+          "content_html": "Utiliza uma chave única para criptografar e descriptografar os dados, mas não oferece proteção contra acessos não autorizados.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por atribuir chave única à criptografia assimétrica (confundindo-a com a simétrica) e por negar a proteção contra acessos não autorizados, que é precisamente a função da criptografia.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: a criptografia assimétrica usa duas chaves distintas (pública e privada) para proteger os dados contra leitura por terceiros não autorizados.",
+          "assunto_revisao": "Fundamentos de criptografia assimétrica e confidencialidade"
+        }
+      ]
+    }
+  ]
+}

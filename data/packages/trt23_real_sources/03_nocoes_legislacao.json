@@ -1,0 +1,1213 @@
+{
+  "discipline": "Noções de Legislação",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "trt16_2022_ana_ti-q35",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q35)",
+      "support_text_html": "",
+      "statement_html": "<p>Ana, servidora de certo Tribunal de Justiça, foi incumbida da elaboração da minuta do Plano de Logística Sustentável (PLS), disciplinado pela Resolução CNJ nº 400/2021. Ao inteirar-se das normas a serem observadas para o cumprimento da tarefa recebida, Ana concluiu que o PLS deve:</p><p>1. ser composto por um indicador de desempenho mínimo unitário, obtido a partir da diferença entre receita e despesa nos três últimos exercícios financeiros;</p><p>2. ser instituído por ato do Tribunal Pleno, ou órgão especial, onde houver; e</p><p>3. contar com uma pluralidade de planos de ações.</p><p>À luz da sistemática estabelecida pela Resolução CNJ nº 400/2021, deve ser reconhecido, em relação às conclusões de Ana, que</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 400/2021</strong> instituiu a Política de Sustentabilidade no âmbito do Poder Judiciário e disciplinou o <strong>Plano de Logística Sustentável (PLS)</strong>. O PLS é composto por <em>indicadores mínimos de desempenho</em> (no plural, abrangendo múltiplos temas socioambientais definidos no Anexo da norma, e não um indicador unitário de receita menos despesa) e por uma <strong>pluralidade de planos de ações</strong> voltados ao atingimento das metas.</p><p>Além disso, nos termos do art. 8º da Resolução CNJ nº 400/2021, o PLS é instituído por <strong>ato do Presidente</strong> do órgão do Poder Judiciário (alta administração), e não exclusivamente por ato do Tribunal Pleno ou Órgão Especial. Assim, apenas a conclusão 3 está correta.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Resolução CNJ nº 400/2021 (Política de Sustentabilidade)",
+          "Plano de Logística Sustentável (PLS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "todas estão corretas.",
+          "is_correct": false,
+          "motivo_erro": "As conclusões 1 e 2 contrariam a Resolução CNJ nº 400/2021: o PLS possui múltiplos indicadores mínimos de desempenho socioambiental (não um indicador financeiro unitário) e é instituído por ato do Presidente do órgão, não do Tribunal Pleno.",
+          "justificativa_correta": "A alternativa correta é a C: somente a conclusão 3 é verdadeira, pois o PLS deve contemplar múltiplos planos de ações vinculados aos seus temas e metas de sustentabilidade.",
+          "assunto_revisao": "Estrutura e instituição do PLS na Resolução CNJ nº 400/2021"
+        },
+        {
+          "label": "B",
+          "content_html": "todas estão incorretas.",
+          "is_correct": false,
+          "motivo_erro": "Nem todas as conclusões são falsas: a conclusão 3 reproduz corretamente a sistemática da Resolução CNJ nº 400/2021, segundo a qual o PLS conta com diversos planos de ações para atingir metas de sustentabilidade.",
+          "justificativa_correta": "A alternativa correta é a C: apenas a conclusão 3 está correta, já que o PLS abrange uma pluralidade de planos de ações com objetivos, responsabilidades e prazos definidos.",
+          "assunto_revisao": "Planos de ações do PLS (Resolução CNJ nº 400/2021)"
+        },
+        {
+          "label": "C",
+          "content_html": "apenas a conclusão 3 está correta.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Pela Resolução CNJ nº 400/2021, o PLS reúne múltiplos indicadores mínimos de desempenho (invalidando o item 1), é instituído por ato da Presidência do órgão (invalidando o item 2) e conta com uma pluralidade de planos de ações (validando apenas o item 3).",
+          "assunto_revisao": "Plano de Logística Sustentável (PLS) — Resolução CNJ nº 400/2021"
+        },
+        {
+          "label": "D",
+          "content_html": "apenas a conclusão 2 está correta.",
+          "is_correct": false,
+          "motivo_erro": "A conclusão 2 está incorreta porque o art. 8º da Resolução CNJ nº 400/2021 prevê que o PLS é instituído por ato do Presidente do órgão do Poder Judiciário, e não por ato do Tribunal Pleno ou Órgão Especial.",
+          "justificativa_correta": "A alternativa correta é a C: apenas a conclusão 3 está certa, pois o PLS deve contar com múltiplos planos de ações destinados ao cumprimento das metas ambientais, sociais e econômicas.",
+          "assunto_revisao": "Competência para instituição do PLS (art. 8º da Res. CNJ nº 400/2021)"
+        },
+        {
+          "label": "E",
+          "content_html": "apenas as conclusões 1 e 2 estão corretas.",
+          "is_correct": false,
+          "motivo_erro": "Tanto a conclusão 1 quanto a conclusão 2 estão incorretas: o PLS utiliza indicadores mínimos socioambientais plurais (não saldo de receita e despesa) e sua instituição compete à Presidência do órgão, não ao Pleno.",
+          "justificativa_correta": "A alternativa correta é a C: apenas a conclusão 3 está correta ao afirmar que o PLS conta com uma pluralidade de planos de ações conforme a Resolução CNJ nº 400/2021.",
+          "assunto_revisao": "Indicadores mínimos e governança do PLS (Res. CNJ nº 400/2021)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_adm-q44",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – Administrativa (Q44)",
+      "support_text_html": "",
+      "statement_html": "<p>A comissão de ética, prevista no Decreto Federal nº 1171/1994, deve ser, obrigatoriamente, criada em qualquer órgão ou entidade que exerça atribuições delegadas pelo Poder Público, competindo a essa comissão a orientação sobre a ética profissional do servidor, no tratamento com as pessoas e com o patrimônio público.</p><p>A comissão de ética, tem capacidade punitiva de aplicar pena de</p>",
+      "general_comment_html": "<p>O <strong>Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal</strong> (Decreto nº 1.171/1994, Capítulo II, Seção II, inciso XXII) estabelece expressamente que <strong>a pena aplicável ao servidor público pela Comissão de Ética é exclusivamente a de censura</strong>, cuja fundamentação constará do respectivo parecer, assinado por todos os seus integrantes, com ciência do faltoso.</p><p>Penalidades disciplinares estatutárias como advertência, suspensão e demissão são previstas na Lei nº 8.112/1990 e aplicadas pela autoridade administrativa competente mediante processo administrativo disciplinar (PAD) ou sindicância, jamais pela Comissão de Ética.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Ética no Serviço Público (Decreto nº 1.171/1994)",
+          "Comissão de Ética e Penalidade de Censura"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "demissão a servidores.",
+          "is_correct": false,
+          "motivo_erro": "A demissão é penalidade disciplinar grave prevista na Lei nº 8.112/1990, aplicada pela autoridade máxima competente após Processo Administrativo Disciplinar (PAD), fora da alçada punitiva da Comissão de Ética.",
+          "justificativa_correta": "A alternativa correta é a E: segundo o inciso XXII do Decreto nº 1.171/1994, a única penalidade aplicável pela Comissão de Ética ao servidor público é a censura.",
+          "assunto_revisao": "Penalidades da Comissão de Ética vs. PAD (Decreto nº 1.171/1994)"
+        },
+        {
+          "label": "B",
+          "content_html": "declaração de inidoneidade.",
+          "is_correct": false,
+          "motivo_erro": "A declaração de inidoneidade é sanção administrativa típica de licitações e contratos (aplicável a licitantes e contratados), não sendo penalidade ética aplicável a servidores pela Comissão de Ética.",
+          "justificativa_correta": "A alternativa correta é a E: o Decreto nº 1.171/1994 atribui à Comissão de Ética apenas a competência para aplicar a pena de censura ao servidor faltoso.",
+          "assunto_revisao": "Competência punitiva da Comissão de Ética (Decreto nº 1.171/1994)"
+        },
+        {
+          "label": "C",
+          "content_html": "suspensão.",
+          "is_correct": false,
+          "motivo_erro": "A suspensão é penalidade disciplinar estatutária prevista na Lei nº 8.112/1990 (até 90 dias), que não pode ser imposta pela Comissão de Ética, cuja competência sancionatória é restrita à censura.",
+          "justificativa_correta": "A alternativa correta é a E: conforme o Decreto nº 1.171/1994, inciso XXII, a Comissão de Ética somente pode aplicar a pena de censura, fundamentada em parecer assinado por todos os integrantes.",
+          "assunto_revisao": "Distinção entre sanção ética (censura) e sanções disciplinares (Lei 8.112/90)"
+        },
+        {
+          "label": "D",
+          "content_html": "advertência.",
+          "is_correct": false,
+          "motivo_erro": "A advertência é a penalidade disciplinar mais branda do regime estatutário (Lei nº 8.112/1990), frequentemente confundida com a censura, mas não integra a competência punitiva da Comissão de Ética do Decreto nº 1.171/1994.",
+          "justificativa_correta": "A alternativa correta é a E: o Código de Ética do Decreto nº 1.171/1994 prevê exclusivamente a pena de censura como sanção aplicável pela Comissão de Ética.",
+          "assunto_revisao": "Censura (Decreto nº 1.171/1994) vs. Advertência (Lei nº 8.112/1990)"
+        },
+        {
+          "label": "E",
+          "content_html": "censura a servidores.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do Capítulo II, inciso XXII, do Decreto nº 1.171/1994, a única pena aplicável ao servidor público pela Comissão de Ética é a de censura, fundamentada em parecer assinado por todos os seus membros com ciência do faltoso.",
+          "assunto_revisao": "Pena de censura no Decreto nº 1.171/1994 (inciso XXII)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q11",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q11)",
+      "support_text_html": "",
+      "statement_html": "<p>Nos termos da legislação de regência, as petições iniciais, os recursos, os processos e os incidentes digitais serão registrados na ordem de recebimento, obedecidas as prioridades legais, e serão classificados segundo as espécies catalogadas no sistema de gestão de tabelas processuais unificadas do Conselho Nacional de Justiça. Ademais, será feita anotação na capa dos autos ou destaque nos processos eletrônicos em determinadas hipóteses regimentais.</p><p>Nesse cenário, considerando as disposições do Regimento Interno do Tribunal de Justiça do Estado de Santa Catarina, é correto afirmar que será feita anotação na capa dos autos ou destaque nos processos eletrônicos, dentre outros, nos seguintes casos:</p>",
+      "general_comment_html": "<p>No <strong>Regimento Interno do Tribunal de Justiça de Santa Catarina (RITJSC)</strong>, o art. 134, § 2º, determina que será feita <strong>anotação na capa dos autos ou destaque nos processos eletrônicos</strong> em hipóteses expressas que exigem tramitação prioritária, sigilo ou atenção especial, dentre as quais figuram logo nos incisos iniciais: <strong>réu preso</strong> e <strong>segredo de justiça</strong>, além de prioridade do idoso, prioridade especial aos maiores de <strong>80 (oitenta) anos</strong>, gratuidade judiciária, penhora no rosto dos autos e feitos regulados pelo ECA.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJ-SC)",
+          "Registro, Classificação e Anotações nos Autos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "prioridade do idoso e prioridade especial às crianças com até doze anos de idade incompletos.",
+          "is_correct": false,
+          "motivo_erro": "Embora a prioridade do idoso conste no rol regimental, não há previsão de 'prioridade especial às crianças com até doze anos de idade incompletos' nos termos formulados; a prioridade especial regimental refere-se aos maiores de 80 anos, enquanto o ECA trata de crianças e adolescentes em geral.",
+          "justificativa_correta": "A alternativa correta é a E: o art. 134, § 2º, do RITJSC prevê expressamente a anotação na capa dos autos ou o destaque nos processos eletrônicos para os casos de réu preso e segredo de justiça.",
+          "assunto_revisao": "Hipóteses de destaque nos autos eletrônicos (RITJSC, art. 134, § 2º)"
+        },
+        {
+          "label": "B",
+          "content_html": "pessoa com deficiência e crime contra a Administração Pública.",
+          "is_correct": false,
+          "motivo_erro": "A expressão 'crime contra a Administração Pública' não integra o rol regimental de hipóteses que determinam anotação na capa dos autos ou destaque nos processos eletrônicos no RITJSC.",
+          "justificativa_correta": "A alternativa correta é a E: réu preso e segredo de justiça constam expressamente no rol do art. 134, § 2º, do RITJSC para anotação na capa ou destaque eletrônico.",
+          "assunto_revisao": "Anotação na capa dos autos e prioridades legais no RITJSC"
+        },
+        {
+          "label": "C",
+          "content_html": "réu preso e prioridade especial aos maiores de setenta anos.",
+          "is_correct": false,
+          "motivo_erro": "O erro está na faixa etária indicada: embora 'réu preso' esteja correto, a prioridade especial prevista no Estatuto da Pessoa Idosa e no RITJSC aplica-se aos maiores de 80 (oitenta) anos, e não de 70 (setenta) anos.",
+          "justificativa_correta": "A alternativa correta é a E: tanto 'réu preso' quanto 'segredo de justiça' são hipóteses literais de anotação na capa dos autos ou destaque nos processos eletrônicos pelo RITJSC.",
+          "assunto_revisao": "Prioridade especial (maiores de 80 anos) vs. prioridade do idoso"
+        },
+        {
+          "label": "D",
+          "content_html": "pessoa com deficiência e execução fiscal.",
+          "is_correct": false,
+          "motivo_erro": "A 'execução fiscal' não está incluída entre as hipóteses regimentais do RITJSC que impõem anotação na capa dos autos ou destaque nos processos eletrônicos.",
+          "justificativa_correta": "A alternativa correta é a E: o RITJSC exige expressamente anotação na capa dos autos ou destaque no sistema eletrônico em processos com réu preso e em segredo de justiça.",
+          "assunto_revisao": "Rol de destaques processuais no Regimento Interno do TJ-SC"
+        },
+        {
+          "label": "E",
+          "content_html": "réu preso e segredo de justiça.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o art. 134, § 2º, do Regimento Interno do TJ-SC, 'réu preso' e 'segredo de justiça' são hipóteses expressas que exigem anotação na capa dos autos físicos ou destaque nos processos eletrônicos.",
+          "assunto_revisao": "Registro de processos e anotações obrigatórias no RITJSC"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q12",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q12)",
+      "support_text_html": "",
+      "statement_html": "<p>As comissões, que poderão ser permanentes ou temporárias, são órgãos responsáveis por desenvolver estudos, elaborar pareceres e executar as atribuições que lhes são conferidas.</p><p>De acordo com a narrativa e considerando as disposições do Regimento Interno do Tribunal de Justiça do Estado de Santa Catarina, analise as afirmativas a seguir.</p><p>I. Salvo disposição legal diversa, os membros das comissões serão eleitos pelo Tribunal Pleno e designados mediante resolução emitida pelo presidente do Tribunal de Justiça, facultada a indicação e posterior homologação dos nomes.</p><p>II. Poderão ser escolhidos como membros das comissões os juízes que apresentem produtividade compatível com a média do grupo de varas em que atuam.</p><p>III. O quórum para a instalação e o funcionamento das sessões e das comissões será o da maioria absoluta de seus membros e as decisões serão tomadas por maioria simples e consignadas em ata.</p><p>Nesse cenário, considerando as disposições do Regimento Interno do Tribunal de Justiça do Estado de Santa Catarina, está correto o que se afirma em</p>",
+      "general_comment_html": "<p>No <strong>Regimento Interno do Tribunal de Justiça de Santa Catarina (RITJSC)</strong>, a disciplina das comissões permanentes e temporárias apresenta três pegadinhas clássicas de prova:</p><p><strong>Item I (Falso):</strong> salvo disposição legal diversa, os membros das comissões são eleitos pelo <strong>Órgão Especial</strong> (e não pelo Tribunal Pleno) e designados mediante <strong>portaria</strong> (e não resolução) emitida pelo Presidente do TJSC.</p><p><strong>Item II (Falso):</strong> o requisito de produtividade refere-se aos <strong>desembargadores</strong> com produtividade compatível com a média do <strong>grupo de câmaras</strong> em que atuam (e não juízes e grupo de varas).</p><p><strong>Item III (Verdadeiro):</strong> o quórum de instalação e funcionamento das sessões das comissões é o de <strong>maioria absoluta</strong> de seus membros, sendo as decisões tomadas por <strong>maioria simples</strong> e consignadas em ata.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJ-SC)",
+          "Comissões Permanentes e Temporárias"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A afirmativa I está incorreta por dois erros: no RITJSC, os membros das comissões são eleitos pelo Órgão Especial (não pelo Tribunal Pleno) e designados por portaria do Presidente (não por resolução).",
+          "justificativa_correta": "A alternativa correta é a C: apenas a afirmativa III está correta, pois o quórum de instalação das comissões é de maioria absoluta e as deliberações ocorrem por maioria simples, consignadas em ata.",
+          "assunto_revisao": "Eleição e designação dos membros das comissões no RITJSC"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A afirmativa II está incorreta porque a regra regimental sobre produtividade nas comissões do TJ-SC aplica-se aos desembargadores em relação à média do grupo de câmaras, e não a juízes em relação ao grupo de varas.",
+          "justificativa_correta": "A alternativa correta é a C: somente a afirmativa III reflete fielmente o RITJSC ao fixar maioria absoluta para instalação/funcionamento e maioria simples para deliberação das comissões.",
+          "assunto_revisao": "Composição e critério de produtividade nas comissões do RITJSC"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas a afirmativa III está de acordo com o RITJSC: exige-se maioria absoluta para instalar e fazer funcionar as sessões das comissões, tomando-se as decisões por maioria simples com registro em ata. I erra ao citar Tribunal Pleno e resolução; II erra ao citar juízes e grupo de varas.",
+          "assunto_revisao": "Quórum de instalação e deliberação das comissões no RITJSC"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Embora a afirmativa III esteja correta, a afirmativa I é falsa porque a eleição dos membros das comissões compete ao Órgão Especial (não ao Tribunal Pleno) e sua formalização se dá por portaria (não resolução).",
+          "justificativa_correta": "A alternativa correta é a C: somente a afirmativa III está correta conforme o Regimento Interno do TJ-SC.",
+          "assunto_revisao": "Competência do Órgão Especial vs. Tribunal Pleno nas comissões do RITJSC"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "As afirmativas I e II contêm alterações sutis em relação ao texto do RITJSC (troca de Órgão Especial/portaria por Tribunal Pleno/resolução na I, e de desembargadores/grupo de câmaras por juízes/grupo de varas na II).",
+          "justificativa_correta": "A alternativa correta é a C: apenas o item III está correto quanto ao quórum de maioria absoluta para instalação e maioria simples para decisões das comissões.",
+          "assunto_revisao": "Regras regimentais das comissões permanentes e temporárias no RITJSC"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q15",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q15)",
+      "support_text_html": "",
+      "statement_html": "<p>Lucas, servidor do Tribunal de Justiça do Estado de Santa Catarina, constatou que o sistema informatizado da referida Corte está inoperante. Em assim sendo, o servidor, em consulta à regulamentação legal, constatou que, se o sistema informatizado não estiver operante, os processos considerados urgentes serão distribuídos mediante registro em termo próprio, no qual constarão o número e a classe, o nome do relator sorteado, a data e as observações que se fizerem necessárias para o cadastramento posterior.</p><p>Nesse cenário, considerando as disposições do Regimento Interno do Tribunal de Justiça do Estado de Santa Catarina, consideram-se urgentes os processos elencados a seguir, à exceção de um.</p><p>Assinale-o.</p>",
+      "general_comment_html": "<p>Conforme o <strong>art. 115 do Regimento Interno do Tribunal de Justiça de Santa Catarina (RITJSC)</strong>, quando o sistema informatizado estiver inoperante, os processos considerados urgentes serão distribuídos mediante registro em termo próprio.</p><p>O parágrafo único do dispositivo elenca expressamente entre os processos urgentes o <em>habeas corpus</em>, o <strong>mandado de segurança</strong>, o <strong>mandado de injunção</strong>, o <strong>habeas data</strong> e a <strong>correição parcial</strong> (entre outras medidas urgentes), <strong>não incluindo a Ação Popular</strong> nesse rol taxativo regimental. Como a questão pede a <em>exceção</em>, o gabarito é a letra D.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJ-SC)",
+          "Distribuição de Processos Urgentes em Contingência"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Mandado de segurança.",
+          "is_correct": false,
+          "motivo_erro": "O mandado de segurança consta expressamente no rol de processos considerados urgentes pelo art. 115, parágrafo único, do RITJSC para distribuição manual por termo quando o sistema informatizado está inoperante.",
+          "justificativa_correta": "A alternativa correta é a D: a Ação Popular é a única ação listada que não integra o rol de processos urgentes do art. 115 do RITJSC.",
+          "assunto_revisao": "Rol de processos urgentes na distribuição (RITJSC, art. 115)"
+        },
+        {
+          "label": "B",
+          "content_html": "Mandado de injunção.",
+          "is_correct": false,
+          "motivo_erro": "O mandado de injunção está incluído expressamente entre os feitos urgentes previstos no art. 115 do RITJSC para distribuição mediante termo próprio em caso de inoperância do sistema.",
+          "justificativa_correta": "A alternativa correta é a D: a questão solicita a exceção, e a Ação Popular não figura no rol de processos urgentes do RITJSC.",
+          "assunto_revisao": "Remédios constitucionais considerados urgentes no RITJSC"
+        },
+        {
+          "label": "C",
+          "content_html": "Correição parcial.",
+          "is_correct": false,
+          "motivo_erro": "A correição parcial consta expressamente no rol de feitos considerados urgentes pelo RITJSC (art. 115) na hipótese de indisponibilidade do sistema informatizado de distribuição.",
+          "justificativa_correta": "A alternativa correta é a D: diferentemente da correição parcial e dos remédios das demais letras, a Ação Popular não compõe o rol de urgentes do art. 115 do RITJSC.",
+          "assunto_revisao": "Distribuição emergencial e correição parcial no RITJSC"
+        },
+        {
+          "label": "D",
+          "content_html": "Ação Popular.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O art. 115 do RITJSC considera urgentes, para distribuição mediante termo próprio quando inoperante o sistema informatizado, o mandado de segurança, o mandado de injunção, o habeas data, o habeas corpus e a correição parcial — não contemplando a Ação Popular, que é a exceção pedida.",
+          "assunto_revisao": "Processos urgentes na inoperância do sistema (RITJSC, art. 115)"
+        },
+        {
+          "label": "E",
+          "content_html": "Habeas data.",
+          "is_correct": false,
+          "motivo_erro": "O habeas data está expressamente listado entre os processos considerados urgentes no art. 115 do RITJSC, devendo ser distribuído em termo próprio caso o sistema informatizado fique inoperante.",
+          "justificativa_correta": "A alternativa correta é a D: a Ação Popular é a exceção não prevista no rol de processos urgentes do RITJSC para distribuição em contingência.",
+          "assunto_revisao": "Distribuição em contingência no Regimento Interno do TJ-SC"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q16",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q16)",
+      "support_text_html": "",
+      "statement_html": "<p>Nos termos da regulamentação legal, a pauta de julgamento será organizada pela secretaria do órgão julgador e conterá os feitos incluídos para julgamento, os anteriormente adiados e os com vista, incluindo-se em nova pauta os processos que não tenham sido julgados na sessão designada, salvo aqueles cujo julgamento tiver sido expressamente adiado para a primeira sessão seguinte, ou aqueles que estejam com vista a desembargador pelo prazo máximo de dez dias, prorrogável por igual período.</p><p>Nesse cenário, considerando as disposições do Regimento Interno do Tribunal de Justiça do Estado de Santa Catarina, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.</p><p>( ) Para cada sessão será elaborada uma pauta de julgamento, em que se observará a antiguidade dos feitos da mesma classe.</p><p>( ) Será dispensada a publicação de nova pauta de julgamento em razão da mudança de revisor, desde que o sucessor concorde com o relatório.</p><p>( ) Os feitos incluídos na ordem do dia e não julgados em razão de superveniência do recesso somente serão julgados após a publicação de nova pauta de julgamento, salvo se presentes os advogados das partes.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>No <strong>Regimento Interno do Tribunal de Justiça de Santa Catarina (RITJSC)</strong>, todas as três assertivas sobre pauta de julgamento reproduzem regras regimentais válidas:</p><p>1) <strong>(V)</strong> Para cada sessão elabora-se uma pauta de julgamento observando-se a <strong>antiguidade dos feitos da mesma classe</strong> (respeitadas as preferências legais).</p><p>2) <strong>(V)</strong> A mudança de revisor <strong>dispensa publicação de nova pauta</strong> desde que o sucessor concorde com o relatório já elaborado.</p><p>3) <strong>(V)</strong> Feitos incluídos na ordem do dia e não julgados por superveniência do recesso exigem <strong>publicação de nova pauta</strong> para julgamento, salvo se estiverem presentes os advogados das partes.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJ-SC)",
+          "Pauta de Julgamento e Recesso Forense"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F – V – F.",
+          "is_correct": false,
+          "motivo_erro": "Marca equivocadamente a primeira e a terceira afirmativas como falsas, mas ambas reproduzem regras expressas do RITJSC sobre a observância da antiguidade dos feitos da mesma classe e a necessidade de nova pauta após o recesso.",
+          "justificativa_correta": "A alternativa correta é a E (V – V – V): todas as três disposições sobre organização da pauta, substituição de revisor e efeito do recesso estão corretas segundo o RITJSC.",
+          "assunto_revisao": "Organização da pauta de julgamento e recesso forense no RITJSC"
+        },
+        {
+          "label": "B",
+          "content_html": "F – F – F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica todas as afirmativas como falsas, ignorando que as três refletem literalmente o regramento do RITJSC sobre elaboração de pauta por antiguidade na classe, dispensa de nova pauta na concordância do novo revisor e republicação pós-recesso.",
+          "justificativa_correta": "A alternativa correta é a E (V – V – V): todas as três afirmativas são verdadeiras à luz do Regimento Interno do TJ-SC.",
+          "assunto_revisao": "Pauta de julgamento no Regimento Interno do TJ-SC"
+        },
+        {
+          "label": "C",
+          "content_html": "V – F – V.",
+          "is_correct": false,
+          "motivo_erro": "Considera falsa a segunda afirmativa, mas o RITJSC dispensa expressamente a publicação de nova pauta em razão da mudança de revisor quando o sucessor concorda com o relatório.",
+          "justificativa_correta": "A alternativa correta é a E (V – V – V): a segunda assertiva também é verdadeira, completando a sequência integralmente verdadeira.",
+          "assunto_revisao": "Mudança de revisor e dispensa de nova pauta no RITJSC"
+        },
+        {
+          "label": "D",
+          "content_html": "F – F – V.",
+          "is_correct": false,
+          "motivo_erro": "Considera falsas a primeira e a segunda afirmativas, quando ambas são verdadeiras no RITJSC (critério de antiguidade na mesma classe e dispensa de nova pauta se o novo revisor concordar com o relatório).",
+          "justificativa_correta": "A alternativa correta é a E (V – V – V): todas as três afirmativas correspondem às disposições do RITJSC sobre pauta de julgamento.",
+          "assunto_revisao": "Critério de antiguidade e nova pauta de julgamento no RITJSC"
+        },
+        {
+          "label": "E",
+          "content_html": "V – V – V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sequência é V – V – V, pois o RITJSC prevê: pauta por sessão observando a antiguidade dos feitos da mesma classe; dispensa de nova pauta na mudança de revisor que concorda com o relatório; e exigência de nova pauta após recesso, salvo presença dos advogados das partes.",
+          "assunto_revisao": "Pauta de julgamento, revisor e superveniência do recesso (RITJSC)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q18",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q18)",
+      "support_text_html": "",
+      "statement_html": "<p>Maria, servidora ocupante de cargo de provimento efetivo do Poder Judiciário do Estado de Santa Catarina, desenvolveu em caráter privado, com recursos próprios, um aplicativo que mapeava o tempo médio de prolação de decisões interlocutórias e sentenças pelos Juízes de Direito de determinada Comarca, além de identificar a frequência com que doutrinadores e acórdãos eram citados.</p><p>Ao seu ver, o aplicativo tem grande potencial de utilidade para os usuários e de lucratividade para ela. No entanto, como trabalha na respectiva Comarca, tem dúvida se o aplicativo que pretende lançar gera alguma espécie de conflito de interesses e se deveria ser objeto de comunicação.</p><p>Após analisar a Resolução TJ nº 22/2021, Maria concluiu corretamente que</p>",
+      "general_comment_html": "<p>A <strong>Resolução TJ nº 22/2021</strong> instituiu o <strong>Código de Ética e Conduta do Poder Judiciário do Estado de Santa Catarina (PJSC)</strong>, aplicável a todos os servidores (efetivos e comissionados), estagiários e demais colaboradores.</p><p>A norma <strong>não veda de forma absoluta</strong> o exercício de atividades privadas paralelas (compatíveis com a jornada e sem prejuízo ao cargo), nem exige autorização prévia para toda e qualquer atividade privada. Contudo, diante de situação de <strong>potencial conflito de interesses</strong> (como o desenvolvimento de aplicativo comercial voltado a dados e magistrados da própria comarca onde atua), <strong>informar/comunicar a situação à Administração é uma conduta esperada</strong> para fins de transparência e prevenção de conflito de interesses.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Código de Ética e Conduta (Resolução TJ-SC nº 22/2021)",
+          "Prevenção de Conflito de Interesses e Atividade Privada"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a informação à administração é uma conduta esperada.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! À luz da Resolução TJ nº 22/2021 (Código de Ética e Conduta do PJSC), diante de dúvida quanto a potencial conflito de interesses decorrente de atividade privada relacionada ao ambiente funcional, comunicar a situação à Administração é a conduta ética esperada.",
+          "assunto_revisao": "Comunicação de potencial conflito de interesses (Res. TJ-SC nº 22/2021)"
+        },
+        {
+          "label": "B",
+          "content_html": "o desenvolvimento de atividade privada, de modo paralelo à atividade pública, é vedado.",
+          "is_correct": false,
+          "motivo_erro": "A Resolução TJ nº 22/2021 não proíbe indistintamente o exercício de atividade privada paralela pelo servidor público; veda apenas atividades que prejudiquem o desempenho funcional ou configurem conflito de interesses.",
+          "justificativa_correta": "A alternativa correta é a A: em vez de proibição absoluta de toda atividade privada, o Código de Ética do PJSC espera que o servidor informe a Administração sobre potenciais conflitos de interesses.",
+          "assunto_revisao": "Limites da atividade privada no Código de Ética do PJSC"
+        },
+        {
+          "label": "C",
+          "content_html": "a atividade foi integralmente desenvolvida no âmbito privado, o que afasta o dever de comunicação.",
+          "is_correct": false,
+          "motivo_erro": "O fato de o aplicativo ter sido desenvolvido fora do expediente e com recursos próprios não afasta o dever de transparência quando o objeto se conecta diretamente aos magistrados e decisões da comarca onde a servidora atua.",
+          "justificativa_correta": "A alternativa correta é a A: havendo potencial conflito de interesses mesmo em atividade desenvolvida na esfera privada, a comunicação à Administração é conduta esperada pela Resolução TJ nº 22/2021.",
+          "assunto_revisao": "Conflito de interesses potencial em atividades privadas"
+        },
+        {
+          "label": "D",
+          "content_html": "o dever de comunicação somente existe em se tratando de ocupante de cargo em comissão, não a alcançando.",
+          "is_correct": false,
+          "motivo_erro": "O Código de Ética e Conduta do PJSC (Resolução TJ nº 22/2021) abrange todos os agentes da instituição — servidores efetivos, comissionados, estagiários e terceirizados —, não se restringindo a ocupantes de cargos em comissão.",
+          "justificativa_correta": "A alternativa correta é a A: como servidora efetiva alcançada pela Resolução TJ nº 22/2021, Maria tem na comunicação à Administração a conduta esperada diante da dúvida sobre conflito de interesses.",
+          "assunto_revisao": "Abrangência subjetiva da Resolução TJ-SC nº 22/2021"
+        },
+        {
+          "label": "E",
+          "content_html": "o lançamento do aplicativo, a exemplo de qualquer atividade privada, depende de prévia autorização da Comissão de Ética e Conduta.",
+          "is_correct": false,
+          "motivo_erro": "O texto extrapola a norma ao afirmar que 'qualquer atividade privada' depende de prévia autorização da Comissão de Ética e Conduta; a CEC possui caráter prioritariamente orientador e preventivo, não de licenciamento prévio universal.",
+          "justificativa_correta": "A alternativa correta é a A: a Resolução TJ nº 22/2021 trata a comunicação à Administração como conduta esperada em caso de potencial conflito de interesses, sem exigir autorização prévia da CEC para toda atividade privada.",
+          "assunto_revisao": "Papel da Comissão de Ética e Conduta (CEC) na Res. TJ-SC nº 22/2021"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q32",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q32)",
+      "support_text_html": "",
+      "statement_html": "<p>Guilherme e Lucas, Juízes de Direito do Tribunal de Justiça do Estado de Santa Catarina, possuem divergência sobre matéria administrativa em tese.</p><p>Nesse cenário, considerando as disposições do Regimento Interno do Tribunal de Justiça do Estado de Santa Catarina, é correto afirmar que dirimir divergências entre juízes sobre matéria administrativa, em tese, é uma competência do (da)</p>",
+      "general_comment_html": "<p>No <strong>Regimento Interno do Tribunal de Justiça de Santa Catarina (RITJSC)</strong>, compete expressamente ao <strong>Corregedor-Geral da Justiça</strong> <em>dirimir divergências entre juízes sobre matéria administrativa, em tese</em>.</p><p>Essa atribuição harmoniza-se com o papel institucional da Corregedoria-Geral da Justiça de orientar, padronizar e fiscalizar as rotinas administrativas das unidades judiciárias de primeiro grau, uniformizando entendimentos administrativos entre os magistrados.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJ-SC)",
+          "Competência do Corregedor-Geral da Justiça"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "1º Vice-Presidente do Tribunal de Justiça.",
+          "is_correct": false,
+          "motivo_erro": "O 1º Vice-Presidente do TJ-SC atua na substituição do Presidente e em atribuições ligadas à admissibilidade recursal e gestão interna delegada, não lhe competindo dirimir divergências administrativas em tese entre juízes.",
+          "justificativa_correta": "A alternativa correta é a E: o RITJSC atribui expressamente ao Corregedor-Geral da Justiça a competência para dirimir divergências entre juízes sobre matéria administrativa, em tese.",
+          "assunto_revisao": "Atribuições da Corregedoria-Geral vs. Vice-Presidências no RITJSC"
+        },
+        {
+          "label": "B",
+          "content_html": "2º Vice-Presidente do Tribunal de Justiça.",
+          "is_correct": false,
+          "motivo_erro": "O 2º Vice-Presidente do TJ-SC não detém competência regimental correcional para solucionar divergências entre juízes de primeiro grau sobre matéria administrativa em tese.",
+          "justificativa_correta": "A alternativa correta é a E: cabe ao Corregedor-Geral da Justiça, órgão de orientação e fiscalização do 1º grau, dirimir divergências entre juízes sobre matéria administrativa em tese.",
+          "assunto_revisao": "Competências dos dirigentes do Tribunal no RITJSC"
+        },
+        {
+          "label": "C",
+          "content_html": "3º Vice-Presidente do Tribunal de Justiça.",
+          "is_correct": false,
+          "motivo_erro": "O 3º Vice-Presidente do TJ-SC concentra atribuições específicas (como admissibilidade de recursos excepcionais e gestão de precedentes/NUGEP), e não a solução de divergências administrativas entre juízes.",
+          "justificativa_correta": "A alternativa correta é a E: pelo RITJSC, a competência para dirimir divergências entre juízes sobre matéria administrativa, em tese, é do Corregedor-Geral da Justiça.",
+          "assunto_revisao": "Competência do Corregedor-Geral da Justiça no RITJSC"
+        },
+        {
+          "label": "D",
+          "content_html": "Presidente do Tribunal de Justiça.",
+          "is_correct": false,
+          "motivo_erro": "Embora o Presidente chefie a administração superior do Tribunal, o RITJSC confere especificamente ao Corregedor-Geral da Justiça — e não ao Presidente — a atribuição de dirimir divergências entre juízes sobre matéria administrativa em tese.",
+          "justificativa_correta": "A alternativa correta é a E: trata-se de competência expressa do Corregedor-Geral da Justiça prevista no Regimento Interno do TJ-SC.",
+          "assunto_revisao": "Divisão de competências entre Presidente e Corregedor-Geral no RITJSC"
+        },
+        {
+          "label": "E",
+          "content_html": "Corregedor-Geral da Justiça.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme previsão expressa do Regimento Interno do TJ-SC, compete ao Corregedor-Geral da Justiça dirimir divergências entre juízes sobre matéria administrativa, em tese, no exercício da função orientadora e correcional.",
+          "assunto_revisao": "Atribuições do Corregedor-Geral da Justiça (RITJSC)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjba_reap_ti-q27",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "source_reference": "FGV — 2023 — TJ-BA — Analista Judiciário – TI (Q27)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com o Regimento Interno do Tribunal de Justiça do Estado da Bahia, compete ao Corregedor-Geral da Justiça:</p>",
+      "general_comment_html": "<p>De acordo com o <strong>art. 89, inciso VI, do Regimento Interno do Tribunal de Justiça do Estado da Bahia (RITJBA)</strong>, compete ao <strong>Corregedor-Geral da Justiça</strong> <em>propor ao Presidente do Tribunal de Justiça a realização de concursos para provimento de cargos de servidores</em>.</p><p>As demais alternativas descrevem atribuições típicas do <strong>Presidente do Tribunal de Justiça</strong> (apresentar o relatório anual das atividades do Poder Judiciário ao Pleno, proferir voto de qualidade em caso de empate, designar comissões de concurso para a Secretaria do Tribunal e responder a consultas sobre interpretação do Regimento Interno).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-BA"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJ-BA)",
+          "Competência do Corregedor-Geral da Justiça"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "propor ao presidente do Tribunal de Justiça a realização de concursos para provimento de cargos de servidores;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do art. 89, inciso VI, do Regimento Interno do TJ-BA, compete ao Corregedor-Geral da Justiça propor ao Presidente do Tribunal a realização de concursos para provimento de cargos de servidores.",
+          "assunto_revisao": "Competências do Corregedor-Geral da Justiça (RITJBA, art. 89)"
+        },
+        {
+          "label": "B",
+          "content_html": "apresentar, anualmente, na primeira sessão ordinária do Tribunal Pleno, relatório circunstanciado das atividades do Poder Judiciário;",
+          "is_correct": false,
+          "motivo_erro": "Apresentar anualmente, na primeira sessão ordinária do Tribunal Pleno, relatório circunstanciado das atividades do Poder Judiciário é competência do Presidente do Tribunal de Justiça, e não do Corregedor-Geral.",
+          "justificativa_correta": "A alternativa correta é a A: ao Corregedor-Geral da Justiça compete propor ao Presidente do TJ-BA a realização de concursos para cargos de servidores (art. 89, VI, do RITJBA).",
+          "assunto_revisao": "Atribuições do Presidente do TJ-BA vs. Corregedor-Geral (RITJBA)"
+        },
+        {
+          "label": "C",
+          "content_html": "proferir voto de qualidade, quando houver empate nos julgamentos de que não participou, se a solução deste não estiver de outro modo regulada;",
+          "is_correct": false,
+          "motivo_erro": "Proferir voto de qualidade em caso de empate nos julgamentos de que não participou é atribuição típica do Presidente do Tribunal (ou presidente do órgão julgador), não do Corregedor-Geral da Justiça.",
+          "justificativa_correta": "A alternativa correta é a A: o art. 89, VI, do RITJBA atribui ao Corregedor-Geral propor ao Presidente do Tribunal a realização de concursos para servidores.",
+          "assunto_revisao": "Voto de qualidade da Presidência vs. competências da Corregedoria"
+        },
+        {
+          "label": "D",
+          "content_html": "designar comissões de concurso para admissão de servidores da Secretaria do Tribunal, incumbindo-lhes elaborar os regulamentos dos respectivos certames;",
+          "is_correct": false,
+          "motivo_erro": "A designação de comissões de concurso para admissão de servidores da Secretaria do Tribunal compete ao Presidente do Tribunal; ao Corregedor-Geral cabe apenas propor ao Presidente a realização de concursos.",
+          "justificativa_correta": "A alternativa correta é a A: segundo o art. 89, VI, do RITJBA, compete ao Corregedor-Geral da Justiça propor ao Presidente a realização de concursos para provimento de cargos de servidores.",
+          "assunto_revisao": "Concursos de servidores: papel do Presidente e do Corregedor no RITJBA"
+        },
+        {
+          "label": "E",
+          "content_html": "responder à consulta sobre a interpretação do Regimento Interno, submetendo-a à apreciação do Tribunal Pleno.",
+          "is_correct": false,
+          "motivo_erro": "Responder a consulta sobre a interpretação do Regimento Interno, submetendo-a à apreciação do Tribunal Pleno, é atribuição da Presidência do Tribunal, e não da Corregedoria-Geral da Justiça.",
+          "justificativa_correta": "A alternativa correta é a A: entre as opções apresentadas, somente propor ao Presidente a realização de concursos para cargos de servidores é competência do Corregedor-Geral no RITJBA.",
+          "assunto_revisao": "Interpretação regimental e competências do Corregedor no RITJBA"
+        }
+      ]
+    },
+    {
+      "external_key": "tjba_reap_ti-q30",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2023,
+      "source_reference": "FGV — 2023 — TJ-BA — Analista Judiciário – TI (Q30)",
+      "support_text_html": "",
+      "statement_html": "<p>No capítulo sobre distribuição, o Regimento Interno do Tribunal de Justiça do Estado da Bahia prevê que:</p>",
+      "general_comment_html": "<p>No capítulo sobre <strong>distribuição</strong> do <strong>Regimento Interno do Tribunal de Justiça do Estado da Bahia (RITJBA)</strong>, o <strong>art. 157</strong> estabelece literalmente que <em>a distribuição será efetuada por processamento eletrônico, mediante sorteio aleatório e uniforme em cada classe, no decorrer de todo o expediente do Tribunal, no ato da apresentação do recurso</em>.</p><p>Os erros das demais opções envolvem trocas clássicas de literalidade regimental: os feitos são numerados em ordem <strong>crescente</strong> (não decrescente) e distribuídos entre todos os Desembargadores, <strong>inclusive</strong> (não exceto) os licenciados por até 30 dias; atos sobre o sistema eletrônico são baixados pelo Presidente (não pelo Corregedor); e na ausência do relator sorteado em matéria urgente, os autos vão ao seu <strong>substituto</strong> legal (não ao Presidente do Tribunal).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-BA"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJ-BA)",
+          "Distribuição Eletrônica de Processos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "distribuir-se-ão, prioritariamente, os recursos relacionados às Varas de Família e às Varas da Infância e Juventude, bem como os processos com réus presos;",
+          "is_correct": false,
+          "motivo_erro": "A regra de prioridade na distribuição do RITJBA não elenca genericamente 'recursos relacionados às Varas de Família e às Varas da Infância e Juventude' nesses termos, priorizando feitos urgentes como habeas corpus, mandado de segurança e réus presos.",
+          "justificativa_correta": "A alternativa correta é a B: reproduz literalmente o art. 157 do RITJBA sobre a distribuição por processamento eletrônico mediante sorteio aleatório e uniforme em cada classe.",
+          "assunto_revisao": "Prioridades e regras gerais de distribuição no RITJBA"
+        },
+        {
+          "label": "B",
+          "content_html": "a distribuição será efetuada por processamento eletrônico, mediante sorteio aleatório e uniforme em cada classe, no decorrer de todo o expediente do Tribunal, no ato da apresentação do recurso;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Trata-se da redação literal do art. 157 do Regimento Interno do TJ-BA: a distribuição realiza-se por processamento eletrônico, por sorteio aleatório e uniforme em cada classe, durante todo o expediente do Tribunal, no ato de apresentação do recurso.",
+          "assunto_revisao": "Distribuição por processamento eletrônico (RITJBA, art. 157)"
+        },
+        {
+          "label": "C",
+          "content_html": "se o Relator sorteado estiver eventualmente ausente, os autos contendo matérias urgentes serão conclusos ao Presidente do Tribunal para apreciação, cabendo-lhe examinar preliminarmente a urgência;",
+          "is_correct": false,
+          "motivo_erro": "Na ausência eventual do Relator sorteado em feito com matéria urgente, o RITJBA determina a remessa ao Desembargador substituto do Relator, e não a conclusão ao Presidente do Tribunal.",
+          "justificativa_correta": "A alternativa correta é a B: o art. 157 do RITJBA prevê a distribuição por processamento eletrônico, com sorteio aleatório e uniforme em cada classe, ao longo de todo o expediente.",
+          "assunto_revisao": "Substituição do Relator em medidas urgentes no RITJBA"
+        },
+        {
+          "label": "D",
+          "content_html": "para tornar efetiva a adoção do sistema de computação eletrônica dos feitos, o Corregedor-Geral da Justiça baixará os atos necessários à rotina dos trabalhos;",
+          "is_correct": false,
+          "motivo_erro": "Compete ao Presidente do Tribunal — e não ao Corregedor-Geral da Justiça — baixar os atos necessários à rotina dos trabalhos para efetivar o sistema de computação eletrônica dos feitos no Tribunal.",
+          "justificativa_correta": "A alternativa correta é a B: o art. 157 do RITJBA estabelece a distribuição eletrônica mediante sorteio aleatório e uniforme em cada classe no ato da apresentação do recurso.",
+          "assunto_revisao": "Competência para regulamentar a distribuição eletrônica no RITJBA"
+        },
+        {
+          "label": "E",
+          "content_html": "os feitos, numerados em ordem decrescente, serão distribuídos na forma determinada pelo Conselho Nacional de Justiça, entre todos os Desembargadores, exceto os licenciados por até 30 (trinta) dias.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa contém dois erros invertidos em relação ao art. 158 do RITJBA: os feitos são numerados em ordem crescente (não decrescente) e são distribuídos inclusive — e não 'exceto' — aos Desembargadores licenciados por até 30 dias.",
+          "justificativa_correta": "A alternativa correta é a B: somente ela reproduz fielmente a previsão do art. 157 do RITJBA sobre a distribuição eletrônica por sorteio aleatório e uniforme.",
+          "assunto_revisao": "Numeração crescente e distribuição a desembargadores licenciados (RITJBA, art. 158)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_tec_adm-q13",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Técnico Judiciário – Administrativa (Q13)",
+      "support_text_html": "",
+      "statement_html": "<p>O Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios estabelece que as comissões, permanentes e temporárias, colaboram no desempenho dos encargos do Tribunal de Justiça.</p><p>De acordo com o texto do mencionado ato normativo, são exemplos de comissões permanentes:</p>",
+      "general_comment_html": "<p>Conforme o <strong>art. 31 do Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios (RITJDFT)</strong>, são três as <strong>comissões permanentes</strong> que colaboram no desempenho dos encargos do Tribunal:</p><p>I – <strong>Comissão de Regimento Interno</strong>;<br/>II – <strong>Comissão de Jurisprudência</strong>;<br/>III – <strong>Comissão de Acompanhamento de Estágio Probatório</strong>.</p><p>Quaisquer outras comissões criadas para fins específicos (ou denominações inexistentes no rol do art. 31, como 'Comissão de Imprensa' ou 'Assuntos Parlamentares') não compõem o rol das comissões permanentes previstas no RITJDFT.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJDFT)",
+          "Comissões Permanentes do Tribunal"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Comissão de Regimento Interno; Comissão de Imprensa;",
+          "is_correct": false,
+          "motivo_erro": "Embora a Comissão de Regimento Interno seja permanente (art. 31, I), não existe 'Comissão de Imprensa' no rol de comissões permanentes do art. 31 do RITJDFT.",
+          "justificativa_correta": "A alternativa correta é a C: tanto a Comissão de Acompanhamento de Estágio Probatório quanto a Comissão de Jurisprudência integram o rol taxativo do art. 31 do RITJDFT.",
+          "assunto_revisao": "Comissões permanentes no Regimento Interno do TJDFT (art. 31)"
+        },
+        {
+          "label": "B",
+          "content_html": "Comissão de Assuntos Parlamentares; Comissão de Licitação;",
+          "is_correct": false,
+          "motivo_erro": "Nem a 'Comissão de Assuntos Parlamentares' nem a 'Comissão de Licitação' constam no rol de comissões permanentes regimentais do art. 31 do RITJDFT.",
+          "justificativa_correta": "A alternativa correta é a C: o art. 31 do RITJDFT elenca como comissões permanentes as de Regimento Interno, Jurisprudência e Acompanhamento de Estágio Probatório.",
+          "assunto_revisao": "Rol das comissões permanentes no RITJDFT (art. 31)"
+        },
+        {
+          "label": "C",
+          "content_html": "Comissão de Acompanhamento de Estágio Probatório; Comissão de Jurisprudência;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O art. 31 do RITJDFT prevê expressamente três comissões permanentes: Comissão de Regimento Interno, Comissão de Jurisprudência e Comissão de Acompanhamento de Estágio Probatório — duas das quais figuram exatamente na letra C.",
+          "assunto_revisao": "Comissões permanentes e temporárias no RITJDFT (art. 31)"
+        },
+        {
+          "label": "D",
+          "content_html": "Comissão de Licitações e Contratos; Comissão de Prerrogativas Institucionais;",
+          "is_correct": false,
+          "motivo_erro": "Nem 'Comissão de Licitações e Contratos' nem 'Comissão de Prerrogativas Institucionais' figuram entre as comissões permanentes enumeradas pelo art. 31 do RITJDFT.",
+          "justificativa_correta": "A alternativa correta é a C: apenas ela apresenta duas comissões efetivamente previstas como permanentes no art. 31 do RITJDFT (Acompanhamento de Estágio Probatório e Jurisprudência).",
+          "assunto_revisao": "Organização das comissões no Regimento Interno do TJDFT"
+        },
+        {
+          "label": "E",
+          "content_html": "Comissão de Regimento Interno; Comissão de Assuntos Parlamentares.",
+          "is_correct": false,
+          "motivo_erro": "Embora a Comissão de Regimento Interno seja permanente, a 'Comissão de Assuntos Parlamentares' não faz parte do rol do art. 31 do RITJDFT, tornando a alternativa incorreta.",
+          "justificativa_correta": "A alternativa correta é a C: as duas comissões citadas (Acompanhamento de Estágio Probatório e Jurisprudência) constam expressamente no art. 31 do RITJDFT.",
+          "assunto_revisao": "Comissões permanentes no RITJDFT (art. 31, I a III)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_tec_adm-q14",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Técnico Judiciário – Administrativa (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, é competente para o processo e julgamento de incidente de resolução de demanda repetitiva e revisão de tese jurídica firmada no seu julgamento o(a):</p>",
+      "general_comment_html": "<p>No <strong>Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios (RITJDFT)</strong>, a <strong>Câmara de Uniformização</strong> é o órgão colegiado especificamente incumbido de promover a uniformização da jurisprudência cível da Corte, competindo-lhe processar e julgar o <strong>Incidente de Resolução de Demandas Repetitivas (IRDR)</strong> e a <strong>revisão de tese jurídica</strong> firmada no seu julgamento, além do Incidente de Assunção de Competência (IAC).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJDFT)",
+          "Competência da Câmara de Uniformização (IRDR)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Turma Especializada;",
+          "is_correct": false,
+          "motivo_erro": "Turmas Especializadas (ou Turmas Cíveis/Criminais) julgam recursos ordinários e causas específicas, mas não detêm competência para processar e julgar o IRDR nem a revisão de tese nele firmada no TJDFT.",
+          "justificativa_correta": "A alternativa correta é a B: no RITJDFT, compete à Câmara de Uniformização processar e julgar o IRDR e a revisão de tese jurídica firmada em seu julgamento.",
+          "assunto_revisao": "Competência da Câmara de Uniformização no RITJDFT"
+        },
+        {
+          "label": "B",
+          "content_html": "Câmara de Uniformização;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! De acordo com o Regimento Interno do TJDFT, compete expressamente à Câmara de Uniformização processar e julgar o Incidente de Resolução de Demandas Repetitivas (IRDR) e a revisão de tese jurídica firmada no seu julgamento.",
+          "assunto_revisao": "IRDR e Câmara de Uniformização no RITJDFT"
+        },
+        {
+          "label": "C",
+          "content_html": "Tribunal Pleno;",
+          "is_correct": false,
+          "motivo_erro": "O Tribunal Pleno concentra competências administrativas e institucionais superiores (como eleições de dirigentes e alteração regimental), não sendo o órgão encarregado do julgamento ordinário do IRDR no RITJDFT.",
+          "justificativa_correta": "A alternativa correta é a B: a competência para o IRDR e revisão da respectiva tese jurídica pertence à Câmara de Uniformização, conforme o RITJDFT.",
+          "assunto_revisao": "Competências do Tribunal Pleno vs. Câmara de Uniformização (RITJDFT)"
+        },
+        {
+          "label": "D",
+          "content_html": "Câmara Especializada;",
+          "is_correct": false,
+          "motivo_erro": "As Câmaras Especializadas (Cíveis ou Criminal) possuem competências próprias de julgamento de ações rescisórias, embargos infringentes criminais e afins, mas o IRDR é atribuído especificamente à Câmara de Uniformização.",
+          "justificativa_correta": "A alternativa correta é a B: o RITJDFT concentra na Câmara de Uniformização o processamento e julgamento do IRDR e a revisão de suas teses jurídicas.",
+          "assunto_revisao": "Órgãos julgadores do TJDFT e uniformização de jurisprudência"
+        },
+        {
+          "label": "E",
+          "content_html": "Conselho da Magistratura.",
+          "is_correct": false,
+          "motivo_erro": "O Conselho da Magistratura tem atribuições preponderantemente administrativas e disciplinares em relação a magistrados e serviços judiciais, não julgando o Incidente de Resolução de Demandas Repetitivas (IRDR).",
+          "justificativa_correta": "A alternativa correta é a B: pelo RITJDFT, o IRDR e a revisão da tese jurídica firmada em seu julgamento são de competência da Câmara de Uniformização.",
+          "assunto_revisao": "Competências do Conselho da Magistratura vs. Câmara de Uniformização"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_tec_adm-q15",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Técnico Judiciário – Administrativa (Q15)",
+      "support_text_html": "",
+      "statement_html": "<p>Em matéria de preparo e deserção, consoante dispõe o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, são exemplos de casos isentos de preparo os recursos e as ações:</p>",
+      "general_comment_html": "<p>O <strong>art. 70 do Regimento Interno do TJDFT</strong> disciplina as hipóteses de isenção de preparo no âmbito do Tribunal. Nos termos do seu <strong>inciso I</strong>, são expressamente isentos de preparo os recursos e as ações <strong>intentados pela Fazenda Pública ou pelo Ministério Público</strong>.</p><p>Embora quem goza dos benefícios da assistência judiciária gratuita também seja isento, as demais alternativas combinam uma hipótese válida com outra <strong>não isenta</strong> no RITJDFT: mandados de segurança, incidentes de desconsideração da personalidade jurídica, ações penais privadas originárias (a isenção criminal exclui ação penal privada) e recursos aos tribunais superiores (STF/STJ) exigem preparo, salvo isenção legal subjetiva da parte.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJDFT)",
+          "Preparo, Deserção e Isenções"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "que sejam intentados pela Fazenda Pública e intentados pelo Ministério Público;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o art. 70, inciso I, do Regimento Interno do TJDFT, são expressamente isentos de preparo os recursos e as ações intentados pela Fazenda Pública e pelo Ministério Público.",
+          "assunto_revisao": "Isenção de preparo no RITJDFT (art. 70)"
+        },
+        {
+          "label": "B",
+          "content_html": "em que ao requerente sejam concedidos os benefícios da assistência judiciária gratuita, e os mandados de segurança;",
+          "is_correct": false,
+          "motivo_erro": "Embora beneficiários da assistência judiciária gratuita sejam isentos de preparo, os mandados de segurança não possuem isenção objetiva automática de preparo no RITJDFT (diferentemente de habeas corpus e habeas data).",
+          "justificativa_correta": "A alternativa correta é a A: o art. 70, I, do RITJDFT isenta de preparo os recursos e as ações intentados pela Fazenda Pública e pelo Ministério Público.",
+          "assunto_revisao": "Preparo em mandado de segurança vs. habeas corpus/habeas data no RITJDFT"
+        },
+        {
+          "label": "C",
+          "content_html": "que sejam intentados pela Fazenda Pública, e o incidente de desconsideração da personalidade jurídica;",
+          "is_correct": false,
+          "motivo_erro": "Embora a Fazenda Pública seja isenta de preparo, o incidente de desconsideração da personalidade jurídica não integra o rol de hipóteses isentas de preparo previstas no art. 70 do RITJDFT.",
+          "justificativa_correta": "A alternativa correta é a A: recursos e ações intentados pela Fazenda Pública e pelo Ministério Público constam expressamente como isentos no art. 70, I, do RITJDFT.",
+          "assunto_revisao": "Rol de isenções de preparo no Regimento Interno do TJDFT (art. 70)"
+        },
+        {
+          "label": "D",
+          "content_html": "em que ao requerente sejam concedidos os benefícios da assistência judiciária gratuita, e a ação penal privada originária;",
+          "is_correct": false,
+          "motivo_erro": "A ação penal privada originária não é isenta de preparo: no âmbito criminal, a regra de isenção alcança processos criminais em geral, mas ressalva expressamente os de ação penal privada.",
+          "justificativa_correta": "A alternativa correta é a A: tanto a Fazenda Pública quanto o Ministério Público gozam de isenção de preparo prevista no art. 70, I, do RITJDFT.",
+          "assunto_revisao": "Preparo na ação penal privada vs. processos criminais (RITJDFT)"
+        },
+        {
+          "label": "E",
+          "content_html": "em que ao requerente sejam concedidos os benefícios da assistência judiciária gratuita, e os recursos para o Supremo Tribunal Federal e para o Superior Tribunal de Justiça.",
+          "is_correct": false,
+          "motivo_erro": "Os recursos dirigidos ao STF e ao STJ (recurso extraordinário e recurso especial) não são isentos de preparo por sua natureza, sujeitando-se ao recolhimento de custas conforme os regimentos das Cortes Superiores.",
+          "justificativa_correta": "A alternativa correta é a A: apenas ela traz duas hipóteses efetivamente isentas de preparo segundo o art. 70, I, do RITJDFT (Fazenda Pública e Ministério Público).",
+          "assunto_revisao": "Preparo de recursos aos tribunais superiores e isenções (RITJDFT)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q23",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q23)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, dar posse aos servidores do quadro do Tribunal de Justiça e àqueles investidos em cargo em comissão é atribuição administrativa do:</p>",
+      "general_comment_html": "<p>Uma peculiaridade clássica cobrada pela FGV no <strong>Regimento Interno do TJDFT</strong> é a repartição de competências administrativas entre o Presidente e o Primeiro Vice-Presidente: enquanto o Presidente nomeia e exerce a direção superior, compete especificamente ao <strong>Primeiro Vice-Presidente do Tribunal</strong> a atribuição administrativa de <strong>dar posse aos servidores do quadro do Tribunal de Justiça e àqueles investidos em cargo em comissão</strong>.</p><p>Além disso, como o TJDFT é órgão do Poder Judiciário organizado e mantido pela União (art. 21, XIII, da CF/88), autoridades do Poder Executivo distrital ou estadual (governador, secretário de Estado) jamais possuem ingerência na posse de seus servidores.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJDFT)",
+          "Atribuições Administrativas do Primeiro Vice-Presidente"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "presidente do Tribunal;",
+          "is_correct": false,
+          "motivo_erro": "Pegadinha clássica do RITJDFT: embora o Presidente exerça a chefia administrativa superior do Tribunal, o regimento atribui especificamente ao Primeiro Vice-Presidente o ato de dar posse aos servidores efetivos e comissionados.",
+          "justificativa_correta": "A alternativa correta é a C: segundo o Regimento Interno do TJDFT, dar posse aos servidores do quadro do Tribunal e aos investidos em cargo em comissão é atribuição administrativa do Primeiro Vice-Presidente.",
+          "assunto_revisao": "Competências administrativas do Presidente vs. 1º Vice-Presidente (RITJDFT)"
+        },
+        {
+          "label": "B",
+          "content_html": "governador do Estado;",
+          "is_correct": false,
+          "motivo_erro": "O governador não tem qualquer competência administrativa sobre o TJDFT, tanto pela separação de Poderes quanto pelo fato de o Judiciário do DF ser organizado e mantido pela União.",
+          "justificativa_correta": "A alternativa correta é a C: no RITJDFT, dar posse aos servidores do quadro e aos ocupantes de cargo em comissão compete ao Primeiro Vice-Presidente do Tribunal.",
+          "assunto_revisao": "Autonomia administrativa do TJDFT e posse de servidores"
+        },
+        {
+          "label": "C",
+          "content_html": "primeiro vice-presidente do Tribunal;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme previsão expressa do Regimento Interno do TJDFT, compete ao Primeiro Vice-Presidente do Tribunal a atribuição administrativa de dar posse aos servidores do quadro do TJDFT e àqueles investidos em cargo em comissão.",
+          "assunto_revisao": "Atribuições do Primeiro Vice-Presidente no RITJDFT"
+        },
+        {
+          "label": "D",
+          "content_html": "corregedor do Tribunal;",
+          "is_correct": false,
+          "motivo_erro": "O Corregedor da Justiça do DF concentra atribuições de fiscalização, correição e disciplina sobre serviços judiciais e extrajudiciais de 1º grau, não lhe competindo dar posse aos servidores do quadro do Tribunal.",
+          "justificativa_correta": "A alternativa correta é a C: o RITJDFT confere ao Primeiro Vice-Presidente do Tribunal a competência para dar posse aos servidores do quadro e aos cargos em comissão.",
+          "assunto_revisao": "Competências do Corregedor vs. 1º Vice-Presidente no RITJDFT"
+        },
+        {
+          "label": "E",
+          "content_html": "secretário de Estado de Administração.",
+          "is_correct": false,
+          "motivo_erro": "Secretário de Estado de Administração pertence ao Poder Executivo e não possui qualquer vínculo ou atribuição administrativa para dar posse a servidores do Poder Judiciário do Distrito Federal.",
+          "justificativa_correta": "A alternativa correta é a C: a posse dos servidores do quadro do TJDFT e dos cargos em comissão é atribuição administrativa interna do Primeiro Vice-Presidente do Tribunal.",
+          "assunto_revisao": "Administração superior e competências internas no RITJDFT"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q25",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q25)",
+      "support_text_html": "",
+      "statement_html": "<p>No âmbito do Tribunal de Justiça do Distrito Federal e dos Territórios, tramita ação que tem por objeto a declaração de ilegalidade de greve de servidores distritais não regidos pela legislação trabalhista.</p><p>Consoante dispõe o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, o processo e julgamento de ações como a mencionada compete:</p>",
+      "general_comment_html": "<p>Nos termos do <strong>art. 21, inciso VI, do Regimento Interno do TJDFT</strong>, compete originariamente às <strong>Câmaras Cíveis</strong> processar e julgar <em>as ações que tenham por objeto a declaração de legalidade ou ilegalidade de greve de servidores distritais não regidos pela legislação trabalhista</em>.</p><p>Trata-se de ponto de altíssima incidência em provas de tribunais, pois muitos candidatos confundem essa competência com a do Conselho Especial ou das Turmas Cíveis. A literalidade do art. 21, VI, do RITJDFT é expressa ao atribuir tal julgamento às <strong>Câmaras Cíveis</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regimento Interno (TJDFT)",
+          "Competência das Câmaras Cíveis (Ação de Greve)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "ao Conselho Especial;",
+          "is_correct": false,
+          "motivo_erro": "O Conselho Especial julga ações diretas de inconstitucionalidade de leis distritais e mandados de segurança contra altas autoridades, mas o RITJDFT não lhe atribui o julgamento das ações de greve de servidores estatutários distritais.",
+          "justificativa_correta": "A alternativa correta é a E: conforme o art. 21, inciso VI, do RITJDFT, compete às Câmaras Cíveis julgar ações de declaração de legalidade ou ilegalidade de greve de servidores distritais estatutários.",
+          "assunto_revisao": "Competência das Câmaras Cíveis vs. Conselho Especial no RITJDFT"
+        },
+        {
+          "label": "B",
+          "content_html": "à Câmara de Uniformização;",
+          "is_correct": false,
+          "motivo_erro": "A Câmara de Uniformização julga incidentes voltados à padronização de jurisprudência (como IRDR e IAC), não tendo competência originária para ações declaratórias de ilegalidade de greve.",
+          "justificativa_correta": "A alternativa correta é a E: o art. 21, VI, do RITJDFT estabelece expressamente a competência das Câmaras Cíveis para julgar ações sobre greve de servidores distritais não celetistas.",
+          "assunto_revisao": "Atribuições da Câmara de Uniformização vs. Câmaras Cíveis (RITJDFT)"
+        },
+        {
+          "label": "C",
+          "content_html": "ao presidente do Tribunal;",
+          "is_correct": false,
+          "motivo_erro": "O Presidente do Tribunal exerce funções de direção administrativa e competências jurisdicionais específicas (como suspensão de liminar/segurança), não julgando o mérito de ações declaratórias de ilegalidade de greve.",
+          "justificativa_correta": "A alternativa correta é a E: a competência originária para o processo e julgamento dessas ações pertence às Câmaras Cíveis, nos termos do art. 21, VI, do RITJDFT.",
+          "assunto_revisao": "Competências jurisdicionais dos órgãos colegiados no RITJDFT"
+        },
+        {
+          "label": "D",
+          "content_html": "às Turmas Cíveis;",
+          "is_correct": false,
+          "motivo_erro": "As Turmas Cíveis funcionam primordialmente como órgãos fracionários recursais (apelações e agravos), enquanto a competência originária para ações de greve de servidores distritais estatutários é das Câmaras Cíveis.",
+          "justificativa_correta": "A alternativa correta é a E: pelo art. 21, VI, do RITJDFT, o julgamento de ações de declaração de legalidade ou ilegalidade de greve de servidores distritais estatutários compete às Câmaras Cíveis.",
+          "assunto_revisao": "Diferença de competência entre Turmas Cíveis e Câmaras Cíveis (RITJDFT)"
+        },
+        {
+          "label": "E",
+          "content_html": "às Câmaras Cíveis.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o art. 21, inciso VI, do Regimento Interno do TJDFT, compete expressamente às Câmaras Cíveis processar e julgar as ações que tenham por objeto a declaração de legalidade ou ilegalidade de greve de servidores distritais não regidos pela legislação trabalhista.",
+          "assunto_revisao": "Competência originária das Câmaras Cíveis (RITJDFT, art. 21, VI)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q32",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q32)",
+      "support_text_html": "",
+      "statement_html": "<p>Pedro, servidor ocupante de cargo de provimento em comissão em um dos ramos do Ministério Público da União, foi conivente com certa infração ao código de ética e de conduta da instituição, infração esta que teria sido praticada por Maria, servidora ocupante de cargo de provimento efetivo.</p><p>À luz da sistemática estabelecida no referido código, é correto afirmar que:</p>",
+      "general_comment_html": "<p>A <strong>Portaria PGR/MPU nº 98/2017</strong> instituiu o <strong>Código de Ética e de Conduta do Ministério Público da União (MPU) e da ESMPU</strong>, alcançando <strong>todos os servidores</strong> (tanto efetivos quanto ocupantes de cargos em comissão), além de colaboradores e estagiários. A norma veda expressamente ser <strong>conivente</strong> com erro ou infração ao Código de Ética ou ao código de ética da profissão.</p><p>Quanto à atuação da <strong>Comissão Permanente de Ética (CPE)</strong>, seu papel não é aplicar sanções disciplinares (competência da autoridade administrativa em PAD/sindicância), devendo <strong>dar ciência à autoridade administrativa competente</strong> (como o Secretário-Geral ou autoridade equivalente) sempre que verificar <strong>indícios de irregularidade administrativa</strong> na conduta de servidores investigados.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Código de Ética e de Conduta do MPU (Portaria PGR/MPU nº 98/2017)",
+          "Comissão Permanente de Ética e Conivência"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Pedro não está sujeito à disciplina do código;",
+          "is_correct": false,
+          "motivo_erro": "O Código de Ética e de Conduta do MPU (Portaria PGR/MPU nº 98/2017) aplica-se a todos os servidores dos ramos do MPU, abrangendo tanto ocupantes de cargos efetivos quanto ocupantes de cargos de provimento em comissão.",
+          "justificativa_correta": "A alternativa correta é a E: estando Pedro e Maria sujeitos ao Código, cabe à Comissão Permanente de Ética dar ciência à autoridade administrativa competente ao detectar indícios de irregularidade administrativa.",
+          "assunto_revisao": "Abrangência do Código de Ética do MPU (Portaria PGR/MPU nº 98/2017)"
+        },
+        {
+          "label": "B",
+          "content_html": "a conduta de Pedro não afronta uma vedação estabelecida no código;",
+          "is_correct": false,
+          "motivo_erro": "Ser conivente com erro ou infração ao Código de Ética afronta vedação expressa prevista no Código de Ética e de Conduta do MPU, razão pela qual a conduta de Pedro é eticamente reprovável.",
+          "justificativa_correta": "A alternativa correta é a E: além de a conivência violar o Código, a Comissão Permanente de Ética deve cientificar a autoridade administrativa competente se constatar indícios de irregularidade administrativa.",
+          "assunto_revisao": "Vedações éticas no MPU: conivência com infração"
+        },
+        {
+          "label": "C",
+          "content_html": "compete à Comissão Permanente de Ética, observado o devido processo legal, aplicar eventual sanção disciplinar a Pedro e a Maria;",
+          "is_correct": false,
+          "motivo_erro": "A Comissão Permanente de Ética não possui competência para aplicar sanções disciplinares (advertência, suspensão, demissão), pois o poder disciplinar estatutário pertence à autoridade administrativa competente via sindicância ou PAD.",
+          "justificativa_correta": "A alternativa correta é a E: em vez de aplicar sanção disciplinar, compete à Comissão Permanente de Ética dar ciência à autoridade administrativa competente quando houver indícios de irregularidade administrativa.",
+          "assunto_revisao": "Limites de competência da Comissão Permanente de Ética do MPU"
+        },
+        {
+          "label": "D",
+          "content_html": "compete à Comissão Permanente de Ética, observado o devido processo legal, aplicar eventual sanção ética a Pedro e a Maria, com recurso ao procurador-geral da República;",
+          "is_correct": false,
+          "motivo_erro": "O Código de Ética do MPU não estrutura a atuação da Comissão Permanente de Ética como órgão punitivo sancionador com recurso direto ao Procurador-Geral da República nos moldes descritos, priorizando caráter preventivo, orientador e encaminhamento à autoridade competente em caso de irregularidade administrativa.",
+          "justificativa_correta": "A alternativa correta é a E: compete à Comissão Permanente de Ética dar ciência à autoridade administrativa competente sempre que verificar indícios de irregularidade administrativa nas condutas analisadas.",
+          "assunto_revisao": "Atribuições da Comissão Permanente de Ética no MPU"
+        },
+        {
+          "label": "E",
+          "content_html": "compete à Comissão Permanente de Ética dar ciência à autoridade administrativa competente se verificar indícios de irregularidade administrativa nas condutas de Pedro e Maria.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme a sistemática da Portaria PGR/MPU nº 98/2017 e regulamentação das Comissões Permanentes de Ética do MPU, ao constatar indícios de irregularidade administrativa na conduta de servidores (efetivos ou comissionados), a Comissão deve dar ciência à autoridade administrativa competente para as providências cabíveis.",
+          "assunto_revisao": "Encaminhamento de indícios de irregularidade pela CPE do MPU"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q60",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q60)",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre as Regras de Bangkok – Regras das Nações Unidas para o tratamento de mulheres presas e medidas não privativas de liberdade para mulheres infratoras, que estabelecem um olhar diferenciado para as especificidades de gênero no encarceramento feminino, avalie as afirmativas a seguir.</p><p>I. As servidoras mulheres do sistema penitenciário feminino deverão ter o mesmo acesso à capacitação que os servidores homens e todos(as) os(as) funcionários(as) da administração de penitenciárias femininas receberão capacitação sobre questões de gênero e a proibição da discriminação e o assédio sexual e, onde crianças puderem acompanhar suas mães na prisão, os(as) funcionários(as) também serão sensibilizados sobre as necessidades de desenvolvimento das crianças e será oferecido treinamento básico sobre atenção à saúde da criança para que respondam com prontidão a emergências.</p><p>II. A avaliação de risco e a classificação de presas que tomem em conta a dimensão de gênero deverão possibilitar que informações essenciais sobre seus antecedentes, como situações de violência que tenham sofrido, histórico de transtorno mental e consumo de drogas, assim como responsabilidades maternas e de cuidados, sejam levadas em consideração na distribuição das presas e na individualização da pena e assegurar que as reclusas que necessitam de atenção à saúde mental sejam acomodadas em locais não restritivos e cujo nível de segurança seja o menor possível, e que recebam tratamento adequado ao invés de serem colocadas em unidades com elevados níveis de segurança apenas devido a seus problemas de saúde mental.</p><p>III. O exame médico de mulheres presas deverá incluir avaliação ampla para determinar a necessidade de cuidados de saúde básicos e deverá também determinar, dentre outros, a presença de doenças sexualmente transmissíveis ou de transmissão sanguínea com obrigatoriedade de realização de testes de HIV, com orientação antes e depois do teste e o histórico de saúde reprodutiva da mulher presa, incluindo gravidez atual ou recente, partos e qualquer questão relacionada à saúde reprodutiva.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>As <strong>Regras de Bangkok</strong> (Regras das Nações Unidas para o tratamento de mulheres presas e medidas não privativas de liberdade para mulheres infratoras) estabelecem diretrizes sensíveis às especificidades de gênero no encarceramento feminino:</p><p><strong>Item I (Correto — Regra 33):</strong> prevê igual acesso à capacitação para servidoras mulheres, treinamento de toda a equipe sobre gênero, proibição de discriminação e assédio sexual, e sensibilização/treinamento básico em saúde e desenvolvimento infantil quando houver crianças com suas mães.</p><p><strong>Item II (Correto — Regras 40 e 41):</strong> determina classificação e avaliação de risco sensíveis ao gênero (considerando histórico de violência, saúde mental, drogas e cuidados maternos) e acomodação em locais menos restritivos para mulheres com demandas de saúde mental.</p><p><strong>Item III (Incorreto — Regra 6):</strong> o exame médico de ingresso pode <strong>oferecer</strong> testagem para HIV (com aconselhamento pré e pós-teste), mas sempre sob o princípio da <strong>voluntariedade e do consentimento informado</strong> — jamais com <em>obrigatoriedade</em> de realização de testes de HIV.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Regras de Bangkok (ONU)",
+          "Direitos Humanos e Tratamento de Mulheres Presas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Desconsidera a afirmativa II, que está inteiramente correta conforme as Regras 40 e 41 de Bangkok sobre avaliação de risco sensível ao gênero e acomodação adequada de mulheres com necessidades de saúde mental.",
+          "justificativa_correta": "A alternativa correta é a B: tanto a afirmativa I quanto a afirmativa II estão corretas, enquanto a III erra ao impor obrigatoriedade de teste de HIV.",
+          "assunto_revisao": "Classificação sensível ao gênero nas Regras de Bangkok (Regras 40 e 41)"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As afirmativas I (Regra 33: capacitação de servidores em gênero e saúde infantil) e II (Regras 40 e 41: classificação sensível ao gênero e saúde mental) reproduzem fielmente as Regras de Bangkok; a III é falsa porque a Regra 6 veda a obrigatoriedade de teste de HIV, exigindo caráter voluntário.",
+          "assunto_revisao": "Regras de Bangkok: capacitação, classificação e exame de saúde (Regras 6, 33, 40 e 41)"
+        },
+        {
+          "label": "C",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A afirmativa III está incorreta porque a Regra 6 das Regras de Bangkok prevê a oferta de teste de HIV de forma voluntária e consentida (com aconselhamento pré e pós-teste), não sua obrigatoriedade; além disso, a II também é correta.",
+          "justificativa_correta": "A alternativa correta é a B: somente I e II estão corretas, pois a testagem de HIV nas Regras de Bangkok é voluntária, e não obrigatória.",
+          "assunto_revisao": "Voluntariedade do teste de HIV na Regra 6 das Regras de Bangkok"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Exclui a afirmativa I (correta nos termos da Regra 33) e inclui a afirmativa III (incorreta, pois a Regra 6 das Regras de Bangkok não permite obrigatoriedade de testagem de HIV).",
+          "justificativa_correta": "A alternativa correta é a B: apenas I e II correspondem às Regras de Bangkok, já que a testagem para HIV depende de consentimento voluntário da mulher presa.",
+          "assunto_revisao": "Regras 6 e 33 das Regras de Bangkok (saúde e capacitação)"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "A afirmativa III invalida a alternativa ao afirmar haver 'obrigatoriedade de realização de testes de HIV', contrariando diretamente a Regra 6 das Regras de Bangkok, que garante testagem voluntária com consentimento informado.",
+          "justificativa_correta": "A alternativa correta é a B: apenas as afirmativas I e II estão corretas conforme as diretrizes das Regras de Bangkok.",
+          "assunto_revisao": "Direito à saúde e consentimento informado nas Regras de Bangkok"
+        }
+      ]
+    }
+  ]
+}

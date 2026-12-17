@@ -1,0 +1,1994 @@
+{
+  "discipline": "Noções de Direitos Humanos",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "tjsc_2026_tec-q26",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q26)",
+      "support_text_html": "",
+      "statement_html": "<p>O artigo 5º da Constituição Federal de 1988 preceitua que todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se, aos brasileiros e aos estrangeiros residentes no país, a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade.</p><p>Considerando a legislação em vigor, é correto afirmar que</p>",
+      "general_comment_html": "<p>A questão cobra a literalidade de incisos clássicos do <strong>art. 5º da Constituição Federal de 1988</strong>. O inciso XXVIII, alínea <em>b</em>, assegura, nos termos da lei, o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que participarem aos criadores, aos intérpretes e às respectivas representações sindicais e associativas. As demais alternativas contêm pegadinhas literais sobre escusa de consciência (inciso VIII), locomoção em tempo de paz (inciso XV), liberdade de associação sem autorização estatal (inciso XVIII) e sucessão de bens de estrangeiros pela lei brasileira (inciso XXXI).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Direitos e Garantias Fundamentais (Art. 5º da CF/88)",
+          "Direitos Autorais, Locomoção, Associações e Sucessão de Estrangeiros"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "em nenhuma hipótese, alguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política.",
+          "is_correct": false,
+          "motivo_erro": "O art. 5º, VIII, da CF/88 traz exceção expressa: haverá privação de direitos se o indivíduo invocar crença ou convicção para se eximir de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa fixada em lei.",
+          "justificativa_correta": "A alternativa correta é a D, pois reproduz fielmente o art. 5º, XXVIII, alínea 'b', da CF/88, que garante aos criadores o direito de fiscalização do aproveitamento econômico de suas obras.",
+          "assunto_revisao": "Escusa de consciência e prestação alternativa (art. 5º, VIII, CF/88)"
+        },
+        {
+          "label": "B",
+          "content_html": "é livre a locomoção no território nacional em qualquer tempo, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens.",
+          "is_correct": false,
+          "motivo_erro": "O art. 5º, XV, da CF/88 garante a livre locomoção no território nacional apenas 'em tempo de paz', e não 'em qualquer tempo', pois em estado de guerra ou de sítio o direito pode sofrer restrições.",
+          "justificativa_correta": "A alternativa correta é a D, que corresponde exatamente ao direito constitucional de fiscalização do aproveitamento econômico de obras previsto no art. 5º, XXVIII, 'b', da CF/88.",
+          "assunto_revisao": "Liberdade de locomoção em tempo de paz (art. 5º, XV, CF/88)"
+        },
+        {
+          "label": "C",
+          "content_html": "a criação e o funcionamento de associações e de cooperativas dependem de autorização da autoridade competente, na forma da Lei.",
+          "is_correct": false,
+          "motivo_erro": "O art. 5º, XVIII, da CF/88 estabelece exatamente o contrário: a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento.",
+          "justificativa_correta": "A alternativa correta é a D, em conformidade com o art. 5º, XXVIII, 'b', da CF/88, que assegura aos criadores fiscalizar o aproveitamento econômico das obras que criarem ou de que participarem.",
+          "assunto_revisao": "Liberdade de associação e cooperativas (art. 5º, XVIII, CF/88)"
+        },
+        {
+          "label": "D",
+          "content_html": "é assegurado o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que participarem aos criadores.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do art. 5º, XXVIII, alínea 'b', da CF/88, são assegurados, nos termos da lei, o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que participarem aos criadores, aos intérpretes e às respectivas representações sindicais e associativas.",
+          "assunto_revisao": "Direitos autorais e conexos na Constituição (art. 5º, XXVIII, CF/88)"
+        },
+        {
+          "label": "E",
+          "content_html": "a sucessão de bens de estrangeiros situados no país será regulada pela lei do seu país de origem, desde que em benefício do cônjuge ou dos filhos brasileiros.",
+          "is_correct": false,
+          "motivo_erro": "O art. 5º, XXXI, da CF/88 dispõe que a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, salvo se mais favorável a lei pessoal do 'de cujus' — e não pela lei do país de origem como regra.",
+          "justificativa_correta": "A alternativa correta é a D, pois reflete literalmente o art. 5º, XXVIII, 'b', da CF/88 quanto à fiscalização do aproveitamento econômico das obras pelos criadores.",
+          "assunto_revisao": "Sucessão de bens de estrangeiros no Brasil (art. 5º, XXXI, CF/88)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q28",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q28)",
+      "support_text_html": "",
+      "statement_html": "<p>A Constituição Federal de 1988 preceitua, como direito fundamental, o acesso à Justiça, não se limitando a entrada no Judiciário, viabilizando que aquele que estiver com a razão veja seu direito reconhecido.</p><p>Considerando a legislação em vigor e as jurisprudências do Superior Tribunal de Justiça e do Supremo Tribunal Federal, é correto afirmar que</p>",
+      "general_comment_html": "<p>O direito fundamental de <strong>acesso à Justiça</strong> (art. 5º, XXXV, CF/88) compreende não apenas o acesso formal ao Judiciário, mas a obtenção de tutela jurisdicional <strong>adequada, tempestiva e efetiva</strong>. No julgamento da <strong>ADI 5.941</strong>, o STF confirmou a constitucionalidade das medidas executivas atípicas previstas no art. 139, IV, do CPC, destacando que elas fortalecem o princípio da efetividade da prestação jurisdicional, desde que aplicadas com proporcionalidade, razoabilidade e contraditório.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Acesso à Justiça e Efetividade da Prestação Jurisdicional",
+          "Meios Executivos Atípicos, Contraditório e Razoável Duração do Processo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a previsão legal no ordenamento jurídico, de meios atípicos de execução, é reforço do princípio da efetividade da prestação jurisdicional.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Tanto a legislação (art. 139, IV, do CPC) quanto a jurisprudência do STF (ADI 5.941) e do STJ reconhecem que os meios executivos atípicos reforçam a efetividade da prestação jurisdicional e o acesso material à Justiça, observados a proporcionalidade e o contraditório.",
+          "assunto_revisao": "Medidas executivas atípicas e efetividade jurisdicional (art. 139, IV, CPC; ADI 5.941)"
+        },
+        {
+          "label": "B",
+          "content_html": "eficácia e efetividade são termos sinônimas no âmbito judicial, referindo-se à capacidade da decisão de produzir efeitos jurídicos.",
+          "is_correct": false,
+          "motivo_erro": "Eficácia e efetividade não são sinônimas: eficácia é a aptidão normativa da decisão para produzir efeitos jurídicos, ao passo que efetividade (eficácia social) corresponde à concretização prática e real desses efeitos na vida do jurisdicionado.",
+          "justificativa_correta": "A alternativa correta é a A, pois os meios atípicos de execução (art. 139, IV, CPC) reforçam justamente a efetividade da tutela jurisdicional, conforme reconheceu o STF.",
+          "assunto_revisao": "Distinção entre eficácia jurídica e efetividade (eficácia social)"
+        },
+        {
+          "label": "C",
+          "content_html": "a demora, por mais de dois meses, para se proferir uma decisão determinando-se a citação do réu, viola a garantia constitucional da duração razoável do processo.",
+          "is_correct": false,
+          "motivo_erro": "A razoável duração do processo (art. 5º, LXXVIII, CF/88) não é aferida por prazo fixo e abstrato (como 'mais de dois meses'), mas de forma casuística, ponderando complexidade da causa, conduta das partes e atuação judicial.",
+          "justificativa_correta": "A alternativa correta é a A, pois o ordenamento prevê medidas executivas atípicas como instrumento de reforço da efetividade da prestação jurisdicional.",
+          "assunto_revisao": "Critérios de aferição da razoável duração do processo (STF, STJ e Corte IDH)"
+        },
+        {
+          "label": "D",
+          "content_html": "o princípio do contraditório consiste no direito de utilizar todos os meios e recursos legalmente previstos para provar sua inocência ou seu direito.",
+          "is_correct": false,
+          "motivo_erro": "A definição apresentada refere-se à ampla defesa (uso de todos os meios e recursos inerentes à defesa), e não ao contraditório, que se traduz no binômio ciência dos atos processuais e oportunidade de reação e influência na decisão.",
+          "justificativa_correta": "A alternativa correta é a A, que corretamente associa as medidas executivas atípicas ao fortalecimento da efetividade da prestação jurisdicional.",
+          "assunto_revisao": "Diferença entre contraditório e ampla defesa (art. 5º, LV, CF/88)"
+        },
+        {
+          "label": "E",
+          "content_html": "a lentidão na prestação jurisdicional caracteriza falha que, entretanto, não pode ensejar responsabilização do Estado ou do Magistrado atuante na causa.",
+          "is_correct": false,
+          "motivo_erro": "A morosidade excessiva e injustificada na prestação jurisdicional pode gerar responsabilidade civil do Estado por falha na prestação do serviço público e, em casos de dolo, fraude ou retardamento injustificado (art. 143 do CPC), responsabilidade do magistrado.",
+          "justificativa_correta": "A alternativa correta é a A, que afirma com precisão que a previsão legal de meios executivos atípicos fortalece a efetividade da prestação jurisdicional.",
+          "assunto_revisao": "Responsabilidade do Estado e do magistrado por morosidade judicial"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q29",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q29)",
+      "support_text_html": "",
+      "statement_html": "<p>A proteção de grupos vulneráveis envolve o tratamento isonômico, baseando-se no princípio de tratar igualmente os iguais e desigualmente os desiguais na medida de suas desigualdades. Vedam-se as distinções arbitrárias, viabilizando-se ações afirmativas para corrigir desvantagens históricas de determinados grupos.</p><p>Considerando a legislação em vigor, é correto afirmar que</p>",
+      "general_comment_html": "<p>A questão integra normas de proteção a grupos vulneráveis: a <strong>Lei Brasileira de Inclusão da Pessoa com Deficiência</strong> (Lei nº 13.146/2015 — LBI), a nova <strong>Lei de Cotas no Serviço Público Federal</strong> (Lei nº 15.142/2025, que ampliou o percentual para 30% e incluiu indígenas e quilombolas) e a <strong>Lei Maria da Penha</strong> (Lei nº 11.340/2006). O art. 3º, IV, alínea <em>e</em>, da LBI define expressamente barreiras atitudinais como atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência em igualdade de condições e oportunidades.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Proteção de Grupos Vulneráveis e Ações Afirmativas",
+          "Lei Brasileira de Inclusão (LBI), Lei de Cotas e Lei Maria da Penha"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "é reservado às pessoas pretas e pardas, indígenas e quilombolas o percentual de 20% (vinte por cento) das vagas oferecidas nos concursos públicos para provimento de cargos efetivos.",
+          "is_correct": false,
+          "motivo_erro": "Com a Lei nº 15.142/2025 (que substituiu a Lei nº 12.990/2014), o percentual reservado em concursos públicos federais às pessoas pretas e pardas, indígenas e quilombolas passou a ser de 30% (trinta por cento), e não 20%.",
+          "justificativa_correta": "A alternativa correta é a C, que reproduz o conceito legal de barreiras atitudinais previsto no art. 3º, IV, alínea 'e', da Lei Brasileira de Inclusão (Lei nº 13.146/2015).",
+          "assunto_revisao": "Lei nº 15.142/2025 — reserva de 30% das vagas em concursos públicos"
+        },
+        {
+          "label": "B",
+          "content_html": "os editais de abertura de concursos públicos e de processos seletivos simplificados estabelecerão procedimento de confirmação complementar à autodeclaração das pessoas pretas e pardas, reavaliado a cada 3 (três) anos.",
+          "is_correct": false,
+          "motivo_erro": "Embora os editais devam prever procedimento complementar de confirmação da autodeclaração (heteroidentificação), a Lei nº 15.142/2025 não estabelece reavaliação desse procedimento a cada 3 anos (a avaliação geral do programa ocorre em periodicidade decenal).",
+          "justificativa_correta": "A alternativa correta é a C, que traz corretamente a definição de barreiras atitudinais do art. 3º, IV, 'e', da Lei nº 13.146/2015 (LBI).",
+          "assunto_revisao": "Heteroidentificação e prazos na Lei nº 15.142/2025"
+        },
+        {
+          "label": "C",
+          "content_html": "consideram-se barreiras atitudinais os comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência em igualdade de condições e oportunidades com as demais pessoas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O art. 3º, inciso IV, alínea 'e', da Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência) define barreiras atitudinais como atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência em igualdade de condições e oportunidades com as demais pessoas.",
+          "assunto_revisao": "Classificação das barreiras na LBI (art. 3º, IV, Lei nº 13.146/2015)"
+        },
+        {
+          "label": "D",
+          "content_html": "quando esgotados os meios de atenção à saúde da pessoa com deficiência, no local de residência, será prestado atendimento fora de domicílio, sendo o transporte custeado pela própria pessoa e não pelo Estado.",
+          "is_correct": false,
+          "motivo_erro": "Pelo art. 18, § 5º, da Lei nº 13.146/2015 (LBI), no atendimento de saúde fora de domicílio (TFD) para pessoa com deficiência, são garantidos pelo Poder Público o transporte e a acomodação da pessoa com deficiência e de seu acompanhante — e não custeados pela própria pessoa.",
+          "justificativa_correta": "A alternativa correta é a C, pois reflete fielmente o conceito legal de barreiras atitudinais previsto no art. 3º, IV, 'e', da Lei nº 13.146/2015.",
+          "assunto_revisao": "Direito à saúde e atendimento fora de domicílio na LBI (art. 18, § 5º)"
+        },
+        {
+          "label": "E",
+          "content_html": "a assistência à mulher em situação de violência doméstica será prestada em caráter prioritário no Sistema Único de Saúde, desde que tenha havido registro prévio de ocorrência policial.",
+          "is_correct": false,
+          "motivo_erro": "A assistência à mulher em situação de violência doméstica no SUS (Lei nº 11.340/2006) não pode ser condicionada ao registro prévio de boletim de ocorrência policial, pois o atendimento em saúde é direito fundamental imediato e independe de persecução penal prévia.",
+          "justificativa_correta": "A alternativa correta é a C, que apresenta corretamente a definição de barreiras atitudinais disposta na Lei Brasileira de Inclusão (art. 3º, IV, 'e').",
+          "assunto_revisao": "Atendimento prioritário no SUS na Lei Maria da Penha (Lei nº 11.340/2006)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q23",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q23)",
+      "support_text_html": "",
+      "statement_html": "<p>Na exposição de motivos que acompanhou a proposta legislativa da Lei nº 12.990/2014, que regulamenta a reserva de 20% das vagas oferecidas em concursos públicos federais para candidatos negros, constou que o seu objetivo era o de regulamentar o Art. 39 do Estatuto da Igualdade Racial (Lei nº 12.288/2010). O Estatuto determina ações capazes de proporcionar um tratamento mais isonômico entre as populações negra e branca.</p><p>Sobre o tema, é correto afirmar que:</p>",
+      "general_comment_html": "<p>A questão explora os conceitos introdutórios (art. 1º, parágrafo único) e o <strong>art. 39 do Estatuto da Igualdade Racial</strong> (Lei nº 12.288/2010). O art. 39, <em>caput</em>, determina que o poder público promoverá ações para assegurar igualdade de oportunidades no mercado de trabalho à população negra, abrangendo contratações no setor público e incentivo à adoção de medidas similares nas empresas privadas. As pegadinhas clássicas da FGV invertem os conceitos de discriminação racial x desigualdade racial e ações afirmativas x políticas públicas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Estatuto da Igualdade Racial (Lei nº 12.288/2010)",
+          "Ações Afirmativas e Igualdade no Mercado de Trabalho"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a Lei nº 12.990/2014 não estabelece regras que visam a instituir mecanismos compensatórios que se traduzem em ações afirmativas a serem implementadas pelo poder público, embora prescreva normas destinadas a assegurar às pessoas negras a reserva de 20% das vagas em concursos públicos;",
+          "is_correct": false,
+          "motivo_erro": "A reserva de vagas em concursos públicos prevista na Lei nº 12.990/2014 é justamente um mecanismo compensatório típico de ação afirmativa implementada pelo poder público (constitucionalidade confirmada pelo STF na ADC 41), tornando contraditória a negativa inicial.",
+          "justificativa_correta": "A alternativa correta é a D, que reproduz literalmente o art. 39, caput, da Lei nº 12.288/2010 sobre promoção da igualdade de oportunidades no mercado de trabalho público e privado.",
+          "assunto_revisao": "Natureza jurídica das cotas raciais como ação afirmativa (ADC 41/STF)"
+        },
+        {
+          "label": "B",
+          "content_html": "o Estatuto da Igualdade Racial conceitua como desigualdade racial toda distinção, exclusão, restrição ou preferência baseada em raça, cor, ascendência ou origem nacional ou étnica que tenha por objeto anular ou restringir o reconhecimento, gozo ou exercício, em igualdade de condições, de direitos humanos e liberdades fundamentais nos campos político, econômico, social, cultural ou em qualquer outro campo da vida pública ou privada;",
+          "is_correct": false,
+          "motivo_erro": "O conceito transcrito ('toda distinção, exclusão, restrição ou preferência baseada em raça, cor...') define 'discriminação racial ou étnico-racial' (art. 1º, parágrafo único, I), e não 'desigualdade racial' (inciso II, que trata de situação injustificada de diferenciação de acesso).",
+          "justificativa_correta": "A alternativa correta é a D, que transcreve fielmente a regra do art. 39, caput, do Estatuto da Igualdade Racial sobre igualdade no mercado de trabalho.",
+          "assunto_revisao": "Conceitos legais do art. 1º, parágrafo único, da Lei nº 12.288/2010"
+        },
+        {
+          "label": "C",
+          "content_html": "classificam-se como ações afirmativas apenas os programas e medidas especiais adotados pela iniciativa privada para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades; já os programas adotados pelo Estado são classificados como políticas públicas;",
+          "is_correct": false,
+          "motivo_erro": "Pelo art. 1º, parágrafo único, inciso VI, da Lei nº 12.288/2010, ações afirmativas abrangem os programas e medidas especiais adotados tanto pelo Estado quanto pela iniciativa privada — e não apenas pela iniciativa privada.",
+          "justificativa_correta": "A alternativa correta é a D, que expressa com exatidão o mandamento do art. 39, caput, do Estatuto da Igualdade Racial.",
+          "assunto_revisao": "Definição legal de ações afirmativas e políticas públicas (Lei nº 12.288/2010)"
+        },
+        {
+          "label": "D",
+          "content_html": "o Estatuto da Igualdade Racial estabelece que o poder público promoverá ações que assegurem a igualdade de oportunidades no mercado de trabalho para a população negra, inclusive mediante a implementação de medidas visando à promoção da igualdade nas contratações do setor público e ao incentivo à adoção de medidas similares nas empresas e organizações privadas;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Trata-se da redação exata do art. 39, caput, da Lei nº 12.288/2010 (Estatuto da Igualdade Racial), que incumbe o poder público de promover a igualdade de oportunidades no mercado de trabalho tanto nas contratações públicas quanto pelo incentivo a medidas equivalentes no setor privado.",
+          "assunto_revisao": "Trabalho e igualdade de oportunidades no Estatuto da Igualdade Racial (art. 39)"
+        },
+        {
+          "label": "E",
+          "content_html": "o Poder Executivo federal, de acordo com o que estabelece o Estatuto da Igualdade Racial, deverá implementar critérios para provimento de cargos em comissão e funções de confiança destinados a ampliar a participação de negros, buscando reproduzir a estrutura da distribuição étnica nacional ou, quando for o caso, estadual, observados os dados demográficos oficiais.",
+          "is_correct": false,
+          "motivo_erro": "O Estatuto da Igualdade Racial não impõe ao Poder Executivo federal o dever obrigatório de reproduzir a distribuição étnica em cargos em comissão e funções de confiança (essa diretriz foi tratada em decreto infralegal posterior, como o Decreto nº 11.443/2023, e o art. 39 do Estatuto trata de políticas de promoção e incentivo).",
+          "justificativa_correta": "A alternativa correta é a D, pois corresponde literalmente ao disposto no art. 39, caput, da Lei nº 12.288/2010.",
+          "assunto_revisao": "Alcance do art. 39 do Estatuto da Igualdade Racial vs. regulamentação infralegal"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q24",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q24)",
+      "support_text_html": "",
+      "statement_html": "<p>No dia 8 de março de 2023, foi publicado o Decreto nº 11.430, que dispõe sobre ações de equidade entre mulheres e homens no ambiente de trabalho como critério de desempate em licitações, criando uma cota para mulheres, neste caso, vítimas de violência, em contratos da Administração Pública federal. No Supremo Tribunal Federal, tramitam Ações Diretas de Inconstitucionalidade (ADIs) contra leis estaduais que estabelecem percentuais para o ingresso de mulheres na Polícia Militar e no Corpo de Bombeiros por concurso público.</p><p>Num panorama geral, no que se refere à inserção das mulheres no mercado de trabalho, é correto afirmar que:</p>",
+      "general_comment_html": "<p>A Constituição Federal consagra a igualdade entre homens e mulheres (art. 5º, I) e, no campo trabalhista, proíbe expressamente diferença de salários, de exercício de funções e de <strong>critério de admissão por motivo de sexo</strong> (art. 7º, XXX). Por expressa remissão do <strong>art. 39, § 3º, da CF/88</strong>, essa proibição estende-se aos servidores ocupantes de cargo público, ressalvados apenas requisitos diferenciados quando a natureza do cargo o exigir. Com base nisso, o STF declarou inconstitucionais leis estaduais que fixavam tetos percentuais limitando o acesso de mulheres a concursos da Polícia Militar e do Corpo de Bombeiros.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Igualdade de Gênero no Mercado de Trabalho e Serviço Público",
+          "Art. 7º, XXX, e Art. 39, § 3º, da CF/88 e Jurisprudência do STF"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "o Estado Democrático de Direito brasileiro, ao reconhecer, na Constituição Federal e nas leis, a igualdade formal entre homens e mulheres, potencializa a igualdade material, que é aquela prevista em lei ao dispor que todos são iguais perante a lei;",
+          "is_correct": false,
+          "motivo_erro": "A alternativa inverte os conceitos: a norma que dispõe que 'todos são iguais perante a lei' corresponde à igualdade formal, enquanto a igualdade material (substantiva) exige medidas concretas para superar desigualdades fáticas históricas.",
+          "justificativa_correta": "A alternativa correta é a D, pois a CF/88 veda critério de admissão por motivo de sexo no art. 7º, XXX, e estende essa regra ao serviço público pelo art. 39, § 3º.",
+          "assunto_revisao": "Distinção entre igualdade formal e igualdade material (substantiva)"
+        },
+        {
+          "label": "B",
+          "content_html": "critérios diferenciados em concursos públicos para o ingresso em cargos e funções públicas não são admitidos, ainda que se fale em exigências específicas relacionadas à natureza do cargo;",
+          "is_correct": false,
+          "motivo_erro": "O art. 39, § 3º, parte final, da CF/88 admite expressamente que a lei estabeleça requisitos diferenciados de admissão em concursos públicos quando a natureza do cargo o exigir (desde que justificados e proporcionais).",
+          "justificativa_correta": "A alternativa correta é a D, que sintetiza fielmente a combinação do art. 7º, XXX, com o art. 39, § 3º, da CF/88.",
+          "assunto_revisao": "Requisitos diferenciados de admissão em concursos públicos (art. 39, § 3º, CF/88)"
+        },
+        {
+          "label": "C",
+          "content_html": "o Poder Legislativo pode erigir condição de admissão no sentido de estabelecer percentuais para o ingresso de mulheres em concursos públicos, já que a Constituição Federal prevê que os cargos públicos são acessíveis “na forma da lei”;",
+          "is_correct": false,
+          "motivo_erro": "O STF firmou entendimento nas ADIs relativas às forças de segurança estaduais de que a cláusula 'na forma da lei' (art. 37, I, CF/88) não autoriza o legislador a estabelecer percentuais máximos restritivos ao ingresso de mulheres em concursos públicos.",
+          "justificativa_correta": "A alternativa correta é a D, pois reflete a vedação constitucional expressa de discriminação por motivo de sexo na admissão trabalhista e no serviço público (arts. 7º, XXX, e 39, § 3º).",
+          "assunto_revisao": "Inconstitucionalidade de tetos para mulheres em concursos (ADIs do STF)"
+        },
+        {
+          "label": "D",
+          "content_html": "a Constituição Federal proíbe, especificamente no que diz respeito às relações de trabalho, a diferenciação de critério de admissão por motivo de sexo, preceito extensível à admissão no serviço público por expressa disposição constitucional;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O art. 7º, inciso XXX, da CF/88 veda a diferença de critério de admissão por motivo de sexo, idade, cor ou estado civil, e o art. 39, § 3º, estende expressamente esse direito aos servidores ocupantes de cargo público.",
+          "assunto_revisao": "Proibição de discriminação por sexo na admissão (art. 7º, XXX, e art. 39, § 3º, CF/88)"
+        },
+        {
+          "label": "E",
+          "content_html": "as normas delegam à Administração um espaço de discricionariedade que permite restrições à participação das mulheres nos certames sem que isso configure violação a dispositivos constitucionais pelas leis estaduais.",
+          "is_correct": false,
+          "motivo_erro": "Não existe espaço de discricionariedade administrativa ou legislativa estadual para restringir a participação feminina em certames públicos; tais restrições violam diretamente os arts. 5º, I, 7º, XXX, e 39, § 3º, da CF/88.",
+          "justificativa_correta": "A alternativa correta é a D, que apresenta com precisão a proibição constitucional de diferenciação de critério de admissão por sexo aplicável também ao serviço público.",
+          "assunto_revisao": "Limites constitucionais à discricionariedade em editais de concursos públicos"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q25",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q25)",
+      "support_text_html": "",
+      "statement_html": "<p>A Convenção Americana de Direitos Humanos, também denominada Pacto de São José da Costa Rica, é o instrumento mais importante de efetivação dos direitos humanos do sistema interamericano. O documento instituiu o denominado Sistema Interamericano de Direitos Humanos (SIDH), composto por dois órgãos principais: a Comissão Interamericana de Direitos Humanos (CIDH) e a Corte Interamericana de Direitos Humanos (Corte IDH).</p><p>Acerca dos mecanismos de implementação do Pacto de São José da Costa Rica, é correto afirmar que:</p>",
+      "general_comment_html": "<p>No <strong>Sistema Interamericano de Direitos Humanos (SIDH)</strong>, regido pela Convenção Americana sobre Direitos Humanos (CADH), a aceitação da competência contenciosa da <strong>Corte Interamericana de Direitos Humanos</strong> não decorre automaticamente da ratificação do tratado: trata-se de <strong>cláusula facultativa</strong> que exige declaração expressa (art. 62 da CADH). O Brasil ratificou a CADH em 1992 e depositou o reconhecimento da jurisdição contenciosa da Corte em <strong>dezembro de 1998</strong> (promulgado internamente pelo Decreto nº 4.463/2002). A Corte possui <strong>7 juízes</strong> (art. 52) e somente Estados-Partes e a CIDH podem submeter-lhe casos (art. 61).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Sistema Interamericano de Direitos Humanos (SIDH)",
+          "Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "o Estado signatário do Pacto de São José da Costa Rica pode ratificar a Convenção Americana de Direitos Humanos e não reconhecer a jurisdição contenciosa da Corte Internacional de Direitos Humanos, já que tal reconhecimento é cláusula facultativa da Convenção;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o art. 62 da Convenção Americana sobre Direitos Humanos, o reconhecimento da competência contenciosa da Corte é cláusula facultativa, podendo um Estado ratificar a Convenção sem aderir imediatamente à jurisdição contenciosa da Corte.",
+          "assunto_revisao": "Cláusula facultativa de jurisdição contenciosa da Corte IDH (art. 62 da CADH)"
+        },
+        {
+          "label": "B",
+          "content_html": "o Brasil é Estado-Parte da Convenção desde 1992 e, em 2002, reconheceu a competência contenciosa da Corte Interamericana de Direitos Humanos;",
+          "is_correct": false,
+          "motivo_erro": "Embora o Brasil tenha aderido à CADH em 1992, o reconhecimento internacional da competência contenciosa da Corte IDH ocorreu em dezembro de 1998 (Decreto Legislativo nº 89/1998 e depósito na OEA em 10/12/1998), tendo o ano de 2002 marcado apenas a promulgação interna pelo Decreto nº 4.463/2002.",
+          "justificativa_correta": "A alternativa correta é a A, pois o reconhecimento da jurisdição contenciosa da Corte constitui cláusula facultativa prevista no art. 62 da CADH.",
+          "assunto_revisao": "Linha do tempo de adesão do Brasil à CADH (1992) e à Corte IDH (1998)"
+        },
+        {
+          "label": "C",
+          "content_html": "o reconhecimento da jurisdição contenciosa da Corte Internacional de Direitos Humanos é obrigatório e feito por declaração específica para todo e qualquer caso, e não somente para determinado caso específico;",
+          "is_correct": false,
+          "motivo_erro": "O art. 62.1 e 62.2 da CADH dispõe que o reconhecimento da jurisdição contenciosa é facultativo (não obrigatório) e pode ser feito de modo incondicional, sob reciprocidade, por prazo determinado ou justamente para casos específicos.",
+          "justificativa_correta": "A alternativa correta é a A, que afirma corretamente o caráter facultativo da aceitação da jurisdição contenciosa da Corte no Pacto de São José da Costa Rica.",
+          "assunto_revisao": "Modalidades de declaração de aceitação da Corte IDH (art. 62.2 da CADH)"
+        },
+        {
+          "label": "D",
+          "content_html": "a Corte Interamericana de Direitos Humanos é composta por nove juízes, cuja escolha é feita pelos Estados-Parte da Convenção, em sessão da Assembleia Geral da OEA, de uma lista de candidatos propostos pelos mesmos Estados;",
+          "is_correct": false,
+          "motivo_erro": "Segundo o art. 52.1 da Convenção Americana sobre Direitos Humanos, a Corte Interamericana de Direitos Humanos é composta por sete juízes (e não nove), não podendo haver dois juízes da mesma nacionalidade.",
+          "justificativa_correta": "A alternativa correta é a A, pois retrata fielmente a cláusula facultativa de reconhecimento da jurisdição contenciosa da Corte prevista no art. 62 da CADH.",
+          "assunto_revisao": "Composição e eleição dos juízes da Corte IDH (arts. 52 e 53 da CADH)"
+        },
+        {
+          "label": "E",
+          "content_html": "as vítimas, assim como os Estados-Parte, podem submeter casos diretamente à Corte, sem que haja necessidade de apresentar suas alegações à Comissão Interamericana de",
+          "is_correct": false,
+          "motivo_erro": "Pelo art. 61.1 da CADH, apenas os Estados-Partes e a Comissão Interamericana de Direitos Humanos têm legitimidade para submeter um caso à Corte; indivíduos e vítimas não possuem acesso direto (jus standi) à Corte e devem peticionar primeiro à CIDH.",
+          "justificativa_correta": "A alternativa correta é a A, que corretamente destaca ser facultativo o reconhecimento da jurisdição contenciosa da Corte pelos Estados signatários da CADH.",
+          "assunto_revisao": "Legitimidade para submeter casos à Corte IDH (arts. 44 e 61 da CADH)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_tec_adm-q26",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Técnico do MPU – Administração (Q26)",
+      "support_text_html": "",
+      "statement_html": "<p>Segundo a Convenção Americana sobre Direitos Humanos, qualquer pessoa, grupo de pessoas ou entidade não governamental legalmente reconhecida em um ou mais Estados-membros da Organização pode apresentar à Comissão Interamericana de Direitos Humanos (CIDH) denúncias ou queixas de violação da Convenção por um Estado-Parte.</p><p>De acordo com o referido tratado internacional, o requisito indispensável de admissibilidade de uma petição ou comunicação na Comissão Interamericana de Direitos Humanos, em qualquer hipótese, é:</p>",
+      "general_comment_html": "<p>A pegadinha central da questão está na expressão <strong>“em qualquer hipótese”</strong> combinada com os §§ 1º e 2º do <strong>art. 46 da Convenção Americana sobre Direitos Humanos</strong>. Embora o esgotamento dos recursos internos (art. 46.1.<em>a</em>) e o prazo de seis meses (art. 46.1.<em>b</em>) sejam requisitos gerais, ambos comportam <strong>exceções expressas</strong> no art. 46.2 (inexistência de devido processo legal, impedimento de acesso aos recursos ou demora injustificada). Já o requisito formal de identificação do peticionário (art. 46.1.<em>d</em>) não possui exceção no art. 46.2, sendo exigido em qualquer hipótese.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Técnico do MPU – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Comissão Interamericana de Direitos Humanos (CIDH)",
+          "Requisitos de Admissibilidade de Petições (Art. 46 da CADH)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a existência de litispendência internacional;",
+          "is_correct": false,
+          "motivo_erro": "A existência de litispendência internacional impede a admissibilidade da petição: o art. 46.1, alínea 'c', exige justamente o oposto, ou seja, que a matéria não esteja pendente de outro processo de solução internacional.",
+          "justificativa_correta": "A alternativa correta é a E, pois o art. 46.1, 'd', da CADH exige a qualificação e assinatura do peticionário sem que o art. 46.2 preveja exceções para esse requisito.",
+          "assunto_revisao": "Ausência de litispendência internacional na CIDH (art. 46.1.c da CADH)"
+        },
+        {
+          "label": "B",
+          "content_html": "a apresentação da petição no modo impresso;",
+          "is_correct": false,
+          "motivo_erro": "A Convenção Americana não exige o modo impresso para admissibilidade de petições perante a CIDH, que recebe denúncias inclusive por meio eletrônico (portal digital oficial).",
+          "justificativa_correta": "A alternativa correta é a E, que reproduz o requisito formal do art. 46.1, 'd', da CADH, indispensável em qualquer hipótese.",
+          "assunto_revisao": "Requisitos formais das petições individuais à CIDH (art. 46 da CADH)"
+        },
+        {
+          "label": "C",
+          "content_html": "o esgotamento dos recursos da jurisdição interna do país;",
+          "is_correct": false,
+          "motivo_erro": "O prévio esgotamento dos recursos internos (art. 46.1.a) não é exigido 'em qualquer hipótese', pois o art. 46.2 da CADH o dispensa em casos de inexistência de devido processo legal, impedimento de acesso ou demora injustificada.",
+          "justificativa_correta": "A alternativa correta é a E, uma vez que a qualificação completa e assinatura do peticionário (art. 46.1.d) não sofre as exceções previstas no art. 46.2 da CADH.",
+          "assunto_revisao": "Exceções ao esgotamento prévio dos recursos internos (art. 46.2 da CADH)"
+        },
+        {
+          "label": "D",
+          "content_html": "a apresentação da petição no prazo de seis meses a partir da data em que o presumido prejudicado em seus direitos tenha sido notificado da decisão definitiva;",
+          "is_correct": false,
+          "motivo_erro": "O prazo de seis meses da notificação da decisão definitiva (art. 46.1.b) também comporta as exceções do art. 46.2 da CADH (hipóteses em que se aplica o critério de prazo razoável), não valendo 'em qualquer hipótese'.",
+          "justificativa_correta": "A alternativa correta é a E, pois o requisito de identificação e assinatura do peticionário (art. 46.1.d) é o único dentre os listados sem dispensa no art. 46.2.",
+          "assunto_revisao": "Prazo de 6 meses e exceções de admissibilidade na CIDH (art. 46.1.b e 46.2)"
+        },
+        {
+          "label": "E",
+          "content_html": "a presença, na petição, do nome, nacionalidade, profissão, domicílio e assinatura da pessoa ou pessoas ou do representante legal da entidade que a submeter.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do art. 46.1, alínea 'd', da CADH, a petição deve conter nome, nacionalidade, profissão, domicílio e assinatura da pessoa, pessoas ou representante legal da entidade peticionária — exigência que não é alcançada pelas exceções do art. 46.2.",
+          "assunto_revisao": "Requisitos absolutos de admissibilidade perante a CIDH (art. 46.1.d da CADH)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q27",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q27)",
+      "support_text_html": "",
+      "statement_html": "<p>André é o gestor responsável por conduzir melhorias no processo de contas a pagar da organização em que trabalha. Já foram levantados os diversos problemas e identificadas suas causas. Agora, André quer estabelecer a ordem de prioridade das ações de melhoria no processo, considerando: os impactos dos diferentes problemas sobre as pessoas e os resultados; o potencial de agravamento dos diferentes problemas caso não sejam resolvidos; e a urgência na solução de cada problema.</p><p>Para auxiliá-lo nessa tarefa, André deve fazer uso da seguinte ferramenta:</p>",
+      "general_comment_html": "<p>A <strong>Matriz GUT</strong> é a ferramenta clássica de priorização de problemas e ações de melhoria segundo três critérios multiplicados (escala de 1 a 5): <strong>Gravidade</strong> (impacto sobre pessoas, processos e resultados), <strong>Urgência</strong> (prazo ou pressão de tempo para agir) e <strong>Tendência</strong> (potencial de piora ou agravamento caso o problema não seja tratado). Observe que o enunciado descreveu literalmente os três eixos do acrônimo GUT.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Gestão de Processos e Qualidade no Setor Público",
+          "Matriz GUT (Gravidade, Urgência e Tendência)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "5W2H;",
+          "is_correct": false,
+          "motivo_erro": "A ferramenta 5W2H serve para estruturar planos de ação detalhando o quê, por quê, onde, quando, quem, como e quanto custará cada ação, mas não calcula a priorização de problemas por gravidade, urgência e tendência.",
+          "justificativa_correta": "A alternativa correta é a B, pois a Matriz GUT prioriza problemas justamente pelos três critérios descritos: Gravidade (impacto), Urgência (tempo) e Tendência (agravamento).",
+          "assunto_revisao": "Diferença entre plano de ação (5W2H) e priorização (Matriz GUT)"
+        },
+        {
+          "label": "B",
+          "content_html": "matriz GUT;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Matriz GUT ordena prioridades multiplicando notas de 1 a 5 para Gravidade (impactos sobre pessoas e resultados), Urgência (prazo para solução) e Tendência (potencial de agravamento caso não solucionado).",
+          "assunto_revisao": "Matriz GUT — critérios de Gravidade, Urgência e Tendência"
+        },
+        {
+          "label": "C",
+          "content_html": "diagrama de Gantt;",
+          "is_correct": false,
+          "motivo_erro": "O Diagrama de Gantt é um gráfico de barras usado para planejar e acompanhar o cronograma de atividades de um projeto ao longo do tempo, e não para ranquear problemas por impacto e agravamento.",
+          "justificativa_correta": "A alternativa correta é a B, visto que a Matriz GUT avalia exatamente impacto (Gravidade), prazo (Urgência) e potencial de piora (Tendência).",
+          "assunto_revisao": "Ferramentas de cronograma (Gantt) vs. priorização de problemas (GUT)"
+        },
+        {
+          "label": "D",
+          "content_html": "diagrama de Pareto;",
+          "is_correct": false,
+          "motivo_erro": "O Diagrama de Pareto aplica o princípio 80/20 baseado em frequência ou custo acumulado para separar as poucas causas vitais das muitas triviais, sem ponderar urgência e tendência de agravamento.",
+          "justificativa_correta": "A alternativa correta é a B, pois a Matriz GUT incorpora simultaneamente gravidade, urgência e tendência para definir a ordem de prioridade.",
+          "assunto_revisao": "Diagrama de Pareto (regra 80/20) vs. Matriz GUT"
+        },
+        {
+          "label": "E",
+          "content_html": "diagrama de Ishikawa.",
+          "is_correct": false,
+          "motivo_erro": "O Diagrama de Ishikawa (Espinha de Peixe ou Causa e Efeito) destina-se a levantar e categorizar causas raízes de um problema — etapa que o enunciado afirma já ter sido concluída antes da priorização.",
+          "justificativa_correta": "A alternativa correta é a B, pois, após identificar causas, a Matriz GUT é a ferramenta adequada para priorizar ações conforme gravidade, urgência e tendência.",
+          "assunto_revisao": "Diagrama de Ishikawa (causa e efeito) vs. Matriz GUT"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_tec_adm-q27",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Técnico do MPU – Administração (Q27)",
+      "support_text_html": "",
+      "statement_html": "<p>Em 2015, a Assembleia Geral das Nações Unidas estabeleceu 17 objetivos globais, chamados Objetivos do Desenvolvimento Sustentável (ODS), a serem implementados até 2030. Os objetivos e metas são integrados e abrangem as três dimensões do desenvolvimento sustentável: social, ambiental e econômica. O Conselho Nacional de Justiça (CNJ) e o Conselho Nacional do Ministério Público (CNMP) firmaram, em 2019, um pacto com a ONU pela implementação dos ODS no Poder Judiciário e Ministério Público.</p><p>Sobre o tema, é correto afirmar que:</p>",
+      "general_comment_html": "<p>A <strong>Agenda 2030 da ONU</strong> reúne 17 Objetivos de Desenvolvimento Sustentável (ODS) e 169 metas de natureza programática (<em>soft law</em>, sem coerção jurídica vinculante estrita). Em 2019, CNJ, CNMP e ONU firmaram o <strong>Pacto pela Implementação dos ODS no Poder Judiciário e no Ministério Público</strong> — instrumento de cooperação técnica <strong>sem transferência de recursos financeiros</strong>, com respeito à confidencialidade legal e foco na integração institucional da Agenda 2030, incluindo expressamente a capacitação de operadores do Direito, servidores e equipes técnicas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Técnico do MPU – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Agenda 2030 da ONU e Objetivos de Desenvolvimento Sustentável (ODS)",
+          "Pacto CNJ–CNMP–ONU pela Implementação dos ODS"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "um dos esforços previstos no Pacto pela implementação dos ODS da Agenda 2030 no Poder Judiciário e Ministério Público é capacitar os operadores do Direito, servidores e equipes técnicas nos princípios, diretrizes e estratégias representados pela Agenda 2030;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Pacto CNJ–CNMP–ONU (2019) estabelece expressamente, entre seus esforços de cooperação institucional, a capacitação de operadores do Direito, servidores e equipes técnicas nos princípios, diretrizes e estratégias da Agenda 2030.",
+          "assunto_revisao": "Pacto CNJ–CNMP–ONU (2019) e capacitação para a Agenda 2030"
+        },
+        {
+          "label": "B",
+          "content_html": "o Pacto firmado entre CNJ, CNMP e ONU envolve a transferência de recursos financeiros entre os pactuantes para os custos operacionais relacionados à Agenda 2030;",
+          "is_correct": false,
+          "motivo_erro": "O Pacto firmado entre CNJ, CNMP e ONU é acordo de cooperação técnica que expressamente não envolve transferência de recursos financeiros entre os signatários, arcando cada instituição com suas próprias despesas.",
+          "justificativa_correta": "A alternativa correta é a A, que descreve corretamente o compromisso de capacitar operadores do Direito, servidores e equipes técnicas na Agenda 2030.",
+          "assunto_revisao": "Natureza não onerosa do Pacto CNJ–CNMP–ONU pela Agenda 2030"
+        },
+        {
+          "label": "C",
+          "content_html": "os ODS devem ser integral e obrigatoriamente implementados pelos Estados-membros da ONU que se comprometeram a tomar as medidas para promover o desenvolvimento sustentável até o ano de 2030;",
+          "is_correct": false,
+          "motivo_erro": "A Agenda 2030 e os ODS constituem compromisso político internacional de caráter programático (soft law), não possuindo força jurídica vinculante obrigatória estrita de tratado coercitivo para os Estados-membros.",
+          "justificativa_correta": "A alternativa correta é a A, pois retrata fielmente uma das ações previstas no Pacto firmado pelo CNJ, CNMP e ONU em 2019.",
+          "assunto_revisao": "Natureza jurídica (soft law) dos ODS e da Agenda 2030 da ONU"
+        },
+        {
+          "label": "D",
+          "content_html": "o Pacto firmado entre CNJ, CNMP e ONU prevê o intercâmbio de informações e documentos, sem que haja necessidade de mantê-los em confidencialidade pelas partes, desde que estas acordem entre si;",
+          "is_correct": false,
+          "motivo_erro": "Embora preveja intercâmbio de informações e documentos, o Pacto resguarda o dever de confidencialidade e sigilo de informações protegidas pela legislação vigente, não autorizando sua dispensa irrestrita.",
+          "justificativa_correta": "A alternativa correta é a A, que aponta corretamente a capacitação de operadores do Direito, servidores e equipes técnicas como esforço previsto no Pacto.",
+          "assunto_revisao": "Cláusulas de intercâmbio de informações e sigilo no Pacto CNJ–CNMP–ONU"
+        },
+        {
+          "label": "E",
+          "content_html": "o Pacto pela implementação dos ODS da Agenda 2030 no Poder Judiciário e Ministério Público tem como objeto principal realizar eventos de sensibilização e debate das temáticas relacionadas à Agenda 2030.",
+          "is_correct": false,
+          "motivo_erro": "Realizar eventos de sensibilização é medida acessória de divulgação, e não o objeto principal do Pacto, que visa à efetiva implementação, integração estratégica e monitoramento dos ODS (especialmente o ODS 16) no Judiciário e no MP.",
+          "justificativa_correta": "A alternativa correta é a A, que identifica corretamente a capacitação técnica e jurídica nos princípios e estratégias da Agenda 2030 prevista no Pacto.",
+          "assunto_revisao": "Objeto principal do Pacto CNJ–CNMP–ONU e ODS 16 (Paz e Justiça)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_tec_adm-q28",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Técnico do MPU – Administração (Q28)",
+      "support_text_html": "",
+      "statement_html": "<p>A igualdade de gênero é um dos Objetivos do Desenvolvimento Sustentável (ODS) da Organização das Nações Unidas (ONU). É o tema do ODS 5, que tem como metas o fim da discriminação (5.1) e da violência (5.2) contra mulheres e meninas; a garantia da participação plena e efetiva das mulheres e a igualdade de oportunidades para a liderança em todos os níveis de tomada de decisão na vida política, econômica e pública (5.5); reformas que levem a direitos iguais à propriedade, controle sobre a terra, recursos financeiros, herança e recursos naturais (5.a), dentre outras.</p><p>Sobre o tema, analise as definições a seguir.</p><p>I. Identidade de gênero: gênero com o qual uma pessoa se identifica, que pode ou não concordar com o gênero que lhe foi atribuído quando de seu nascimento.</p><p>II. Assimetrias de gênero: desigualdades de oportunidades, condições e direitos entre homens e mulheres, gerando uma hierarquia de gênero.</p><p>III. Equidade de gênero: igualdade de direitos, oportunidades e condições entre homens e mulheres.</p><p>IV. Sexismo: sequência sócio-histórica de discriminações que reforçam possibilidades de ocupar lugares ou afirmam não lugares para as pessoas de acordo com o gênero.</p><p>Estão corretas as definições:</p>",
+      "general_comment_html": "<p>Todas as quatro definições estão corretas e alinham-se ao glossário institucional adotado pelo CNJ (Protocolo para Julgamento com Perspectiva de Gênero) e pelo CNMP no contexto do <strong>ODS 5 da Agenda 2030</strong>: <strong>identidade de gênero</strong> (autoidentificação independente do sexo atribuído ao nascer), <strong>assimetrias de gênero</strong> (desigualdades hierárquicas de oportunidades e direitos), <strong>equidade de gênero</strong> (igualdade efetiva de direitos, oportunidades e condições) e <strong>sexismo</strong> (discriminação sócio-histórica que delimita espaços sociais segundo o gênero).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Técnico do MPU – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "ODS 5 — Igualdade de Gênero",
+          "Conceitos de Identidade de Gênero, Assimetrias, Equidade e Sexismo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I e II, apenas;",
+          "is_correct": false,
+          "motivo_erro": "A alternativa está incompleta por excluir os itens III (equidade de gênero) e IV (sexismo), cujas definições também estão corretas conforme a literatura de direitos humanos e os protocolos do Judiciário e do MP.",
+          "justificativa_correta": "A alternativa correta é a E, pois todas as quatro definições (I, II, III e IV) estão conceituadas com precisão no âmbito do ODS 5.",
+          "assunto_revisao": "Conceitos de equidade de gênero e sexismo nos protocolos de Direitos Humanos"
+        },
+        {
+          "label": "B",
+          "content_html": "II e III, apenas;",
+          "is_correct": false,
+          "motivo_erro": "A alternativa exclui indevidamente os itens I (identidade de gênero — definição consolidada inclusive nos Princípios de Yogyakarta) e IV (sexismo como prática discriminatória sócio-histórica).",
+          "justificativa_correta": "A alternativa correta é a E, visto que os quatro enunciados (I, II, III e IV) trazem definições corretas sobre relações de gênero.",
+          "assunto_revisao": "Identidade de gênero (Princípios de Yogyakarta) e conceito de sexismo"
+        },
+        {
+          "label": "C",
+          "content_html": "II e IV, apenas;",
+          "is_correct": false,
+          "motivo_erro": "A alternativa deixa de fora os itens I (identidade de gênero) e III (equidade de gênero), ambos conceitualmente adequados e compatíveis com o ODS 5 da ONU.",
+          "justificativa_correta": "A alternativa correta é a E, pois todos os quatro conceitos listados estão corretos.",
+          "assunto_revisao": "ODS 5 — Igualdade e equidade de gênero e identidade de gênero"
+        },
+        {
+          "label": "D",
+          "content_html": "I, II e III, apenas;",
+          "is_correct": false,
+          "motivo_erro": "A alternativa erra ao excluir o item IV: o sexismo efetivamente expressa um conjunto sócio-histórico de discriminações baseadas no gênero que reforça espaços privilegiados ou exclusões ('não lugares').",
+          "justificativa_correta": "A alternativa correta é a E, que contempla integralmente os quatro itens corretos (I, II, III e IV).",
+          "assunto_revisao": "Definição de sexismo e estereótipos de gênero (Protocolo CNJ)"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II, III e IV.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Os itens I (identidade de gênero), II (assimetrias de gênero), III (equidade de gênero) e IV (sexismo) apresentam definições tecnicamente exatas e amplamente adotadas pela ONU, CNJ e CNMP.",
+          "assunto_revisao": "Glossário de gênero e ODS 5 da Agenda 2030 da ONU"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q29",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q29)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma determinada organização pública da área de saúde tem sua estrutura dividida por funções, contemplando, assim, um departamento de apoio administrativo, um departamento de ensino e pesquisa e um departamento de atenção à saúde.</p><p>Esse tipo de departamentalização tem como vantagem e desvantagem, respectivamente:</p>",
+      "general_comment_html": "<p>A <strong>departamentalização funcional</strong> agrupa órgãos e servidores segundo especialidades técnicas afins (como apoio administrativo, ensino/pesquisa e atenção à saúde). Sua principal vantagem é o aproveitamento máximo da <strong>especialização técnica</strong> e da <strong>economia de escala</strong>; sua desvantagem clássica é o foco excessivo nas metas internas de cada setor, reduzindo a <strong>visão sistêmica/integral</strong> da organização e dificultando a coordenação interdepartamental.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Administração Pública e Estrutura Organizacional",
+          "Departamentalização Funcional — Vantagens e Desvantagens"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "facilitar o atendimento das necessidades do usuário em suas particularidades; gerar sobreposições;",
+          "is_correct": false,
+          "motivo_erro": "Facilitar o atendimento às particularidades do usuário e gerar sobreposições de estruturas são características da departamentalização por clientela (ou por produtos/serviços), e não da departamentalização funcional.",
+          "justificativa_correta": "A alternativa correta é a B, que associa corretamente a departamentalização funcional à especialização com economia de escala (vantagem) e à redução da visão integral (desvantagem).",
+          "assunto_revisao": "Departamentalização por clientela vs. departamentalização funcional"
+        },
+        {
+          "label": "B",
+          "content_html": "obter maior proveito de especializações e economia de escala, mesmo diante de conflitos; reduzir a visão integral;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A departamentalização funcional maximiza a especialização profissional e a economia de escala ao concentrar atividades semelhantes, mas tem como desvantagem clássica reduzir a visão integral (sistêmica) dos objetivos globais da organização.",
+          "assunto_revisao": "Departamentalização funcional — vantagens e desvantagens"
+        },
+        {
+          "label": "C",
+          "content_html": "otimizar uso de recursos humanos, financeiros e materiais com prazos limitados; causar alta rotatividade em contratações temporárias;",
+          "is_correct": false,
+          "motivo_erro": "Otimizar recursos em iniciativas com prazos determinados e gerar alta rotatividade em equipes temporárias são traços típicos da departamentalização por projetos, não da funcional.",
+          "justificativa_correta": "A alternativa correta é a B, pois a estrutura funcional gera ganhos de especialização e escala, ao custo de visão departamental fragmentada.",
+          "assunto_revisao": "Departamentalização por projetos vs. departamentalização funcional"
+        },
+        {
+          "label": "D",
+          "content_html": "permitir a instalação de unidades próximas aos usuários, matérias-primas e canais de escoamento; ocasionar duplicidades e aumentos de custos;",
+          "is_correct": false,
+          "motivo_erro": "Instalar unidades próximas a usuários, matérias-primas e canais de escoamento, com risco de duplicidades de recursos, define a departamentalização geográfica (territorial), e não a funcional.",
+          "justificativa_correta": "A alternativa correta é a B, que descreve com exatidão os efeitos clássicos da departamentalização por funções.",
+          "assunto_revisao": "Departamentalização geográfica/territorial vs. funcional"
+        },
+        {
+          "label": "E",
+          "content_html": "promover a descentralização e facilitar controles e inovação; apresentar custos administrativos elevados e baixa sinergia entre departamentos.",
+          "is_correct": false,
+          "motivo_erro": "A departamentalização funcional tende à centralização decisória e a menor agilidade para inovação; já descentralização com custos administrativos elevados descreve estruturas divisionais (por produto ou território).",
+          "justificativa_correta": "A alternativa correta é a B, pois a estrutura funcional privilegia especialização e economia de escala, mas reduz a visão global do todo organizacional.",
+          "assunto_revisao": "Centralização na estrutura funcional vs. descentralização divisional"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_tec_adm-q29",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Técnico do MPU – Administração (Q29)",
+      "support_text_html": "",
+      "statement_html": "<p>A Lei nº 12.288, de 20 de julho de 2010, institui o Estatuto da Igualdade Racial, destinado a garantir à população negra a efetivação da igualdade de oportunidades, a defesa dos direitos étnicos individuais, coletivos e difusos e o combate à discriminação e às demais formas de intolerância étnica.</p><p>Sobre o tema, é correto afirmar que:</p>",
+      "general_comment_html": "<p>A questão cobra dispositivos literais do <strong>Estatuto da Igualdade Racial (Lei nº 12.288/2010)</strong>, com destaque para a atualização trazida pela <strong>Lei nº 14.553/2023</strong>, que incluiu os §§ 8º e 9º no art. 39: passou a ser obrigatório incluir campo de identificação étnico-racial nos registros administrativos trabalhistas dos setores público e privado (mediante autoclassificação), e o IBGE deve realizar pesquisa sobre a ocupação étnico-racial no setor público <strong>a cada 5 anos</strong> (não 10 anos).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Técnico do MPU – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Estatuto da Igualdade Racial (Lei nº 12.288/2010)",
+          "Alterações da Lei nº 14.553/2023 e Direitos Educacionais e Religiosos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "o órgão competente do Poder Legislativo fomentará a formação inicial e continuada de professores e a elaboração de material didático específico para o cumprimento da norma que dispõe sobre o estudo da história geral da África e da história da população negra no Brasil nos estabelecimentos de ensino fundamental e de ensino médio, públicos e privados;",
+          "is_correct": false,
+          "motivo_erro": "Nos termos do art. 11, § 2º, da Lei nº 12.288/2010, compete ao órgão competente do Poder Executivo — e não do Poder Legislativo — fomentar a formação inicial e continuada de professores e a elaboração de material didático específico.",
+          "justificativa_correta": "A alternativa correta é a E, pois a Lei nº 14.553/2023 incluiu o § 8º no art. 39 do Estatuto tornando obrigatório o campo de identificação étnico-racial em registros trabalhistas públicos e privados.",
+          "assunto_revisao": "Educação no Estatuto da Igualdade Racial (art. 11, § 2º, Lei nº 12.288/2010)"
+        },
+        {
+          "label": "B",
+          "content_html": "a Lei prevê que os órgãos federais de fomento à pesquisa poderão criar incentivos a pesquisas e a programas de estudo voltados para temas referentes às relações étnicas, aos quilombos e às questões pertinentes à população negra, mas não traz essa previsão em relação aos órgãos distritais e estaduais;",
+          "is_correct": false,
+          "motivo_erro": "O art. 12 da Lei nº 12.288/2010 contempla expressamente os órgãos federais, distritais e estaduais de fomento à pesquisa e à pós-graduação — e não apenas os órgãos federais.",
+          "justificativa_correta": "A alternativa correta é a E, que retrata fielmente a alteração promovida pela Lei nº 14.553/2023 no art. 39 do Estatuto da Igualdade Racial.",
+          "assunto_revisao": "Fomento à pesquisa sobre relações étnicas (art. 12, Lei nº 12.288/2010)"
+        },
+        {
+          "label": "C",
+          "content_html": "a assistência religiosa é assegurada aos praticantes de religiões de matrizes africanas internados em hospitais ou em outras instituições de internação coletiva, exceto àqueles submetidos a pena privativa de liberdade;",
+          "is_correct": false,
+          "motivo_erro": "O art. 24, inciso IV, da Lei nº 12.288/2010 assegura a assistência religiosa aos praticantes de religiões de matrizes africanas internados em hospitais ou instituições de internação coletiva, inclusive àqueles submetidos a pena privativa de liberdade (não 'exceto').",
+          "justificativa_correta": "A alternativa correta é a E, pois reproduz a exigência legal de inclusão de campo étnico-racial em documentos trabalhistas trazida pela Lei nº 14.553/2023.",
+          "assunto_revisao": "Liberdade religiosa e assistência a presos (art. 24, IV, Lei nº 12.288/2010)"
+        },
+        {
+          "label": "D",
+          "content_html": "a Fundação Instituto Brasileiro de Geografia e Estatística (IBGE) realizará, a cada dez anos, pesquisa destinada a identificar o percentual de ocupação por parte de segmentos étnicos e raciais no âmbito do setor público, a fim de obter subsídios direcionados à implementação da Política Nacional de Promoção da Igualdade Racial (PNPIR);",
+          "is_correct": false,
+          "motivo_erro": "Pelo art. 39, § 9º, da Lei nº 12.288/2010 (incluído pela Lei nº 14.553/2023), a pesquisa do IBGE sobre o percentual de ocupação étnico-racial no setor público deve ser realizada a cada 5 (cinco) anos, e não a cada dez anos.",
+          "justificativa_correta": "A alternativa correta é a E, que descreve corretamente a obrigatoriedade do campo étnico-racial nos registros trabalhistas introduzida pela Lei nº 14.553/2023.",
+          "assunto_revisao": "Periodicidade da pesquisa do IBGE no setor público (art. 39, § 9º, Lei nº 12.288/2010)"
+        },
+        {
+          "label": "E",
+          "content_html": "a Lei nº 14.553/2023, que promoveu alterações no Estatuto da Igualdade Racial, estabeleceu a obrigatoriedade de os empregadores do setor público e privado incluírem um campo para identificação étnico e racial em documentos e registros trabalhistas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Lei nº 14.553/2023 inseriu o § 8º no art. 39 do Estatuto da Igualdade Racial, obrigando empregadores públicos e privados a incluir campo de identificação étnico-racial (por autoclassificação) nos registros administrativos trabalhistas.",
+          "assunto_revisao": "Lei nº 14.553/2023 — identificação étnico-racial em registros trabalhistas"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q30",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q30)",
+      "support_text_html": "",
+      "statement_html": "<p>Teotônio, procurador da República do Ministério Público Federal, é incumbido de averiguar se Mervaldo, pessoa de interesse em investigação criminal, responde a inquérito civil por ato de improbidade administrativa perante o Ministério Público do Rio de Janeiro.</p><p>Nesse caso, à luz da Resolução CNMP nº 276/2023, visando à obtenção de subsídios para a tomada de decisão, Teotônio poderá:</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNMP nº 276/2023</strong> institui a Política Nacional do Ministério Público Digital (<strong>MP Digital</strong>), estruturando a integração e interoperabilidade de dados entre os diversos ramos e unidades do Ministério Público brasileiro. A <strong>Base de Dados do Ministério Público</strong> permite a consulta nacional de informações gerais sobre procedimentos e processos em qualquer unidade do MP, <strong>desde que não sigilosos</strong>, conciliando eficiência investigativa com proteção de sigilo e privacidade.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Resolução CNMP nº 276/2023 (Política Nacional do MP Digital)",
+          "Base de Dados do Ministério Público e Sigilo Processual"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "consultar a Base de Dados do Ministério Público, que retornará informações gerais que constem de processos em qualquer unidade do Ministério Público, sigilosos ou não;",
+          "is_correct": false,
+          "motivo_erro": "A consulta direta à Base de Dados do Ministério Público prevista na Resolução CNMP nº 276/2023 ressalva expressamente os processos sigilosos, não retornando automaticamente dados sob sigilo legal ou judicial.",
+          "justificativa_correta": "A alternativa correta é a B, pois a Base de Dados do Ministério Público retorna informações gerais de processos de qualquer unidade do MP, desde que não sigilosos.",
+          "assunto_revisao": "Limites de acesso a processos sigilosos na Resolução CNMP nº 276/2023"
+        },
+        {
+          "label": "B",
+          "content_html": "consultar a Base de Dados do Ministério Público, que retornará informações gerais que constem de processos em qualquer unidade do Ministério Público, desde que não sigilosos;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! À luz da Resolução CNMP nº 276/2023, a Base de Dados do Ministério Público viabiliza a consulta interoperável de informações gerais de processos em qualquer unidade do MP, desde que não protegidos por sigilo, subsidiando a tomada de decisão.",
+          "assunto_revisao": "Base de Dados do Ministério Público na Política Nacional do MP Digital (Res. CNMP 276/2023)"
+        },
+        {
+          "label": "C",
+          "content_html": "consultar o Catálogo de Dados do Ministério Público, que retornará informações gerais que constem de processos em qualquer unidade do Ministério Público, desde que não sigilosos;",
+          "is_correct": false,
+          "motivo_erro": "O Catálogo de Dados tem função de inventário e governança de metadados das bases disponíveis, e não corresponde à base operacional consultada para retornar informações gerais sobre processos de um investigado específico.",
+          "justificativa_correta": "A alternativa correta é a B, pois o instrumento adequado para obter informações gerais de processos não sigilosos em outras unidades é a Base de Dados do Ministério Público.",
+          "assunto_revisao": "Diferença entre Base de Dados e Catálogo de Dados (Res. CNMP nº 276/2023)"
+        },
+        {
+          "label": "D",
+          "content_html": "requisitar as informações por ofício eletrônico pela Rede Nacional de Inovação Digital do Ministério Público, a fim de que a unidade consultada autorize a disponibilização das informações gerais que constem de processos ali existentes, sigilosos ou não;",
+          "is_correct": false,
+          "motivo_erro": "A Resolução CNMP nº 276/2023 não exige ofício eletrônico via Rede Nacional de Inovação Digital para consulta de informações gerais não sigilosas, tampouco prevê liberação indiscriminada de dados sigilosos por essa via.",
+          "justificativa_correta": "A alternativa correta é a B, pois a Base de Dados do MP permite consulta direta de informações gerais de processos não sigilosos em qualquer unidade do Ministério Público.",
+          "assunto_revisao": "Integração e interoperabilidade no MP Digital (Res. CNMP nº 276/2023)"
+        },
+        {
+          "label": "E",
+          "content_html": "requisitar as informações pela Plataforma MP Digital, mas, como o processo tramita perante unidade diversa da sua, o compartilhamento dependerá de aprovação do Comitê Gestor do MP Digital, observada a legislação de regência, especialmente a Lei Geral de Proteção de Dados.",
+          "is_correct": false,
+          "motivo_erro": "O compartilhamento de informações gerais de processos não sigilosos entre unidades do Ministério Público pela Base de Dados não depende de aprovação caso a caso do Comitê Gestor do MP Digital.",
+          "justificativa_correta": "A alternativa correta é a B, pois Teotônio pode consultar diretamente a Base de Dados do Ministério Público quanto a processos não sigilosos de outra unidade.",
+          "assunto_revisao": "Atribuições do Comitê Gestor do MP Digital vs. consulta à Base de Dados"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q14",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>A organização da sociedade civil Nino, que busca, diuturnamente, promover e defender os Direitos Humanos, apresentou proposta ao Estado de Pernambuco para que este avalie a possibilidade de realização de um chamamento público objetivando a celebração de parceria.</p><p>Como a proposta observou os requisitos legais, a Administração a tornou pública e instaurou o procedimento de manifestação de interesse social para oitiva da sociedade sobre o tema.</p><p>Nesse cenário, considerando as disposições da Lei nº 13.019/2014, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.</p><p>( ) A realização do procedimento de manifestação de interesse social implicará a execução do chamamento público, de forma a evitar o comportamento contraditório por parte da Administração.</p><p>( ) Como a organização da sociedade civil Nino propôs a instauração do procedimento de manifestação de interesse, ela não poderá participar do chamamento público subsequente.</p><p>( ) É vedado condicionar a realização de chamamento público ou a celebração de parceria à prévia realização de procedimento de manifestação de interesse social.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A questão cobra a literalidade do <strong>art. 21 da Lei nº 13.019/2014</strong> (Marco Regulatório das Organizações da Sociedade Civil — MROSC), aplicável às parcerias entre o Poder Público e OSCs de Direitos Humanos: (1) o PMIS <strong>não implica necessariamente</strong> a execução do chamamento público (caput — Falsa); (2) a proposição ou participação no PMIS <strong>não impede</strong> a OSC de participar do chamamento público subsequente (§ 2º — Falsa); e (3) <strong>é vedado condicionar</strong> o chamamento público ou a celebração de parceria à prévia realização de PMIS (§ 3º — Verdadeira). Sequência correta: <strong>F – F – V</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Marco Regulatório das Organizações da Sociedade Civil (Lei nº 13.019/2014)",
+          "Procedimento de Manifestação de Interesse Social (PMIS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "V – V – V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente como verdadeiras as duas primeiras afirmativas, que contrariam diretamente o art. 21, caput (o PMIS não obriga o chamamento) e o art. 21, § 2º (a OSC proponente pode participar do chamamento subsequente), da Lei nº 13.019/2014.",
+          "justificativa_correta": "A alternativa correta é a B (F – F – V), pois apenas a terceira afirmativa reproduz fielmente o art. 21, § 3º, da Lei nº 13.019/2014.",
+          "assunto_revisao": "Regras do PMIS no art. 21, caput e §§ 2º e 3º, da Lei nº 13.019/2014"
+        },
+        {
+          "label": "B",
+          "content_html": "F – F – V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Pelo art. 21 da Lei nº 13.019/2014: I é Falsa (o PMIS não implica necessariamente chamamento público — caput); II é Falsa (a OSC proponente não fica impedida de participar do chamamento — § 2º); e III é Verdadeira (é vedado condicionar chamamento ou parceria ao PMIS prévio — § 3º).",
+          "assunto_revisao": "Procedimento de Manifestação de Interesse Social (art. 21 do MROSC)"
+        },
+        {
+          "label": "C",
+          "content_html": "V – F – V.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao considerar verdadeira a primeira afirmativa: segundo o art. 21, caput, da Lei nº 13.019/2014, o PMIS não implica necessariamente a execução de chamamento público, que depende da conveniência e interesse da Administração.",
+          "justificativa_correta": "A alternativa correta é a B (F – F – V), pois as duas primeiras proposições contrariam o caput e o § 2º do art. 21 da Lei nº 13.019/2014, enquanto apenas a terceira é verdadeira (§ 3º).",
+          "assunto_revisao": "Discricionariedade da Administração após o PMIS (art. 21, caput, MROSC)"
+        },
+        {
+          "label": "D",
+          "content_html": "F – V – F.",
+          "is_correct": false,
+          "motivo_erro": "Erra na segunda e na terceira afirmativas: a OSC proponente pode sim participar do chamamento subsequente (art. 21, § 2º — logo II é Falsa), e é expressamente vedado condicionar chamamento ou parceria ao PMIS prévio (art. 21, § 3º — logo III é Verdadeira).",
+          "justificativa_correta": "A alternativa correta é a B (F – F – V), conforme a literalidade do art. 21, caput, § 2º e § 3º, da Lei nº 13.019/2014.",
+          "assunto_revisao": "Participação da OSC proponente e não obrigatoriedade do PMIS (art. 21, §§ 2º e 3º)"
+        },
+        {
+          "label": "E",
+          "content_html": "F – F – F.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao classificar a terceira afirmativa como falsa, pois o art. 21, § 3º, da Lei nº 13.019/2014 veda expressamente condicionar a realização de chamamento público ou a celebração de parceria à prévia realização de PMIS.",
+          "justificativa_correta": "A alternativa correta é a B (F – F – V), visto que a terceira assertiva reproduz exatamente o art. 21, § 3º, da Lei nº 13.019/2014.",
+          "assunto_revisao": "Vedação de condicionamento de parceria ao PMIS (art. 21, § 3º, MROSC)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q65",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q65)",
+      "support_text_html": "",
+      "statement_html": "<p>Entre as normas, diretrizes e princípios gerais que regem a execução penal, tem-se a Constituição da República Federativa do Brasil e os Tratados e Regras de Direitos Humanos como instrumentos normativos de maior alcance, que devem, portanto, nortear toda a execução da pena.</p><p>Sobre o tema, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>A questão reúne a CF/88, as <strong>Regras de Mandela</strong> (Regras Mínimas da ONU para o Tratamento de Presos) e as <strong>Regras de Bangkok</strong> (Regras da ONU para o Tratamento de Mulheres Presas). A alternativa correta reproduz a diretriz das <strong>Regras de Bangkok (Regras 43 e 44)</strong>: deve-se incentivar e facilitar visitas às mulheres presas para seu bem-estar mental e reintegração social, mas, diante da alta incidência de violência doméstica sofrida por elas, é obrigatório consultá-las previamente sobre quem — inclusive familiares — poderá visitá-las.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Direitos Humanos na Execução Penal",
+          "Regras de Mandela e Regras de Bangkok (ONU)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O princípio da humanidade veda a existência de penas cruéis, desumanas e degradantes e deve ser observado na fase legislativa, na aplicação concreta da lei e na sua execução. Previsto na Constituição Federal e compondo o rol de direitos fundamentais, é corolário da dignidade da pessoa humana e proíbe a pena de morte em qualquer caso.",
+          "is_correct": false,
+          "motivo_erro": "O art. 5º, inciso XLVII, alínea 'a', da CF/88 proíbe a pena de morte, salvo em caso de guerra declarada (nos termos do art. 84, XIX), tornando incorreta a afirmação absoluta 'em qualquer caso'.",
+          "justificativa_correta": "A alternativa correta é a E, que reproduz fielmente as Regras 43 e 44 das Regras de Bangkok sobre incentivo a visitas e consulta prévia às mulheres presas em razão da violência doméstica.",
+          "assunto_revisao": "Penas vedadas na Constituição e exceção da pena de morte (art. 5º, XLVII, CF/88)"
+        },
+        {
+          "label": "B",
+          "content_html": "As Regras Mínimas das Nações Unidas para tratamento de reclusos dispõem que, independentemente dos condicionalismos legais, sociais, econômicos e geográficos em todo o mundo, todas as regras devem ser aplicadas em todos os locais e em todos os momentos, na certeza de que representam, no seu conjunto, as condições mínimas aceitas como adequadas pela Organização das Nações Unidas.",
+          "is_correct": false,
+          "motivo_erro": "A Observação Preliminar 2 das Regras de Mandela reconhece expressamente que, diante da variedade de condições legais, sociais, econômicas e geográficas no mundo, nem todas as regras podem ser aplicadas em todos os locais e momentos.",
+          "justificativa_correta": "A alternativa correta é a E, em conformidade literal com as Regras 43 e 44 das Regras de Bangkok da ONU.",
+          "assunto_revisao": "Observações Preliminares das Regras de Mandela (ONU)"
+        },
+        {
+          "label": "C",
+          "content_html": "As administrações prisionais não são autorizadas a fazer uso da mediação ou outras formas alternativas de resolução de conflitos para prevenir infrações disciplinares ou no âmbito dos conflitos já instalados.",
+          "is_correct": false,
+          "motivo_erro": "A Regra 38.1 das Regras de Mandela dispõe o oposto: incentiva as administrações prisionais a utilizarem prevenção de conflitos, mediação ou outros mecanismos alternativos para evitar infrações disciplinares ou solucionar disputas.",
+          "justificativa_correta": "A alternativa correta é a E, que traz corretamente a proteção específica às visitas de mulheres privadas de liberdade nas Regras de Bangkok.",
+          "assunto_revisao": "Mediação e resolução de conflitos nas Regras de Mandela (Regra 38)"
+        },
+        {
+          "label": "D",
+          "content_html": "Em nenhuma circunstância devem as restrições ou sanções disciplinares implicar tortura, punições ou outra forma de tratamentos cruéis, desumanos ou degradantes. De acordo com as Regras de Mandela, o confinamento solitário é permitido, desde que não seja indefinido.",
+          "is_correct": false,
+          "motivo_erro": "A Regra 43.1 das Regras de Mandela proíbe tanto o confinamento solitário indefinido quanto o confinamento solitário prolongado (superior a 15 dias consecutivos), além de restringi-lo a último recurso excepcional (Regra 45).",
+          "justificativa_correta": "A alternativa correta é a E, que traduz com precisão as Regras 43 e 44 das Regras de Bangkok sobre visitas e proteção contra agressores domésticos.",
+          "assunto_revisao": "Limites ao confinamento solitário nas Regras de Mandela (Regras 43 e 45)"
+        },
+        {
+          "label": "E",
+          "content_html": "Autoridades prisionais deverão incentivar e, também, facilitar visitas às mulheres presas como um importante pré-requisito para assegurar seu bem-estar mental e sua reintegração social. Tendo em vista a probabilidade desproporcional de mulheres presas terem sofrido violência doméstica, elas deverão ser consultadas a respeito de quem, incluindo seus familiares, poderá visitá-las.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Trata-se da reprodução fiel das Regras 43 e 44 das Regras de Bangkok da ONU: incentivar e facilitar visitas às mulheres presas para bem-estar mental e reintegração, consultando-as previamente sobre quem pode visitá-las dada a alta vulnerabilidade à violência doméstica.",
+          "assunto_revisao": "Regras de Bangkok — contato com o mundo exterior e visitas (Regras 43 e 44)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q82",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q82)",
+      "support_text_html": "",
+      "statement_html": "<p>Acerca do embate entre relativistas e universalistas, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>No debate filosófico-jurídico sobre o fundamento dos Direitos Humanos, o <strong>universalismo</strong> defende que os Direitos Humanos decorrem diretamente da <strong>dignidade intrínseca da pessoa humana</strong>, formando um mínimo ético irredutível válido para todos os seres humanos independentemente de cultura ou fronteiras (conforme consagrado na DUDH de 1948 e na Declaração de Viena de 1993). Já o <strong>relativismo cultural</strong> vincula a validade dos direitos aos padrões culturais, históricos e morais de cada comunidade.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Teoria Geral dos Direitos Humanos",
+          "Universalismo vs. Relativismo Cultural"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Os relativistas só aceitam os direitos positivados.",
+          "is_correct": false,
+          "motivo_erro": "O relativismo cultural fundamenta a legitimidade das normas nos costumes, valores e tradições de cada sociedade — inclusive práticas culturais não positivadas —, não se confundindo com o positivismo jurídico estrito.",
+          "justificativa_correta": "A alternativa correta é a B, pois para os universalistas os Direitos Humanos derivam diretamente da dignidade inerente a todo ser humano.",
+          "assunto_revisao": "Relativismo cultural vs. positivismo jurídico nos Direitos Humanos"
+        },
+        {
+          "label": "B",
+          "content_html": "Os Direitos Humanos, para os universalistas, são decorrência da dignidade humana.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A corrente universalista sustenta que os Direitos Humanos são inerentes a toda pessoa humana por decorrência direta da dignidade humana, constituindo um núcleo ético universal válido acima de particularidades culturais.",
+          "assunto_revisao": "Fundamento universalista dos Direitos Humanos e dignidade da pessoa humana"
+        },
+        {
+          "label": "C",
+          "content_html": "Os relativistas afirmam que a existência dos Direitos Humanos depende da sua instrumentalidade.",
+          "is_correct": false,
+          "motivo_erro": "O relativismo cultural não condiciona a existência dos Direitos Humanos à sua 'instrumentalidade' pragmática, mas sim à conformidade com o contexto histórico, cultural e moral particular de cada povo.",
+          "justificativa_correta": "A alternativa correta é a B, que expressa corretamente o pilar do universalismo: a derivação dos Direitos Humanos a partir da dignidade humana.",
+          "assunto_revisao": "Premissas teóricas do relativismo cultural"
+        },
+        {
+          "label": "D",
+          "content_html": "Os Direitos Humanos não são geracionais tanto para os universalistas quanto para os relativistas.",
+          "is_correct": false,
+          "motivo_erro": "A discussão sobre classificações geracionais (ou dimensionais) dos Direitos Humanos não representa tese negativa compartilhada por universalistas e relativistas; a crítica ao termo 'gerações' advém da doutrina da indivisibilidade e da teoria crítica.",
+          "justificativa_correta": "A alternativa correta é a B, pois sintetiza com precisão a tese central do universalismo dos Direitos Humanos.",
+          "assunto_revisao": "Gerações vs. dimensões dos Direitos Humanos e indivisibilidade"
+        },
+        {
+          "label": "E",
+          "content_html": "Os universalistas sustentam que os Direitos Humanos devem ter idêntico status em todos os ordenamentos jurídicos.",
+          "is_correct": false,
+          "motivo_erro": "Os universalistas defendem a validade universal de um núcleo mínimo de direitos, mas não exigem que todos os ordenamentos jurídicos internos atribuam idêntico status hierárquico-formal (constitucional, supralegal ou legal) aos tratados internacionais.",
+          "justificativa_correta": "A alternativa correta é a B, pois o ponto nuclear do universalismo é fundamentar os Direitos Humanos na dignidade humana comum a todos.",
+          "assunto_revisao": "Universalismo de conteúdo vs. hierarquia interna de tratados"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q83",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q83)",
+      "support_text_html": "",
+      "statement_html": "<p>As opções a seguir tratam da teoria crítica dos Direitos Humanos, à exceção de uma. Assinale-a.</p>",
+      "general_comment_html": "<p>A questão pede a <strong>exceção</strong> quanto à <strong>Teoria Crítica dos Direitos Humanos</strong> (Joaquín Herrera Flores, Boaventura de Sousa Santos, Costas Douzinas). Na obra <em>O Fim dos Direitos Humanos</em> (2000), <strong>Costas Douzinas</strong> sustenta justamente o oposto do afirmado na alternativa B: critica o positivismo jurídico e alerta que a mera positivação estatal e institucionalização burocrática dos direitos humanos pode capturá-los e neutralizar seu potencial crítico e emancipatório de resistência.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Teoria Crítica dos Direitos Humanos",
+          "Costas Douzinas, Multiculturalismo e Crítica às Gerações"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O pensamento hegemônico é o alvo principal da teoria crítica dos Direitos Humanos.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva corresponde de fato à teoria crítica dos Direitos Humanos, que questiona o discurso hegemônico eurocêntrico e liberal abstrato para reconstruir os direitos a partir das lutas concretas por dignidade — por isso não é a exceção pedida.",
+          "justificativa_correta": "A alternativa correta (a exceção) é a B, pois Costas Douzinas, em 'O Fim dos Direitos Humanos', critica o positivismo estatal em vez de condicionar a defesa dos direitos humanos à sua positivação.",
+          "assunto_revisao": "Crítica ao pensamento hegemônico na Teoria Crítica dos Direitos Humanos"
+        },
+        {
+          "label": "B",
+          "content_html": "A teoria do “Fim dos Direitos Humanos” sustenta que a defesa desses depende da sua positivação.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (é a exceção)! Em 'O Fim dos Direitos Humanos', Costas Douzinas não afirma que a defesa dos direitos humanos depende de sua positivação; ao contrário, critica o positivismo jurídico e mostra que a captura estatal/positivista pode esvaziar a função utópica e de resistência dos direitos humanos.",
+          "assunto_revisao": "Costas Douzinas — 'O Fim dos Direitos Humanos' e crítica ao positivismo"
+        },
+        {
+          "label": "C",
+          "content_html": "A dignidade é a essência dos Direitos Humanos e por isso não se pode admitir valorações diversas para a dignidade humana.",
+          "is_correct": false,
+          "motivo_erro": "A banca considerou esta assertiva compatível com o eixo protetivo da dignidade tratado no enunciado (rejeitando relativizações que esvaziem a dignidade humana), não sendo ela a contradição direta de obra citada que constitui o gabarito.",
+          "justificativa_correta": "A alternativa correta (a exceção) é a B, que inverte frontalmente a tese da obra 'O Fim dos Direitos Humanos', de Costas Douzinas.",
+          "assunto_revisao": "Dignidade humana e Teoria Crítica dos Direitos Humanos"
+        },
+        {
+          "label": "D",
+          "content_html": "O conceito de Direitos Humanos deve ser revisto para incluir, em sua essência, o multiculturalismo, como forma de respeito às especificidades dos povos.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva reflete diretamente a teoria crítica (como a hermenêutica diatópica de Boaventura de Sousa Santos e o interculturalismo de Herrera Flores), que propõe integrar o multiculturalismo ao conceito de Direitos Humanos — não sendo a exceção.",
+          "justificativa_correta": "A alternativa correta (a exceção) é a B, pois atribui indevidamente uma tese positivista à teoria do 'Fim dos Direitos Humanos' de Costas Douzinas.",
+          "assunto_revisao": "Multiculturalismo e hermenêutica diatópica (Boaventura de Sousa Santos)"
+        },
+        {
+          "label": "E",
+          "content_html": "A classificação de Direitos Humanos por gerações não é adequada porque transmite a ideia de sucessão histórica, quando na verdade se observa a concomitância de direitos.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva também integra a teoria crítica e a doutrina contemporânea, que rejeita a metáfora de 'gerações' por sugerir substituição sucessiva e prefere a ideia de concomitância, indivisibilidade e interdependência — não é a exceção.",
+          "justificativa_correta": "A alternativa correta (a exceção) é a B, visto que distorce a tese central de Costas Douzinas sobre a positivação estatal dos direitos humanos.",
+          "assunto_revisao": "Crítica à teoria geracional dos Direitos Humanos (indivisibilidade)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q84",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q84)",
+      "support_text_html": "",
+      "statement_html": "<p>Sendo correto asseverar que se pode provar a afirmação histórica dos Direitos Humanos por meio das normas que declaram tais direitos, assinale a opção que não contém um documento normativo dessa afirmação.</p>",
+      "general_comment_html": "<p>A questão testa a distinção clássica de provas de Direitos Humanos entre dois documentos de Viena: a <strong>Convenção de Viena de 1969</strong> versa sobre o <strong>Direito dos Tratados</strong> (regras gerais sobre formação, interpretação, validade e extinção de tratados internacionais entre Estados), não sendo uma carta declaratória de Direitos Humanos. Já a <em>Declaração e Programa de Ação de Viena de 1993</em> é que constitui marco da universalidade e indivisibilidade dos Direitos Humanos. Magna Carta (1215), Constituição de Weimar (1919), DUDH (1948) e Estatuto de Roma (1998) são todos marcos históricos dos Direitos Humanos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Evolução Histórica dos Direitos Humanos",
+          "Documentos Normativos vs. Convenção de Viena de 1969"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A Magna Carta, de 1215.",
+          "is_correct": false,
+          "motivo_erro": "A Magna Carta de 1215 (Inglaterra) é um dos principais precedentes históricos da afirmação dos Direitos Humanos, por limitar o poder absolutista do rei e consagrar garantias embrionárias do devido processo legal.",
+          "justificativa_correta": "A alternativa correta é a C, pois a Convenção de Viena de 1969 disciplina o Direito dos Tratados no plano internacional, e não a declaração de Direitos Humanos.",
+          "assunto_revisao": "Precedentes históricos dos Direitos Humanos — Magna Carta (1215)"
+        },
+        {
+          "label": "B",
+          "content_html": "A Constituição Alemã, de 1919.",
+          "is_correct": false,
+          "motivo_erro": "A Constituição Alemã de Weimar (1919), ao lado da Constituição Mexicana de 1917, é marco fundamental da 2ª dimensão dos Direitos Humanos por inaugurar o constitucionalismo social.",
+          "justificativa_correta": "A alternativa correta é a C, visto que a Convenção de Viena de 1969 trata do Direito dos Tratados (não confundir com a Declaração de Viena de 1993).",
+          "assunto_revisao": "Constitucionalismo social — Constituição Mexicana (1917) e Weimar (1919)"
+        },
+        {
+          "label": "C",
+          "content_html": "A Convenção de Viena, de 1969.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Convenção de Viena sobre o Direito dos Tratados, de 1969, estabelece normas gerais de Direito Internacional Público sobre celebração, vigência e interpretação de tratados entre Estados, não sendo documento declaratório de Direitos Humanos (diferente da Declaração de Viena de 1993).",
+          "assunto_revisao": "Convenção de Viena sobre Direito dos Tratados (1969) vs. Declaração de Viena (1993)"
+        },
+        {
+          "label": "D",
+          "content_html": "O Estatuto do Tribunal Penal Internacional, de 1998.",
+          "is_correct": false,
+          "motivo_erro": "O Estatuto de Roma de 1998, que criou o Tribunal Penal Internacional, é marco normativo essencial da internacionalização dos Direitos Humanos ao tipificar e punir genocídio, crimes contra a humanidade e crimes de guerra.",
+          "justificativa_correta": "A alternativa correta é a C, porque a Convenção de Viena de 1969 regula tecnicamente o Direito dos Tratados, não declarando direitos humanos.",
+          "assunto_revisao": "Estatuto de Roma (1998) na afirmação histórica dos Direitos Humanos"
+        },
+        {
+          "label": "E",
+          "content_html": "A Declaração Universal dos Direitos Humanos, de 1948.",
+          "is_correct": false,
+          "motivo_erro": "A Declaração Universal dos Direitos Humanos (ONU, 1948) é o documento normativo mais emblemático da afirmação contemporânea e global dos Direitos Humanos.",
+          "justificativa_correta": "A alternativa correta é a C, pois a Convenção de Viena de 1969 cuida do regime geral dos tratados internacionais, e não de declarações de Direitos Humanos.",
+          "assunto_revisao": "Declaração Universal dos Direitos Humanos (1948)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q85",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q85)",
+      "support_text_html": "",
+      "statement_html": "<p>O Art. 5º, §§ 1º, 2º e 3º da Constituição da República dispôs sobre a relação entre o direito interno e o direito internacional. O Brasil não dispõe, ainda, de um instrumento para a internalização das regras de cumprimento das recomendações e decisões oriundas do Sistema Interamericano de Direitos Humanos, o que, na prática, gera inúmeras dificuldades para o seu adequado e eficiente cumprimento.</p><p>Assinale a opção que indica esse instrumento.</p>",
+      "general_comment_html": "<p>A doutrina de Direito Internacional dos Direitos Humanos denomina <strong>lei-ponte</strong> a legislação interna específica destinada a estabelecer fluxos procedimentais, orçamentários e institucionais claros para o cumprimento automático e efetivo das sentenças da Corte IDH e recomendações da CIDH no Brasil (como previsão de pagamento célere de indenizações sem fila ordinária de precatórios, desconstituição de coisa julgada violadora da CADH e coordenação entre União e entes federados).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Incorporação e Cumprimento de Decisões Internacionais no Brasil",
+          "Lei-ponte e Sistema Interamericano de Direitos Humanos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Lei-ponte.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Lei-ponte' é o instrumento legislativo apontado pela doutrina e por projetos de lei no Congresso Nacional para regulamentar internamente o procedimento de execução célere e coordenada das decisões e recomendações do Sistema Interamericano de Direitos Humanos no Brasil.",
+          "assunto_revisao": "Lei-ponte e execução interna de decisões do SIDH"
+        },
+        {
+          "label": "B",
+          "content_html": "Medida provisória.",
+          "is_correct": false,
+          "motivo_erro": "Medida provisória (art. 62, CF/88) é ato precário para relevância e urgência, além de sofrer vedação expressa para tratar de direito processual penal e processual civil (art. 62, § 1º, I, 'b'), sendo inadequada para disciplinar o cumprimento permanente de decisões internacionais.",
+          "justificativa_correta": "A alternativa correta é a A (Lei-ponte), norma legal específica que conecta o ordenamento jurídico interno ao cumprimento das decisões do SIDH.",
+          "assunto_revisao": "Vedações materiais à medida provisória (art. 62, § 1º, CF/88) vs. lei-ponte"
+        },
+        {
+          "label": "C",
+          "content_html": "Decreto do executivo.",
+          "is_correct": false,
+          "motivo_erro": "Decreto do Poder Executivo possui caráter meramente regulamentar (art. 84, IV, CF/88) e não tem força normativa para criar regras processuais, vincular o Judiciário ou disciplinar obrigações de Estados e Municípios.",
+          "justificativa_correta": "A alternativa correta é a A (Lei-ponte), pois somente lei formal em sentido estrito pode instituir mecanismos processuais e financeiros de execução interna das decisões do SIDH.",
+          "assunto_revisao": "Limites do poder regulamentar (decreto) frente à reserva legal"
+        },
+        {
+          "label": "D",
+          "content_html": "Decreto legislativo para aprovação de convenção ou tratado.",
+          "is_correct": false,
+          "motivo_erro": "O decreto legislativo (art. 49, I, CF/88) serve para o Congresso Nacional aprovar o texto de tratados internacionais antes da ratificação, mas não regulamenta o procedimento interno de execução das sentenças da Corte IDH e recomendações da CIDH.",
+          "justificativa_correta": "A alternativa correta é a A (Lei-ponte), instrumento voltado especificamente à operacionalização interna das decisões do Sistema Interamericano.",
+          "assunto_revisao": "Rito de incorporação de tratados (decreto legislativo) vs. execução de sentenças"
+        },
+        {
+          "label": "E",
+          "content_html": "Resolução do Ministério das Relações Exteriores criando o regimento interno para cumprimento de decisões do Sistema Interamericano.",
+          "is_correct": false,
+          "motivo_erro": "Uma resolução do Ministério das Relações Exteriores é ato administrativo interno daquele órgão ministerial, sem força legal para obrigar o Poder Judiciário, o Ministério Público ou os entes subnacionais a cumprir sentenças internacionais.",
+          "justificativa_correta": "A alternativa correta é a A (Lei-ponte), que corresponde à legislação nacional específica para internalizar e efetivar decisões do SIDH.",
+          "assunto_revisao": "Hierarquia normativa e competência para cumprimento de sentenças da Corte IDH"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q86",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q86)",
+      "support_text_html": "",
+      "statement_html": "<p>Em uma ação penal originária de competência do Supremo Tribunal Federal, alguns réus têm foro por prerrogativa de função, e, outros, não.</p><p>Tendo sido todos julgados pelo STF, você, na qualidade de Defensor(a) Público(a) de um dos réus, que deveria ter sido julgado por Juízo de Primeira Instância, poderia, esgotados todos os recursos internos,</p>",
+      "general_comment_html": "<p>A questão combina dois temas recorrentes do <strong>Sistema Interamericano de Direitos Humanos</strong>: (1) o direito de recorrer da sentença penal condenatória a juiz ou tribunal superior (<strong>duplo grau de jurisdição</strong> — art. 8.2.<em>h</em> da CADH), especialmente sensível quando réu sem foro por prerrogativa é julgado em instância única pelo STF por atração de corréu; e (2) a <strong>porta de entrada do indivíduo no SIDH</strong>: pessoas e defensores não peticionam diretamente à Corte IDH (art. 61.1), devendo formular <strong>denúncia/petição à Comissão Interamericana (CIDH)</strong> (art. 44), podendo ainda requerer <strong>medidas cautelares</strong> à própria Comissão (art. 25 de seu Regulamento).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Sistema Interamericano de Direitos Humanos (CIDH e Corte IDH)",
+          "Direito ao Duplo Grau de Jurisdição (Art. 8.2.h da CADH) e Medidas Cautelares"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "utilizar-se de ação rescisória.",
+          "is_correct": false,
+          "motivo_erro": "A ação rescisória é instituto do Processo Civil, não cabível em matéria penal (em que existe revisão criminal, sob hipóteses taxativas do art. 621 do CPP); além disso, o enunciado pressupõe o esgotamento da jurisdição interna.",
+          "justificativa_correta": "A alternativa correta é a E, pois, esgotados os recursos internos, o indivíduo pode denunciar a violação ao duplo grau de jurisdição (art. 8.2.h da CADH) perante a CIDH e pleitear medidas cautelares.",
+          "assunto_revisao": "Esgotamento dos recursos internos e inaplicabilidade de ação rescisória penal"
+        },
+        {
+          "label": "B",
+          "content_html": "formular pedido de habeas corpus provisório perante a Corte Interamericana de Direitos Humanos.",
+          "is_correct": false,
+          "motivo_erro": "Não existe 'habeas corpus provisório' diretamente perante a Corte IDH, pois indivíduos não têm capacidade postulatória direta (jus standi) para acionar a Corte, devendo submeter o caso inicialmente à CIDH.",
+          "justificativa_correta": "A alternativa correta é a E, visto que a Comissão Interamericana (CIDH) é o órgão competente para receber petições individuais (art. 44 da CADH) e conceder medidas cautelares.",
+          "assunto_revisao": "Ausência de jus standi individual direto na Corte IDH (art. 61.1 da CADH)"
+        },
+        {
+          "label": "C",
+          "content_html": "apresentar solicitação de interpretação à Corte Interamericana de Direitos Humanos.",
+          "is_correct": false,
+          "motivo_erro": "A solicitação de interpretação perante a Corte IDH (art. 67 da CADH) destina-se apenas a esclarecer o sentido ou alcance de uma sentença já proferida pela própria Corte, e não a impugnar decisão do STF.",
+          "justificativa_correta": "A alternativa correta é a E, pois o caminho cabível após o esgotamento interno é apresentar petição à CIDH alegando violação ao art. 8.2.h da CADH.",
+          "assunto_revisao": "Pedido de interpretação de sentença da Corte IDH (art. 67 da CADH)"
+        },
+        {
+          "label": "D",
+          "content_html": "requerer a concessão de medidas cautelares pela Corte Interamericana de Direitos Humanos alegando violação ao duplo grau de jurisdição.",
+          "is_correct": false,
+          "motivo_erro": "Há duplo erro: a Corte IDH adota 'medidas provisórias' (art. 63.2 da CADH) — e não 'medidas cautelares', que são da CIDH — e indivíduos não podem requerê-las diretamente à Corte em caso que ainda não tramita perante ela.",
+          "justificativa_correta": "A alternativa correta é a E, que identifica corretamente a CIDH como destinatária tanto da denúncia individual quanto do pedido de medidas cautelares.",
+          "assunto_revisao": "Diferença entre medidas cautelares (CIDH) e medidas provisórias (Corte IDH)"
+        },
+        {
+          "label": "E",
+          "content_html": "formular denúncia à Comissão Interamericana de Direitos Humanos, alegando violação do direito ao duplo grau de jurisdição, requerendo providências cautelares.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Esgotados os recursos internos, a defesa pode peticionar à Comissão Interamericana de Direitos Humanos (art. 44 da CADH) alegando violação ao duplo grau de jurisdição (art. 8.2.h da CADH, à luz do caso Barreto Leiva vs. Venezuela) e requerer medidas cautelares à própria CIDH.",
+          "assunto_revisao": "Petição individual à CIDH, duplo grau de jurisdição (art. 8.2.h) e medidas cautelares"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q87",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q87)",
+      "support_text_html": "",
+      "statement_html": "<p>A Lei nº 11.340/2006, que cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher, também chamada de “Lei Maria da Penha”, deve sua origem</p>",
+      "general_comment_html": "<p>A <strong>Lei nº 11.340/2006 (Lei Maria da Penha)</strong> é o exemplo mais célebre de impacto do Sistema Interamericano de Direitos Humanos no ordenamento brasileiro. No <strong>Relatório de Mérito nº 54/2001</strong> (Caso 12.051 — <em>Maria da Penha Maia Fernandes vs. Brasil</em>), a <strong>Comissão Interamericana de Direitos Humanos (CIDH)</strong> responsabilizou o Estado brasileiro por negligência, omissão e tolerância em relação à violência doméstica e recomendou a adoção de reformas legislativas e institucionais — cumprindo também a Convenção de Belém do Pará (1994) e o art. 226, § 8º, da CF/88.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Lei Maria da Penha (Lei nº 11.340/2006)",
+          "Caso Maria da Penha Maia Fernandes vs. Brasil na CIDH (Relatório nº 54/2001)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "à iniciativa do Conselho Nacional de Justiça.",
+          "is_correct": false,
+          "motivo_erro": "O Conselho Nacional de Justiça (instalado em 2005) é órgão de controle administrativo e financeiro do Judiciário sem iniciativa legislativa penal e não originou a Lei Maria da Penha.",
+          "justificativa_correta": "A alternativa correta é a D, pois a Lei nº 11.340/2006 originou-se diretamente da recomendação da Comissão Interamericana de Direitos Humanos no Relatório nº 54/2001.",
+          "assunto_revisao": "Origem internacional da Lei Maria da Penha (Relatório nº 54/2001 da CIDH)"
+        },
+        {
+          "label": "B",
+          "content_html": "ao requerimento do Instituto Maria da Penha.",
+          "is_correct": false,
+          "motivo_erro": "O Instituto Maria da Penha foi fundado posteriormente à vigência da lei (em 2009), não tendo sido a causa jurídica ou política de origem da Lei nº 11.340/2006.",
+          "justificativa_correta": "A alternativa correta é a D, porque o marco deflagrador da legislação foi a responsabilização do Brasil e a recomendação da CIDH no Caso 12.051.",
+          "assunto_revisao": "Histórico do Caso Maria da Penha na CIDH (Caso 12.051)"
+        },
+        {
+          "label": "C",
+          "content_html": "ao projeto de lei de iniciativa do Chefe do Executivo.",
+          "is_correct": false,
+          "motivo_erro": "Embora o Poder Executivo tenha encaminhado formalmente o PL nº 4.559/2004 ao Congresso a partir de anteprojeto da sociedade civil, a origem determinante dessa ação estatal foi a recomendação internacional da CIDH no Relatório nº 54/2001.",
+          "justificativa_correta": "A alternativa correta é a D, pois destaca a origem internacional determinante da Lei Maria da Penha: a recomendação da Comissão Interamericana de Direitos Humanos.",
+          "assunto_revisao": "Relatório nº 54/2001 da CIDH e tramitação da Lei nº 11.340/2006"
+        },
+        {
+          "label": "D",
+          "content_html": "à recomendação da Comissão Interamericana de Direitos Humanos.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Lei nº 11.340/2006 resultou diretamente das recomendações da Comissão Interamericana de Direitos Humanos no Relatório nº 54/2001 (Caso Maria da Penha Maia Fernandes vs. Brasil), que condenou o Estado brasileiro por tolerância e omissão diante da violência doméstica.",
+          "assunto_revisao": "Caso Maria da Penha na CIDH e Convenção de Belém do Pará"
+        },
+        {
+          "label": "E",
+          "content_html": "ao projeto de lei apresentado pelo Conselho Nacional de",
+          "is_correct": false,
+          "motivo_erro": "Conselhos nacionais consultivos (como o Conselho Nacional de Direitos Humanos) não possuem iniciativa constitucional de projetos de lei no Congresso Nacional, e a gênese da Lei Maria da Penha reside na recomendação da CIDH.",
+          "justificativa_correta": "A alternativa correta é a D, pois a origem da Lei nº 11.340/2006 está vinculada à recomendação da Comissão Interamericana de Direitos Humanos no Relatório nº 54/2001.",
+          "assunto_revisao": "Iniciativa legislativa vs. origem internacional da Lei Maria da Penha"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q88",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q88)",
+      "support_text_html": "",
+      "statement_html": "<p>Assinale a opção que apresenta a afirmativa que não está entre as medidas provisórias deferidas pela Corte Interamericana de Direitos Humanos em favor dos privados de liberdade do Complexo Prisional do Curado, em Recife.</p>",
+      "general_comment_html": "<p>As <strong>Medidas Provisórias da Corte IDH no Caso do Complexo Prisional do Curado (Recife/PE)</strong> — com destaque para a Resolução de 28 de novembro de 2018 — constituem paradigma internacional no enfrentamento da superlotação carcerária. A Corte determinou: proteção a defensoras/agentes atuantes no caso; execução de Diagnóstico Técnico e Plano de Contingência; proibição de ingresso de novos presos e avaliação por equipe criminológica; e o célebre <strong>cômputo em dobro</strong> de cada dia de pena cumprido nas condições degradantes do Curado. A Corte <strong>não</strong> ordenou a transferência de todo o efetivo carcerário para outras unidades (o que apenas deslocaria a superlotação), nem a adaptação a modelo específico de conselho penitenciário.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Jurisprudência da Corte IDH em face do Brasil",
+          "Medidas Provisórias — Caso Complexo Prisional do Curado (Recife/PE)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A garantia da integridade física e do respeito à vida de duas Defensoras que atuam no caso.",
+          "is_correct": false,
+          "motivo_erro": "A garantia da vida e da integridade pessoal de defensoras e profissionais vinculados à denúncia e atuação no caso efetivamente constou entre as medidas provisórias da Corte IDH — logo não é a exceção pedida.",
+          "justificativa_correta": "A alternativa correta é a E, pois a Corte IDH não determinou a transferência de todo o efetivo carcerário do Curado para outras unidades nem sua reforma segundo modelo do CNPCP.",
+          "assunto_revisao": "Proteção de defensores de direitos humanos nas medidas provisórias da Corte IDH"
+        },
+        {
+          "label": "B",
+          "content_html": "O Estado Brasileiro deve executar imediatamente o Diagnóstico Técnico e o Plano de Contingência para a unidade.",
+          "is_correct": false,
+          "motivo_erro": "A determinação ao Estado brasileiro para executar imediatamente Diagnóstico Técnico e Plano de Contingência para o Complexo do Curado consta expressamente das resoluções da Corte IDH, não sendo a opção incorreta.",
+          "justificativa_correta": "A alternativa correta é a E, uma vez que a Corte IDH não determinou a transferência total dos presos para outras unidades nem adaptação a modelo padrão penitenciário.",
+          "assunto_revisao": "Plano de Contingência no Caso Complexo Prisional do Curado (Corte IDH)"
+        },
+        {
+          "label": "C",
+          "content_html": "A proibição de ingresso de novos privados de liberdade e a criação de equipe criminológica para avaliação dos prognósticos de conduta.",
+          "is_correct": false,
+          "motivo_erro": "A proibição de ingresso de novos presos no Complexo do Curado e a formação de equipe técnica criminológica para avaliação individualizada foram efetivamente ordenadas pela Corte IDH (Resolução de 28/11/2018).",
+          "justificativa_correta": "A alternativa correta é a E, pois é a única medida listada que não foi imposta pela Corte Interamericana no caso do Complexo do Curado.",
+          "assunto_revisao": "Proibição de novas entradas e equipe criminológica no Caso Curado"
+        },
+        {
+          "label": "D",
+          "content_html": "A contagem em dobro de cada dia cumprido na unidade, inclusive para aqueles que foram transferidos para outras unidades, para efeito do cômputo total da pena.",
+          "is_correct": false,
+          "motivo_erro": "A contagem em dobro de cada dia de privação de liberdade cumprido nas condições degradantes do Curado (inclusive quanto ao período lá cumprido por presos depois transferidos) foi a medida mais emblemática da Resolução de 28/11/2018 da Corte IDH.",
+          "justificativa_correta": "A alternativa correta é a E, já que a transferência de toda a população carcerária e adaptação a modelo do CNPCP não integram as medidas provisórias da Corte.",
+          "assunto_revisao": "Cômputo em dobro da pena nas Resoluções da Corte IDH (Curado e Plácido de Sá Carvalho)"
+        },
+        {
+          "label": "E",
+          "content_html": "A transferência de todo o efetivo carcerário para outras unidades e a adaptação do Complexo ao modelo de presídio aprovado pelo Conselho Nacional de Políticas Penais e Penitenciárias.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Corte IDH não ordenou a transferência de todo o efetivo carcerário do Complexo do Curado para outras unidades — medida que apenas deslocaria a superlotação para outros presídios — nem a adaptação a um modelo aprovado pelo CNPCP.",
+          "assunto_revisao": "Medidas Provisórias da Corte IDH no Caso Complexo Prisional do Curado"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q89",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q89)",
+      "support_text_html": "",
+      "statement_html": "<p>Os filmes Argentina, 1985, uma produção argentina, e o filme Ainda estou aqui, produção brasileira, tratam de crimes cometidos durante os períodos de ditadura em ambos os países.</p><p>Assinale a opção que indica, corretamente, um dos obstáculos para as investigações e para a efetiva punição pelos crimes praticados durante tais períodos.</p>",
+      "general_comment_html": "<p>No âmbito da <strong>Justiça de Transição</strong> e da jurisprudência da <strong>Corte Interamericana de Direitos Humanos</strong> (como nos casos <em>Barrios Altos vs. Peru</em>, <em>Gomes Lund vs. Brasil</em> e <em>Vladimir Herzog vs. Brasil</em>), leis de autoanistia, prescrição e foro militar não constituem obstáculos juridicamente válidos frente a crimes contra a humanidade, e o ordenamento admite perícia indireta (art. 167 do CPP). Contudo, na prática investigativa e normativa brasileira — retratada em <em>Ainda estou aqui</em> (caso Rubens Paiva) —, a ocultação dos restos mortais dificulta a materialidade direta e agrava-se pela <strong>ausência, até hoje, do tipo penal autônomo de desaparecimento forçado</strong> no Código Penal brasileiro, em descumprimento às convenções internacionais ratificadas e à sentença do caso <em>Gomes Lund</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Justiça de Transição e Crimes da Ditadura Militar",
+          "Desaparecimento Forçado e Jurisprudência da Corte IDH"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A autoanistia.",
+          "is_correct": false,
+          "motivo_erro": "Segundo a jurisprudência consolidada da Corte IDH (Barrios Altos, Gomes Lund e Herzog), leis de autoanistia carecem de efeitos jurídicos para graves violações de Direitos Humanos; além disso, na Argentina (Argentina, 1985), tais leis foram invalidadas e não impediram as condenações.",
+          "justificativa_correta": "A alternativa correta é a E, pois a ausência frequente de materialidade direta (ocultação de cadáveres) soma-se à lacuna legislativa brasileira quanto ao tipo penal autônomo de desaparecimento forçado.",
+          "assunto_revisao": "Incompatibilidade das leis de autoanistia com a CADH (Corte IDH)"
+        },
+        {
+          "label": "B",
+          "content_html": "A prescrição da pretensão punitiva.",
+          "is_correct": false,
+          "motivo_erro": "Crimes contra a humanidade e graves violações de Direitos Humanos (inclusive o desaparecimento forçado, de natureza permanente) são imprescritíveis segundo o Direito Internacional dos Direitos Humanos e a Corte IDH.",
+          "justificativa_correta": "A alternativa correta é a E, que identifica o obstáculo concreto da ausência de materialidade direta aliado à inexistência do tipo penal de desaparecimento forçado no Brasil.",
+          "assunto_revisao": "Imprescritibilidade dos crimes contra a humanidade e crime permanente"
+        },
+        {
+          "label": "C",
+          "content_html": "A impossibilidade de se utilizar de perícia indireta.",
+          "is_correct": false,
+          "motivo_erro": "Não há impossibilidade de uso de perícia indireta: o ordenamento brasileiro (arts. 158 e 167 do CPP) e a prática da CNV e da Corte IDH admitem expressamente o exame de corpo de delito indireto e a prova testemunhal quando os vestígios desaparecem.",
+          "justificativa_correta": "A alternativa correta é a E, que aponta a dificuldade probatória da materialidade direta somada à falta de tipificação autônoma do desaparecimento forçado no Brasil.",
+          "assunto_revisao": "Corpo de delito indireto (art. 167 do CPP) em investigações de Direitos Humanos"
+        },
+        {
+          "label": "D",
+          "content_html": "A jurisdição especial militar a que são submetidos alguns dos prováveis autores.",
+          "is_correct": false,
+          "motivo_erro": "Na jurisprudência firme da Corte IDH (Durand e Ugarte, Radilla Pacheco, Gomes Lund), a jurisdição penal militar é incompetente para julgar graves violações de Direitos Humanos praticadas contra civis, cabendo o julgamento à Justiça comum.",
+          "justificativa_correta": "A alternativa correta é a E, que destaca a falta comum de materialidade comprovada e a omissão brasileira na tipificação penal do desaparecimento forçado.",
+          "assunto_revisao": "Limites da jurisdição militar frente a violações de Direitos Humanos (Corte IDH)"
+        },
+        {
+          "label": "E",
+          "content_html": "Não há, comumente, materialidade comprovada, o que desafiaria o tipo penal de desaparecimento forçado, ainda inexistente no Brasil.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos crimes das ditaduras, a ocultação dos corpos frequentemente impede a prova direta da materialidade do homicídio, tornando crucial o tipo penal autônomo de desaparecimento forçado (crime permanente), que ainda inexiste na legislação penal brasileira apesar das determinações da Corte IDH.",
+          "assunto_revisao": "Desaparecimento forçado no Direito Internacional e lacuna legislativa no Brasil (Caso Gomes Lund)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q90",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q90)",
+      "support_text_html": "",
+      "statement_html": "<p>Fenômeno recente do Direito brasileiro, alguns casos em trâmite perante o Sistema IDH têm se desdobrado em Arguições de Descumprimento de Preceito Fundamental no âmbito do STF. Essas ADPF têm se tornado, na prática, o cumprimento, pela jurisdição nacional, de decisões da jurisdição internacional.</p><p>Assinale a opção que apresenta exemplos desse fenômeno.</p>",
+      "general_comment_html": "<p>No diálogo jurisdicional entre o <strong>STF</strong> e o <strong>Sistema Interamericano de Direitos Humanos</strong>, destacam-se duas ações emblemáticas de litigância estrutural: a <strong>ADPF 635 (“ADPF das Favelas”)</strong>, diretamente conectada à condenação do Brasil pela Corte IDH no caso <em>Favela Nova Brasília vs. Brasil</em> (letalidade policial, câmeras corporais e planos de redução de danos), e a <strong>ADPF 347 (“ADPF do Sistema Prisional”)</strong>, que reconheceu o Estado de Coisas Inconstitucional nos presídios brasileiros em sintonia com as resoluções do SIDH (casos <em>Curado</em>, <em>Urso Branco</em>, <em>Pedrinhas</em> e <em>Plácido de Sá Carvalho</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Diálogo entre Cortes e Controle de Convencionalidade",
+          "ADPF 635 (ADPF das Favelas) e ADPF 347 (Sistema Prisional)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "ADPF 635 e ADPF 347, conhecidas como ADPF das Favelas e ADPF do Sistema Prisional, respectivamente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A ADPF 635 (ADPF das Favelas, em diálogo com o caso Favela Nova Brasília na Corte IDH) e a ADPF 347 (ADPF do Sistema Prisional, que reconheceu o Estado de Coisas Inconstitucional em sintonia com casos prisionais do SIDH) são os dois maiores exemplos desse fenômeno no STF.",
+          "assunto_revisao": "ADPF 635 (Favelas), ADPF 347 (Sistema Prisional) e diálogo com o SIDH"
+        },
+        {
+          "label": "B",
+          "content_html": "ADPF 124 e ADPF 611, conhecidas como ADPF do Feminicídio e ADPF do Golpe, respectivamente.",
+          "is_correct": false,
+          "motivo_erro": "As numerações e denominações 'ADPF 124 (Feminicídio)' e 'ADPF 611 (Golpe)' são distratores incorretos que não correspondem às ADPFs estruturais ligadas ao cumprimento de decisões do Sistema Interamericano.",
+          "justificativa_correta": "A alternativa correta é a A, que identifica exatamente a ADPF 635 (ADPF das Favelas) e a ADPF 347 (ADPF do Sistema Prisional).",
+          "assunto_revisao": "Principais ADPFs estruturais de Direitos Humanos no STF"
+        },
+        {
+          "label": "C",
+          "content_html": "ADPF 18 e ADPF 702, conhecidas como ADPF dos Precatórios e ADPF das Milícias, respectivamente.",
+          "is_correct": false,
+          "motivo_erro": "ADPF 18 e ADPF 702 com os rótulos 'Precatórios' e 'Milícias' não correspondem às ações emblemáticas do STF vinculadas ao cumprimento de sentenças e medidas do SIDH.",
+          "justificativa_correta": "A alternativa correta é a A, pois ADPF 635 (Favelas) e ADPF 347 (Sistema Prisional) concretizam no âmbito interno parâmetros fixados pelo SIDH.",
+          "assunto_revisao": "Caso Favela Nova Brasília (ADPF 635) e Estado de Coisas Inconstitucional (ADPF 347)"
+        },
+        {
+          "label": "D",
+          "content_html": "ADPF 9 e ADPF 588, conhecidas como ADPF do Regime de Recuperação Fiscal e ADPF das Eleições, respectivamente.",
+          "is_correct": false,
+          "motivo_erro": "ADPF 9 e ADPF 588 ('Regime de Recuperação Fiscal' e 'Eleições') são distratores que não retratam o desdobramento de casos de Direitos Humanos do SIDH no STF.",
+          "justificativa_correta": "A alternativa correta é a A, que aponta corretamente a ADPF 635 (Favelas) e a ADPF 347 (Sistema Prisional).",
+          "assunto_revisao": "Litigância estrutural no STF e cumprimento de decisões da Corte IDH"
+        },
+        {
+          "label": "E",
+          "content_html": "ADPF 212 e ADPF 489, conhecidas como ADPF do Feminicídio e ADPF da Intolerância religiosa, respectivamente.",
+          "is_correct": false,
+          "motivo_erro": "As indicações 'ADPF 212 (Feminicídio)' e 'ADPF 489 (Intolerância religiosa)' são incorretas e não correspondem aos casos clássicos de internalização de decisões do SIDH pelo STF.",
+          "justificativa_correta": "A alternativa correta é a A, referindo-se à ADPF 635 (ADPF das Favelas) e à ADPF 347 (ADPF do Sistema Prisional).",
+          "assunto_revisao": "Jurisprudência estrutural do STF em Direitos Humanos (ADPF 347 e ADPF 635)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q91",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q91)",
+      "support_text_html": "",
+      "statement_html": "<p>A Comissão Nacional da Verdade (CNV), criada pela Lei 12.528/2011 e instituída em 16 de maio de 2012, teve por finalidade apurar graves violações de Direitos Humanos ocorridas entre 18 de setembro de 1946 e 5 de outubro de 1988. Um dos casos mais importantes submetidos à CNV foi o caso do jornalista Vladimir Herzog.</p><p>Sobre o trabalho da Comissão da Verdade, nesse caso, assinale a afirmativa incorreta.</p>",
+      "general_comment_html": "<p>A questão pede a afirmativa <strong>incorreta</strong> sobre o relatório da <strong>Comissão Nacional da Verdade (CNV)</strong> no <strong>Caso Vladimir Herzog</strong>. A CNV não só apurou as circunstâncias da prisão ilegal, tortura e assassinato do jornalista — afastando definitivamente a farsa oficial de suicídio — como <strong>identificou com precisão o local dos crimes</strong> (dependências do DOI-CODI do II Exército, em São Paulo) e <strong>detalhou toda a cadeia de comando</strong>, com nomes e patentes militares, desde os agentes executores até o Presidente da República, o Ministro do Exército e o comando do II Exército. Note que a própria alternativa E confirma que a alternativa D é falsa!</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Comissão Nacional da Verdade (Lei nº 12.528/2011)",
+          "Caso Vladimir Herzog e Responsabilização por Cadeia de Comando"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A CNV concluiu que havia uma política estatal geral de violação de Direitos Humanos.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira (e o enunciado pede a incorreta): a CNV concluiu em seu Relatório Final que as violações de direitos humanos na ditadura integraram uma política estatal sistemática e generalizada.",
+          "justificativa_correta": "A alternativa correta (incorreta sobre a CNV) é a D, pois a CNV identificou detalhadamente o local do crime (DOI-CODI/II Exército em SP), as patentes militares e toda a cadeia de comando.",
+          "assunto_revisao": "Conclusões do Relatório Final da Comissão Nacional da Verdade (CNV)"
+        },
+        {
+          "label": "B",
+          "content_html": "A CNV reconheceu que a Comissão Interamericana teve papel fundamental na obtenção, pela família, de nova certidão de óbito contendo a descrição verdadeira da causa da morte.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira (não é o gabarito): a atuação do Sistema Interamericano (CIDH) foi decisiva para a retificação da certidão de óbito de Vladimir Herzog, passando a constar morte decorrente de lesões e maus-tratos sob custódia estatal.",
+          "justificativa_correta": "A alternativa correta (incorreta sobre a CNV) é a D, já que a CNV apurou com precisão tanto o local dos crimes quanto os agentes, patentes e cadeia de comando.",
+          "assunto_revisao": "Papel da CIDH e da CNV na retificação do óbito de Vladimir Herzog"
+        },
+        {
+          "label": "C",
+          "content_html": "A CNV elaborou relatório circunstanciado da morte do jornalista, contendo dados sobre a tortura a que foi submetido, a descrição dos ferimentos e os métodos empregados.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira (não é o gabarito): a CNV produziu relatório detalhado demonstrando a tortura sofrida por Herzog, a descrição técnica dos ferimentos e a fraude do suposto suicídio.",
+          "justificativa_correta": "A alternativa correta (incorreta sobre a CNV) é a D, pois nega falsamente que a CNV tenha identificado a cadeia de comando, as patentes militares e o local do crime.",
+          "assunto_revisao": "Apuração circunstanciada do Caso Vladimir Herzog pela CNV"
+        },
+        {
+          "label": "D",
+          "content_html": "O relatório foi produzido com laudos indiretos e entrevistas, e, por isso, não conseguiu indicar com detalhes a cadeia de comando do órgão responsável pelos crimes, restando desconhecidos suas patentes militares e o local de prática dos crimes.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (é a afirmativa incorreta pedida)! Contrariamente ao que afirma, a CNV identificou com precisão o local dos crimes (DOI-CODI do II Exército, em São Paulo), os agentes, suas patentes militares e toda a cadeia de comando político-institucional responsável pela morte de Vladimir Herzog.",
+          "assunto_revisao": "Caso Vladimir Herzog — cadeia de comando e DOI-CODI no relatório da CNV"
+        },
+        {
+          "label": "E",
+          "content_html": "Na identificação da autoria, a CNV apontou o Presidente da República, o Ministro do Exército, o Chefe do Estado Maior do II Exército como integrantes da cadeia de comando responsável pela prática dos crimes.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira (inclusive desmentindo a alternativa D): a CNV indicou expressamente na cadeia de comando político-institucional o Presidente da República, o Ministro do Exército e o comando do II Exército.",
+          "justificativa_correta": "A alternativa correta (incorreta sobre a CNV) é a D, por afirmar equivocadamente que restaram desconhecidos a cadeia de comando, as patentes militares e o local do crime.",
+          "assunto_revisao": "Responsabilidade político-institucional na cadeia de comando (CNV)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q92",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q92)",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre o Tribunal Penal Internacional – TPI, assinale a afirmativa incorreta.</p>",
+      "general_comment_html": "<p>O <strong>Tribunal Penal Internacional (TPI)</strong>, instituído pelo <strong>Estatuto de Roma</strong> (Decreto nº 4.388/2002) e constitucionalmente reconhecido no Brasil (art. 5º, § 4º, CF/88), rege-se pelos princípios da <strong>complementaridade</strong> (subsidiário às jurisdições internas), do <strong>juiz natural</strong> (tribunal permanente, superando tribunais <em>ad hoc</em>), da <strong>responsabilidade penal individual</strong> (sem imunidade de cargo oficial — art. 27) e prevê entrega (<em>surrender</em>) e prisão perpétua (art. 77). Contudo, suas decisões <strong>não são autoaplicáveis</strong>: o TPI não dispõe de polícia ou presídios próprios, dependendo da cooperação judiciária e executória dos Estados-Partes (Parte IX do Estatuto).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Tribunal Penal Internacional (TPI — Estatuto de Roma)",
+          "Cooperação Estatal, Complementaridade, Entrega e Responsabilidade Individual"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Suas decisões são obrigatórias e autoaplicáveis.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (é a afirmativa incorreta pedida)! Embora as decisões do TPI sejam juridicamente obrigatórias para os Estados-Partes, elas não são autoaplicáveis, pois o Tribunal não possui força policial nem sistema prisional próprios, dependendo da cooperação dos Estados (Parte IX do Estatuto de Roma) para cumpri-las.",
+          "assunto_revisao": "Cooperação internacional e execução das decisões do TPI (Parte IX do Estatuto de Roma)"
+        },
+        {
+          "label": "B",
+          "content_html": "Seu estatuto prevê a expedição de ordem para entrega de cidadãos ao Tribunal e a pena de prisão perpétua.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira sobre o TPI (não é o gabarito): o Estatuto de Roma prevê expressamente a entrega ('surrender') de pessoas ao Tribunal (art. 89) — distinta da extradição — e a pena de prisão perpétua para crimes de extrema gravidade (art. 77.1.b).",
+          "justificativa_correta": "A alternativa correta (incorreta sobre o TPI) é a A, porque as decisões do TPI dependem de cooperação dos Estados-Partes, não sendo autoaplicáveis.",
+          "assunto_revisao": "Entrega (surrender) vs. extradição e penas no Estatuto de Roma (arts. 77 e 89)"
+        },
+        {
+          "label": "C",
+          "content_html": "O TPI é orientado pelo princípio da complementariedade, segundo o qual a sua jurisdição é subsidiária às jurisdições nacionais.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira (não é o gabarito): pelo princípio da complementaridade (arts. 1º e 17 do Estatuto de Roma), o TPI só atua quando o Estado nacional não puder ou não quiser investigar e julgar genuinamente o crime.",
+          "justificativa_correta": "A alternativa correta (incorreta sobre o TPI) é a A, já que as decisões do Tribunal não têm executoriedade direta/autoaplicável sem o concurso dos Estados.",
+          "assunto_revisao": "Princípio da complementaridade do TPI (arts. 1º e 17 do Estatuto de Roma)"
+        },
+        {
+          "label": "D",
+          "content_html": "Sua instituição evita a criação de tribunais ad hoc pelo Conselho de Segurança da ONU, garantindo o respeito ao princípio do Juiz Natural.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira (não é o gabarito): por ser corte permanente e pré-constituída por tratado, o TPI evita tribunais penais 'ad hoc' criados após os fatos (como ex-Iugoslávia e Ruanda), efetivando o princípio do Juiz Natural.",
+          "justificativa_correta": "A alternativa correta (incorreta sobre o TPI) é a A, pois o TPI carece de aparato coercitivo próprio e suas decisões não são autoaplicáveis.",
+          "assunto_revisao": "Caráter permanente do TPI e princípio do Juiz Natural vs. tribunais ad hoc"
+        },
+        {
+          "label": "E",
+          "content_html": "A responsabilidade penal internacional deve recair sobre os indivíduos, sendo desconsiderados, pelo Tribunal, cargos, prerrogativas e foros.",
+          "is_correct": false,
+          "motivo_erro": "Esta assertiva é verdadeira (não é o gabarito): pelos arts. 25 e 27 do Estatuto de Roma, o TPI julga pessoas físicas (responsabilidade penal individual) e a qualidade oficial (chefe de Estado, imunidade ou foro) é irrelevante perante o Tribunal.",
+          "justificativa_correta": "A alternativa correta (incorreta sobre o TPI) é a A, uma vez que o erro reside em classificar as decisões do TPI como autoaplicáveis.",
+          "assunto_revisao": "Responsabilidade penal individual e irrelevância da qualidade oficial (arts. 25 e 27)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q95",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q95)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação à iniciativa de proposta orçamentária conferida à Defensoria Pública, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.</p><p>( ) A Defensoria Pública do Estado de Pernambuco deve elaborar sua proposta orçamentária atendendo aos seus princípios, às diretrizes e aos limites definidos na lei de diretrizes orçamentárias, encaminhando-a diretamente ao Poder Legislativo para consolidação.</p><p>( ) De acordo com a jurisprudência do Supremo Tribunal Federal, é inconstitucional a redução unilateral pelo Poder Executivo dos orçamentos propostos pela Defensoria Pública, na fase de consolidação do projeto de lei orçamentária anual, quando tenham sido elaborados em obediência às leis de diretrizes orçamentárias e aos ditames da Constituição Federal, cabendo-lhe apenas pleitear ao Poder Legislativo a redução pretendida.</p><p>( ) De acordo com a jurisprudência do Supremo Tribunal Federal, o Poder Executivo possui o dever constitucional de promover o repasse, sob a forma de duodécimos e até o dia 20 de cada mês, da integralidade dos recursos orçamentários destinados a Defensoria Pública, conforme previsão da respectiva Lei Orçamentária Anual.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A autonomia funcional, administrativa e financeira da <strong>Defensoria Pública</strong> (art. 134, § 2º, CF/88) é pilar do acesso à Justiça e da proteção aos grupos vulneráveis. Pela Constituição e jurisprudência pacífica do STF: (1) a proposta orçamentária da Defensoria é encaminhada ao <strong>Poder Executivo</strong> (e não diretamente ao Legislativo) para consolidação no PLOA (Falsa); (2) é <strong>inconstitucional o corte unilateral</strong> pelo Executivo da proposta elaborada dentro dos limites da LDO (ADPF 307 / ADI 5.287 — Verdadeira); e (3) o Executivo tem dever constitucional de repassar os recursos em <strong>duodécimos até o dia 20 de cada mês</strong> (art. 168 da CF/88; ADPF 339 — Verdadeira). Sequência: <strong>F – V – V</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Defensoria Pública e Acesso à Justiça",
+          "Autonomia Orçamentária, Iniciativa da Proposta e Duodécimos (Art. 134, § 2º, e Art. 168 da CF/88)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F – F – V.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao classificar a segunda afirmativa como falsa: o STF (ADPF 307 e ADI 5.287) firmou tese expressa de que o Poder Executivo não pode reduzir unilateralmente a proposta orçamentária da Defensoria elaborada em conformidade com a LDO.",
+          "justificativa_correta": "A alternativa correta é a B (F – V – V), pois apenas a primeira proposição é falsa (o encaminhamento para consolidação faz-se ao Executivo, não diretamente ao Legislativo).",
+          "assunto_revisao": "Vedação de corte unilateral na proposta orçamentária da Defensoria (ADPF 307/STF)"
+        },
+        {
+          "label": "B",
+          "content_html": "F – V – V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! I é Falsa (a proposta orçamentária é enviada ao Poder Executivo para consolidação no PLOA, não diretamente ao Legislativo); II é Verdadeira (STF veda corte unilateral pelo Executivo quando respeitada a LDO); e III é Verdadeira (art. 168 da CF/88 garante repasse integral em duodécimos até o dia 20 de cada mês).",
+          "assunto_revisao": "Autonomia orçamentária da Defensoria Pública e duodécimos (arts. 134, § 2º, e 168, CF/88)"
+        },
+        {
+          "label": "C",
+          "content_html": "V – V – F.",
+          "is_correct": false,
+          "motivo_erro": "Erra na primeira e na terceira afirmativas: a proposta não vai diretamente ao Legislativo (mas ao Executivo para consolidação — Falsa), e o repasse em duodécimos até o dia 20 de cada mês é dever constitucional expresso (art. 168, CF/88 — Verdadeira).",
+          "justificativa_correta": "A alternativa correta é a B (F – V – V), alinhada ao art. 134, § 2º, ao art. 168 da CF/88 e à jurisprudência consolidada do STF.",
+          "assunto_revisao": "Encaminhamento do PLOA e repasse de duodécimos até o dia 20 (art. 168, CF/88)"
+        },
+        {
+          "label": "D",
+          "content_html": "V – F – F.",
+          "is_correct": false,
+          "motivo_erro": "Inverte exatamente todas as três afirmativas: a primeira é falsa (o envio é ao Executivo) e tanto a vedação de corte unilateral pelo Executivo quanto o dever de repasse integral em duodécimos até o dia 20 são verdadeiros segundo o STF.",
+          "justificativa_correta": "A alternativa correta é a B (F – V – V), conforme os arts. 134, § 2º, e 168 da CF/88 e precedentes do STF (ADPF 307 e ADPF 339).",
+          "assunto_revisao": "Jurisprudência do STF sobre autonomia financeira da Defensoria Pública"
+        },
+        {
+          "label": "E",
+          "content_html": "F – V – F.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao marcar a terceira afirmativa como falsa, pois o art. 168 da CF/88 e o STF (ADPF 339) asseguram o dever constitucional do Executivo de repassar integralmente os duodécimos da Defensoria Pública até o dia 20 de cada mês.",
+          "justificativa_correta": "A alternativa correta é a B (F – V – V), pois a segunda e a terceira proposições refletem exatamente a jurisprudência do STF.",
+          "assunto_revisao": "Dever de repasse de duodécimos à Defensoria Pública (art. 168, CF/88; ADPF 339)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q96",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q96)",
+      "support_text_html": "",
+      "statement_html": "<p>Considerando a jurisprudência do Supremo Tribunal Federal em relação à autonomia administrativa da Defensoria Pública, avalie os itens a seguir.</p><p>I. Viola a autonomia administrativa das Defensorias Públicas lei ou ato normativo que promova a vinculação da instituição à estrutura do Poder Executivo.</p><p>II. Ofende a autonomia administrativa das Defensorias Públicas decisão judicial que determine a lotação de Defensor Público em localidade desamparada, em desacordo com os critérios previamente definidos pela própria instituição, desde que observados os critérios do Art. 98, caput, e § 2º dos Atos das Disposições Constitucionais Transitórias (ADCT).</p><p>III. Não viola a autonomia administrativa da Defensoria Pública lei ou ato normativo que determine a destinação de parte do orçamento da instituição ao pagamento de advogados privados contratados por meio de convênios para a prestação de assistência jurídica suplementar.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>A questão sintetiza três precedentes marcantes do <strong>STF</strong> sobre a <strong>autonomia administrativa da Defensoria Pública</strong> (art. 134, §§ 2º e 3º, CF/88): <strong>Item I (Correto)</strong> — é inconstitucional vincular a Defensoria a Secretaria ou estrutura do Poder Executivo (ADI 3.569, ADI 4.056); <strong>Item II (Correto)</strong> — o Judiciário não pode impor lotação de Defensor em comarca contra os critérios institucionais da própria Defensoria, observados os parâmetros do art. 98 do ADCT (RE 887.671 / Tema 847); e <strong>Item III (Incorreto)</strong> — <strong>viola</strong> a autonomia administrativa e financeira lei que obrigue a Defensoria a destinar parte de seu orçamento ao pagamento de advogados privados conveniados (ADI 4.163).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Defensoria Pública e Acesso à Justiça",
+          "Autonomia Administrativa na Jurisprudência do STF (Art. 134, § 2º, CF/88 e Art. 98 do ADCT)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao incluir o item III como correto: na ADI 4.163, o STF decidiu que viola a autonomia administrativa e orçamentária da Defensoria Pública norma que a obrigue a destinar parte de seu orçamento a convênios obrigatórios com advogados privados.",
+          "justificativa_correta": "A alternativa correta é a B (I e II, apenas), pois somente os itens I e II correspondem à jurisprudência consolidada do STF sobre a autonomia da Defensoria Pública.",
+          "assunto_revisao": "Inconstitucionalidade de destinação compulsória do orçamento da Defensoria a advogados privados (ADI 4.163)"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Estão corretos os itens I (vedação de vinculação da Defensoria ao Poder Executivo — ADI 3.569/ADI 4.056) e II (impossibilidade de imposição judicial de lotação de Defensor em desacordo com os critérios da instituição observando o art. 98 do ADCT — Tema 847/STF), enquanto o item III é falso (ADI 4.163).",
+          "assunto_revisao": "Autonomia administrativa da Defensoria Pública no STF (ADI 3.569, ADI 4.163 e Tema 847)"
+        },
+        {
+          "label": "C",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inverte os itens II e III: o item II está correto (Tema 847 do STF sobre lotação de defensores e art. 98 do ADCT), enquanto o item III é falso (destinar compulsoriamente orçamento da Defensoria a advogados privados viola sua autonomia).",
+          "justificativa_correta": "A alternativa correta é a B (I e II, apenas), pois reflete fielmente os precedentes do STF acerca da autonomia institucional da Defensoria Pública.",
+          "assunto_revisao": "Tema 847 do STF (lotação de defensores) vs. ADI 4.163 (convênios com a OAB)"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Exclui o item I (que é verdadeiro, pois a Defensoria tem autonomia constitucional e não se vincula ao Executivo) e inclui indevidamente o item III (que contraria a ADI 4.163 do STF).",
+          "justificativa_correta": "A alternativa correta é a B (I e II, apenas), visto que os itens I e II expressam a jurisprudência firme do STF, enquanto o item III é incorreto.",
+          "assunto_revisao": "Desvinculação da Defensoria Pública do Poder Executivo (art. 134, § 2º, CF/88)"
+        },
+        {
+          "label": "E",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Está incompleta ao descartar o item II, que reproduz exatamente a tese fixada pelo STF no Tema 847 de Repercussão Geral (RE 887.671) quanto à autonomia da Defensoria para definir critérios de lotação de seus membros.",
+          "justificativa_correta": "A alternativa correta é a B (I e II, apenas), abrangendo tanto a vedação de subordinação ao Executivo quanto a autonomia na lotação de defensores.",
+          "assunto_revisao": "Repercussão Geral Tema 847 (RE 887.671) e art. 98 do ADCT"
+        }
+      ]
+    }
+  ]
+}

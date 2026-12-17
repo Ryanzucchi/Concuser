@@ -1,0 +1,1568 @@
+{
+  "discipline": "Noções de Gestão de Pessoas",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_ana_ti-q23",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q23)",
+      "support_text_html": "",
+      "statement_html": "<p>A gestão de desempenho compreende planejamento, organização, supervisão e controle para entregar excelentes resultados.</p><p>Assinale a opção que apresenta, corretamente, os processos da gestão de desempenho e respectivas funções típicas.</p>",
+      "general_comment_html": "<p>A <strong>gestão de desempenho</strong> estrutura-se em quatro processos interdependentes: <strong>planejamento</strong> (fixação de objetivos, metas e definição de planos), <strong>organização</strong> (implementação, alocação de recursos e infraestrutura de trabalho), <strong>supervisão/direção</strong> (comunicação, liderança e orientação da equipe) e <strong>controle</strong> (monitoramento por indicadores de desempenho, avaliação de resultados e criação de valor).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Gestão de Desempenho",
+          "Processos e Funções da Gestão de Desempenho"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Planejamento: fixação de objetivos e definição de planos. Organização: implementação e infraestrutura de trabalho. Supervisão: comunicação e orientação para equipe. Controle: indicadores de desempenho e criação de valor.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A alternativa A associa adequadamente cada processo à sua função típica: planejamento (objetivos e planos), organização (implementação e infraestrutura), supervisão (comunicação e orientação da equipe) e controle (indicadores de desempenho e criação de valor).",
+          "assunto_revisao": "Processos da gestão de desempenho (planejamento, organização, supervisão e controle)"
+        },
+        {
+          "label": "B",
+          "content_html": "Planejamento: criação de valor. Organização: alocação de recursos. Supervisão: fixação de objetivos. Controle: implementação de sistemas de informação.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa inverte as funções clássicas: fixação de objetivos pertence ao planejamento (não à supervisão), criação de valor decorre da entrega controlada de resultados e a implementação de sistemas de informação vincula-se à organização/infraestrutura, não ao controle.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que alinha corretamente planejamento a objetivos/planos, organização a infraestrutura, supervisão a comunicação/orientação e controle a indicadores.",
+          "assunto_revisao": "Distinção entre planejamento, organização, supervisão e controle"
+        },
+        {
+          "label": "C",
+          "content_html": "Planejamento: definição de metas e planos de trabalho. Organização: execução de tarefas e controle de resultados. Supervisão: análise de competências. Controle: comunicação com a equipe.",
+          "is_correct": false,
+          "motivo_erro": "O controle de resultados pertence à etapa de controle, e não à organização; além disso, a comunicação com a equipe é função típica da supervisão/direção, não do controle.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, pois posiciona a comunicação e orientação da equipe na supervisão e os indicadores de desempenho na etapa de controle.",
+          "assunto_revisao": "Funções administrativas aplicadas à gestão de desempenho"
+        },
+        {
+          "label": "D",
+          "content_html": "Planejamento: avaliação de competências. Organização: gestão de pessoas. Supervisão: avaliação de resultados. Controle: treinamento e desenvolvimento.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa troca as funções de quase todos os processos: avaliação de resultados é função típica do controle (não da supervisão), e treinamento e desenvolvimento pertencem à capacitação, não definindo o processo de controle.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que apresenta a correspondência exata entre os quatro processos da gestão de desempenho e suas funções gerenciais clássicas.",
+          "assunto_revisao": "Etapas da gestão de desempenho e funções gerenciais"
+        },
+        {
+          "label": "E",
+          "content_html": "Planejamento: distribuição de tarefas. Organização: análise de indicadores. Supervisão: criação de métricas. Controle: gestão de sistemas de informação.",
+          "is_correct": false,
+          "motivo_erro": "A distribuição de tarefas é atribuição da organização (não do planejamento), enquanto a análise de indicadores e a definição de métricas integram o controle e o planejamento, e não a organização e a supervisão.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que relaciona corretamente o planejamento à fixação de objetivos e planos e o controle ao uso de indicadores de desempenho.",
+          "assunto_revisao": "Alinhamento entre indicadores de desempenho e função de controle"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q24",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q24)",
+      "support_text_html": "",
+      "statement_html": "<p>A Gestão por Projetos organiza esforços temporários para atingir objetivos definidos, com uso de metodologias e ferramentas que garantem planejamento, execução, controle e encerramento alinhados às metas organizacionais.</p><p>Assinale a opção que apresenta, corretamente, o documento que sintetiza as condições e os parâmetros-chave para o projeto e estabelece a estrutura para o desenvolvimento de um plano-base para a sua realização.</p>",
+      "general_comment_html": "<p>Na <strong>gestão de projetos</strong> (PMBOK), o <strong>Termo de Abertura do Projeto (TAP)</strong> — ou <em>Project Charter</em> — é o documento emitido na iniciação que autoriza formalmente a existência do projeto, concede autoridade ao gerente para aplicar recursos organizacionais e sintetiza as condições, premissas, restrições e parâmetros-chave que estruturam o desenvolvimento do plano-base.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Gestão por Projetos",
+          "Termo de Abertura do Projeto (TAP)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Síntese de plano-base.",
+          "is_correct": false,
+          "motivo_erro": "'Síntese de plano-base' não é um artefato formal reconhecido nas metodologias de gestão de projetos para autorizar o projeto e estabelecer suas condições e parâmetros iniciais.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: o Termo de Abertura do Projeto (TAP) é o documento oficial que formaliza as condições iniciais e os parâmetros-chave do projeto.",
+          "assunto_revisao": "Documentos de iniciação na gestão de projetos (PMBOK)"
+        },
+        {
+          "label": "B",
+          "content_html": "Pedido de proposta de cliente.",
+          "is_correct": false,
+          "motivo_erro": "O Pedido de Proposta de Cliente (RFP — Request for Proposal) é um documento utilizado em processos de aquisição para solicitar propostas a fornecedores externos, não para formalizar a estrutura interna do projeto.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: o Termo de Abertura (Project Charter) é o artefato que sintetiza os parâmetros-chave e embasa o plano de gerenciamento do projeto.",
+          "assunto_revisao": "Diferença entre documentos de aquisição (RFP) e Termo de Abertura"
+        },
+        {
+          "label": "C",
+          "content_html": "Termo de abertura.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Termo de Abertura do Projeto (TAP) é o documento de iniciação que formaliza o projeto, sintetiza objetivos, restrições, premissas e parâmetros-chave e estabelece a estrutura para elaborar o plano-base.",
+          "assunto_revisao": "Termo de Abertura do Projeto (Project Charter)"
+        },
+        {
+          "label": "D",
+          "content_html": "Escopo do projeto.",
+          "is_correct": false,
+          "motivo_erro": "O escopo do projeto (ou declaração do escopo) detalha as entregas e o trabalho necessário para realizá-las durante o planejamento, sendo desenvolvido a partir das diretrizes previamente fixadas no Termo de Abertura.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: antes do detalhamento do escopo, é o Termo de Abertura que estabelece as condições e parâmetros-chave iniciais do projeto.",
+          "assunto_revisao": "Diferença entre Termo de Abertura e Declaração do Escopo"
+        },
+        {
+          "label": "E",
+          "content_html": "Termo de encerramento.",
+          "is_correct": false,
+          "motivo_erro": "O Termo de Encerramento é emitido apenas na fase final para formalizar a conclusão do projeto ou fase e a aceitação das entregas, não servindo para estruturar o plano-base inicial.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: a definição da estrutura inicial e dos parâmetros-chave ocorre na iniciação, por meio do Termo de Abertura do Projeto.",
+          "assunto_revisao": "Ciclo de vida do projeto: iniciação vs. encerramento"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q25",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q25)",
+      "support_text_html": "",
+      "statement_html": "<p>A Gestão de Riscos busca identificar, analisar e mitigar ameaças potenciais, garantindo a resiliência e a sustentabilidade da organização.</p><p>Assinale a opção que apresenta, corretamente, o risco de conformidade.</p>",
+      "general_comment_html": "<p>Na <strong>gestão de riscos</strong> (ISO 31000 / COSO ERM), o <strong>risco de conformidade</strong> (<em>compliance</em>) corresponde à probabilidade de sanções legais ou regulatórias, perdas financeiras ou danos reputacionais decorrentes do descumprimento de leis, normas, regulamentos e políticas internas ou externas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Gestão de Riscos",
+          "Risco de Conformidade (Compliance)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Trata-se do risco de perdas financeiras geradas por falhas tecnológicas, como interrupções em sistemas e ataques cibernéticos.",
+          "is_correct": false,
+          "motivo_erro": "A descrição refere-se ao risco tecnológico ou cibernético (uma vertente do risco operacional de TI), ligado à disponibilidade e segurança de sistemas, e não ao risco de conformidade normativa.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, que define com precisão o risco de conformidade como a probabilidade de perdas pelo descumprimento de leis, normas e regulamentos.",
+          "assunto_revisao": "Classificação de riscos: risco tecnológico/operacional vs. conformidade"
+        },
+        {
+          "label": "B",
+          "content_html": "Representa a probabilidade de perdas decorrentes do não cumprimento de leis, normas e regulamentos, internos ou externos, podendo afetar financeiramente a organização.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O risco de conformidade (compliance) representa justamente a exposição a perdas financeiras, sanções ou prejuízos decorrentes da inobservância de leis, normas e regulamentos internos ou externos.",
+          "assunto_revisao": "Conceito de risco de conformidade (compliance)"
+        },
+        {
+          "label": "C",
+          "content_html": "Refere-se ao risco associado à variação de mercado e às flutuações cambiais, que impactam diretamente o desempenho financeiro da organização.",
+          "is_correct": false,
+          "motivo_erro": "Variações de mercado e flutuações cambiais caracterizam o risco de mercado (risco financeiro), e não o risco de conformidade com obrigações legais ou regulamentares.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, pois o risco de conformidade trata do não cumprimento de leis, normas e regulamentos internos ou externos.",
+          "assunto_revisao": "Tipologia de riscos: risco de mercado vs. risco de conformidade"
+        },
+        {
+          "label": "D",
+          "content_html": "Diz respeito aos riscos operacionais relacionados à má alocação de recursos humanos e à deficiência na comunicação interna.",
+          "is_correct": false,
+          "motivo_erro": "Má alocação de recursos humanos e falhas na comunicação interna são exemplos típicos de risco operacional ligado a pessoas e processos, não definindo o risco de conformidade.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, que vincula o risco de conformidade ao descumprimento de leis, normas e regulamentos aplicáveis à organização.",
+          "assunto_revisao": "Risco operacional vs. risco de conformidade na gestão pública"
+        },
+        {
+          "label": "E",
+          "content_html": "Está ligado exclusivamente à gestão de contratos e ao descumprimento de cláusulas contratuais por parte de fornecedores terceirizados.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa restringe indevidamente o conceito ao usar o advérbio 'exclusivamente' e limitá-lo a contratos de fornecedores terceirizados, quando o risco de conformidade abrange todo o arcabouço legal, regulatório e normativo interno e externo.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, porque abrange o descumprimento geral de leis, normas e regulamentos internos ou externos, sem restrição indevida a contratos terceirizados.",
+          "assunto_revisao": "Abrangência do risco de conformidade (normas internas e externas)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q26",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q26)",
+      "support_text_html": "",
+      "statement_html": "<p>Um legitimado à deflagração do controle concentrado de constitucionalidade perante o Supremo Tribunal Federal ajuizou Ação Direta de Inconstitucionalidade (ADI), tendo por objeto a Medida Provisória n.° X (MPX), que veio a ser convertida na Lei n.° Y (LY) enquanto o processo objetivo ainda estava em tramitação, isto sem que fossem promovidas alterações substanciais no seu conteúdo.</p><p>Em relação à ADI, à luz da sistemática vigente, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>Segundo a jurisprudência atual do <strong>Supremo Tribunal Federal (STF)</strong> (ex.: ADI 6.928 e ADI 7.094), a conversão de Medida Provisória em lei <strong>sem alteração substancial de conteúdo</strong> durante o trâmite de Ação Direta de Inconstitucionalidade (ADI) <strong>não acarreta prejudicialidade superveniente</strong> nem perda de objeto, devendo a ação ser conhecida no mérito independentemente de aditamento da petição inicial.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Controle de Constitucionalidade",
+          "ADI e Medida Provisória Convertida em Lei"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Ela perdeu o seu objeto, devendo ser extinta.",
+          "is_correct": false,
+          "motivo_erro": "A ADI só perde o objeto se a Medida Provisória for rejeitada, perder eficácia pelo decurso do prazo sem conversão ou sofrer alteração substancial de conteúdo na lei de conversão, o que não ocorreu no caso.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: havendo continuidade normativa sem alteração substancial, não há prejudicialidade superveniente e a ADI prossegue para julgamento do mérito.",
+          "assunto_revisao": "Perda de objeto e continuidade normativa no controle concentrado"
+        },
+        {
+          "label": "B",
+          "content_html": "Ela somente não será extinta se houver aditamento da petição inicial.",
+          "is_correct": false,
+          "motivo_erro": "Embora esse tenha sido o entendimento tradicional do STF no passado, a Corte superou a exigência de aditamento formal quando a conversão da Medida Provisória em lei não altera substancialmente o conteúdo impugnado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: conforme a orientação atual do STF, dispensa-se o aditamento e conhece-se o mérito da ADI quando não há alteração substancial na conversão em lei.",
+          "assunto_revisao": "Evolução jurisprudencial do STF sobre aditamento em ADI contra MP"
+        },
+        {
+          "label": "C",
+          "content_html": "Ela deve ser conhecida no mérito, em razão da ausência de prejudicialidade superveniente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! De acordo com a jurisprudência atual do STF, a conversão de Medida Provisória em lei sem alterações substanciais preserva a unidade normativa do ato impugnado, afastando a prejudicialidade superveniente e impondo o conhecimento do mérito da ADI.",
+          "assunto_revisao": "ADI contra Medida Provisória convertida em lei sem alteração substancial"
+        },
+        {
+          "label": "D",
+          "content_html": "Ela somente não será extinta se a conversão na LY ocorreu em momento posterior à apresentação das informações.",
+          "is_correct": false,
+          "motivo_erro": "O momento processual da apresentação das informações pelos órgãos requeridos não é requisito legal nem jurisprudencial para manter o prosseguimento da ADI; o critério decisivo é a manutenção substancial do conteúdo.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: basta que a conversão ocorra sem alteração substancial de conteúdo para afastar a prejudicialidade superveniente e julgar o mérito da ação.",
+          "assunto_revisao": "Requisitos de prosseguimento da ADI após conversão de MP em lei"
+        },
+        {
+          "label": "E",
+          "content_html": "Ela deve ser apensada, para julgamento conjunto, à ADI que deve ser ajuizada para a análise da constitucionalidade da LY.",
+          "is_correct": false,
+          "motivo_erro": "Não existe exigência de ajuizar uma segunda ADI específica contra a lei de conversão nem de apensamento, pois a ADI original permanece apta a impugnar a norma convertida sem alteração substancial.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: a própria ADI já ajuizada deve ser julgada no mérito por ausência de prejudicialidade superveniente, dispensando nova ação.",
+          "assunto_revisao": "Economia processual e continuidade normativa na ADI"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q27",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q27)",
+      "support_text_html": "",
+      "statement_html": "<p>A posse dar-se-á pela assinatura do respectivo termo, no qual deverão constar as atribuições, os deveres, as responsabilidades e os direitos inerentes ao cargo ocupado, que não poderão ser alterados unilateralmente, por qualquer das partes, ressalvados os atos de ofício previstos em lei.</p><p>Sobre a posse, considerando as disposições da Lei n.° 8.112/1990, analise as afirmativas a seguir.</p><p>I. A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.</p><p>II. A posse poderá se dar mediante procuração específica.</p><p>III. No ato da posse, o servidor apresentará declaração de bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>art. 13 da Lei nº 8.112/1990</strong> disciplina a posse no serviço público federal: ocorre no prazo de <strong>30 dias</strong> contados da publicação do ato de provimento (§ 1º), pode dar-se mediante <strong>procuração específica</strong> (§ 3º) e exige no ato a apresentação de <strong>declaração de bens e valores</strong> e de <strong>declaração quanto ao exercício ou não de outro cargo, emprego ou função pública</strong> (§ 5º).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Regime Jurídico dos Servidores Públicos (Lei nº 8.112/1990)",
+          "Posse em Cargo Público"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa exclui indevidamente as afirmativas II e III, que também correspondem literalmente ao texto do art. 13, §§ 3º e 5º, da Lei nº 8.112/1990.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois todas as três afirmativas (I, II e III) reproduzem corretamente os §§ 1º, 3º e 5º do art. 13 da Lei nº 8.112/1990.",
+          "assunto_revisao": "Posse na Lei nº 8.112/1990 (art. 13, §§ 1º, 3º e 5º)"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa deixa de fora a afirmativa III, que é verdadeira e está prevista expressamente no art. 13, § 5º, da Lei nº 8.112/1990 sobre declaração de bens e acumulação de cargos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, porque a exigência das declarações no ato da posse (item III) soma-se corretamente ao prazo de 30 dias (item I) e à procuração específica (item II).",
+          "assunto_revisao": "Documentos obrigatórios no ato da posse (Lei nº 8.112/1990)"
+        },
+        {
+          "label": "C",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa omite a afirmativa II, incorrendo em erro porque o art. 13, § 3º, da Lei nº 8.112/1990 autoriza expressamente a posse mediante procuração específica (diferentemente do exercício, que é personalíssimo).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, visto que os itens I, II e III estão todos em perfeita conformidade com o art. 13 da Lei nº 8.112/1990.",
+          "assunto_revisao": "Posse por procuração específica vs. entrada em exercício"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa desconsidera a afirmativa I, que é verdadeira, pois o prazo legal para a posse é exatamente de trinta dias contados da publicação do ato de provimento (art. 13, § 1º).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois todas as três proposições (I, II e III) reproduzem literalmente a disciplina legal da posse na Lei nº 8.112/1990.",
+          "assunto_revisao": "Prazos de posse e exercício na Lei nº 8.112/1990"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Os itens I, II e III reproduzem integralmente o art. 13 da Lei nº 8.112/1990: prazo de 30 dias da publicação do ato de provimento (§ 1º), possibilidade de procuração específica (§ 3º) e apresentação das declarações de bens/valores e de exercício de outro cargo/emprego/função (§ 5º).",
+          "assunto_revisao": "Regras da posse no Regime Jurídico Único (Lei nº 8.112/1990)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q28",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q28)",
+      "support_text_html": "",
+      "statement_html": "<p>Contrato intermitente é aquele no qual a prestação de serviços, com subordinação, não é contínua, ocorrendo com alternância de períodos de prestação de serviços e de inatividade, determinado em horas, dias ou meses.</p><p>Das categorias profissionais listadas a seguir, assinale aquela que a CLT excluiu do contrato intermitente.</p>",
+      "general_comment_html": "<p>Conforme o <strong>art. 443, § 3º, da CLT</strong> (incluído pela Reforma Trabalhista — Lei nº 13.467/2017), o contrato de trabalho intermitente aplica-se independentemente do tipo de atividade do empregado e do empregador, <strong>exceto para os aeronautas</strong>, que são regidos por legislação própria (Lei nº 13.475/2017).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Direito do Trabalho (CLT)",
+          "Contrato de Trabalho Intermitente"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Metalúrgicos.",
+          "is_correct": false,
+          "motivo_erro": "Os metalúrgicos não foram excluídos pela CLT do regime de trabalho intermitente, podendo celebrar esse tipo de contrato desde que observados os requisitos legais.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois o art. 443, § 3º, da CLT excepciona exclusivamente os aeronautas do contrato de trabalho intermitente.",
+          "assunto_revisao": "Contrato de trabalho intermitente (art. 443, § 3º, da CLT)"
+        },
+        {
+          "label": "B",
+          "content_html": "Aeroviários.",
+          "is_correct": false,
+          "motivo_erro": "Atenção à pegadinha clássica: aeroviários são os trabalhadores em terra que exercem serviços auxiliares de transporte aéreo, e não se confundem com os aeronautas (tripulantes de aeronaves), única categoria excluída pela CLT.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: a exceção expressa do art. 443, § 3º, da CLT recai sobre os aeronautas (regidos por lei própria), e não sobre os aeroviários.",
+          "assunto_revisao": "Distinção entre aeronautas e aeroviários na CLT"
+        },
+        {
+          "label": "C",
+          "content_html": "Comerciários.",
+          "is_correct": false,
+          "motivo_erro": "Os comerciários não sofrem vedação legal ao contrato intermitente, sendo inclusive uma categoria em que a modalidade é frequentemente utilizada em períodos de maior demanda.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, uma vez que apenas os aeronautas foram expressamente excluídos pelo art. 443, § 3º, da CLT.",
+          "assunto_revisao": "Abrangência do contrato intermitente na Reforma Trabalhista"
+        },
+        {
+          "label": "D",
+          "content_html": "Engenheiros.",
+          "is_correct": false,
+          "motivo_erro": "Os engenheiros não constam na exceção prevista pelo art. 443, § 3º, da CLT, podendo ser contratados na modalidade intermitente.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, porque a CLT ressalva expressamente apenas os aeronautas em razão de sua legislação profissional específica.",
+          "assunto_revisao": "Exceção legal ao contrato de trabalho intermitente"
+        },
+        {
+          "label": "E",
+          "content_html": "Aeronautas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O art. 443, § 3º, da CLT dispõe expressamente que o trabalho intermitente se aplica independentemente da atividade do empregado e do empregador, exceto para os aeronautas, regidos por legislação própria.",
+          "assunto_revisao": "Contrato intermitente e exclusão dos aeronautas (CLT, art. 443, § 3º)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q29",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q29)",
+      "support_text_html": "",
+      "statement_html": "<p>O contrato de trabalho está sujeito a causas suspensivas e interruptivas.</p><p>Das opções listadas a seguir, assinale aquela que, de acordo com a norma de regência, exibe uma causa de interrupção e uma de suspensão do contrato de trabalho, nessa ordem.</p>",
+      "general_comment_html": "<p>Na <strong>interrupção</strong> do contrato de trabalho, cessa a prestação de serviços, mas mantêm-se o pagamento de salários e a contagem de tempo de serviço (ex.: férias e faltas justificadas do art. 473 da CLT). Na <strong>suspensão</strong>, cessam tanto a prestação de serviços quanto o pagamento de salários e a contagem de tempo de serviço (ex.: aposentadoria por incapacidade permanente — art. 475 da CLT —, licença não remunerada e suspensão disciplinar).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Direito do Trabalho (CLT)",
+          "Interrupção e Suspensão do Contrato de Trabalho"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Férias e aposentadoria por incapacidade permanente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As férias constituem causa de interrupção (há pagamento de remuneração e contagem de tempo de serviço), enquanto a aposentadoria por incapacidade permanente é causa de suspensão do contrato de trabalho, nos termos do art. 475 da CLT.",
+          "assunto_revisao": "Interrupção (férias) e suspensão (aposentadoria por incapacidade) na CLT"
+        },
+        {
+          "label": "B",
+          "content_html": "Suspensão disciplinar do empregado e faltas justificadas.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa inverte a ordem solicitada: a suspensão disciplinar é causa de suspensão do contrato (sem salário), enquanto faltas justificadas (art. 473 da CLT) são causas de interrupção.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que apresenta exatamente uma hipótese de interrupção (férias) seguida de uma hipótese de suspensão (aposentadoria por incapacidade permanente).",
+          "assunto_revisao": "Diferença entre suspensão disciplinar e faltas justificadas"
+        },
+        {
+          "label": "C",
+          "content_html": "Licença não remunerada e doação voluntária de sangue.",
+          "is_correct": false,
+          "motivo_erro": "A ordem também está invertida: a licença não remunerada suspende o contrato de trabalho, ao passo que a doação voluntária de sangue (art. 473, IV, da CLT) configura interrupção remunerada.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que respeita a sequência pedida no enunciado: primeiro uma causa de interrupção (férias) e depois uma causa de suspensão (aposentadoria por incapacidade).",
+          "assunto_revisao": "Licença não remunerada vs. faltas justificadas (art. 473 da CLT)"
+        },
+        {
+          "label": "D",
+          "content_html": "Ausência em virtude de casamento e ausência em razão de falecimento do cônjuge.",
+          "is_correct": false,
+          "motivo_erro": "Ambas as hipóteses listadas — ausência por casamento (art. 473, II) e ausência por falecimento do cônjuge (art. 473, I) — são causas de interrupção do contrato, não havendo causa de suspensão.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, única opção que combina, na ordem correta, uma causa de interrupção (férias) com uma de suspensão (aposentadoria por incapacidade permanente).",
+          "assunto_revisao": "Rol de hipóteses de interrupção do art. 473 da CLT"
+        },
+        {
+          "label": "E",
+          "content_html": "Incapacidade do empregado durante dez dias e, quando tiver que comparecer a juízo, pelo tempo que se fizer necessário.",
+          "is_correct": false,
+          "motivo_erro": "As duas situações são causas de interrupção: nos primeiros 15 dias de afastamento por incapacidade (logo, durante dez dias), o empregador paga o salário, e o comparecimento a juízo é falta justificada remunerada pelo art. 473, VIII, da CLT.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, pois traz férias (interrupção) e aposentadoria por incapacidade permanente (suspensão), exatamente na ordem exigida.",
+          "assunto_revisao": "Afastamento por doença (até 15 dias vs. após 15 dias) na CLT"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q30",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q30)",
+      "support_text_html": "",
+      "statement_html": "<p>Dos direitos listados a seguir, assinale aquele que foi extinto pela Lei n.° 13.467/2017, conhecida como Reforma Trabalhista.</p>",
+      "general_comment_html": "<p>A <strong>Reforma Trabalhista (Lei nº 13.467/2017)</strong> alterou o <strong>art. 58, § 2º, da CLT</strong> para estabelecer que o tempo de deslocamento entre a residência e a efetiva ocupação do posto de trabalho (e retorno), ainda que em transporte fornecido pelo empregador, não é computado na jornada de trabalho — extinguindo, assim, as <strong>horas <em>in itinere</em></strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Direito do Trabalho (CLT)",
+          "Reforma Trabalhista (Lei nº 13.467/2017) e Jornada de Trabalho"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Horas de sobreaviso.",
+          "is_correct": false,
+          "motivo_erro": "As horas de sobreaviso não foram extintas pela Reforma Trabalhista; continuam previstas no art. 244, § 2º, da CLT e na Súmula 428 do TST, remuneradas à razão de 1/3 da hora normal.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois foram as horas in itinere que deixaram de integrar a jornada de trabalho com a nova redação do art. 58, § 2º, da CLT.",
+          "assunto_revisao": "Tempo à disposição, sobreaviso e prontidão na CLT"
+        },
+        {
+          "label": "B",
+          "content_html": "Adicional de transferência.",
+          "is_correct": false,
+          "motivo_erro": "O adicional de transferência permanece plenamente vigente no art. 469, § 3º, da CLT, devido no percentual mínimo de 25% nas transferências provisórias do empregado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: a Lei nº 13.467/2017 suprimiu o direito às horas in itinere ao modificar o art. 58, § 2º, da CLT.",
+          "assunto_revisao": "Adicional de transferência e alterações da Reforma Trabalhista"
+        },
+        {
+          "label": "C",
+          "content_html": "Horas in itinere.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Lei nº 13.467/2017 deu nova redação ao art. 58, § 2º, da CLT, determinando que o tempo de deslocamento residência-trabalho-residência não é mais computado na jornada por não configurar tempo à disposição do empregador, extinguindo as horas in itinere.",
+          "assunto_revisao": "Extinção das horas in itinere pela Lei nº 13.467/2017"
+        },
+        {
+          "label": "D",
+          "content_html": "Horas de prontidão.",
+          "is_correct": false,
+          "motivo_erro": "As horas de prontidão continuam previstas no art. 244, § 3º, da CLT, sendo remuneradas à razão de 2/3 do salário-hora normal, não tendo sido revogadas pela Reforma Trabalhista.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, visto que o instituto efetivamente extinto pela Lei nº 13.467/2017 foi o cômputo das horas in itinere na jornada de trabalho.",
+          "assunto_revisao": "Horas de prontidão vs. horas in itinere na CLT"
+        },
+        {
+          "label": "E",
+          "content_html": "Salário-família.",
+          "is_correct": false,
+          "motivo_erro": "O salário-família é benefício previdenciário assegurado constitucionalmente (art. 7º, XII, CF/88) e disciplinado na Lei nº 8.213/1991, permanecendo vigente após a Reforma Trabalhista.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, já que a Reforma Trabalhista extinguiu as horas in itinere no art. 58, § 2º, da CLT, sem extinguir o salário-família.",
+          "assunto_revisao": "Direitos trabalhistas preservados e alterados pela Lei nº 13.467/2017"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_adm-q45",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – Administrativa (Q45)",
+      "support_text_html": "",
+      "statement_html": "<p>A gestão de desempenho é um processo contínuo e estratégico que busca alinhar os objetivos individuais e organizacionais, monitorar resultados e promover melhorias para alcançar a eficiência e a eficácia nas atividades realizadas.</p><p>Assinale a opção que descreve, corretamente, uma etapa do processo de gestão de desempenho.</p>",
+      "general_comment_html": "<p>A <strong>gestão de desempenho</strong> opera como um ciclo contínuo, sistêmico e interdependente composto, em síntese, por <strong>planejamento do desempenho</strong> (definição de objetivos, metas e recursos), <strong>condução/acompanhamento</strong> (liderança, supervisão, definição de requisitos, <em>coaching</em> e <em>mentoring</em>) e <strong>revisão/avaliação</strong> (mensuração de resultados, <em>feedback</em> e planos de desenvolvimento).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Gestão de Desempenho",
+          "Etapas do Ciclo de Gestão de Desempenho"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A gestão de desempenho começa diretamente com a revisão do desempenho, que organiza os resultados e fornece feedback antes da definição de objetivos organizacionais.",
+          "is_correct": false,
+          "motivo_erro": "A gestão de desempenho não começa pela revisão: sua primeira etapa é o planejamento, no qual se definem objetivos, metas e critérios antes de acompanhar e revisar resultados.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois descreve fielmente a etapa de condução do desempenho (liderança, supervisão, requisitos, coaching e mentoring).",
+          "assunto_revisao": "Sequência das etapas do ciclo de gestão de desempenho"
+        },
+        {
+          "label": "B",
+          "content_html": "O planejamento do desempenho envolve o foco nos resultados alcançados anteriormente, desconsiderando a articulação de objetivos e a organização de recursos.",
+          "is_correct": false,
+          "motivo_erro": "Ao contrário do afirmado, o planejamento do desempenho concentra-se justamente na articulação de objetivos individuais e organizacionais, no estabelecimento de metas futuras e na organização dos recursos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, que retrata corretamente as atividades de suporte e acompanhamento próprias da etapa de condução do desempenho.",
+          "assunto_revisao": "Etapa de planejamento na gestão de desempenho"
+        },
+        {
+          "label": "C",
+          "content_html": "A revisão do desempenho tem como principal objetivo redefinir os objetivos organizacionais, sem relação direta com planos de desenvolvimento ou feedback dos resultados.",
+          "is_correct": false,
+          "motivo_erro": "A revisão do desempenho possui relação direta com o fornecimento de feedback, a análise dos resultados alcançados e a elaboração de planos de desenvolvimento e melhoria contínua.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois somente ela descreve sem distorções uma etapa do processo (a condução do desempenho por meio de liderança, coaching e mentoring).",
+          "assunto_revisao": "Papel do feedback e dos planos de desenvolvimento na revisão de desempenho"
+        },
+        {
+          "label": "D",
+          "content_html": "O processo de gestão de desempenho é linear, e as etapas não possuem relação entre si, sendo executadas de forma independente.",
+          "is_correct": false,
+          "motivo_erro": "O processo de gestão de desempenho não é linear nem composto por etapas independentes; trata-se de um ciclo contínuo e integrado em que a revisão retroalimenta o planejamento seguinte.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, que apresenta corretamente o conteúdo da condução do desempenho dentro desse ciclo integrado.",
+          "assunto_revisao": "Natureza cíclica e sistêmica da gestão de desempenho"
+        },
+        {
+          "label": "E",
+          "content_html": "A condução do desempenho está relacionada a atividades como determinar requisitos, proporcionar liderança, oferecer supervisão e implementar práticas de coaching e mentoring.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na etapa de condução (acompanhamento) do desempenho, o gestor orienta a execução determinando requisitos, exercendo liderança e supervisão contínuas e aplicando práticas de coaching e mentoring para sustentar o alcance das metas.",
+          "assunto_revisao": "Condução do desempenho: liderança, coaching e mentoring"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_adm-q49",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – Administração (Q49)",
+      "support_text_html": "",
+      "statement_html": "<p>No Tribunal de Justiça, após uma pesquisa de clima organizacional, identificaram-se diferentes estilos de gestão entre os diretores de vara. Em destaque, o Dr. Paulo, diretor da 1ª Vara Cível, é reconhecido por estimular o desenvolvimento profissional dos servidores de sua equipe, criar uma visão compartilhada de futuro para a vara e motivá-los a superar metas em benefício da prestação jurisdicional.</p><p>Com base nas teorias de liderança, é correto afirmar que o Dr. Paulo</p>",
+      "general_comment_html": "<p>Na teoria de <strong>Bass e Avolio</strong>, a <strong>liderança transformacional</strong> caracteriza-se por inspirar os liderados a transcender interesses individuais em prol do propósito coletivo, por meio de quatro dimensões: influência idealizada, motivação inspiradora (visão compartilhada), estímulo intelectual e consideração individualizada (desenvolvimento profissional).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Liderança Organizacional",
+          "Liderança Transformacional vs. Transacional"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "adota uma postura transacional ao negociar recompensas por produtividade e reconhecer o cumprimento de metas processuais.",
+          "is_correct": false,
+          "motivo_erro": "Negociar recompensas por produtividade e cumprimento de metas descreve a liderança transacional (recompensa contingente), e não a postura inspiradora e desenvolvimentista apresentada no enunciado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, pois estimular o desenvolvimento, criar visão compartilhada e motivar a superação de metas em prol da missão definem a liderança transformacional.",
+          "assunto_revisao": "Diferença entre liderança transacional e liderança transformacional"
+        },
+        {
+          "label": "B",
+          "content_html": "pratica uma gestão por exceção, intervindo apenas quando os prazos processuais não são cumpridos, conforme o estabelecido coletivamente.",
+          "is_correct": false,
+          "motivo_erro": "A gestão por exceção (intervir apenas diante de falhas ou desvios de prazo) é uma dimensão da liderança transacional, incompatível com a atuação proativa e inspiradora do Dr. Paulo.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que identifica corretamente o estilo transformacional evidenciado pela visão compartilhada e pelo foco no desenvolvimento da equipe.",
+          "assunto_revisao": "Gestão por exceção na teoria transacional de liderança"
+        },
+        {
+          "label": "C",
+          "content_html": "mantém controle rigoroso sobre desvios de procedimentos, aplicando correções quando necessário, de forma reativa.",
+          "is_correct": false,
+          "motivo_erro": "Atuar de forma reativa com controle rigoroso sobre desvios corresponde à gestão por exceção passiva/corretiva, oposta ao estímulo ao crescimento profissional descrito na questão.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, pois o Dr. Paulo exerce liderança transformacional ao inspirar sua equipe em benefício da missão institucional do Judiciário.",
+          "assunto_revisao": "Estilos de liderança: controle reativo vs. inspiração transformacional"
+        },
+        {
+          "label": "D",
+          "content_html": "inspira seus liderados a transcender interesses individuais em prol da missão institucional do Judiciário, com postura transformacional.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Criar visão compartilhada de futuro, estimular o desenvolvimento dos servidores e motivá-los a superar metas em prol da prestação jurisdicional são marcas clássicas da liderança transformacional, que leva a equipe a transcender interesses individuais pela missão institucional.",
+          "assunto_revisao": "Dimensões da liderança transformacional (Bass e Avolio)"
+        },
+        {
+          "label": "E",
+          "content_html": "apresenta estilo laissez-faire, delegando total autonomia aos servidores na condução dos processos e na decisão sobre os objetivos institucionais.",
+          "is_correct": false,
+          "motivo_erro": "O estilo laissez-faire caracteriza-se pela ausência ou omissão de liderança, deixando decisões e objetivos sem direcionamento, o que contradiz a construção ativa de visão compartilhada pelo diretor.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, visto que o comportamento descrito no enunciado reflete liderança transformacional, e não omissão gerencial (laissez-faire).",
+          "assunto_revisao": "Liderança transformacional vs. liderança laissez-faire"
+        }
+      ]
+    },
+    {
+      "external_key": "tjmt_2024_ana_adm-q51",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – Administração (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>A escolha do método de avaliação de desempenho deve considerar características específicas de cada organização, como cultura, objetivos e estrutura.</p><p>Sobre as vantagens e desvantagens dos diferentes métodos de avaliação, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>Entre os métodos tradicionais de avaliação de desempenho (Chiavenato), o <strong>método das escalas gráficas</strong> destaca-se pela simplicidade de aplicação e pela facilidade de comparação dos resultados entre funcionários; contudo, apresenta como limitações a superficialidade, a rigidez dos fatores e o favorecimento de vieses como o <strong>efeito halo / efeito de generalização</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Avaliação de Desempenho",
+          "Métodos de Avaliação: Vantagens e Desvantagens"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A avaliação 360° apresenta como vantagem a redução do efeito halo, porém tem como desvantagem não permitir a participação ativa do avaliado no processo.",
+          "is_correct": false,
+          "motivo_erro": "Na avaliação 360°, o avaliado participa ativamente do processo por meio da autoavaliação, que se soma às percepções de superiores, pares, subordinados e, eventualmente, clientes.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois o método das escalas gráficas realmente facilita a comparação entre funcionários, mas favorece o efeito de generalização (efeito halo).",
+          "assunto_revisao": "Avaliação 360° e papel da autoavaliação"
+        },
+        {
+          "label": "B",
+          "content_html": "O método da escolha forçada proporciona maior profundidade na avaliação, entretanto apresenta como desvantagem o elevado custo de implementação.",
+          "is_correct": false,
+          "motivo_erro": "O método da escolha forçada não proporciona maior profundidade diagnóstica: ao contrário, é criticado por produzir resultados globais que dificultam o feedback detalhado sobre o desempenho.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, que apresenta corretamente a vantagem (comparabilidade) e a desvantagem (efeito de generalização) das escalas gráficas.",
+          "assunto_revisao": "Vantagens e limitações do método da escolha forçada"
+        },
+        {
+          "label": "C",
+          "content_html": "O método da pesquisa de campo caracteriza-se pela facilidade de aplicação, contudo tem como limitação avaliar apenas aspectos específicos do desempenho, gerando tendenciosidade.",
+          "is_correct": false,
+          "motivo_erro": "A pesquisa de campo não se caracteriza pela facilidade de aplicação — ao contrário, é lenta e onerosa por envolver entrevistas com especialista — e oferece visão ampla e profunda, reduzindo a tendenciosidade.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, visto que descreve fielmente o trade-off clássico do método das escalas gráficas.",
+          "assunto_revisao": "Características do método da pesquisa de campo"
+        },
+        {
+          "label": "D",
+          "content_html": "O método de comparação aos pares estimula o espírito de equipe, mas apresenta como desvantagem a complexidade empregada em sua aplicação.",
+          "is_correct": false,
+          "motivo_erro": "A comparação aos pares é um método simples e pouco sofisticado (não complexo tecnicamente), e tende a gerar comparação interpessoal/competição, em vez de estimular o espírito de equipe.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois apenas ela acerta simultaneamente a vantagem e a desvantagem do método avaliativo citado (escalas gráficas).",
+          "assunto_revisao": "Vantagens e desvantagens do método de comparação aos pares"
+        },
+        {
+          "label": "E",
+          "content_html": "O método das escalas gráficas facilita a comparação de resultados entre funcionários, porém possui como desvantagem o favorecimento da ocorrência do efeito de generalização.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O método das escalas gráficas utiliza formulário padronizado de dupla entrada que facilita o entendimento e a comparação entre funcionários, mas é vulnerável à subjetividade e ao efeito de generalização (halo), quando a avaliação de um fator contamina os demais.",
+          "assunto_revisao": "Método das escalas gráficas e viés de generalização (efeito halo)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_tec_adm-q22",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Técnico Judiciário – Administrativa (Q22)",
+      "support_text_html": "",
+      "statement_html": "<p>Segundo a conceituação mais difundida no campo da gestão de pessoas, o processo de treinamento é composto por quatro etapas a que correspondem diferentes objetivos, decisões e ações.</p><p>As decisões acerca dos conteúdos, das metodologias de treinamento a serem empregadas e do público-alvo do treinamento são tomadas na:</p>",
+      "general_comment_html": "<p>Segundo a conceituação clássica de <strong>Idalberto Chiavenato</strong>, o processo de treinamento possui quatro etapas sequenciais: (1) <strong>Diagnóstico / Levantamento das necessidades de treinamento</strong>; (2) <strong>Desenho (programação) do treinamento</strong> — definição de quem treinar (público-alvo), o que ensinar (conteúdos), como (metodologias), onde e quando; (3) <strong>Implementação/execução</strong>; e (4) <strong>Avaliação dos resultados</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Treinamento e Desenvolvimento (T&D)",
+          "Etapas do Processo de Treinamento"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "segunda etapa, de desenho do treinamento;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na segunda etapa do processo — o desenho (ou programação) do treinamento — definem-se os objetivos instrucionais, o público-alvo (quem treinar), os conteúdos (o que ensinar) e as metodologias/técnicas pedagógicas a serem empregadas.",
+          "assunto_revisao": "Etapa de desenho do programa de treinamento (Chiavenato)"
+        },
+        {
+          "label": "B",
+          "content_html": "primeira etapa, de planejamento do treinamento;",
+          "is_correct": false,
+          "motivo_erro": "A primeira etapa do processo de treinamento é o diagnóstico (levantamento das necessidades de treinamento — LNT), e não o planejamento ou desenho instrucional.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: a escolha de conteúdos, metodologias e público-alvo ocorre na segunda etapa, denominada desenho do treinamento.",
+          "assunto_revisao": "As quatro etapas do processo de treinamento (ordem e nomenclatura)"
+        },
+        {
+          "label": "C",
+          "content_html": "terceira etapa, de modelagem do treinamento;",
+          "is_correct": false,
+          "motivo_erro": "A terceira etapa do processo é a implementação (execução/condução) do programa de treinamento, e não 'modelagem do treinamento', ocorrendo após a definição de conteúdos e metodologias.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, pois o desenho do treinamento é a segunda etapa e antecede a execução do programa.",
+          "assunto_revisao": "Diferença entre desenho (2ª etapa) e implementação (3ª etapa) em T&D"
+        },
+        {
+          "label": "D",
+          "content_html": "primeira etapa, de avaliação das necessidades de treinamento;",
+          "is_correct": false,
+          "motivo_erro": "Na primeira etapa (levantamento/avaliação das necessidades de treinamento) identificam-se as carências e lacunas de competências; as decisões sobre conteúdos e metodologias ficam para a segunda etapa.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: diagnosticadas as necessidades na 1ª etapa, definem-se conteúdos, metodologias e público-alvo na 2ª etapa (desenho do treinamento).",
+          "assunto_revisao": "Diagnóstico de necessidades (LNT) vs. desenho do treinamento"
+        },
+        {
+          "label": "E",
+          "content_html": "segunda etapa, de implementação do programa de treinamento.",
+          "is_correct": false,
+          "motivo_erro": "A implementação do programa de treinamento corresponde à terceira etapa do processo (execução das ações formativas), e não à segunda etapa.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que identifica corretamente a segunda etapa como o desenho do treinamento, momento das escolhas pedagógicas e de público-alvo.",
+          "assunto_revisao": "Ciclo completo de treinamento: diagnóstico, desenho, implementação e avaliação"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_tec_adm-q23",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Técnico Judiciário – Administrativa (Q23)",
+      "support_text_html": "",
+      "statement_html": "<p>A organização XYZ é composta por equipes de trabalho pequenas.</p><p>Na XYZ, o método de avaliação do desempenho humano consiste na comparação de cada funcionário com cada um dos demais membros de sua equipe, ordenando-se, ao final, os funcionários de acordo com as classificações obtidas.</p><p>Esse método tradicional de avaliação de desempenho é conhecido como:</p>",
+      "general_comment_html": "<p>O método tradicional de <strong>comparação por pares</strong> (ou comparação binária) consiste em confrontar cada funcionário com cada um dos demais integrantes da equipe, dois a dois, indicando qual apresenta melhor desempenho em cada par para gerar uma ordenação final. Por exigir n(n−1)/2 comparações, é viável sobretudo em <strong>equipes pequenas</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Avaliação de Desempenho",
+          "Método de Comparação por Pares"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "escalas gráficas;",
+          "is_correct": false,
+          "motivo_erro": "O método das escalas gráficas avalia cada funcionário individualmente em relação a fatores previamente definidos em graus (ótimo, bom, regular etc.), sem comparar colegas dois a dois.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois o enunciado descreve literalmente o método de comparação por pares entre membros de equipes pequenas.",
+          "assunto_revisao": "Diferença entre escalas gráficas e comparação por pares"
+        },
+        {
+          "label": "B",
+          "content_html": "ordenação simples;",
+          "is_correct": false,
+          "motivo_erro": "A ordenação simples (ranking simples) classifica diretamente os empregados do melhor para o pior em uma lista única, sem realizar o confronto sistemático de cada membro com cada um dos demais em pares.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: o cruzamento sistemático de cada funcionário com cada um dos demais integrantes da equipe define a comparação por pares.",
+          "assunto_revisao": "Ordenação simples vs. comparação por pares"
+        },
+        {
+          "label": "C",
+          "content_html": "comparação por pares;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A comparação por pares consiste exatamente em comparar cada empregado com cada um dos outros membros de sua equipe, dois a dois, somando as preferências para ordená-los ao final — técnica adequada a equipes pequenas devido ao crescimento combinatório das comparações.",
+          "assunto_revisao": "Método tradicional de comparação por pares"
+        },
+        {
+          "label": "D",
+          "content_html": "distribuição forçada;",
+          "is_correct": false,
+          "motivo_erro": "A distribuição forçada exige que o avaliador aloque os empregados em faixas percentuais preestabelecidas (curva normal), não consistindo na comparação par a par entre colegas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, já que a mecânica descrita no enunciado (comparar cada funcionário com cada um dos demais) é a definição exata da comparação por pares.",
+          "assunto_revisao": "Distribuição forçada vs. comparação por pares"
+        },
+        {
+          "label": "E",
+          "content_html": "classificação de incidentes críticos.",
+          "is_correct": false,
+          "motivo_erro": "O método dos incidentes críticos baseia-se no registro de fatos comportamentais extremos (altamente positivos ou altamente negativos) do avaliado, sem comparação binária entre colegas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois o confronto de cada funcionário com cada um dos demais membros da equipe caracteriza o método de comparação por pares.",
+          "assunto_revisao": "Método dos incidentes críticos vs. métodos comparativos"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q26",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q26)",
+      "support_text_html": "",
+      "statement_html": "<p>Em uma fundação, a avaliação de desempenho dos gestores contempla os seguintes quesitos: capacidade de desenvolver rede de relacionamentos e troca de informações com instituições externas relevantes; capacidade de obter e analisar informações relevantes sobre a organização e o ambiente externo; e capacidade de adaptar a equipe a processos de mudança.</p><p>Esses quesitos da avaliação de desempenho dos gestores estão relacionados, respectivamente, aos seguintes papéis do administrador:</p>",
+      "general_comment_html": "<p><strong>Henry Mintzberg</strong> agrupou os dez papéis gerenciais em três categorias: <strong>interpessoais</strong> (símbolo, líder e <strong>ligação</strong> — rede de contatos externos), <strong>informacionais</strong> (<strong>monitor</strong> — coleta e análise de informações internas e externas, disseminador e porta-voz) e <strong>decisórios</strong> (empreendedor, <strong>solucionador de conflitos/distúrbios</strong> — lidar com pressões, crises e adaptação a mudanças —, alocador de recursos e negociador).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Papéis do Administrador (Mintzberg)",
+          "Avaliação de Competências Gerenciais"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "porta-voz; monitor; líder;",
+          "is_correct": false,
+          "motivo_erro": "O primeiro quesito (desenvolver rede de relacionamentos e troca de informações com instituições externas) refere-se ao papel interpessoal de ligação, e não ao papel informacional de porta-voz (que consiste em transmitir oficialmente informações da organização ao público externo).",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que associa corretamente os três quesitos aos papéis de ligação, monitor e solucionador de conflitos.",
+          "assunto_revisao": "Papéis interpessoais e informacionais de Mintzberg (ligação vs. porta-voz)"
+        },
+        {
+          "label": "B",
+          "content_html": "ligação; monitor; símbolo;",
+          "is_correct": false,
+          "motivo_erro": "Embora acerte os dois primeiros papéis (ligação e monitor), o terceiro não é o papel de símbolo, pois o papel de símbolo envolve apenas obrigações cerimoniais e protocolares, não adaptação a mudanças.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que substitui o papel cerimonial de símbolo pelo papel decisório de solucionador de conflitos no terceiro quesito.",
+          "assunto_revisao": "Papel de símbolo vs. papéis decisórios no modelo de Mintzberg"
+        },
+        {
+          "label": "C",
+          "content_html": "símbolo; empreendedor; líder;",
+          "is_correct": false,
+          "motivo_erro": "A sequência erra os dois primeiros papéis: construir rede externa corresponde a ligação (não a símbolo), e coletar/analisar informações sobre a organização e o ambiente externo corresponde a monitor (não a empreendedor).",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, pois identifica adequadamente ligação, monitor e solucionador de conflitos para os três quesitos da avaliação.",
+          "assunto_revisao": "Os dez papéis do administrador segundo Henry Mintzberg"
+        },
+        {
+          "label": "D",
+          "content_html": "ligação; monitor; solucionador de conflitos;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na tipologia de Mintzberg, construir redes de relacionamento externas corresponde ao papel de ligação; coletar e analisar informações internas e externas define o papel de monitor; e conduzir a adaptação da equipe diante de pressões e processos de mudança alinha-se ao papel decisório de solucionador de conflitos (controlador de distúrbios).",
+          "assunto_revisao": "Papéis de Mintzberg: ligação, monitor e solucionador de conflitos"
+        },
+        {
+          "label": "E",
+          "content_html": "ligação; empreendedor; solucionador de conflitos.",
+          "is_correct": false,
+          "motivo_erro": "O segundo quesito — obter e analisar informações relevantes sobre a organização e o ambiente externo — descreve o papel informacional de monitor, e não o papel decisório de empreendedor (que trata de iniciar projetos de inovação e melhoria).",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que traz o papel de monitor (em vez de empreendedor) para a obtenção e análise de informações do ambiente interno e externo.",
+          "assunto_revisao": "Diferença entre os papéis de monitor e empreendedor (Mintzberg)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q28",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q28)",
+      "support_text_html": "",
+      "statement_html": "<p>Júlia foi promovida e assumiu recentemente a liderança da equipe em que trabalha há cinco anos. A promoção não foi muito bem aceita pelos demais membros da equipe, que julgam que ela não seria a pessoa com o perfil mais adequado para a função. Júlia está preocupada com a situação, porque sabe que terá pouca autonomia para reconhecer ou punir os membros da equipe. A equipe é composta por seis profissionais experientes e bem capacitados que apresentam forte motivação para o desempenho de suas atribuições. Apoiando-se na teoria da liderança situacional de Hersey e Blanchard, Júlia avalia que a equipe se encontra no nível de prontidão “4”.</p><p>Considerando que essa avaliação está correta, a teoria da liderança situacional de Hersey e Blanchard aponta que, nessas condições, o estilo mais eficaz de liderança é o:</p>",
+      "general_comment_html": "<p>Na <strong>Teoria da Liderança Situacional de Hersey e Blanchard</strong>, o estilo eficaz depende do nível de prontidão/maturidade (R1 a R4) dos liderados: <strong>R1</strong> (incapaz e indisposto) → <strong>Diretivo</strong>; <strong>R2</strong> (incapaz e disposto) → <strong>Persuasivo</strong>; <strong>R3</strong> (capaz e indisposto/inseguro) → <strong>Participativo</strong>; <strong>R4</strong> (capaz e disposto/motivado) → <strong>Delegador</strong> (baixa orientação para tarefa e baixo relacionamento).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Liderança Organizacional",
+          "Teoria da Liderança Situacional (Hersey e Blanchard)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "diretivo;",
+          "is_correct": false,
+          "motivo_erro": "O estilo diretivo (determinar) é indicado para o nível de prontidão 1 (liderados incapazes e indispostos/inseguros), sendo contraproducente para profissionais experientes e altamente motivados.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: para o nível de prontidão 4 (equipe capaz e motivada), Hersey e Blanchard recomendam o estilo delegador.",
+          "assunto_revisao": "Estilo diretivo (E1) vs. delegador (E4) em Hersey e Blanchard"
+        },
+        {
+          "label": "B",
+          "content_html": "realizador;",
+          "is_correct": false,
+          "motivo_erro": "'Realizador' não integra os quatro estilos da teoria situacional de Hersey e Blanchard (diretivo, persuasivo, participativo e delegador), remetendo à teoria caminho-meta de Robert House.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois o estilo correspondente ao nível de prontidão 4 no modelo de Hersey e Blanchard é o delegador.",
+          "assunto_revisao": "Estilos de liderança: Hersey e Blanchard vs. Caminho-Meta (House)"
+        },
+        {
+          "label": "C",
+          "content_html": "persuasivo;",
+          "is_correct": false,
+          "motivo_erro": "O estilo persuasivo (vender) aplica-se ao nível de prontidão 2, quando a equipe está disposta mas ainda não domina tecnicamente as tarefas, exigindo alta direção e alto apoio.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: como a equipe de Júlia está no nível de prontidão 4 (experiente, capacitada e motivada), o estilo adequado é o delegador.",
+          "assunto_revisao": "Relação entre níveis de prontidão (R1–R4) e estilos (E1–E4)"
+        },
+        {
+          "label": "D",
+          "content_html": "participativo;",
+          "is_correct": false,
+          "motivo_erro": "O estilo participativo (compartilhar) é recomendado para o nível de prontidão 3 — liderados capazes, mas inseguros ou com baixa disposição —, e não para o nível 4.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, porque a maturidade/prontidão nível 4 combina alta capacidade técnica com forte motivação, requerendo liderança delegadora.",
+          "assunto_revisao": "Diferença entre prontidão 3 (participativo) e prontidão 4 (delegador)"
+        },
+        {
+          "label": "E",
+          "content_html": "delegador.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na teoria da liderança situacional de Hersey e Blanchard, uma equipe no nível de prontidão 4 (capaz, experiente e fortemente motivada) demanda o estilo delegador (E4), com baixa orientação para tarefa e baixo comportamento de relacionamento.",
+          "assunto_revisao": "Liderança Situacional de Hersey e Blanchard (nível R4 / estilo delegador)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_adm-q46",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista em Administração (Q46)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação à gestão por competências, assinale a alternativa correta:</p>",
+      "general_comment_html": "<p>Na <strong>gestão por competências</strong>, o clássico modelo <strong>CHA</strong> divide a competência humana em três dimensões: <strong>Conhecimento</strong> (o <em>saber</em> teórico e conceitual), <strong>Habilidade</strong> (o <em>saber fazer</em>, aplicação prática) e <strong>Atitude</strong> (o <em>querer fazer</em>, postura e predisposição comportamental).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista em Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Gestão por Competências",
+          "Dimensões da Competência (Modelo CHA)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A formação acadêmica do indivíduo é considerada uma atitude adquirida.",
+          "is_correct": false,
+          "motivo_erro": "A formação acadêmica representa o conjunto de saberes teóricos adquiridos pelo indivíduo, enquadrando-se na dimensão Conhecimento (saber), e não como Atitude.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, pois a capacidade prática de escrever com fluidez exemplifica exatamente uma Habilidade (saber fazer).",
+          "assunto_revisao": "Modelo CHA: Conhecimento (saber) vs. Atitude (querer fazer)"
+        },
+        {
+          "label": "B",
+          "content_html": "O comprometimento com prazos evidencia uma habilidade.",
+          "is_correct": false,
+          "motivo_erro": "O comprometimento com prazos expressa postura, responsabilidade e predisposição comportamental no trabalho, sendo classificado como Atitude (querer fazer), e não como Habilidade.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, única que associa corretamente um exemplo prático (escrever com fluidez) à dimensão adequada do CHA (habilidade).",
+          "assunto_revisao": "Exemplos de Atitudes vs. Habilidades no modelo CHA"
+        },
+        {
+          "label": "C",
+          "content_html": "O domínio da língua estrangeira representa uma atitude profissional.",
+          "is_correct": false,
+          "motivo_erro": "O domínio de língua estrangeira envolve saber teórico (regras/vocabulário) e capacidade técnica de uso (Conhecimento e Habilidade), não configurando uma Atitude profissional.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, porque escrever com fluidez corresponde ao 'saber fazer', definição direta de habilidade na gestão por competências.",
+          "assunto_revisao": "Classificação de competências no modelo CHA"
+        },
+        {
+          "label": "D",
+          "content_html": "A capacidade de escrever com fluidez é um exemplo de habilidade.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A capacidade de escrever com fluidez traduz a aplicação prática de conhecimentos linguísticos na execução de uma atividade — o 'saber fazer' —, caracterizando uma habilidade no modelo CHA da gestão por competências.",
+          "assunto_revisao": "Gestão por competências: dimensão Habilidade (saber fazer)"
+        },
+        {
+          "label": "E",
+          "content_html": "A proatividade para colaborar com a equipe é um tipo de conhecimento teórico.",
+          "is_correct": false,
+          "motivo_erro": "A proatividade para colaborar com a equipe é uma disposição comportamental voltada à ação e ao relacionamento — portanto, uma Atitude —, e não um conhecimento teórico.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, pois relaciona adequadamente a fluidez na escrita à dimensão de habilidade no modelo CHA.",
+          "assunto_revisao": "Proatividade como Atitude na gestão por competências"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_prog-q47",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista Programador (Q47)",
+      "support_text_html": "",
+      "statement_html": "<p>Método Kanban é uma metodologia de desenvolvimento ágil. Com relação ao Kanban, analise os itens a seguir.</p><p>I. O método foi projetado para maximizar o impacto inicial das mudanças e reduzir a resistência à adoção das mudanças organizações. Adotar o método deve mudar a cultura da organização e ajudar a torná-la mais madura.</p><p>II. Quando os analistas implementam o Kanban pela primeira vez eles estão procurando otimizar a criação dos novos processos, alterar a cultura organizacional e substituir os processos existentes por outros que podem fornecer melhorias econômicas dramáticas.</p><p>III. O Kanban acelera a obtenção dos altos níveis de maturidade organizacional e capacidade em áreas de processo de alta maturidade fundamentais tais como Análise Causal e Resolução e Inovação Organizacional e Implantação.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>Segundo <strong>David J. Anderson</strong> (criador do Método Kanban aplicado ao trabalho do conhecimento), o Kanban adota uma abordagem de <strong>mudança evolucionária</strong>: busca <strong>minimizar</strong> o impacto inicial e a resistência, partindo do processo existente sem substituí-lo abruptamente. Ao promover melhoria contínua baseada em dados, acelera a obtenção de altos níveis de maturidade organizacional (CMMI), como <em>Análise Causal e Resolução</em> e <em>Inovação Organizacional e Implantação</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista Programador",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Gestão Ágil e Mudança Organizacional",
+          "Método Kanban e Maturidade Organizacional"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item II está incorreto porque, ao adotar o Kanban pela primeira vez, não se pretende substituir processos existentes nem impor rupturas culturais, mas sim iniciar com o que já existe e evoluir gradualmente.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (III, apenas), visto que apenas o item III reflete fielmente a contribuição do Kanban para áreas de alta maturidade organizacional.",
+          "assunto_revisao": "Princípios de gestão de mudanças evolucionárias no Método Kanban"
+        },
+        {
+          "label": "B",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item I está incorreto porque afirma que o Kanban foi projetado para 'maximizar' o impacto inicial das mudanças, quando seu propósito é exatamente minimizar esse impacto para reduzir resistências.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (III, apenas), já que os itens I e II contradizem o princípio evolucionário e incremental do Kanban.",
+          "assunto_revisao": "Redução de resistência a mudanças no Método Kanban"
+        },
+        {
+          "label": "C",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Os itens I e II são ambos falsos — o primeiro por falar em maximizar o impacto inicial e o segundo por falar em substituir processos existentes —, além de omitir o item III, que é verdadeiro.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (III, apenas), pois somente a terceira afirmativa está de acordo com a literatura de David J. Anderson sobre Kanban e maturidade organizacional.",
+          "assunto_revisao": "Kanban: abordagem evolucionária vs. mudança disruptiva"
+        },
+        {
+          "label": "D",
+          "content_html": "III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas o item III está certo: o Kanban favorece o alcance de altos níveis de maturidade organizacional e capacidade em áreas como Análise Causal e Resolução e Inovação Organizacional e Implantação, enquanto os itens I e II erram ao contrariar a natureza evolucionária do método.",
+          "assunto_revisao": "Método Kanban e áreas de alta maturidade organizacional (CMMI)"
+        },
+        {
+          "label": "E",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item II está errado ao afirmar que a implantação inicial do Kanban busca criar novos processos e substituir os existentes; além disso, a alternativa ignora o item III, único correto.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D (III, apenas), porque o Kanban parte dos processos atuais (invalidando I e II) e impulsiona áreas de alta maturidade organizacional (validando III).",
+          "assunto_revisao": "Princípio 'comece com o que você faz agora' no Kanban"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_adm-q51",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista em Administração (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com o modelo dos três níveis da cultura organizacional proposto, são considerados exemplos do nível denominado \"artefatos\":</p>",
+      "general_comment_html": "<p>No modelo dos <strong>três níveis da cultura organizacional</strong> de <strong>Edgar Schein</strong>: (1) <strong>Artefatos</strong> constituem o nível mais visível e superficial (trajes/vestuário, arquitetura, layout, linguagem, rituais); (2) <strong>Valores compartilhados/expostos</strong> englobam objetivos, estratégias, normas e filosofias declaradas; (3) <strong>Pressupostos básicos</strong> são crenças e convicções profundas, inconscientes e tidas como verdades absolutas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista em Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Cultura Organizacional",
+          "Três Níveis da Cultura Organizacional (Edgar Schein)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Os objetivos institucionais previsto em instrução interna.",
+          "is_correct": false,
+          "motivo_erro": "Objetivos institucionais declarados em instruções internas correspondem ao segundo nível do modelo de Schein (valores expostos/compartilhados, metas e estratégias), não ao nível de artefatos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, pois os trajes utilizados pelos servidores são elementos físicos diretamente observáveis, caracterizando o nível dos artefatos.",
+          "assunto_revisao": "Níveis da cultura organizacional: artefatos vs. valores expostos"
+        },
+        {
+          "label": "B",
+          "content_html": "Os trajes utilizados pelos servidores na organização.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Segundo Edgar Schein, o nível dos artefatos engloba tudo aquilo que se vê, ouve e sente ao observar uma organização — incluindo o vestuário e os trajes utilizados pelos servidores, o layout físico, símbolos e rituais visíveis.",
+          "assunto_revisao": "Modelo de Edgar Schein: exemplos de artefatos culturais"
+        },
+        {
+          "label": "C",
+          "content_html": "As crenças pessoais dos defensores públicos.",
+          "is_correct": false,
+          "motivo_erro": "Crenças profundas situam-se nos níveis mais internos e invisíveis da cultura (valores ou pressupostos básicos), e crenças estritamente pessoais sequer configuram artefatos visíveis.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, visto que artefatos são manifestações tangíveis e observáveis da cultura, como os trajes adotados pelos servidores.",
+          "assunto_revisao": "Diferença entre artefatos visíveis e pressupostos/crenças (Schein)"
+        },
+        {
+          "label": "D",
+          "content_html": "As normas jurídicas que embasam os atendimentos.",
+          "is_correct": false,
+          "motivo_erro": "As normas jurídicas que embasam atendimentos pertencem ao arcabouço normativo e aos valores declarados que orientam a conduta, não sendo o exemplo típico de artefato visível no modelo de Schein.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, que traz um exemplo clássico e incontestável de artefato cultural na literatura de Schein: o vestuário/trajes dos membros da organização.",
+          "assunto_revisao": "Os três níveis da cultura organizacional segundo Edgar Schein"
+        },
+        {
+          "label": "E",
+          "content_html": "As convicções ideológicas da organização.",
+          "is_correct": false,
+          "motivo_erro": "Convicções ideológicas pertencem ao núcleo profundo e intangível da cultura organizacional (pressupostos básicos ou valores compartilhados), não sendo elementos superficiais visíveis.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, porque os trajes dos servidores representam manifestações concretas e imediatamente observáveis do nível de artefatos.",
+          "assunto_revisao": "Pressupostos básicos vs. artefatos na cultura organizacional"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_adm-q52",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista em Administração (Q52)",
+      "support_text_html": "",
+      "statement_html": "<p>Durante a preparação do edital para um novo concurso da Defensoria Pública Estadual, a equipe de gestão de pessoas iniciou atividades como a análise e descrição de cargos, com o objetivo de alocar corretamente os futuros profissionais, orientar suas funções e elaborar avaliações de resultados condizentes com as atividades que serão desempenhadas.</p><p>Nesse contexto, o processo de gestão de pessoas que está sendo priorizado pela organização é:</p>",
+      "general_comment_html": "<p>Nos <strong>seis processos básicos de gestão de pessoas</strong> propostos por <strong>Idalberto Chiavenato</strong>: <strong>Agregar</strong> (recrutamento e seleção); <strong>Aplicar</strong> (desenho, análise e descrição de cargos, orientação das pessoas e avaliação do desempenho); <strong>Recompensar</strong> (remuneração e benefícios); <strong>Desenvolver</strong> (treinamento e aprendizagem); <strong>Manter</strong> (higiene, segurança e qualidade de vida); e <strong>Monitorar</strong> (bancos de dados e sistemas de informação de RH).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista em Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Processos de Gestão de Pessoas",
+          "Processo de Aplicar Pessoas (Chiavenato)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Agregar pessoas.",
+          "is_correct": false,
+          "motivo_erro": "Agregar pessoas envolve recrutamento e seleção para trazer novos profissionais à organização; embora o caso mencione a preparação de edital, as atividades priorizadas (análise e descrição de cargos, orientação de funções e base para avaliação) pertencem ao processo de aplicar pessoas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: no modelo de Chiavenato, análise e descrição de cargos, orientação e avaliação de desempenho compõem o processo de Aplicar pessoas.",
+          "assunto_revisao": "Distinção entre Agregar pessoas e Aplicar pessoas (Chiavenato)"
+        },
+        {
+          "label": "B",
+          "content_html": "Aplicar pessoas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O processo de Aplicar pessoas abrange exatamente o desenho organizacional e de cargos, a análise e descrição de cargos, a orientação dos profissionais quanto às suas funções e a avaliação do desempenho.",
+          "assunto_revisao": "Processo de Aplicar pessoas na Gestão de Pessoas"
+        },
+        {
+          "label": "C",
+          "content_html": "Desenvolver pessoas.",
+          "is_correct": false,
+          "motivo_erro": "Desenvolver pessoas refere-se a programas de treinamento, capacitação, desenvolvimento de carreira e gestão do conhecimento, não à análise e descrição de cargos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, pois modelagem, análise e descrição de cargos são atividades típicas do processo de Aplicar pessoas.",
+          "assunto_revisao": "Seis processos básicos de gestão de pessoas (Chiavenato)"
+        },
+        {
+          "label": "D",
+          "content_html": "Manter Pessoas.",
+          "is_correct": false,
+          "motivo_erro": "Manter pessoas diz respeito à criação de condições ambientais e psicológicas satisfatórias, como higiene, segurança do trabalho, qualidade de vida e relações trabalhistas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: alocar corretamente, descrever cargos e orientar funções são atribuições do processo de Aplicar pessoas.",
+          "assunto_revisao": "Diferença entre Aplicar pessoas e Manter pessoas"
+        },
+        {
+          "label": "E",
+          "content_html": "Monitorar pessoas.",
+          "is_correct": false,
+          "motivo_erro": "Monitorar pessoas refere-se ao acompanhamento e controle das informações de pessoal por meio de bancos de dados e sistemas de informações gerenciais de RH.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, visto que análise e descrição de cargos e estruturação de avaliações de resultados integram o processo de Aplicar pessoas.",
+          "assunto_revisao": "Processos de Monitorar vs. Aplicar pessoas (Chiavenato)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_adm-q61",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista em Administração (Q61)",
+      "support_text_html": "",
+      "statement_html": "<p>Após o falecimento de seu pai, Genivaldo assume o controle da empresa da família e decide implementar mudanças na gestão.</p><p>Com base nos conhecimentos adquiridos em seu MBA, opta por adotar o estilo de liderança transformacional.</p><p>Com base nesse estilo de liderança, é correto afirmar que Genivaldo terá como comportamento:</p>",
+      "general_comment_html": "<p>A <strong>liderança transformacional</strong> (Burns; Bass e Avolio) promove mudança e inovação por meio de quatro pilares: influência idealizada, motivação inspiradora, consideração individualizada e <strong>estímulo intelectual</strong> — que consiste em incentivar os liderados a pensar criticamente, questionar o <em>status quo</em> e propor soluções criativas para os desafios organizacionais.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista em Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Liderança Organizacional",
+          "Liderança Transformacional (Estímulo Intelectual)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Estimular os colaboradores a pensarem de forma crítica, questionando o status quo e desenvolvendo soluções criativas para os problemas organizacionais.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Estimular o pensamento crítico, o questionamento do status quo e o desenvolvimento de soluções criativas corresponde diretamente ao pilar de 'estímulo intelectual', característica central do líder transformacional.",
+          "assunto_revisao": "Liderança transformacional: dimensão estímulo intelectual"
+        },
+        {
+          "label": "B",
+          "content_html": "Centralizar o poder e a tomada de decisão, concentrando as escolhas nas mãos da liderança, com o objetivo de agilizar os processos e promover ações mais céleres.",
+          "is_correct": false,
+          "motivo_erro": "Centralizar o poder e concentrar todas as decisões no líder caracteriza a liderança autocrática (autoritária), que restringe a autonomia e contraria a essência da liderança transformacional.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que descreve o estímulo ao pensamento crítico e à criatividade próprio da liderança transformacional.",
+          "assunto_revisao": "Liderança autocrática vs. liderança transformacional"
+        },
+        {
+          "label": "C",
+          "content_html": "Definir recompensas para o desempenho desejado, estabelecendo uma relação de troca pelo cumprimento das metas.",
+          "is_correct": false,
+          "motivo_erro": "Estabelecer relação de troca entre cumprimento de metas e recompensas define a liderança transacional (recompensa contingente), não o estilo transformacional.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, pois a liderança transformacional busca inovar e questionar o status quo por meio do estímulo intelectual, indo além de trocas por recompensas.",
+          "assunto_revisao": "Recompensa contingente (transacional) vs. estímulo intelectual (transformacional)"
+        },
+        {
+          "label": "D",
+          "content_html": "Valorizar a disciplina, o cumprimento rigoroso de regras e procedimentos internos, mantendo a ordem e a padronização das atividades.",
+          "is_correct": false,
+          "motivo_erro": "Enfatizar rigorosamente regras, disciplina e padronização para preservar a ordem remete à liderança burocrática/conservadora, voltada à manutenção do status quo e não à transformação.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: o líder transformacional incentiva a equipe a questionar o status quo e criar soluções inovadoras.",
+          "assunto_revisao": "Liderança burocrática vs. liderança transformacional"
+        },
+        {
+          "label": "E",
+          "content_html": "Monitorar constantemente os processos, intervindo apenas quando identificar desvios de desempenho.",
+          "is_correct": false,
+          "motivo_erro": "Monitorar processos e intervir apenas diante de desvios de desempenho descreve a gestão por exceção, traço típico da liderança transacional, e não da liderança transformacional.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, única que retrata um comportamento genuíno da liderança transformacional (estímulo intelectual).",
+          "assunto_revisao": "Gestão por exceção vs. liderança transformacional"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_adm-q64",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista em Administração (Q64)",
+      "support_text_html": "",
+      "statement_html": "<p>Ao propor mudanças no modelo de avaliação de desempenho, um gestor de uma empresa pública busca adotar um método que não se limite a critérios financeiros, mas que também considere a perspectiva dos clientes, os processos internos e o aprendizado organizacional.</p><p>Nesse contexto, a ferramenta mais adequada para esse tipo de avaliação é:</p>",
+      "general_comment_html": "<p>O <strong>Balanced Scorecard (BSC)</strong>, criado por <strong>Robert Kaplan e David Norton</strong>, é uma metodologia de gestão estratégica e avaliação de desempenho organizacional que supera a visão estritamente financeira ao equilibrar indicadores em quatro perspectivas integradas: <strong>Financeira</strong>, <strong>Clientes</strong>, <strong>Processos Internos</strong> e <strong>Aprendizado e Crescimento</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista em Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Gestão Estratégica e Avaliação de Desempenho",
+          "Balanced Scorecard (BSC)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Brainstorming.",
+          "is_correct": false,
+          "motivo_erro": "Brainstorming (tempestade de ideias) é uma técnica criativa de geração livre de sugestões em grupo, não constituindo uma ferramenta de avaliação de desempenho baseada em perspectivas estratégicas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: o Balanced Scorecard (BSC) integra exatamente as quatro perspectivas citadas no enunciado (financeira, clientes, processos internos e aprendizado).",
+          "assunto_revisao": "Ferramentas de qualidade (Brainstorming) vs. gestão estratégica (BSC)"
+        },
+        {
+          "label": "B",
+          "content_html": "Método de escalas gráficas.",
+          "is_correct": false,
+          "motivo_erro": "O método das escalas gráficas é uma técnica tradicional de avaliação individual de funcionários em formulário de dupla entrada, não abrangendo as quatro perspectivas estratégicas da organização.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois o BSC (Balanced Scorecard) é a ferramenta concebida especificamente para mensurar o desempenho organizacional sob essas quatro perspectivas.",
+          "assunto_revisao": "Avaliação individual (escalas gráficas) vs. avaliação institucional (BSC)"
+        },
+        {
+          "label": "C",
+          "content_html": "BSC (Balanced Scorecard).",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Balanced Scorecard (BSC), de Kaplan e Norton, traduz a estratégia organizacional em objetivos e indicadores distribuídos exatamente nas quatro perspectivas descritas: financeira, clientes, processos internos e aprendizado organizacional (aprendizado e crescimento).",
+          "assunto_revisao": "As quatro perspectivas do Balanced Scorecard (BSC)"
+        },
+        {
+          "label": "D",
+          "content_html": "Método de comparação de Pares.",
+          "is_correct": false,
+          "motivo_erro": "O método de comparação de pares limita-se a confrontar funcionários dois a dois para ordenação individual, sem relação com perspectivas de clientes, processos internos ou aprendizado organizacional.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: a integração entre finanças, clientes, processos internos e aprendizado organizacional é a marca registrada do Balanced Scorecard (BSC).",
+          "assunto_revisao": "Comparação de pares vs. Balanced Scorecard (BSC)"
+        },
+        {
+          "label": "E",
+          "content_html": "Incidentes críticos.",
+          "is_correct": false,
+          "motivo_erro": "O método dos incidentes críticos concentra-se no registro de comportamentos individuais extremos (sucessos ou fracassos notáveis), não oferecendo um painel estratégico multidimensional.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois somente o BSC (Balanced Scorecard) contempla de forma equilibrada as quatro perspectivas mencionadas no enunciado.",
+          "assunto_revisao": "Incidentes críticos vs. indicadores estratégicos do BSC"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_adm-q68",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista em Administração (Q68)",
+      "support_text_html": "",
+      "statement_html": "<p>Na gestão de pessoas, os indicadores a posteriori de treinamento surgem após situações específicas que evidenciam a necessidade de capacitação.</p><p>Com base nisso, assinale a alternativa que representa, no âmbito organizacional, um indicador a posteriori de necessidade de treinamento:</p>",
+      "general_comment_html": "<p>Na classificação de <strong>Idalberto Chiavenato</strong>, os <strong>indicadores <em>a priori</em></strong> são eventos futuros ou planejados que criam necessidades preventivas de treinamento (admissão de novos empregados, modernização de equipamentos, novos produtos/serviços, mudança de métodos e processos). Já os <strong>indicadores <em>a posteriori</em></strong> correspondem a problemas já ocorridos decorrentes de necessidades não atendidas — divididos em problemas de produção (baixa qualidade, desperdícios, avarias, <strong>aproveitamento inadequado dos espaços disponíveis</strong>) e problemas de pessoal (absenteísmo, queixas, rotatividade).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista em Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Gestão de Pessoas"
+        ],
+        "assunto": [
+          "Treinamento e Desenvolvimento (T&D)",
+          "Indicadores a Priori e a Posteriori de Necessidades de Treinamento"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Modernização dos equipamentos e novas tecnologias.",
+          "is_correct": false,
+          "motivo_erro": "A modernização de equipamentos e adoção de novas tecnologias é um indicador a priori (preventivo), pois representa um evento planejado que demanda capacitação prévia dos colaboradores.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: o aproveitamento inadequado dos espaços disponíveis evidencia um problema de produção já instalado, configurando indicador a posteriori.",
+          "assunto_revisao": "Indicadores a priori vs. a posteriori no levantamento de necessidades de treinamento"
+        },
+        {
+          "label": "B",
+          "content_html": "Produção e comercialização de novos produtos ou serviços.",
+          "is_correct": false,
+          "motivo_erro": "A produção e comercialização de novos produtos ou serviços constitui indicador a priori, uma vez que antecipa uma necessidade futura de treinamento antes da ocorrência de falhas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, pois retrata um sintoma já manifestado na operação (aproveitamento inadequado dos espaços), típico de indicador a posteriori.",
+          "assunto_revisao": "Classificação de Chiavenato para indicadores de treinamento"
+        },
+        {
+          "label": "C",
+          "content_html": "Admissão de novos funcionários para o quadro de pessoal.",
+          "is_correct": false,
+          "motivo_erro": "A admissão de novos funcionários para o quadro de pessoal é um indicador a priori clássico, pois sinaliza previamente a necessidade de treinamento de integração e preparação.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E, única opção que apresenta um problema já ocorrido na produção/operação (indicador a posteriori).",
+          "assunto_revisao": "Indicadores a priori de treinamento (admissão, expansão e modernização)"
+        },
+        {
+          "label": "D",
+          "content_html": "Mudança nos programas, métodos e processos de trabalho ou de produção.",
+          "is_correct": false,
+          "motivo_erro": "Mudanças nos programas, métodos e processos de trabalho ou produção configuram indicador a priori, pois antecipam a necessidade de requalificar a equipe para a nova forma de trabalhar.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: enquanto as demais letras listam eventos preventivos (a priori), o aproveitamento inadequado dos espaços disponíveis é indicador corretivo (a posteriori).",
+          "assunto_revisao": "Diferença entre indicadores preventivos (a priori) e corretivos (a posteriori)"
+        },
+        {
+          "label": "E",
+          "content_html": "Aproveitamento inadequado dos espaços disponíveis.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na tipologia clássica de Chiavenato, o aproveitamento inadequado dos espaços disponíveis integra os indicadores a posteriori (problemas de produção), pois denuncia uma deficiência já existente causada por necessidade de treinamento não atendida.",
+          "assunto_revisao": "Indicadores a posteriori de treinamento (problemas de produção e de pessoal)"
+        }
+      ]
+    }
+  ]
+}

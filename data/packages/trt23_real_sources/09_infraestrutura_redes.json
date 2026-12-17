@@ -1,0 +1,2136 @@
+{
+  "discipline": "Infraestrutura de TI e Redes",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_tec_ti-q42",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q42)",
+      "support_text_html": "",
+      "statement_html": "<p>A respeito do modelo OSI (Open Systems Interconnection) na comunicação de redes, assinale a opção que apresenta seu principal objetivo.</p>",
+      "general_comment_html": "<p>O <strong>Modelo OSI (Open Systems Interconnection)</strong>, padronizado pela ISO (ISO/IEC 7498), divide a comunicação em redes em <strong>sete camadas</strong> (Física, Enlace, Rede, Transporte, Sessão, Apresentação e Aplicação). Seu objetivo central é fornecer uma <strong>estrutura conceitual padronizada</strong> que promova a interoperabilidade entre sistemas e fabricantes distintos, modularizando as funções de rede.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Arquitetura de Redes",
+          "Modelo de Referência OSI"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Desenvolver algoritmos criptográficos para proteger dados em trânsito.",
+          "is_correct": false,
+          "motivo_erro": "O modelo OSI não tem como propósito desenvolver algoritmos criptográficos; embora a camada de Apresentação (e mecanismos de segurança) possa tratar cifragem, o modelo em si é uma arquitetura conceitual de comunicação.",
+          "justificativa_correta": "A alternativa correta é a E: o modelo OSI foi criado pela ISO para estabelecer uma estrutura conceitual padronizada em 7 camadas, facilitando a interoperabilidade entre redes e equipamentos.",
+          "assunto_revisao": "Objetivo do Modelo OSI vs Criptografia em Redes"
+        },
+        {
+          "label": "B",
+          "content_html": "Reduzir significativamente o número de dispositivos necessários em uma rede.",
+          "is_correct": false,
+          "motivo_erro": "O modelo OSI não visa reduzir a quantidade de equipamentos físicos de uma rede; switches, roteadores e gateways continuam necessários conforme a camada em que operam.",
+          "justificativa_correta": "A alternativa correta é a E: o papel do modelo OSI é servir como referência conceitual padronizada para o projeto e a compreensão de protocolos de comunicação em camadas.",
+          "assunto_revisao": "Modelo OSI e Dispositivos por Camada"
+        },
+        {
+          "label": "C",
+          "content_html": "Aumentar significativamente a velocidade das transmissões de dados em redes locais.",
+          "is_correct": false,
+          "motivo_erro": "O modelo OSI é uma referência lógica/conceitual e não um acelerador de hardware ou protocolo destinado a elevar diretamente a taxa de transmissão em LANs.",
+          "justificativa_correta": "A alternativa correta é a E: o foco principal do modelo OSI é fornecer uma estrutura conceitual padronizada para a comunicação entre sistemas abertos.",
+          "assunto_revisao": "Finalidade do Modelo OSI (ISO/IEC 7498)"
+        },
+        {
+          "label": "D",
+          "content_html": "Eliminar a dependência dos endereços IP na comunicação entre dispositivos.",
+          "is_correct": false,
+          "motivo_erro": "O modelo OSI não elimina o endereçamento lógico (como IP na camada de Rede); pelo contrário, prevê explicitamente o endereçamento lógico na camada 3 para roteamento fim a fim.",
+          "justificativa_correta": "A alternativa correta é a E: o modelo OSI estrutura conceitualmente as funções de rede em camadas padronizadas, sem extinguir o uso de endereços IP.",
+          "assunto_revisao": "Camada de Rede no Modelo OSI e Endereçamento Lógico"
+        },
+        {
+          "label": "E",
+          "content_html": "Fornecer uma estrutura conceitual padronizada para a comunicação de redes.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O principal objetivo do modelo OSI é fornecer uma estrutura conceitual padronizada em 7 camadas que orienta a comunicação e a interoperabilidade entre sistemas heterogêneos.",
+          "assunto_revisao": "Modelo de Referência OSI (7 Camadas)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q55",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q55)",
+      "support_text_html": "",
+      "statement_html": "<p>O protocolo Open Shortest Path First (OSPF), definido no RFC 2328, é um protocolo de roteamento amplamente utilizado dentro de sistemas autônomos.</p><p>OSPF é um protocolo do tipo</p>",
+      "general_comment_html": "<p>O <strong>OSPF (Open Shortest Path First)</strong>, especificado na <strong>RFC 2328</strong> (para IPv4), é um protocolo de roteamento interno (<em>Interior Gateway Protocol</em> — IGP) baseado em <strong>estado de enlace (link-state)</strong>. Cada roteador constrói um mapa completo da topologia da área por meio da troca de LSAs (<em>Link-State Advertisements</em>) e executa o algoritmo de <strong>Dijkstra (SPF)</strong> para calcular as rotas de menor custo.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Roteamento em Redes IP",
+          "Protocolo OSPF (Link-State)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "desempenho do link.",
+          "is_correct": false,
+          "motivo_erro": "'Desempenho do link' não é uma categoria clássica de classificação dos protocolos de roteamento dinâmico (que se dividem em vetor de distância, estado de enlace e vetor de caminho).",
+          "justificativa_correta": "A alternativa correta é a D: o OSPF é classificado como protocolo de estado de link (link-state), utilizando LSAs e o algoritmo de Dijkstra para calcular o menor caminho.",
+          "assunto_revisao": "Classificação de Protocolos de Roteamento Dinâmico"
+        },
+        {
+          "label": "B",
+          "content_html": "vetor de distância.",
+          "is_correct": false,
+          "motivo_erro": "Protocolos de vetor de distância (distance-vector), como o RIP, trocam tabelas de roteamento completas com vizinhos diretos usando Bellman-Ford, diferentemente do OSPF.",
+          "justificativa_correta": "A alternativa correta é a D: o OSPF é um protocolo de estado de link (link-state), no qual cada roteador conhece a topologia da área e calcula a árvore SPF via Dijkstra.",
+          "assunto_revisao": "Roteamento: Estado de Enlace (OSPF) vs Vetor de Distância (RIP)"
+        },
+        {
+          "label": "C",
+          "content_html": "vetor de caminho.",
+          "is_correct": false,
+          "motivo_erro": "Vetor de caminho (path-vector) é a classificação do BGP (Border Gateway Protocol), protocolo externo (EGP) usado entre sistemas autônomos, e não do OSPF.",
+          "justificativa_correta": "A alternativa correta é a D: dentro de sistemas autônomos, o OSPF atua como protocolo IGP do tipo estado de link (link-state).",
+          "assunto_revisao": "IGP vs EGP: OSPF (Link-State) e BGP (Path-Vector)"
+        },
+        {
+          "label": "D",
+          "content_html": "estado de link.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O OSPF (RFC 2328) é um protocolo de roteamento interior do tipo estado de link (link-state), que inunda LSAs na área e executa o algoritmo SPF de Dijkstra.",
+          "assunto_revisao": "Protocolo OSPF (RFC 2328) e Algoritmo de Dijkstra"
+        },
+        {
+          "label": "E",
+          "content_html": "custo do link.",
+          "is_correct": false,
+          "motivo_erro": "'Custo do link' refere-se à métrica utilizada pelo OSPF (inversamente proporcional à largura de banda), mas não é o nome da categoria/tipo do protocolo de roteamento.",
+          "justificativa_correta": "A alternativa correta é a D: embora o OSPF use custo baseado em largura de banda como métrica, seu tipo de protocolo de roteamento é estado de link (link-state).",
+          "assunto_revisao": "Métrica de Custo no OSPF vs Tipo de Protocolo"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q56",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q56)",
+      "support_text_html": "",
+      "statement_html": "<p>A quantidade de octetos presentes nos endereços IP dos protocolos IPv4 e IPv6 é de, respectivamente,</p>",
+      "general_comment_html": "<p>Um <strong>octeto</strong> corresponde a <strong>8 bits</strong> (1 byte). No <strong>IPv4</strong>, cada endereço possui <strong>32 bits</strong>, o que equivale a <strong>4 octetos</strong> (32 ÷ 8 = 4), normalmente representados em notação decimal pontuada. No <strong>IPv6</strong>, cada endereço possui <strong>128 bits</strong>, equivalendo a <strong>16 octetos</strong> (128 ÷ 8 = 16), geralmente escritos em 8 grupos de 16 bits em hexadecimal.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Endereçamento IP",
+          "IPv4 e IPv6"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "24 e 72.",
+          "is_correct": false,
+          "motivo_erro": "24 octetos corresponderiam a 192 bits e 72 octetos a 576 bits, valores totalmente incompatíveis com os tamanhos oficiais de IPv4 (32 bits) e IPv6 (128 bits).",
+          "justificativa_correta": "A alternativa correta é a D: dividindo 32 bits por 8 obtêm-se 4 octetos no IPv4, e dividindo 128 bits por 8 obtêm-se 16 octetos no IPv6.",
+          "assunto_revisao": "Tamanho em Bits e Octetos de Endereços IPv4 e IPv6"
+        },
+        {
+          "label": "B",
+          "content_html": "16 e 64.",
+          "is_correct": false,
+          "motivo_erro": "16 octetos (128 bits) é o tamanho do IPv6, não do IPv4; e 64 octetos equivaleriam a 512 bits, o quádruplo do tamanho de um endereço IPv6.",
+          "justificativa_correta": "A alternativa correta é a D: o IPv4 possui 32 bits (4 octetos) e o IPv6 possui 128 bits (16 octetos).",
+          "assunto_revisao": "Conversão de Bits para Octetos em IPv4 e IPv6"
+        },
+        {
+          "label": "C",
+          "content_html": "8 e 32.",
+          "is_correct": false,
+          "motivo_erro": "8 octetos correspondem a 64 bits (o dobro do IPv4) e 32 octetos correspondem a 256 bits (o dobro do IPv6); um erro comum é confundir 32 bits do IPv4 com 32 octetos.",
+          "justificativa_correta": "A alternativa correta é a D: como cada octeto tem 8 bits, o IPv4 (32 bits) tem 4 octetos e o IPv6 (128 bits) tem 16 octetos.",
+          "assunto_revisao": "Estrutura de Endereços IPv4 (32 bits) e IPv6 (128 bits)"
+        },
+        {
+          "label": "D",
+          "content_html": "4 e 16.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Como 1 octeto equivale a 8 bits, os endereços IPv4 (32 bits) contêm exatamente 4 octetos e os endereços IPv6 (128 bits) contêm exatamente 16 octetos.",
+          "assunto_revisao": "Endereçamento IPv4 e IPv6 (Octetos e Bits)"
+        },
+        {
+          "label": "E",
+          "content_html": "2 e 8.",
+          "is_correct": false,
+          "motivo_erro": "2 octetos equivalem a apenas 16 bits e 8 octetos equivalem a 64 bits (apenas metade do tamanho real de IPv4 e IPv6, respectivamente).",
+          "justificativa_correta": "A alternativa correta é a D: IPv4 emprega 4 octetos (32 bits) e IPv6 emprega 16 octetos (128 bits).",
+          "assunto_revisao": "Dimensão de Endereços IPv4 e IPv6"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q35",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q35)",
+      "support_text_html": "",
+      "statement_html": "<p>Analise o código Java (incompleto) a seguir.</p><pre><code>-------\npublic class Main {\npublic static void main(String[] args) {\nStatus x = Status.Não;\nswitch(x) {\ncase Sim:\nSystem.out.println(1);\nbreak;\ncase Não:\nSystem.out.println(2);\nbreak;\ncase Indefinido:\nSystem.out.println(2);\nbreak;\n}\n}\n}</code></pre><p>Dado que a execução desse código produz o número 2 na saída, assinale o texto que substitui corretamente o trecho tracejado.</p>",
+      "general_comment_html": "<p>Em <strong>Java</strong>, tipos enumerados são declarados com a palavra-chave <code>enum</code> seguida pelo nome do tipo e pela lista de constantes separadas por vírgula entre chaves: <code>enum Status { Sim, Não, Indefinido }</code>. Na instrução <code>switch</code> sobre uma variável de tipo <code>enum</code>, os rótulos <code>case</code> referenciam diretamente os identificadores das constantes (sem o prefixo <code>Status.</code>), e identificadores Java aceitam letras acentuadas Unicode como <code>Não</code>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Fundamentos de Programação Aplicada",
+          "Enumerações (enum) em Java"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "enum Status { Sim, Não, Indefinido }",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sintaxe 'enum Status { Sim, Não, Indefinido }' declara o tipo enumerado Status com as três constantes referenciadas em 'Status.Não' e nos casos do switch, imprimindo 2 na saída.",
+          "assunto_revisao": "Declaração e Uso de enum com switch em Java"
+        },
+        {
+          "label": "B",
+          "content_html": "enum { Sim, Não, Indefinido }",
+          "is_correct": false,
+          "motivo_erro": "Falta o identificador do tipo enumerado ('Status') após a palavra-chave 'enum', o que provoca erro de compilação tanto na declaração quanto em 'Status x = Status.Não;'.",
+          "justificativa_correta": "A alternativa correta é a A: toda declaração de enumeração em Java exige a palavra-chave 'enum' seguida do nome do tipo ('Status') antes do bloco entre chaves.",
+          "assunto_revisao": "Sintaxe de Declaração de enum em Java"
+        },
+        {
+          "label": "C",
+          "content_html": "enum x Status { Sim, Indefinido }",
+          "is_correct": false,
+          "motivo_erro": "Além de incluir o token inválido 'x' entre 'enum' e 'Status', essa opção omite a constante 'Não', que é atribuída a 'x' e testada no 'case Não:'.",
+          "justificativa_correta": "A alternativa correta é a A: 'enum Status { Sim, Não, Indefinido }' segue a sintaxe válida de Java e define todas as constantes exigidas pelo switch.",
+          "assunto_revisao": "Constantes de Enumeração em Java"
+        },
+        {
+          "label": "D",
+          "content_html": "Status { Sim, Não, Indefinido }",
+          "is_correct": false,
+          "motivo_erro": "Omitir a palavra-chave 'enum' torna a declaração sintaticamente inválida em Java, pois o compilador não reconhece 'Status { ... }' como tipo enumerado ou classe.",
+          "justificativa_correta": "A alternativa correta é a A: a palavra reservada 'enum' é obrigatória antes do nome 'Status' para declarar o tipo enumerado.",
+          "assunto_revisao": "Palavras Reservadas e Tipos Enumerados em Java"
+        },
+        {
+          "label": "E",
+          "content_html": "String[] Status { \"Sim \", \"Não \", \"Indefinido \" }",
+          "is_correct": false,
+          "motivo_erro": "A sintaxe 'String[] Status { ... }' é inválida em Java (arrays exigem '=' na inicialização) e, mesmo corrigida, um vetor de Strings não define o tipo 'Status' nem permite 'Status.Não'.",
+          "justificativa_correta": "A alternativa correta é a A: o código exige um tipo enumerado 'enum Status { Sim, Não, Indefinido }', e não um array de Strings.",
+          "assunto_revisao": "Diferença entre enum e Arrays em Java"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q36",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q36)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma aplicação mobile enviou a um gateway de APIs REST várias solicitações idênticas em sequência utilizando o método HTTP PUT.</p><p>Essas solicitações idênticas resultaram em nenhuma alteração de estado do sistema de backend, a exceção da primeira solicitação que atualizou um registro no banco de dados.</p><p>Nesse contexto, é correto afirmar que essa solicitação HTTP é</p>",
+      "general_comment_html": "<p>Na especificação do <strong>HTTP</strong> (RFC 9110) e em APIs <strong>REST</strong>, um método é considerado <strong>idempotente</strong> quando múltiplas requisições idênticas executadas em sequência produzem o <strong>mesmo efeito no estado do servidor</strong> que uma única execução. Os métodos <code>GET</code>, <code>HEAD</code>, <code>PUT</code> e <code>DELETE</code> são idempotentes, enquanto <code>POST</code> normalmente não é. Já métodos <strong>seguros</strong> (<em>safe</em>), como <code>GET</code> e <code>HEAD</code>, não devem alterar o estado do recurso nem na primeira chamada.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Protocolo HTTP e Arquitetura REST",
+          "Idempotência de Métodos HTTP"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "acoplada.",
+          "is_correct": false,
+          "motivo_erro": "'Acoplada' refere-se ao grau de dependência entre módulos ou serviços de software, não descrevendo a propriedade de repetir uma requisição HTTP sem novos efeitos colaterais.",
+          "justificativa_correta": "A alternativa correta é a D: o comportamento descrito — repetir a requisição PUT várias vezes com o mesmo efeito da primeira execução — define uma operação idempotente.",
+          "assunto_revisao": "Propriedades dos Métodos HTTP: Idempotência"
+        },
+        {
+          "label": "B",
+          "content_html": "balanceada.",
+          "is_correct": false,
+          "motivo_erro": "'Balanceada' está ligada à distribuição de carga (load balancing) entre servidores, e não à semântica de repetibilidade de um método HTTP sobre o estado do backend.",
+          "justificativa_correta": "A alternativa correta é a D: quando múltiplas chamadas idênticas ao método PUT mantêm o mesmo estado final gerado pela primeira chamada, diz-se que a operação é idempotente.",
+          "assunto_revisao": "Semântica de Métodos HTTP em APIs REST"
+        },
+        {
+          "label": "C",
+          "content_html": "full-duplex.",
+          "is_correct": false,
+          "motivo_erro": "'Full-duplex' indica comunicação bidirecional simultânea em um canal de rede (camada física/enlace ou WebSockets), sem relação com a estabilidade do estado em requisições HTTP repetidas.",
+          "justificativa_correta": "A alternativa correta é a D: a característica apresentada pelo enunciado para o método HTTP PUT é a idempotência.",
+          "assunto_revisao": "Comunicação Full-Duplex vs Idempotência HTTP"
+        },
+        {
+          "label": "D",
+          "content_html": "idempotente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Uma requisição é idempotente quando executá-la repetidas vezes produz exatamente o mesmo efeito sobre o estado do servidor que executá-la uma única vez, propriedade típica do HTTP PUT.",
+          "assunto_revisao": "Idempotência no Protocolo HTTP (PUT, DELETE, GET)"
+        },
+        {
+          "label": "E",
+          "content_html": "segura.",
+          "is_correct": false,
+          "motivo_erro": "Na especificação HTTP, um método seguro (safe) é exclusivamente de leitura e não modifica o estado do servidor nem na primeira chamada; como o PUT atualizou o banco na primeira requisição, ele não é seguro.",
+          "justificativa_correta": "A alternativa correta é a D: o método PUT altera o estado na primeira execução (logo não é seguro), mas repetições idênticas preservam esse estado, caracterizando idempotência.",
+          "assunto_revisao": "Métodos HTTP Seguros (Safe) vs Idempotentes"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q51",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>A fibra óptica é um meio físico frequentemente utilizado em sistemas de transmissão. Sobre fibras ópticas, é correto afirmar que</p>",
+      "general_comment_html": "<p>A <strong>fibra óptica</strong> é um meio de transmissão guiado constituído por um núcleo de <strong>vidro (sílica)</strong> ou polímero envolto por uma casca (<em>cladding</em>) de menor índice de refração, permitindo a propagação de <strong>pulsos de luz codificados</strong> por reflexão interna total. Por conduzir luz e não corrente elétrica, é <strong>imune a interferência eletromagnética (EMI)</strong>, suporta grandes distâncias e altas taxas em LANs, MANs e WANs, porém exige respeito ao <strong>raio mínimo de curvatura</strong> para evitar perdas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Meios de Transmissão",
+          "Fibra Óptica"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "sofrem interferência eletromagnética em distâncias superiores a 10 quilômetros de extensão.",
+          "is_correct": false,
+          "motivo_erro": "Fibras ópticas transmitem pulsos luminosos (fótons) em vez de sinais elétricos, sendo completamente imunes a interferência eletromagnética independentemente da distância.",
+          "justificativa_correta": "A alternativa correta é a E: as fibras ópticas são feitas de vidro (ou plástico) e transmitem dados sob a forma de pulsos de luz codificados.",
+          "assunto_revisao": "Imunidade Eletromagnética da Fibra Óptica"
+        },
+        {
+          "label": "B",
+          "content_html": "a curvatura das fibras é irrelevante na propagação do raio de luz dentro do meio de transmissão.",
+          "is_correct": false,
+          "motivo_erro": "A curvatura excessiva (abaixo do raio mínimo de curvatura) quebra a condição de reflexão interna total, causando fuga de luz, alta atenuação e até rompimento físico da fibra.",
+          "justificativa_correta": "A alternativa correta é a E: o meio é composto por vidro e conduz pulsos de luz, razão pela qual o controle do raio de curvatura é crítico na instalação.",
+          "assunto_revisao": "Reflexão Interna Total e Raio de Curvatura em Fibra Óptica"
+        },
+        {
+          "label": "C",
+          "content_html": "são revestidas por isolante e coberto por uma malha metálica que protege contra o fenômeno da indução.",
+          "is_correct": false,
+          "motivo_erro": "Revestimento isolante envolto por malha metálica contra indução eletromagnética caracteriza cabos metálicos blindados (como cabo coaxial ou par trançado STP), e não fibras ópticas.",
+          "justificativa_correta": "A alternativa correta é a E: fibras ópticas não precisam de malha metálica contra indução porque são feitas de vidro e transmitem pulsos de luz.",
+          "assunto_revisao": "Comparação entre Fibra Óptica, Cabo Coaxial e Par Trançado"
+        },
+        {
+          "label": "D",
+          "content_html": "podem ser usadas em redes de área metropolitana, mas não para redes locais.",
+          "is_correct": false,
+          "motivo_erro": "Fibras ópticas (especialmente multimodo) são amplamente empregadas em redes locais (LANs), backbones prediais e data centers, além de MANs e WANs.",
+          "justificativa_correta": "A alternativa correta é a E: fibras ópticas são produzidas em vidro e transmitem dados por pulsos luminosos, sendo aplicadas em LANs, MANs e WANs.",
+          "assunto_revisao": "Aplicações da Fibra Óptica Monomodo e Multimodo"
+        },
+        {
+          "label": "E",
+          "content_html": "são feitas de vidro e transmitem os dados via pulsos de luz codificados.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As fibras ópticas possuem núcleo e casca de vidro (sílica de alta pureza) e transmitem informações por meio de pulsos de luz codificados por LEDs ou lasers.",
+          "assunto_revisao": "Características Físicas e Funcionamento da Fibra Óptica"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q52",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q52)",
+      "support_text_html": "",
+      "statement_html": "<p>Analise as afirmativas a seguir sobre a ferramenta de monitoramento Zabbix:</p><p>I. Descobre automaticamente dispositivos na rede por meio da varredura de um range de IP definidos.</p><p>II. Coleta dados com intervalos personalizados, inclusive com agendamento exato do momento da coleta.</p><p>III. Recebe por meio de API RESTful as traps SNMP dos dispositivos monitorados.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>Zabbix</strong> é uma plataforma open-source de monitoramento corporativo que suporta <strong>descoberta automática de rede</strong> (<em>Network Discovery</em>) mediante varredura de faixas de IP/serviços (item I correto) e <strong>intervalos personalizados de coleta</strong>, incluindo intervalos flexíveis e agendados (<em>scheduling intervals</em>) para execução em instantes exatos (item II correto). Contudo, as <strong>traps SNMP</strong> são recebidas via UDP/162 por meio de <code>snmptrapd</code> integrado ao processo <em>SNMP trapper</em> (leitura de arquivo temporário/script), e não via API RESTful (item III incorreto).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Gerenciamento e Monitoramento de Redes",
+          "Ferramenta Zabbix"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Ao assinalar apenas o item I, desconsidera-se que o item II também está correto, pois o Zabbix permite intervalos de atualização personalizados, flexíveis e agendados (scheduling).",
+          "justificativa_correta": "A alternativa correta é a D: tanto a descoberta automática por range de IP (I) quanto a coleta com intervalos personalizados/agendados (II) são recursos reais do Zabbix.",
+          "assunto_revisao": "Zabbix: Intervalos de Coleta Personalizados e Agendados"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Ao marcar apenas o item II, ignora-se que o item I também é verdadeiro, já que o Zabbix dispõe de regras de descoberta de rede (Network Discovery) sobre ranges de IP.",
+          "justificativa_correta": "A alternativa correta é a D: os itens I e II estão corretos, enquanto apenas o item III erra ao associar recepção de traps SNMP a uma API RESTful.",
+          "assunto_revisao": "Zabbix: Network Discovery por Faixa de IP"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item III é incorreto: o Zabbix recebe traps SNMP por meio do daemon snmptrapd (UDP 162) e do processo SNMP trapper via arquivo temporário, e não via API RESTful (além de a API nativa do Zabbix ser JSON-RPC).",
+          "justificativa_correta": "A alternativa correta é a D: somente os itens I e II descrevem corretamente funcionalidades de descoberta e coleta do Zabbix.",
+          "assunto_revisao": "Zabbix: Recepção de SNMP Traps e API JSON-RPC"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Zabbix realiza descoberta automática varrendo ranges de IP (I) e suporta intervalos customizados e agendamento exato de coleta (II), enquanto traps SNMP chegam via snmptrapd/SNMP trapper, e não por API RESTful (III incorreta).",
+          "assunto_revisao": "Monitoramento com Zabbix (Discovery, Coleta e SNMP Traps)"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "O item III torna esta alternativa incorreta, pois o recebimento de traps SNMP no Zabbix não ocorre por API RESTful, mas via protocolo SNMP (UDP/162) com snmptrapd e SNMP trapper.",
+          "justificativa_correta": "A alternativa correta é a D: apenas as afirmativas I e II são verdadeiras a respeito da arquitetura de monitoramento do Zabbix.",
+          "assunto_revisao": "Arquitetura de Coleta e Traps SNMP no Zabbix"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q54",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q54)",
+      "support_text_html": "",
+      "statement_html": "<p>O modelo de arquitetura TCP/IP possui funções divididas em camadas de modo parecido com as camadas do modelo OSI.</p><p>A combinação das camadas de sessão, apresentação e aplicação do modelo OSI equivalem à seguinte camada do TCP/IP:</p>",
+      "general_comment_html": "<p>Na correspondência clássica entre o <strong>modelo OSI (7 camadas)</strong> e a <strong>arquitetura TCP/IP (4 camadas)</strong>: as camadas <em>Física</em> e de <em>Enlace</em> do OSI correspondem à camada de <strong>Acesso à Rede (ou Enlace)</strong>; a camada de <em>Rede</em> corresponde à camada <strong>Internet</strong>; a camada de <em>Transporte</em> mantém correspondência direta; e as três camadas superiores do OSI — <strong>Sessão, Apresentação e Aplicação</strong> — são consolidadas na camada de <strong>Aplicação</strong> do TCP/IP.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Arquitetura de Redes",
+          "Correspondência entre Modelos OSI e TCP/IP"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "transporte.",
+          "is_correct": false,
+          "motivo_erro": "A camada de Transporte do TCP/IP (TCP/UDP) equivale apenas à camada de Transporte (camada 4) do modelo OSI, não abrangendo Sessão, Apresentação e Aplicação.",
+          "justificativa_correta": "A alternativa correta é a B: as camadas de Sessão, Apresentação e Aplicação do modelo OSI são unificadas na camada de Aplicação do modelo TCP/IP.",
+          "assunto_revisao": "Mapeamento de Camadas: Modelo OSI vs TCP/IP"
+        },
+        {
+          "label": "B",
+          "content_html": "aplicação.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na arquitetura TCP/IP, a camada de Aplicação engloba todas as atribuições distribuídas no modelo OSI entre as camadas de Sessão (5), Apresentação (6) e Aplicação (7).",
+          "assunto_revisao": "Camada de Aplicação no Modelo TCP/IP"
+        },
+        {
+          "label": "C",
+          "content_html": "internet.",
+          "is_correct": false,
+          "motivo_erro": "A camada Internet do TCP/IP (IP, ICMP) corresponde exclusivamente à camada de Rede (camada 3) do modelo OSI, responsável por endereçamento lógico e roteamento.",
+          "justificativa_correta": "A alternativa correta é a B: a junção das camadas 5, 6 e 7 do OSI equivale à camada de Aplicação do TCP/IP.",
+          "assunto_revisao": "Camada Internet (TCP/IP) vs Camada de Rede (OSI)"
+        },
+        {
+          "label": "D",
+          "content_html": "enlace.",
+          "is_correct": false,
+          "motivo_erro": "A camada de Enlace (ou Acesso à Rede) do TCP/IP equivale às camadas inferiores do OSI — Física (1) e Enlace de Dados (2) — e não às camadas superiores.",
+          "justificativa_correta": "A alternativa correta é a B: Sessão, Apresentação e Aplicação do modelo OSI correspondem à camada de Aplicação no TCP/IP.",
+          "assunto_revisao": "Camadas Inferiores vs Superiores no Modelo TCP/IP"
+        },
+        {
+          "label": "E",
+          "content_html": "rede.",
+          "is_correct": false,
+          "motivo_erro": "A camada de Rede (equivalente à camada Internet no TCP/IP) trata do encaminhamento de pacotes entre redes (camada 3 do OSI), sem englobar Sessão, Apresentação e Aplicação.",
+          "justificativa_correta": "A alternativa correta é a B: no modelo TCP/IP, as funções de Sessão, Apresentação e Aplicação concentram-se na camada de Aplicação.",
+          "assunto_revisao": "Comparativo Modelo OSI e Arquitetura TCP/IP"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q56",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q56)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação às vantagens do cabeamento estruturado sobre o não estruturado, assinale V para a afirmativa verdadeira e F para a falsa.</p><p>I. Aumenta o tempo de vida dos projetos de cabeamento e a consistência da rede.</p><p>II. Facilita a adição de pontos extras, movimentações e mudanças de equipamentos e simplifica a retirada de defeitos.</p><p>III. Suporta hardware de fabricantes distintos e tráfego multimídia.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>O <strong>cabeamento estruturado</strong> (normatizado por TIA/EIA-568, ISO/IEC 11801 e ABNT NBR 14565) adota uma infraestrutura padronizada, modular e independente de aplicação ou fabricante. Entre suas principais vantagens estão: <strong>maior vida útil e consistência</strong> do projeto (I — V), <strong>facilidade de movimentações, adições e mudanças (MACs)</strong> e isolamento rápido de falhas (II — V), além de <strong>suporte a equipamentos de múltiplos fabricantes e tráfego convergente/multimídia</strong> como dados, voz e vídeo (III — V).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Infraestrutura Física de Redes",
+          "Cabeamento Estruturado"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F, V e F.",
+          "is_correct": false,
+          "motivo_erro": "Classificar I e III como falsas está errado, pois o cabeamento estruturado aumenta a longevidade/consistência da infraestrutura e suporta múltiplos fabricantes e tráfego multimídia.",
+          "justificativa_correta": "A alternativa correta é a C: todas as três afirmativas (V, V e V) apresentam vantagens clássicas do cabeamento estruturado previstas nas normas técnicas.",
+          "assunto_revisao": "Vantagens do Cabeamento Estruturado (NBR 14565 / TIA-568)"
+        },
+        {
+          "label": "B",
+          "content_html": "F, V e V.",
+          "is_correct": false,
+          "motivo_erro": "O item I é verdadeiro, não falso: a padronização e o planejamento modular elevam significativamente o tempo de vida útil e a consistência operacional da rede.",
+          "justificativa_correta": "A alternativa correta é a C: os itens I, II e III são todos verdadeiros (V, V e V) quanto aos benefícios do cabeamento estruturado.",
+          "assunto_revisao": "Vida Útil e Consistência no Cabeamento Estruturado"
+        },
+        {
+          "label": "C",
+          "content_html": "V, V e V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Todas as três afirmativas são verdadeiras (V, V e V): o cabeamento estruturado prolonga a vida útil e a consistência da rede, simplifica expansões, mudanças e manutenção, e suporta múltiplos fabricantes e tráfego multimídia.",
+          "assunto_revisao": "Normas e Benefícios do Cabeamento Estruturado"
+        },
+        {
+          "label": "D",
+          "content_html": "V, F e V.",
+          "is_correct": false,
+          "motivo_erro": "O item II é verdadeiro, não falso: uma das maiores vantagens do cabeamento estruturado (com patch panels e topologia estrela) é facilitar adições, movimentações, mudanças e correção de defeitos.",
+          "justificativa_correta": "A alternativa correta é a C: as três afirmações são verdadeiras (V, V e V), incluindo a facilidade de manutenção e adição de pontos do item II.",
+          "assunto_revisao": "Manutenibilidade e MACs em Cabeamento Estruturado"
+        },
+        {
+          "label": "E",
+          "content_html": "F, F e F.",
+          "is_correct": false,
+          "motivo_erro": "Considerar todas as afirmativas falsas contraria frontalmente os princípios do cabeamento estruturado, cujos objetivos centrais são exatamente longevidade, flexibilidade e interoperabilidade.",
+          "justificativa_correta": "A alternativa correta é a C: todas as três afirmações elencam benefícios reais e padronizados do cabeamento estruturado (V, V e V).",
+          "assunto_revisao": "Fundamentos de Cabeamento Estruturado"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q60",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q60)",
+      "support_text_html": "",
+      "statement_html": "<p>O comando do sistema operacional Linux utilizado por administradores de redes para configurar ou examinar informações sobre tabelas de roteamento e interfaces de redes ou criar túneis em um servidor se denomina</p>",
+      "general_comment_html": "<p>No sistema operacional <strong>Linux</strong>, o comando <strong><code>ip</code></strong> (parte do pacote moderno <code>iproute2</code>) é a ferramenta unificada padrão para examinar e configurar <strong>interfaces de rede</strong> (<code>ip link</code>, <code>ip addr</code>), <strong>tabelas de roteamento</strong> (<code>ip route</code>), vizinhos ARP/NDP (<code>ip neigh</code>) e <strong>túneis de rede</strong> (<code>ip tunnel</code>), substituindo os utilitários legados do pacote <code>net-tools</code> (<code>ifconfig</code>, <code>route</code>, <code>arp</code>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Administração de Redes Linux",
+          "Suite iproute2 e Comando ip"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "traceroute.",
+          "is_correct": false,
+          "motivo_erro": "O comando 'traceroute' serve apenas para rastrear o caminho (saltos/roteadores) percorrido pelos pacotes até um destino, não configurando interfaces, tabelas de roteamento ou túneis.",
+          "justificativa_correta": "A alternativa correta é a E: o comando 'ip' (iproute2) permite examinar e configurar interfaces de rede, tabelas de roteamento e túneis no Linux.",
+          "assunto_revisao": "Comandos de Diagnóstico vs Configuração de Rede no Linux"
+        },
+        {
+          "label": "B",
+          "content_html": "ifshow.",
+          "is_correct": false,
+          "motivo_erro": "'ifshow' não é um utilitário padrão de configuração de rede no Linux (os utilitários clássicos são 'ip' do iproute2 e o legado 'ifconfig' do net-tools).",
+          "justificativa_correta": "A alternativa correta é a E: o comando padrão do Linux para gerenciar interfaces, roteamento e túneis é o 'ip' (ex.: ip addr, ip route, ip tunnel).",
+          "assunto_revisao": "Utilitários iproute2 vs net-tools no Linux"
+        },
+        {
+          "label": "C",
+          "content_html": "netstat.",
+          "is_correct": false,
+          "motivo_erro": "O 'netstat' (legado, substituído por 'ss') apenas exibe conexões ativas, portas em escuta e estatísticas/tabela de rotas, mas não configura interfaces nem cria túneis.",
+          "justificativa_correta": "A alternativa correta é a E: diferentemente do 'netstat', o comando 'ip' tanto examina quanto configura interfaces, tabelas de roteamento e túneis.",
+          "assunto_revisao": "Comando ip vs netstat e ss no Linux"
+        },
+        {
+          "label": "D",
+          "content_html": "ping.",
+          "is_correct": false,
+          "motivo_erro": "O comando 'ping' envia requisições ICMP Echo Request para testar conectividade e latência com outro host, sem capacidade de configurar interfaces, rotas ou túneis.",
+          "justificativa_correta": "A alternativa correta é a E: a administração de interfaces, rotas e túneis no Linux é feita pelo comando 'ip'.",
+          "assunto_revisao": "Comandos de Rede Linux: ping, traceroute e ip"
+        },
+        {
+          "label": "E",
+          "content_html": "ip.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O comando 'ip' (pacote iproute2) é a ferramenta oficial do Linux para visualizar e configurar interfaces de rede, tabelas de roteamento e túneis.",
+          "assunto_revisao": "Comando ip (iproute2) em Sistemas Linux"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q61",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q61)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação ao SNMP v3, assinale V para a afirmativa verdadeira e F para a falsa.</p><p>I. SNMP engine é composto por quatro partes: o dispatcher e os subsistemas de processamento de mensagens, controle de acesso e o de segurança.</p><p>II. Essa versão abandonou a noção de managers e agents presentes nas versões v1 e v2, agora ambos são denominados SNMP entitites; uma SNMP entitity consiste em um SNMP engine e um ou mais SNMP applications.</p><p>III. A versão v3 alterou o protocolo em relação às versões anteriores, pela adição de suporte a segurança quântica e adição de novos agents para suportar IoT.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>Conforme a <strong>RFC 3411</strong>, a arquitetura do <strong>SNMPv3</strong> introduziu um modelo modular seguro: o <strong>SNMP engine</strong> compõe-se de quatro partes — <em>Dispatcher</em>, <em>Message Processing Subsystem</em>, <em>Security Subsystem</em> e <em>Access Control Subsystem</em> (item I — V). Além disso, substituiu a nomenclatura rígida de <em>managers</em> e <em>agents</em> por <strong>SNMP entities</strong>, cada qual formada por um <em>SNMP engine</em> e uma ou mais <em>SNMP applications</em> (item II — V). O item III é falso porque o SNMPv3 adicionou segurança clássica (USM com MD5/SHA e DES/AES, e VACM), e não segurança quântica ou agentes específicos para IoT.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Gerenciamento de Redes",
+          "Arquitetura do Protocolo SNMPv3"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F, V e F.",
+          "is_correct": false,
+          "motivo_erro": "O item I é verdadeiro (não falso): segundo a RFC 3411, o SNMP engine é formado exatamente pelo dispatcher e pelos subsistemas de processamento de mensagens, segurança e controle de acesso.",
+          "justificativa_correta": "A alternativa correta é a D: os itens I e II são verdadeiros e apenas o item III é falso (V, V e F).",
+          "assunto_revisao": "Componentes do SNMP Engine na RFC 3411 (SNMPv3)"
+        },
+        {
+          "label": "B",
+          "content_html": "F, V e V.",
+          "is_correct": false,
+          "motivo_erro": "Erra duplamente ao marcar I como falso e III como verdadeiro; o SNMPv3 não introduziu segurança quântica nem agentes exclusivos para IoT.",
+          "justificativa_correta": "A alternativa correta é a D: na arquitetura SNMPv3, I e II estão corretas e III é falsa (V, V e F).",
+          "assunto_revisao": "SNMPv3: Recursos de Segurança (USM e VACM)"
+        },
+        {
+          "label": "C",
+          "content_html": "V, F e F.",
+          "is_correct": false,
+          "motivo_erro": "O item II é verdadeiro (não falso): o SNMPv3 adotou o conceito unificado de SNMP entities (formadas por um SNMP engine e uma ou mais SNMP applications) no lugar de managers e agents.",
+          "justificativa_correta": "A alternativa correta é a D: tanto a estrutura do SNMP engine (I) quanto o conceito de SNMP entities (II) são verdadeiros, resultando em V, V e F.",
+          "assunto_revisao": "SNMPv3: SNMP Entities e SNMP Applications"
+        },
+        {
+          "label": "D",
+          "content_html": "V, V e F.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sequência é V, V e F: o SNMP engine possui os quatro subsistemas citados (I), o SNMPv3 unificou managers e agents em SNMP entities (II) e não trouxe criptografia quântica nem agentes específicos para IoT (III).",
+          "assunto_revisao": "Arquitetura SNMPv3 (RFC 3411)"
+        },
+        {
+          "label": "E",
+          "content_html": "V, F e V.",
+          "is_correct": false,
+          "motivo_erro": "Inverte o julgamento dos itens II e III: SNMP entities (II) é um conceito legítimo da RFC 3411, enquanto segurança quântica e agentes para IoT (III) não existem na especificação do SNMPv3.",
+          "justificativa_correta": "A alternativa correta é a D: a avaliação correta das afirmações sobre o SNMPv3 é V, V e F.",
+          "assunto_revisao": "Evolução do SNMP (v1, v2c e v3)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q64",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q64)",
+      "support_text_html": "",
+      "statement_html": "<p>Atualmente, a comunicação sem fio é uma das tecnologias que mais cresce.</p><p>Com relação às redes sem fio (WLAN) e as definições do seu padrão, analise os itens a seguir:</p><p>I. O IEEE definiu as especificações para a implementação WLAN sob o padrão IEEE 802.11 que abrange as camadas física, enlace e rede.</p><p>II. O padrão define dois tipos de serviços: o Basic Service Set (BSS), o Security Service Set (SSS).</p><p>III. Uma BSS é formada por estações wireless fixas ou móveis e, opcionalmente, por uma estação-base central conhecida como AP (Access Point).</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>A família <strong>IEEE 802.11</strong> especifica redes locais sem fio (WLAN) atuando nas camadas <strong>Física (PHY)</strong> e de <strong>Enlace de Dados (subcamada MAC)</strong> — não abrange a camada de Rede (item I incorreto). Quanto à arquitetura, o padrão define o <strong>BSS (Basic Service Set)</strong> e o <strong>ESS (Extended Service Set)</strong>, e não um 'Security Service Set' (item II incorreto). Por fim, uma <strong>BSS</strong> é composta por estações sem fio fixas ou móveis e, opcionalmente (no modo infraestrutura, distinguindo-se do modo <em>ad-hoc</em>/IBSS), por um <strong>Access Point (AP)</strong> (item III correto).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Redes Sem Fio (WLAN)",
+          "Padrão IEEE 802.11 (Arquitetura BSS/ESS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas o item III está certo: uma BSS reúne estações wireless e, opcionalmente, um AP; o padrão 802.11 cobre apenas Física e Enlace (não Rede) e os conjuntos são BSS e ESS (não SSS).",
+          "assunto_revisao": "Arquitetura IEEE 802.11: Camadas, BSS, IBSS e ESS"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Ambos os itens I e II são falsos: o 802.11 não abrange a camada de Rede (somente Física e Enlace/MAC), e o segundo tipo de conjunto de serviço é o ESS (Extended Service Set), não SSS.",
+          "justificativa_correta": "A alternativa correta é a A: somente o item III está correto ao definir a composição de uma BSS com AP opcional.",
+          "assunto_revisao": "Escopo de Camadas do IEEE 802.11 e Conceitos BSS/ESS"
+        },
+        {
+          "label": "C",
+          "content_html": "I e III apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item I está incorreto porque os padrões da família IEEE 802 (incluindo o 802.11) atuam exclusivamente nas camadas Física e de Enlace (MAC/LLC), nunca na camada de Rede.",
+          "justificativa_correta": "A alternativa correta é a A: apenas o item III está correto, pois o 802.11 não especifica a camada de Rede.",
+          "assunto_revisao": "Família IEEE 802 no Modelo OSI (Física e Enlace)"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item II está incorreto porque 'Security Service Set (SSS)' não existe no padrão IEEE 802.11; os serviços/conjuntos arquiteturais são BSS (Basic Service Set) e ESS (Extended Service Set).",
+          "justificativa_correta": "A alternativa correta é a A: somente o item III descreve corretamente a arquitetura WLAN do IEEE 802.11.",
+          "assunto_revisao": "BSS, IBSS e ESS em Redes IEEE 802.11"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "Tanto o item I (que inclui indevidamente a camada de Rede no 802.11) quanto o item II (que inventa o termo 'Security Service Set') contêm erros conceituais claros.",
+          "justificativa_correta": "A alternativa correta é a A: unicamente o item III está de acordo com a especificação IEEE 802.11.",
+          "assunto_revisao": "Fundamentos da Arquitetura WLAN IEEE 802.11"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q65",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q65)",
+      "support_text_html": "",
+      "statement_html": "<p>A frequência de operação, considerando o método de modulação OFDM, e a velocidade máxima para a transmissão de dados na especificação IEEE 802.11g são</p>",
+      "general_comment_html": "<p>O padrão <strong>IEEE 802.11g</strong> (2003) opera na faixa ISM de <strong>2,4 GHz</strong> e adotou a modulação <strong>OFDM (Orthogonal Frequency-Division Multiplexing)</strong> — herdada do 802.11a — para atingir a taxa nominal máxima de <strong>54 Mbps</strong>, mantendo retrocompatibilidade com o padrão 802.11b (11 Mbps com DSSS/CCK).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Redes Sem Fio (WLAN)",
+          "Padrão IEEE 802.11g"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "1.0 GHz e 22 Mbps.",
+          "is_correct": false,
+          "motivo_erro": "1,0 GHz não é faixa ISM utilizada pelo Wi-Fi IEEE 802.11, e 22 Mbps não corresponde à taxa nominal do padrão 802.11g.",
+          "justificativa_correta": "A alternativa correta é a C: o padrão IEEE 802.11g opera na frequência de 2,4 GHz com modulação OFDM e velocidade máxima de 54 Mbps.",
+          "assunto_revisao": "Frequências e Taxas dos Padrões IEEE 802.11 (a/b/g/n/ac/ax)"
+        },
+        {
+          "label": "B",
+          "content_html": "1.2 GHz e 48 Mbps.",
+          "is_correct": false,
+          "motivo_erro": "1,2 GHz não é faixa de operação do 802.11g, e embora 48 Mbps seja uma das taxas intermediárias possíveis no OFDM, a taxa máxima especificada é 54 Mbps.",
+          "justificativa_correta": "A alternativa correta é a C: o 802.11g utiliza a faixa de 2,4 GHz e alcança até 54 Mbps com modulação OFDM.",
+          "assunto_revisao": "Especificações Técnicas do IEEE 802.11g"
+        },
+        {
+          "label": "C",
+          "content_html": "2.4 GHz e 54 Mbps.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O padrão IEEE 802.11g opera na faixa de 2,4 GHz utilizando modulação OFDM para alcançar a taxa teórica máxima de 54 Mbps.",
+          "assunto_revisao": "Padrão IEEE 802.11g (2,4 GHz, OFDM, 54 Mbps)"
+        },
+        {
+          "label": "D",
+          "content_html": "4.8 GHz e 72 Mbps.",
+          "is_correct": false,
+          "motivo_erro": "4,8 GHz não é banda comercial padrão do Wi-Fi (que usa 2,4 GHz, 5 GHz e 6 GHz), e 72 Mbps está associado a um fluxo espacial em 20 MHz no 802.11n, não no 802.11g.",
+          "justificativa_correta": "A alternativa correta é a C: o IEEE 802.11g funciona em 2,4 GHz com velocidade máxima de 54 Mbps.",
+          "assunto_revisao": "Comparativo IEEE 802.11g vs IEEE 802.11n"
+        },
+        {
+          "label": "E",
+          "content_html": "5.6 GHz e 233 Mbps.",
+          "is_correct": false,
+          "motivo_erro": "5,6 GHz e 233 Mbps não correspondem às especificações do 802.11g, que trabalha em 2,4 GHz com teto nominal de 54 Mbps.",
+          "justificativa_correta": "A alternativa correta é a C: no padrão 802.11g com OFDM, a banda é 2,4 GHz e a taxa máxima é 54 Mbps.",
+          "assunto_revisao": "Tabela Comparativa de Padrões Wi-Fi IEEE 802.11"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q65",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q65)",
+      "support_text_html": "",
+      "statement_html": "<p>O tamanho em bits dos campos de endereços de origem ou de destino de um frame ethernet é</p>",
+      "general_comment_html": "<p>Em um <strong>quadro (frame) Ethernet</strong> (padrão IEEE 802.3 / Ethernet II), os campos de <strong>endereço MAC de destino</strong> e <strong>endereço MAC de origem</strong> possuem <strong>6 bytes cada um</strong>, o que equivale a <strong>48 bits</strong> (6 × 8 = 48). Os 24 bits iniciais formam o OUI (identificador do fabricante) e os 24 bits finais identificam a interface de rede.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Camada de Enlace",
+          "Quadro Ethernet (IEEE 802.3) e Endereço MAC"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "32.",
+          "is_correct": false,
+          "motivo_erro": "32 bits (4 bytes) é o tamanho de um endereço IPv4 (camada de Rede) ou do campo FCS/CRC do quadro Ethernet, mas não do endereço MAC de origem ou destino.",
+          "justificativa_correta": "A alternativa correta é a B: os campos de endereço MAC de origem e destino em um frame Ethernet possuem 6 bytes, isto é, 48 bits.",
+          "assunto_revisao": "Tamanho de Endereços: MAC (48 bits) vs IPv4 (32 bits)"
+        },
+        {
+          "label": "B",
+          "content_html": "48.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Cada campo de endereço físico (MAC de origem ou MAC de destino) em um frame Ethernet ocupa 6 bytes, totalizando exatamente 48 bits.",
+          "assunto_revisao": "Estrutura do Quadro Ethernet (IEEE 802.3) e Endereçamento MAC"
+        },
+        {
+          "label": "C",
+          "content_html": "64.",
+          "is_correct": false,
+          "motivo_erro": "64 bits (8 bytes) corresponde à soma do Preâmbulo (7 bytes) com o SFD (1 byte) no início do quadro Ethernet, ou ao formato EUI-64, mas não ao endereço MAC Ethernet padrão.",
+          "justificativa_correta": "A alternativa correta é a B: os campos de endereço de origem e destino do quadro Ethernet têm 48 bits (6 bytes) cada.",
+          "assunto_revisao": "Campos do Cabeçalho Ethernet (Preâmbulo, MAC, EtherType, FCS)"
+        },
+        {
+          "label": "D",
+          "content_html": "128.",
+          "is_correct": false,
+          "motivo_erro": "128 bits (16 bytes) é o tamanho de um endereço IPv6 na camada de Rede, e não o tamanho dos campos de endereço MAC em um frame Ethernet.",
+          "justificativa_correta": "A alternativa correta é a B: endereços Ethernet (MAC) possuem 48 bits, diferindo dos 128 bits do IPv6.",
+          "assunto_revisao": "Diferença entre Endereço MAC (48 bits) e IPv6 (128 bits)"
+        },
+        {
+          "label": "E",
+          "content_html": "1500.",
+          "is_correct": false,
+          "motivo_erro": "1500 (em bytes, não bits) é o tamanho máximo da carga útil (payload/MTU padrão) de um quadro Ethernet convencional, não o tamanho dos campos de endereço.",
+          "justificativa_correta": "A alternativa correta é a B: enquanto 1500 bytes é o payload máximo padrão do Ethernet, cada endereço de origem ou destino mede 48 bits.",
+          "assunto_revisao": "MTU Ethernet (1500 bytes) vs Endereço MAC (48 bits)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjba_reap_ti-q50",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2023,
+      "source_reference": "FGV — 2023 — TJ-BA — Analista Judiciário – TI (Q50)",
+      "support_text_html": "",
+      "statement_html": "<p>Um administrador de rede deseja instalar programas de monitoramento e gerência de rede, para verificar a carga e o desempenho de switches e roteadores. Esses programas normalmente utilizam o protocolo:</p>",
+      "general_comment_html": "<p>O <strong>SNMP (Simple Network Management Protocol)</strong> é o protocolo padrão da pilha TCP/IP (camada de aplicação, portas UDP 161 para consultas/respostas e UDP 162 para traps) utilizado por sistemas de monitoramento e gerência de rede para coletar métricas de carga, desempenho, disponibilidade e estado de <strong>switches, roteadores e servidores</strong> por meio de objetos definidos em <strong>MIBs</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-BA"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Gerenciamento de Redes",
+          "Protocolo SNMP"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "SIP",
+          "is_correct": false,
+          "motivo_erro": "O SIP (Session Initiation Protocol) é um protocolo de sinalização utilizado para iniciar, modificar e encerrar sessões multimídia (como chamadas VoIP e videoconferência), não para gerência de switches e roteadores.",
+          "justificativa_correta": "A alternativa correta é a C: o SNMP é o protocolo padrão empregado por softwares de monitoramento e gerenciamento de ativos de rede.",
+          "assunto_revisao": "Protocolos da Camada de Aplicação: SNMP vs SIP"
+        },
+        {
+          "label": "B",
+          "content_html": "RTP",
+          "is_correct": false,
+          "motivo_erro": "O RTP (Real-time Transport Protocol) transporta fluxos de áudio e vídeo em tempo real sobre redes IP, não se destinando ao monitoramento de carga e desempenho de equipamentos de rede.",
+          "justificativa_correta": "A alternativa correta é a C: programas de monitoramento de switches e roteadores baseiam-se no protocolo SNMP.",
+          "assunto_revisao": "Protocolos de Mídia (RTP/SIP) vs Gerência de Redes (SNMP)"
+        },
+        {
+          "label": "C",
+          "content_html": "SNMP",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O SNMP (Simple Network Management Protocol) é o protocolo padrão utilizado por sistemas de gerência e monitoramento para consultar MIBs e receber traps de switches e roteadores.",
+          "assunto_revisao": "Protocolo SNMP (MIB, OID, Get/Set/Trap)"
+        },
+        {
+          "label": "D",
+          "content_html": "SMTP",
+          "is_correct": false,
+          "motivo_erro": "O SMTP (Simple Mail Transfer Protocol) é voltado ao envio e encaminhamento de mensagens de correio eletrônico (e-mail), sem relação com monitoramento de switches e roteadores.",
+          "justificativa_correta": "A alternativa correta é a C: a sigla para gerência de rede é SNMP (Network Management), e não SMTP (Mail Transfer).",
+          "assunto_revisao": "Diferença entre SNMP (Gerência) e SMTP (E-mail)"
+        },
+        {
+          "label": "E",
+          "content_html": "BGP",
+          "is_correct": false,
+          "motivo_erro": "O BGP (Border Gateway Protocol) é um protocolo de roteamento externo (EGP) usado para troca de rotas entre sistemas autônomos na Internet, não um protocolo de monitoramento de desempenho.",
+          "justificativa_correta": "A alternativa correta é a C: para monitorar carga e desempenho de switches e roteadores utiliza-se o SNMP.",
+          "assunto_revisao": "Protocolos de Roteamento (BGP) vs Gerência (SNMP)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjba_reap_ti-q57",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "source_reference": "FGV — 2023 — TJ-BA — Analista Judiciário – TI (Q57)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com o Guia PMBOK®, 5 a edição, o escopo de um projeto é definido como o trabalho que deve ser realizado para entregar um produto, serviço ou resultado com as características e funções especificadas. Com relação ao gerenciamento do escopo de um projeto, analise as afirmativas a seguir:</p><p>I. A linha de base do escopo para o projeto é a versão aprovada da especificação do escopo do projeto, da estrutura analítica do projeto (EAP), e o respectivo dicionário da EAP.</p><p>II. Uma linha de base só pode ser alterada através de procedimentos formais de controle de mudança.</p><p>III. O plano de gerenciamento dos requisitos é um componente do plano de gerenciamento do projeto que descreve como os requisitos serão analisados, documentados e gerenciados.</p><p>Está correto o que se afirma em:</p>",
+      "general_comment_html": "<p>Segundo o <strong>Guia PMBOK® (5ª edição)</strong>, a <strong>linha de base do escopo</strong> é composta por três documentos aprovados: a <em>especificação do escopo do projeto</em>, a <em>Estrutura Analítica do Projeto (EAP/WBS)</em> e o <em>dicionário da EAP</em> (item I correto). Qualquer alteração em uma linha de base exige <strong>procedimentos formais de controle de mudança</strong> (item II correto). Além disso, o <strong>plano de gerenciamento dos requisitos</strong> integra o plano de gerenciamento do projeto e define como os requisitos serão analisados, documentados e gerenciados (item III correto).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-BA"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Gerenciamento de Projetos de TI",
+          "Gerenciamento do Escopo (PMBOK 5ª Edição)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "somente I;",
+          "is_correct": false,
+          "motivo_erro": "Restringir a resposta apenas ao item I desconsidera que os itens II (controle formal de mudanças nas linhas de base) e III (definição do plano de gerenciamento dos requisitos) também refletem literalmente o PMBOK 5ª edição.",
+          "justificativa_correta": "A alternativa correta é a E: todas as três afirmativas (I, II e III) estão integralmente de acordo com o Guia PMBOK 5ª edição.",
+          "assunto_revisao": "PMBOK: Linha de Base do Escopo e Controle de Mudanças"
+        },
+        {
+          "label": "B",
+          "content_html": "somente II;",
+          "is_correct": false,
+          "motivo_erro": "Marcar somente o item II exclui os itens I e III, que reproduzem com exatidão os conceitos oficiais de linha de base do escopo e de plano de gerenciamento dos requisitos do PMBOK.",
+          "justificativa_correta": "A alternativa correta é a E: as afirmativas I, II e III são todas corretas no gerenciamento do escopo segundo o PMBOK 5ª edição.",
+          "assunto_revisao": "PMBOK: Componentes da Linha de Base do Escopo"
+        },
+        {
+          "label": "C",
+          "content_html": "somente III;",
+          "is_correct": false,
+          "motivo_erro": "Indicar apenas o item III ignora que o item I define corretamente os três componentes da linha de base do escopo e o item II estabelece corretamente a regra de controle formal de mudanças.",
+          "justificativa_correta": "A alternativa correta é a E: todas as três afirmações (I, II e III) são verdadeiras conforme o Guia PMBOK 5ª edição.",
+          "assunto_revisao": "PMBOK: Plano de Gerenciamento dos Requisitos e Escopo"
+        },
+        {
+          "label": "D",
+          "content_html": "somente I e II;",
+          "is_correct": false,
+          "motivo_erro": "Ao deixar o item III de fora, rejeita-se erroneamente a definição literal do plano de gerenciamento dos requisitos presente no Guia PMBOK 5ª edição.",
+          "justificativa_correta": "A alternativa correta é a E: além de I e II, o item III também está correto, completando todas as afirmativas válidas.",
+          "assunto_revisao": "PMBOK: Gerenciamento do Escopo e Requisitos"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No PMBOK 5ª edição, a linha de base do escopo reúne a especificação do escopo, a EAP e o dicionário da EAP (I), só muda mediante controle formal de mudanças (II), e o plano de gerenciamento dos requisitos orienta análise, documentação e gestão dos requisitos (III).",
+          "assunto_revisao": "Gerenciamento do Escopo no Guia PMBOK 5ª Edição"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q28",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q28)",
+      "support_text_html": "",
+      "statement_html": "<p>Renan trabalha na infraestrutura de um posto avançado do com a rede local do tribunal. Ao buscar informações sobre as redes, Renan identificou que a arquitetura utilizada é o modelo OSI em ambos os lados, porém os protocolos, endereçamentos e tamanhos de pacotes que trafegam nas redes são diferentes.</p><p>Para permitir que essas redes heterogêneas sejam interconectadas, Renan deve tratar essa conexão na camada de:</p>",
+      "general_comment_html": "<p>A <strong>camada de Rede (camada 3 do modelo OSI)</strong> é responsável pelo <em>internetworking</em> — isto é, pela <strong>interconexão de redes heterogêneas</strong> que podem utilizar tecnologias de enlace, protocolos locais, esquemas de endereçamento e tamanhos máximos de pacotes (MTU) distintos. Por meio de roteadores, endereçamento lógico uniforme e mecanismos como fragmentação/remontagem, a camada de rede viabiliza a entrega de pacotes entre redes diferentes.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Modelo OSI",
+          "Camada de Rede e Interconexão de Redes Heterogêneas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "redes;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A camada de redes (camada 3 do modelo OSI) provê endereçamento lógico, roteamento e fragmentação/tradução necessários para interconectar redes heterogêneas com diferentes protocolos e tamanhos de pacotes.",
+          "assunto_revisao": "Funções da Camada de Rede no Modelo OSI (Internetworking)"
+        },
+        {
+          "label": "B",
+          "content_html": "enlace;",
+          "is_correct": false,
+          "motivo_erro": "A camada de enlace (camada 2) trata da comunicação ponto a ponto ou dentro de um mesmo segmento/rede local (quadros e endereços físicos), não realizando roteamento entre redes heterogêneas.",
+          "justificativa_correta": "A alternativa correta é a A: interconectar redes com endereçamentos, protocolos e tamanhos de pacotes distintos é atribuição da camada de redes.",
+          "assunto_revisao": "Camada de Rede vs Camada de Enlace no Modelo OSI"
+        },
+        {
+          "label": "C",
+          "content_html": "física;",
+          "is_correct": false,
+          "motivo_erro": "A camada física (camada 1) cuida apenas da transmissão de bits brutos sobre o meio físico (sinais elétricos, ópticos ou rádio), desconhecendo endereçamentos lógicos e tamanhos de pacotes.",
+          "justificativa_correta": "A alternativa correta é a A: a compatibilização de endereçamento, roteamento e pacotes entre redes heterogêneas ocorre na camada de redes.",
+          "assunto_revisao": "Camada Física vs Camada de Rede no Modelo OSI"
+        },
+        {
+          "label": "D",
+          "content_html": "apresentação;",
+          "is_correct": false,
+          "motivo_erro": "A camada de apresentação (camada 6) ocupa-se da sintaxe dos dados da aplicação (codificação, compressão e criptografia), não do roteamento e da interligação de redes heterogêneas.",
+          "justificativa_correta": "A alternativa correta é a A: diferenças de endereçamento de rede e tamanho de pacotes entre redes distintas são resolvidas na camada de redes.",
+          "assunto_revisao": "Camada de Apresentação vs Camada de Rede"
+        },
+        {
+          "label": "E",
+          "content_html": "aplicação.",
+          "is_correct": false,
+          "motivo_erro": "A camada de aplicação (camada 7) fornece serviços diretamente aos programas do usuário final (HTTP, DNS, SMTP), situando-se acima da infraestrutura de interconexão e roteamento de pacotes.",
+          "justificativa_correta": "A alternativa correta é a A: cabe à camada de redes (camada 3) interconectar redes heterogêneas por meio de roteamento e endereçamento lógico.",
+          "assunto_revisao": "Responsabilidades das Camadas do Modelo OSI"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q31",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q31)",
+      "support_text_html": "",
+      "statement_html": "<p>Kátia é uma web designer contratada para fazer uma página web para o Tribunal de Justiça. Ela fará uso do protocolo HTTP, pois este é um protocolo da camada de aplicação, o qual executa sob o TCP e associado à web. As operações nesse protocolo são chamadas de métodos. Kátia, então, testa o envio da página pelo servidor, cria uma coleção de páginas web em um servidor remoto e instrui o servidor a enviar de volta a solicitação.</p><p>Para implementar a página web, Kátia deve usar, respectivamente, os métodos:</p>",
+      "general_comment_html": "<p>No protocolo <strong>HTTP</strong> (camada de aplicação sobre TCP), cada método expressa uma operação específica sobre recursos web: <strong><code>GET</code></strong> solicita o envio de uma página/recurso pelo servidor; <strong><code>PUT</code></strong> envia dados para criar ou substituir um recurso (ou coleção de páginas) no servidor remoto; e <strong><code>TRACE</code></strong> instrui o servidor a ecoar/enviar de volta a própria mensagem de solicitação recebida, permitindo diagnóstico do caminho percorrido.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Protocolos da Camada de Aplicação",
+          "Métodos do Protocolo HTTP"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "POST, HEAD, DELETE;",
+          "is_correct": false,
+          "motivo_erro": "POST anexa/envia dados para processamento, HEAD solicita apenas os cabeçalhos (não cria coleção de páginas) e DELETE remove recursos (não ecoa a solicitação de volta).",
+          "justificativa_correta": "A alternativa correta é a E: os métodos correspondentes às três ações descritas são, respectivamente, GET (obter página), PUT (criar/armazenar no servidor) e TRACE (ecoar a solicitação).",
+          "assunto_revisao": "Métodos HTTP: GET, PUT, POST, HEAD, DELETE e TRACE"
+        },
+        {
+          "label": "B",
+          "content_html": "GET, CONNECT, TRACE;",
+          "is_correct": false,
+          "motivo_erro": "Embora GET e TRACE correspondam à primeira e à terceira ações, o método CONNECT serve para estabelecer túneis via proxy (como TLS/HTTPS), e não para criar páginas no servidor.",
+          "justificativa_correta": "A alternativa correta é a E: para criar/gravar uma coleção de páginas no servidor remoto utiliza-se PUT (e não CONNECT), resultando em GET, PUT e TRACE.",
+          "assunto_revisao": "Métodos HTTP: PUT vs CONNECT"
+        },
+        {
+          "label": "C",
+          "content_html": "PUT, CONNECT, OPTIONS;",
+          "is_correct": false,
+          "motivo_erro": "PUT não serve para testar o envio de uma página pelo servidor (papel do GET), CONNECT estabelece túneis proxy e OPTIONS consulta métodos suportados em vez de ecoar a requisição.",
+          "justificativa_correta": "A alternativa correta é a E: a ordem exata das operações pedidas no enunciado corresponde aos métodos GET, PUT e TRACE.",
+          "assunto_revisao": "Métodos HTTP: TRACE vs OPTIONS"
+        },
+        {
+          "label": "D",
+          "content_html": "POST, HEAD, OPTIONS;",
+          "is_correct": false,
+          "motivo_erro": "POST não corresponde à leitura de página pelo servidor, HEAD retorna apenas cabeçalhos sem criar páginas e OPTIONS lista capacidades do servidor em vez de devolver a solicitação recebida.",
+          "justificativa_correta": "A alternativa correta é a E: GET requisita a página, PUT cria recursos no servidor remoto e TRACE devolve a própria solicitação para depuração.",
+          "assunto_revisao": "Semântica dos Métodos HTTP (RFC 9110)"
+        },
+        {
+          "label": "E",
+          "content_html": "GET, PUT, TRACE.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Respectivamente: GET solicita o envio da página pelo servidor, PUT cria/armazena a coleção de páginas no servidor remoto e TRACE instrui o servidor a enviar de volta a requisição recebida.",
+          "assunto_revisao": "Protocolo HTTP: Métodos GET, PUT e TRACE"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q32",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q32)",
+      "support_text_html": "",
+      "statement_html": "<p>O site do Tribunal de Justiça está na fase de pré-produção, ou seja, faltam apenas pequenos ajustes para disponibilizá-lo. Durante os últimos testes foi verificado que não estava conseguindo cadastrar o serviço de DNS para o site, pois o tráfego do protocolo UDP estava com alguns problemas.</p><p>Para que o protocolo funcione corretamente, a equipe de rede deve implementar a funcionalidade de:</p>",
+      "general_comment_html": "<p>O <strong>UDP (User Datagram Protocol)</strong> é um protocolo de transporte simples, não orientado à conexão e de melhor esforço (sem retransmissão, sem janela deslizante, sem controle de fluxo ou congestionamento), amplamente usado em serviços como <strong>DNS</strong>. Para detecção básica de erros de transmissão, o UDP emprega o campo <strong>checksum</strong> (16 bits), calculado sobre o <strong>cabeçalho UDP</strong>, os <strong>dados (payload)</strong> e um <strong>pseudocabeçalho conceitual do IP</strong> (contendo IPs de origem/destino, número do protocolo e comprimento UDP).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Camada de Transporte",
+          "Protocolo UDP e Checksum com Pseudocabeçalho"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "envio de uma quantidade de mensagens maior que o TCP;",
+          "is_correct": false,
+          "motivo_erro": "O UDP não implementa uma funcionalidade que limite ou garanta 'quantidade de mensagens maior que o TCP'; sua leveza decorre da ausência de controle de conexão e retransmissão, não de um recurso de contagem de mensagens.",
+          "justificativa_correta": "A alternativa correta é a B: entre as opções, a única funcionalidade real do protocolo UDP é o cálculo de checksum abrangendo cabeçalho UDP, dados e pseudocabeçalho IP.",
+          "assunto_revisao": "Características do Protocolo UDP vs TCP"
+        },
+        {
+          "label": "B",
+          "content_html": "checksum do cabeçalho, dos dados e de um pseudocabeçalho conceituais do IP;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O mecanismo de verificação de integridade nativo do UDP é o checksum calculado sobre o cabeçalho UDP, a carga de dados e um pseudocabeçalho conceitual do IP (opcional no IPv4 e obrigatório no IPv6).",
+          "assunto_revisao": "UDP Checksum e Pseudocabeçalho IP"
+        },
+        {
+          "label": "C",
+          "content_html": "controle de congestionamento a partir do protocolo de janela deslizante;",
+          "is_correct": false,
+          "motivo_erro": "Controle de congestionamento e janela deslizante (sliding window) são mecanismos exclusivos do protocolo TCP, inexistentes no UDP.",
+          "justificativa_correta": "A alternativa correta é a B: o UDP não faz controle de congestionamento nem usa janela deslizante; sua verificação de erros baseia-se no checksum com pseudocabeçalho IP.",
+          "assunto_revisao": "Controle de Congestionamento: TCP vs UDP"
+        },
+        {
+          "label": "D",
+          "content_html": "controle de retransmissão utilizando o jitter em sua verificação;",
+          "is_correct": false,
+          "motivo_erro": "O UDP não realiza controle de retransmissão de pacotes perdidos, tampouco utiliza jitter (variação do atraso) para acionar retransmissões.",
+          "justificativa_correta": "A alternativa correta é a B: o protocolo UDP é não confiável (sem retransmissão) e utiliza o checksum sobre cabeçalho, dados e pseudocabeçalho IP.",
+          "assunto_revisao": "Confiabilidade na Camada de Transporte (TCP vs UDP)"
+        },
+        {
+          "label": "E",
+          "content_html": "controle de fluxo para que não haja a perda de pacotes e que, caso ocorra, solicite a retransmissão.",
+          "is_correct": false,
+          "motivo_erro": "Controle de fluxo e solicitação de retransmissão em caso de perda de pacotes são atributos do TCP (orientado à conexão e confiável), não do UDP.",
+          "justificativa_correta": "A alternativa correta é a B: o UDP dispensa controle de fluxo e retransmissão, implementando apenas o checksum de cabeçalho, dados e pseudocabeçalho IP.",
+          "assunto_revisao": "Diferenças Fundamentais entre TCP e UDP"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q33",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q33)",
+      "support_text_html": "",
+      "statement_html": "<p>Após ser aceita em uma licitação do Tribunal de Justiça, a empresa Seg X foi contratada para implementar a segurança na rede sem fio existente. A empresa identificou que a rede sem fio utilizava o padrão 802.11 com o protocolo WPA2 (wi-fi Protected Access 2) e forneceu, como solução, a utilização do protocolo de segurança CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol).</p><p>A partir do uso do protocolo CCMP, a rede do Tribunal de Justiça obterá:</p>",
+      "general_comment_html": "<p>No padrão de segurança sem fio <strong>WPA2 (IEEE 802.11i)</strong>, o protocolo <strong>CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol)</strong> substituiu o TKIP/RC4. O CCMP baseia-se na cifra simétrica <strong>AES com blocos e chave de 128 bits</strong>, combinando dois modos de operação: <strong>CTR (Counter Mode)</strong> para confidencialidade (criptografia) e <strong>CBC-MAC (encadeamento de blocos de cifras)</strong> para garantia de integridade e autenticação das mensagens.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Segurança em Redes Sem Fio",
+          "WPA2 e Protocolo CCMP (AES)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "criptografia com AES com bloco e chave de 128 bits e garantia de integridade com o modo de encadeamento de blocos de cifras;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O CCMP (usado no WPA2/802.11i) emprega criptografia AES com bloco e chave de 128 bits (modo CTR) associada ao CBC-MAC (encadeamento de blocos de cifras) para integridade e autenticação.",
+          "assunto_revisao": "WPA2 e CCMP (AES-128 CTR + CBC-MAC)"
+        },
+        {
+          "label": "B",
+          "content_html": "codificação de dados por confidencialidade, realizando um XOR com a saída de um fluxo de cifras;",
+          "is_correct": false,
+          "motivo_erro": "A cifragem baseada em operação XOR com a saída de uma cifra de fluxo (RC4) descreve o funcionamento legado do WEP e do TKIP (WPA), e não do protocolo CCMP no WPA2.",
+          "justificativa_correta": "A alternativa correta é a A: diferentemente do RC4 usado em WEP/TKIP, o CCMP utiliza AES de 128 bits com garantia de integridade via CBC-MAC.",
+          "assunto_revisao": "Evolução da Segurança Wi-Fi: WEP, WPA (TKIP) e WPA2 (CCMP)"
+        },
+        {
+          "label": "C",
+          "content_html": "verificação de integridade das mensagens baseada em um CRC de 32 bits;",
+          "is_correct": false,
+          "motivo_erro": "Verificação de integridade baseada em CRC-32 (ICV) era a falha clássica do padrão WEP, que não oferece integridade criptográfica; o CCMP utiliza CBC-MAC baseado em AES.",
+          "justificativa_correta": "A alternativa correta é a A: o CCMP garante integridade por encadeamento de blocos de cifras (CBC-MAC) sobre AES-128, e não por CRC de 32 bits.",
+          "assunto_revisao": "Integridade no WEP (CRC-32) vs WPA2/CCMP (CBC-MAC)"
+        },
+        {
+          "label": "D",
+          "content_html": "criptografia com 3DES com chave de 128 bits e autenticação a partir do código de autenticação de mensagens;",
+          "is_correct": false,
+          "motivo_erro": "O CCMP não utiliza 3DES (que opera em blocos de 64 bits com chaves efetivas de 112/168 bits); o algoritmo padronizado pelo IEEE 802.11i para o CCMP é o AES-128.",
+          "justificativa_correta": "A alternativa correta é a A: o protocolo CCMP baseia-se em AES com bloco e chave de 128 bits e CBC-MAC, e não em 3DES.",
+          "assunto_revisao": "Algoritmos Criptográficos em Redes Sem Fio (AES vs 3DES)"
+        },
+        {
+          "label": "E",
+          "content_html": "criptografia com o DES com chave de 56 bits no modo de operação ECB (Eletronic Code Book).",
+          "is_correct": false,
+          "motivo_erro": "O DES com chave de 56 bits é obsoleto e inseguro, e o modo ECB é inadequado para tráfego de rede por vazar padrões; nenhum dos dois faz parte do CCMP.",
+          "justificativa_correta": "A alternativa correta é a A: o CCMP adota AES-128 (modo CTR para confidencialidade e CBC-MAC para integridade), jamais DES em modo ECB.",
+          "assunto_revisao": "Modos de Operação de Cifras de Bloco (ECB, CBC, CTR, CCM)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q35",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q35)",
+      "support_text_html": "",
+      "statement_html": "<p>A empresa World Coorp está com problemas de alocação de endereços IPs em sua rede local. A intenção é reduzir o número de IPs sendo utilizado e a técnica selecionada foi o NAT (Network Address Translation). Isso permite que uma máquina da rede local tenha um endereço privado, também conhecido como não roteável que, ao sair para a Internet, deve ser convertido para um endereço roteável.</p><p>Para que a empresa possa utilizar o NAT, a faixa de endereços da rede interna deve ser:</p>",
+      "general_comment_html": "<p>Para operar <strong>NAT (Network Address Translation)</strong> em uma rede local, utilizam-se faixas de <strong>endereços IPv4 privados</strong> (não roteáveis na Internet pública), definidas pela <strong>RFC 1918</strong>: <code>10.0.0.0/8</code> (Classe A), <code>172.16.0.0/12</code> (Classe B) e <code>192.168.0.0/16</code> (Classe C). Outras faixas reservadas como <code>127.0.0.0/8</code> (loopback) e <code>169.254.0.0/16</code> (link-local/APIPA) têm finalidades distintas e não devem ser usadas como rede interna corporativa para NAT.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Endereçamento IPv4",
+          "Endereços Privados (RFC 1918) e NAT"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "127.0.0.1/16;",
+          "is_correct": false,
+          "motivo_erro": "A faixa 127.0.0.0/8 (em especial 127.0.0.1) é reservada exclusivamente para interface de loopback (comunicação interna do próprio host), não podendo endereçar hosts de uma LAN com NAT.",
+          "justificativa_correta": "A alternativa correta é a D: 192.168.0.0/16 é uma das três faixas oficiais de endereços IPv4 privados da RFC 1918 destinadas a redes internas com NAT.",
+          "assunto_revisao": "Endereços IPv4 Reservados: Loopback (127.0.0.0/8) vs RFC 1918"
+        },
+        {
+          "label": "B",
+          "content_html": "169.254.0.0/16;",
+          "is_correct": false,
+          "motivo_erro": "O bloco 169.254.0.0/16 (RFC 3927) é reservado para endereçamento link-local (APIPA), atribuído automaticamente quando falha o DHCP e restrito ao segmento local sem roteamento.",
+          "justificativa_correta": "A alternativa correta é a D: para redes internas que acessam a Internet via NAT, deve-se empregar faixa privada da RFC 1918 como 192.168.0.0/16.",
+          "assunto_revisao": "APIPA / Link-Local (169.254.0.0/16) vs Endereços Privados"
+        },
+        {
+          "label": "C",
+          "content_html": "186.45.123.69/24;",
+          "is_correct": false,
+          "motivo_erro": "186.45.123.69/24 pertence ao espaço de endereços IPv4 públicos roteáveis na Internet (região LACNIC), e não às faixas privadas definidas pela RFC 1918.",
+          "justificativa_correta": "A alternativa correta é a D: o bloco privado não roteável adequado para uso interno com NAT é 192.168.0.0/16.",
+          "assunto_revisao": "Endereços IPv4 Públicos vs Privados (RFC 1918)"
+        },
+        {
+          "label": "D",
+          "content_html": "192.168.0.0/16;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 192.168.0.0/16 é uma das faixas de endereços IPv4 privados previstas na RFC 1918 (junto com 10.0.0.0/8 e 172.16.0.0/12), apropriada para redes internas que utilizam NAT.",
+          "assunto_revisao": "RFC 1918 (Endereços Privados) e NAT"
+        },
+        {
+          "label": "E",
+          "content_html": "198.133.219.25/24.",
+          "is_correct": false,
+          "motivo_erro": "198.133.219.25/24 é um endereço IPv4 público roteável na Internet (alocado à Cisco Systems), fora das faixas privadas da RFC 1918.",
+          "justificativa_correta": "A alternativa correta é a D: somente 192.168.0.0/16 representa uma faixa privada RFC 1918 apropriada para endereçamento interno com NAT.",
+          "assunto_revisao": "Faixas Privadas IPv4 (10/8, 172.16/12, 192.168/16)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q36",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q36)",
+      "support_text_html": "",
+      "statement_html": "<p>A arquitetura TCP/IP é um conjunto de protocolos de comunicação entre computadores, e seu modelo de referência se divide em algumas camadas.</p><p>Os protocolos e técnicas pertencentes à camada de rede são:</p>",
+      "general_comment_html": "<p>Na <strong>arquitetura TCP/IP</strong>, a <strong>camada de Rede (ou Internet)</strong> concentra os protocolos e mecanismos responsáveis pelo endereçamento lógico, diagnóstico e roteamento de datagramas entre redes: <strong>IP</strong> (encaminhamento de pacotes), <strong>ICMP</strong> (mensagens de erro e controle, como ping) e <strong>NAT</strong> (tradução de endereços IP). Já <strong>TCP</strong> e <strong>UDP</strong> pertencem à camada de Transporte, enquanto <strong>HTTP</strong> e <strong>SSH</strong> são protocolos da camada de Aplicação.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Arquitetura TCP/IP",
+          "Protocolos da Camada de Rede (Internet)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "TCP e UDP;",
+          "is_correct": false,
+          "motivo_erro": "TCP e UDP são os dois principais protocolos da camada de Transporte do modelo TCP/IP, e não da camada de Rede.",
+          "justificativa_correta": "A alternativa correta é a C: IP, ICMP e NAT operam na camada de Rede (Internet) da arquitetura TCP/IP.",
+          "assunto_revisao": "Camada de Transporte (TCP/UDP) vs Camada de Rede (IP/ICMP)"
+        },
+        {
+          "label": "B",
+          "content_html": "TCP e IP;",
+          "is_correct": false,
+          "motivo_erro": "Embora o IP pertença à camada de Rede, o TCP é um protocolo da camada de Transporte, invalidando a alternativa.",
+          "justificativa_correta": "A alternativa correta é a C: todos os elementos listados — IP, ICMP e NAT — atuam na camada de Rede.",
+          "assunto_revisao": "Classificação de Protocolos por Camada no TCP/IP"
+        },
+        {
+          "label": "C",
+          "content_html": "IP, ICMP e NAT;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! IP (endereçamento e roteamento), ICMP (mensagens de controle e erro IP) e NAT (tradução de endereços IP) são protocolos e técnicas da camada de Rede (Internet) no TCP/IP.",
+          "assunto_revisao": "Protocolos da Camada de Rede/Internet (IP, ICMP, NAT)"
+        },
+        {
+          "label": "D",
+          "content_html": "IP, IPSec, ICMP e SSH;",
+          "is_correct": false,
+          "motivo_erro": "IP, IPSec e ICMP pertencem à camada de Rede, mas o SSH (Secure Shell) é um protocolo da camada de Aplicação (TCP porta 22).",
+          "justificativa_correta": "A alternativa correta é a C: a inclusão de SSH torna a D incorreta, enquanto IP, ICMP e NAT pertencem todos à camada de Rede.",
+          "assunto_revisao": "Protocolos de Segurança por Camada (IPSec vs SSH)"
+        },
+        {
+          "label": "E",
+          "content_html": "UDP, HTTP e NAT.",
+          "is_correct": false,
+          "motivo_erro": "UDP pertence à camada de Transporte e HTTP pertence à camada de Aplicação; apenas o NAT, dentre os três citados, atua na camada de Rede.",
+          "justificativa_correta": "A alternativa correta é a C: IP, ICMP e NAT compõem o conjunto exclusivo da camada de Rede entre as alternativas.",
+          "assunto_revisao": "Pilha de Protocolos TCP/IP por Camada"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q37",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q37)",
+      "support_text_html": "",
+      "statement_html": "<p>João trabalha na área de Tecnologia da Informação de um endereçamento IP de 4 novas varas cíveis, que necessitarão de 126 endereços de hosts cada. Sabe-se que a rede 10.112.0.0/20 está disponível.</p><p>Para realizar a distribuição com o mínimo de desperdício de endereços, João deve dividir a rede da seguinte forma:</p>",
+      "general_comment_html": "<p>Para comportar <strong>126 hosts úteis</strong> por sub-rede com o mínimo de desperdício, calcula-se a menor potência de 2 tal que <code>2^h - 2 &gt;= 126</code>. Com <code>h = 7</code> bits de host, tem-se <code>2^7 - 2 = 128 - 2 = 126</code> endereços úteis (exatamente a demanda, zero desperdício). Logo, o prefixo é <code>32 - 7 = /25</code>, cuja máscara é <strong><code>255.255.255.128</code></strong> (saltos de 128 endereços no último octeto). Partindo de <code>10.112.0.0/20</code>, as quatro primeiras sub-redes são: <code>10.112.0.0/25</code>, <code>10.112.0.128/25</code>, <code>10.112.1.0/25</code> e <code>10.112.1.128/25</code>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Endereçamento IPv4",
+          "Cálculo de Sub-redes (CIDR / VLSM)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "nas sub-redes 10.112.0.0 com máscara 255.255.128.0, 10.112.0.128 com máscara 255.255.128.0, 10.112.1.0 com máscara 255.255.128.0 e 10.112.1.128 com máscara 255.255.128.0;",
+          "is_correct": false,
+          "motivo_erro": "A máscara 255.255.128.0 (/17) gera blocos de 32.768 endereços (muito maior até que a rede /20 disponível) e faz com que os quatro endereços citados pertençam todos à mesma rede, sobrepondo-se.",
+          "justificativa_correta": "A alternativa correta é a C: para 126 hosts exatos é necessária a máscara /25 (255.255.255.128), gerando as sub-redes 10.112.0.0, 10.112.0.128, 10.112.1.0 e 10.112.1.128.",
+          "assunto_revisao": "Máscaras de Sub-rede IPv4 (255.255.128.0 vs 255.255.255.128)"
+        },
+        {
+          "label": "B",
+          "content_html": "nas sub-redes 10.112.0.0 com máscara 255.255.255.0, 10.112.1.0 com máscara 255.255.255.0, 10.112.2.0 com máscara 255.255.255.0 e 10.112.3.0 com máscara 255.255.255.0;",
+          "is_correct": false,
+          "motivo_erro": "A máscara 255.255.255.0 (/24) oferece 254 hosts úteis por sub-rede, desperdiçando 128 endereços em cada uma das 4 varas e descumprindo o requisito de mínimo desperdício.",
+          "justificativa_correta": "A alternativa correta é a C: a máscara 255.255.255.128 (/25) entrega exatamente 126 hosts úteis por sub-rede, sem desperdício de IPs.",
+          "assunto_revisao": "Otimização de Sub-redes IPv4 (VLSM/CIDR)"
+        },
+        {
+          "label": "C",
+          "content_html": "nas sub-redes 10.112.0.0 com máscara 255.255.255.128, 10.112.0.128 com máscara 255.255.255.128, 10.112.1.0 com máscara 255.255.255.128 e 10.112.1.128 com máscara 255.255.255.128;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Com máscara 255.255.255.128 (/25), cada sub-rede possui 7 bits de host (2^7 - 2 = 126 hosts válidos), dividindo 10.112.0.0/20 em 10.112.0.0, 10.112.0.128, 10.112.1.0 e 10.112.1.128 sem desperdício.",
+          "assunto_revisao": "Cálculo de Sub-redes IPv4 (/25 — 255.255.255.128)"
+        },
+        {
+          "label": "D",
+          "content_html": "nas sub-redes 10.112.0.0/26, 10.112.0.128/26, 10.112.1.0/26 e 10.112.1.128/26;",
+          "is_correct": false,
+          "motivo_erro": "O prefixo /26 deixa apenas 6 bits de host (2^6 - 2 = 62 hosts úteis por sub-rede), quantidade insuficiente para atender à necessidade de 126 hosts em cada vara cível.",
+          "justificativa_correta": "A alternativa correta é a C: para suportar 126 hosts úteis por sub-rede são necessários 7 bits de host (/25, máscara 255.255.255.128), e não /26.",
+          "assunto_revisao": "Cálculo de Hosts Úteis por Prefixo CIDR (/25 vs /26)"
+        },
+        {
+          "label": "E",
+          "content_html": "a rede disponível não atende a demanda de endereços necessária.",
+          "is_correct": false,
+          "motivo_erro": "A rede 10.112.0.0/20 possui 2^(32-20) = 4.096 endereços no total, comportando folgadamente até 32 sub-redes /25 (e a demanda exige apenas 4 sub-redes, ou 512 endereços).",
+          "justificativa_correta": "A alternativa correta é a C: a rede /20 atende com folga à demanda, bastando subdividi-la em quatro blocos /25 com máscara 255.255.255.128.",
+          "assunto_revisao": "Capacidade de Blocos CIDR (/20 e Subdivisão em /25)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q41",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q41)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma instituição pretende instalar uma rede Wi-Fi nas suas dependências e está analisando os padrões disponíveis no mercado. O responsável pela análise descobriu que cada geração de redes sem fio Wi-Fi possui características intrínsecas da tecnologia adotada.</p><p>Em função das características dos novos celulares que foram distribuídos para os colaboradores, a instituição decidiu instalar a rede Wi-Fi baseada no padrão 802.11ax que:</p>",
+      "general_comment_html": "<p>O padrão <strong>IEEE 802.11ax</strong>, comercialmente conhecido como <strong>Wi-Fi 6</strong> (e Wi-Fi 6E na faixa de 6 GHz), opera nas bandas de <strong>2,4 GHz e 5 GHz</strong>, mantém <strong>retrocompatibilidade</strong> com padrões 802.11 anteriores e suporta canais de até <strong>160 MHz</strong>. Entre suas principais inovações estão o acesso múltiplo <strong>OFDMA</strong>, <strong>MU-MIMO</strong> em uplink/downlink, <em>Target Wake Time (TWT)</em> e a modulação de alta ordem <strong>1024-QAM</strong> (contra 256-QAM do 802.11ac).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Redes Sem Fio (WLAN)",
+          "Padrão IEEE 802.11ax (Wi-Fi 6)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "opera somente na faixa de 5 GHz;",
+          "is_correct": false,
+          "motivo_erro": "Diferentemente do 802.11ac (restrito a 5 GHz), o 802.11ax (Wi-Fi 6) opera tanto na faixa de 2,4 GHz quanto na de 5 GHz (além de 6 GHz na extensão Wi-Fi 6E).",
+          "justificativa_correta": "A alternativa correta é a E: o padrão IEEE 802.11ax suporta modulação de amplitude em quadratura QAM-1024 para ampliar a eficiência espectral.",
+          "assunto_revisao": "Wi-Fi 6 (802.11ax) vs Wi-Fi 5 (802.11ac): Faixas de Frequência"
+        },
+        {
+          "label": "B",
+          "content_html": "também é conhecido como Wi-Fi de 5ª geração;",
+          "is_correct": false,
+          "motivo_erro": "Wi-Fi de 5ª geração (Wi-Fi 5) corresponde ao padrão IEEE 802.11ac; o padrão IEEE 802.11ax é o Wi-Fi de 6ª geração (Wi-Fi 6).",
+          "justificativa_correta": "A alternativa correta é a E: o 802.11ax é o Wi-Fi 6 e introduziu suporte à modulação QAM-1024.",
+          "assunto_revisao": "Nomenclatura das Gerações Wi-Fi (Wi-Fi 4, 5, 6 e 7)"
+        },
+        {
+          "label": "C",
+          "content_html": "é incompatível com os outros padrões de Wi-Fi;",
+          "is_correct": false,
+          "motivo_erro": "O padrão 802.11ax preserva compatibilidade retroativa com dispositivos legados (como 802.11a/b/g/n/ac), permitindo migração gradual em ambientes corporativos.",
+          "justificativa_correta": "A alternativa correta é a E: além de retrocompatível, o 802.11ax pode operar com modulação QAM-1024.",
+          "assunto_revisao": "Retrocompatibilidade nos Padrões IEEE 802.11"
+        },
+        {
+          "label": "D",
+          "content_html": "pode operar por meio de um canal de 320 MHz;",
+          "is_correct": false,
+          "motivo_erro": "O padrão 802.11ax suporta larguras de canal de 20, 40, 80 e até 160 MHz; canais de 320 MHz só foram introduzidos na geração seguinte, o IEEE 802.11be (Wi-Fi 7).",
+          "justificativa_correta": "A alternativa correta é a E: no 802.11ax o canal chega a 160 MHz, sendo a modulação QAM-1024 uma de suas características corretas.",
+          "assunto_revisao": "Largura de Canal no Wi-Fi 6 (160 MHz) vs Wi-Fi 7 (320 MHz)"
+        },
+        {
+          "label": "E",
+          "content_html": "pode operar usando modulação de amplitude de quadratura QAM-1024.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O IEEE 802.11ax (Wi-Fi 6) adotou a modulação 1024-QAM (10 bits por símbolo), elevando a eficiência espectral e a taxa de transferência em relação ao 256-QAM do 802.11ac.",
+          "assunto_revisao": "IEEE 802.11ax (Wi-Fi 6): QAM-1024, OFDMA e MU-MIMO"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q42",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q42)",
+      "support_text_html": "",
+      "statement_html": "<p>Andréa administra o DNS (Domain Name System) do órgão onde trabalha e precisa gerenciar vários registros de domínio para um endereço único de domínio.</p><p>De forma a permitir esse tipo de apontamento, Andréa configurou um registro CNAME, apontando-o para o:</p>",
+      "general_comment_html": "<p>No <strong>DNS (Domain Name System)</strong>, o registro de recurso <strong><code>CNAME</code> (Canonical Name)</strong> define um apelido (<em>alias</em>) que aponta um nome de domínio para o <strong>nome canônico (nome real) de outro hospedeiro</strong>. Assim, múltiplos nomes (como <code>www.orgao.jus.br</code> e <code>portal.orgao.jus.br</code>) podem referenciar um único nome canônico, cujo endereço IP é resolvido separadamente por um registro <code>A</code> (IPv4) ou <code>AAAA</code> (IPv6).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Serviços de Rede",
+          "DNS e Registro CNAME"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "nome real do hospedeiro;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O registro CNAME (Canonical Name) mapeia um nome alternativo (alias) para o nome canônico (nome real) do hospedeiro no DNS.",
+          "assunto_revisao": "DNS: Registro CNAME (Canonical Name)"
+        },
+        {
+          "label": "B",
+          "content_html": "endereço IP do hospedeiro;",
+          "is_correct": false,
+          "motivo_erro": "O apontamento direto de um nome de domínio para um endereço IP do hospedeiro é realizado pelos registros A (IPv4) ou AAAA (IPv6), jamais pelo CNAME (que exige um nome de domínio como destino).",
+          "justificativa_correta": "A alternativa correta é a A: um registro CNAME aponta para o nome real (canônico) do hospedeiro, não diretamente para um endereço IP.",
+          "assunto_revisao": "Tipos de Registros DNS: CNAME vs A e AAAA"
+        },
+        {
+          "label": "C",
+          "content_html": "endereço IP do servidor DNS autoritativo daquele registro;",
+          "is_correct": false,
+          "motivo_erro": "O CNAME não aponta para o endereço IP do servidor DNS autoritativo; a indicação de servidores autoritativos usa registros NS (nome) acompanhados de registros glue A/AAAA.",
+          "justificativa_correta": "A alternativa correta é a A: o alvo de um registro CNAME é sempre o nome real (canônico) do hospedeiro.",
+          "assunto_revisao": "Registros DNS: CNAME vs NS"
+        },
+        {
+          "label": "D",
+          "content_html": "nome do cliente DNS utilizado na consulta;",
+          "is_correct": false,
+          "motivo_erro": "Os registros configurados na zona DNS não apontam para o nome do cliente (resolver) que realiza a consulta; eles descrevem os recursos publicados no domínio.",
+          "justificativa_correta": "A alternativa correta é a A: o registro CNAME direciona apelidos de domínio para o nome canônico (real) do hospedeiro.",
+          "assunto_revisao": "Arquitetura de Zonas e Consultas DNS"
+        },
+        {
+          "label": "E",
+          "content_html": "nome do servidor DNS autoritativo daquele registro.",
+          "is_correct": false,
+          "motivo_erro": "O nome do servidor DNS autoritativo da zona é indicado pelo registro NS (Name Server) ou no campo MNAME do registro SOA, e não pelo registro CNAME.",
+          "justificativa_correta": "A alternativa correta é a A: o registro CNAME associa um alias ao nome canônico (real) do hospedeiro desejado.",
+          "assunto_revisao": "Registros DNS: NS, SOA e CNAME"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q44",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q44)",
+      "support_text_html": "",
+      "statement_html": "<p>Um órgão que lida com muitos documentos sigilosos sinalizou para sua equipe de Tecnologia da Informação (TI) sua preocupação quanto a uma invasão cibernética e roubo desses documentos. Para incrementar a segurança da rede desse órgão, a equipe de TI instalou um equipamento capaz de verificar as conexões TCP em andamento antes de permitir a passagem de um determinado pacote.</p><p>O equipamento instalado pela equipe de TI utiliza recursos de:</p>",
+      "general_comment_html": "<p>Um firewall baseado em <strong>filtro de estado (<em>stateful packet inspection</em>)</strong> mantém uma <strong>tabela de estados</strong> que acompanha todas as <strong>conexões TCP em andamento</strong> (flags SYN/ACK/FIN, números de sequência, portas e endereços) e sessões correlacionadas. Dessa forma, ele decide permitir ou bloquear cada pacote considerando o contexto da sessão ativa, superando a limitação dos filtros de pacotes tradicionais (<em>stateless</em>), que inspecionam cada pacote isoladamente.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Segurança de Redes",
+          "Firewalls (Filtro de Estado / Stateful Inspection)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "IDS (Intrusion Detection System);",
+          "is_correct": false,
+          "motivo_erro": "O IDS (Intrusion Detection System) é um sistema passivo que monitora o tráfego e gera alertas sobre atividades suspeitas, mas não atua em linha bloqueando ou permitindo a passagem de pacotes.",
+          "justificativa_correta": "A alternativa correta é a E: o equipamento que verifica conexões TCP em andamento antes de liberar pacotes emprega filtro de estado (stateful firewall).",
+          "assunto_revisao": "IDS vs IPS vs Firewall com Filtro de Estado"
+        },
+        {
+          "label": "B",
+          "content_html": "gateway VPN;",
+          "is_correct": false,
+          "motivo_erro": "Um gateway VPN estabelece túneis criptografados para comunicação segura entre redes ou usuários remotos, não sendo definido pela inspeção de tabela de estados de conexões TCP para filtragem.",
+          "justificativa_correta": "A alternativa correta é a E: a análise das conexões TCP ativas para autorizar a passagem de pacotes é característica do firewall com filtro de estado.",
+          "assunto_revisao": "Gateway VPN vs Firewall Stateful"
+        },
+        {
+          "label": "C",
+          "content_html": "gateway de aplicação;",
+          "is_correct": false,
+          "motivo_erro": "O gateway de aplicação (proxy firewall) atua na camada 7 inspecionando comandos e conteúdo de protocolos específicos (como HTTP ou SMTP), encerrando e recriando conexões em nome do cliente, e não apenas verificando estados TCP.",
+          "justificativa_correta": "A alternativa correta é a E: verificar a tabela de conexões TCP em andamento para decidir a liberação de pacotes define o filtro de estado (stateful inspection).",
+          "assunto_revisao": "Tipos de Firewall: Stateless, Stateful e Proxy (Gateway de Aplicação)"
+        },
+        {
+          "label": "D",
+          "content_html": "filtro de pacotes tradicionais;",
+          "is_correct": false,
+          "motivo_erro": "Filtros de pacotes tradicionais (stateless) examinam cada pacote de forma isolada apenas pelos cabeçalhos IP/TCP/UDP segundo ACLs estáticas, sem acompanhar o estado das conexões TCP em andamento.",
+          "justificativa_correta": "A alternativa correta é a E: acompanhar conexões TCP em andamento é justamente o diferencial do filtro de estado em relação ao filtro de pacotes tradicional.",
+          "assunto_revisao": "Firewall Stateless vs Firewall Stateful (Filtro de Estado)"
+        },
+        {
+          "label": "E",
+          "content_html": "filtro de estado.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O firewall com filtro de estado (stateful inspection) mantém uma tabela dinâmica das conexões TCP em andamento e só permite a passagem de pacotes coerentes com sessões válidas e autorizadas.",
+          "assunto_revisao": "Firewall com Filtro de Estado (Stateful Packet Inspection)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q45",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q45)",
+      "support_text_html": "",
+      "statement_html": "<p>As interfaces dos equipamentos de uma rede local podem atuar com diferentes velocidades de transmissão. Contudo, se o emissor transmitir em velocidade muito superior à do receptor poderá sobrecarregar o buffer do receptor.</p><p>Para controle de fluxo, no padrão Ethernet é implementado o mecanismo de quadros:</p>",
+      "general_comment_html": "<p>Em redes locais <strong>Ethernet full-duplex</strong>, o padrão <strong>IEEE 802.3x</strong> especifica o mecanismo de <strong>controle de fluxo</strong> baseado em <strong>quadros <code>PAUSE</code></strong> (MAC Control frames, EtherType <code>0x8808</code>, destinados ao endereço multicast <code>01:80:C2:00:00:01</code>). Quando o buffer de recepção está prestes a estourar, o receptor envia um quadro <code>PAUSE</code> especificando um tempo (em quanta) durante o qual o transmissor deve pausar o envio de quadros de dados.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Camada de Enlace",
+          "Controle de Fluxo Ethernet (IEEE 802.3x — Quadros PAUSE)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "STOP;",
+          "is_correct": false,
+          "motivo_erro": "Não existe quadro de controle denominado 'STOP' na especificação Ethernet IEEE 802.3x para controle de fluxo.",
+          "justificativa_correta": "A alternativa correta é a C: o padrão Ethernet IEEE 802.3x utiliza quadros PAUSE para suspender temporariamente a transmissão e evitar estouro de buffer.",
+          "assunto_revisao": "Controle de Fluxo Ethernet (IEEE 802.3x)"
+        },
+        {
+          "label": "B",
+          "content_html": "REDUCING;",
+          "is_correct": false,
+          "motivo_erro": "'REDUCING' não é um tipo de quadro definido pelo padrão Ethernet; o controle de fluxo full-duplex da camada de enlace usa quadros PAUSE.",
+          "justificativa_correta": "A alternativa correta é a C: o mecanismo padronizado pelo IEEE 802.3x no Ethernet é o envio de quadros PAUSE pelo receptor.",
+          "assunto_revisao": "Quadros de Controle MAC no Padrão Ethernet"
+        },
+        {
+          "label": "C",
+          "content_html": "PAUSE;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o padrão IEEE 802.3x, o controle de fluxo em enlaces Ethernet full-duplex é feito pelo envio de quadros PAUSE, que instruem o transmissor a aguardar por um intervalo definido.",
+          "assunto_revisao": "Ethernet Full-Duplex e Quadros PAUSE (IEEE 802.3x)"
+        },
+        {
+          "label": "D",
+          "content_html": "JUMBO;",
+          "is_correct": false,
+          "motivo_erro": "Quadros JUMBO (Jumbo Frames) são quadros Ethernet com carga útil superior ao padrão de 1.500 bytes (geralmente até 9.000 bytes) para aumentar a eficiência, não tendo função de controle de fluxo.",
+          "justificativa_correta": "A alternativa correta é a C: para evitar sobrecarga de buffer por controle de fluxo no Ethernet utilizam-se quadros PAUSE, e não Jumbo Frames.",
+          "assunto_revisao": "Jumbo Frames vs Quadros PAUSE no Ethernet"
+        },
+        {
+          "label": "E",
+          "content_html": "RUNT.",
+          "is_correct": false,
+          "motivo_erro": "RUNT (quadros anões) designa quadros Ethernet corrompidos ou truncados com tamanho inferior ao mínimo válido de 64 bytes (geralmente resultantes de colisões), não sendo um mecanismo de controle de fluxo.",
+          "justificativa_correta": "A alternativa correta é a C: enquanto RUNT representa erro de quadro truncado, PAUSE é o quadro de controle de fluxo do Ethernet.",
+          "assunto_revisao": "Erros em Quadros Ethernet (Runt, Giant) vs Controle de Fluxo"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q50",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q50)",
+      "support_text_html": "",
+      "statement_html": "<p>A equipe de banco de dados (BD) necessita implementar em sua infraestrutura própria um cluster de BD com 3 nós (3 servidores físicos), os quais irão compartilhar os mesmos discos, que deverão ser apresentados para os 3 nós como raw devices para criação da base de dados. O protocolo utilizado deverá ser o Fibre Channel (FC) e será utilizado um switch com suporte ao FC para permitir que os nós acessem os discos a eles apresentados.</p><p>A arquitetura de armazenamento que deve ser utilizada para atender os requisitos de armazenamento para o cluster de BD é o:</p>",
+      "general_comment_html": "<p>A arquitetura <strong>SAN (Storage Area Network)</strong> consiste em uma rede dedicada de armazenamento em alta velocidade — tipicamente usando <strong>Fibre Channel (FC)</strong> com <strong>switches FC</strong> (ou iSCSI) — que disponibiliza volumes em <strong>nível de bloco</strong> (LUNs / <em>raw devices</em>) diretamente aos servidores. Por permitir acesso compartilhado em bloco com baixa latência e alta disponibilidade, a SAN é a arquitetura ideal para <strong>clusters de banco de dados</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Infraestrutura de Armazenamento",
+          "Arquitetura SAN (Fibre Channel)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "RAID 1;",
+          "is_correct": false,
+          "motivo_erro": "RAID 1 é um nível de arranjo de discos baseado em espelhamento (mirroring) para tolerância a falhas, não uma arquitetura de rede de armazenamento compartilhado com switches Fibre Channel.",
+          "justificativa_correta": "A alternativa correta é a E: uma rede dedicada Fibre Channel com switch FC apresentando raw devices compartilhados a um cluster define uma SAN.",
+          "assunto_revisao": "Arquiteturas de Armazenamento (DAS, NAS, SAN) vs Níveis RAID"
+        },
+        {
+          "label": "B",
+          "content_html": "DAS;",
+          "is_correct": false,
+          "motivo_erro": "DAS (Direct-Attached Storage) conecta os discos diretamente a um único servidor (via SATA, SAS ou NVMe) sem rede dedicada de switches FC, não atendendo ao compartilhamento em rede via switch Fibre Channel.",
+          "justificativa_correta": "A alternativa correta é a E: o compartilhamento de blocos via switch Fibre Channel entre múltiplos nós caracteriza uma SAN, e não DAS.",
+          "assunto_revisao": "Comparativo entre DAS, NAS e SAN"
+        },
+        {
+          "label": "C",
+          "content_html": "NAS;",
+          "is_correct": false,
+          "motivo_erro": "NAS (Network-Attached Storage) disponibiliza armazenamento em nível de arquivos sobre a rede LAN/IP (protocolos NFS e SMB/CIFS), e não em nível de bloco (raw devices) via Fibre Channel.",
+          "justificativa_correta": "A alternativa correta é a E: enquanto o NAS compartilha sistemas de arquivos (NFS/SMB), a SAN fornece acesso em bloco (raw devices) via Fibre Channel.",
+          "assunto_revisao": "NAS (Nível de Arquivo) vs SAN (Nível de Bloco)"
+        },
+        {
+          "label": "D",
+          "content_html": "RAID 6;",
+          "is_correct": false,
+          "motivo_erro": "RAID 6 é uma técnica de redundância em arranjos de discos com dupla paridade (suportando falha simultânea de até dois discos), e não uma arquitetura de rede de armazenamento para cluster.",
+          "justificativa_correta": "A alternativa correta é a E: os requisitos de cluster com switch Fibre Channel e discos compartilhados como raw devices exigem uma arquitetura SAN.",
+          "assunto_revisao": "Níveis de RAID vs Arquitetura SAN"
+        },
+        {
+          "label": "E",
+          "content_html": "SAN.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A SAN (Storage Area Network) utiliza rede dedicada Fibre Channel com switches FC para apresentar volumes em nível de bloco (raw devices/LUNs) compartilhados entre os 3 nós do cluster de banco de dados.",
+          "assunto_revisao": "SAN (Storage Area Network) e Fibre Channel"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q41",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q41)",
+      "support_text_html": "",
+      "statement_html": "<p>Um analista de infraestrutura de TI foi designado para liderar o projeto de reestruturação e expansão da rede de uma corporação. O escopo do projeto envolve modernizar a LAN da matriz, implementar uma nova rede sem fio e estabelecer uma interligação WAN com uma filial em outro estado.</p><p>Com base nos conceitos de meios de transmissão, classificação e topologias de redes, assinale a opção tecnicamente correta a ser considerada no projeto.</p>",
+      "general_comment_html": "<p>Na <strong>topologia física em estrela</strong> com switches em uma LAN, cada estação conecta-se por um enlace exclusivo ao concentrador central: o rompimento do cabo de um host isola apenas aquele terminal, enquanto a falha do switch central (sem redundância) constitui um <strong>ponto único de falha</strong> para os dispositivos daquele segmento. Quanto aos demais conceitos: fibra <strong>monomodo</strong> atinge maiores distâncias que a multimodo; enlaces <strong>WAN</strong> são roteados (separando domínios de broadcast); <strong>IEEE 802.11</strong> é WLAN (não WPAN); e malha total (<em>full-mesh</em>) possui <code>n(n-1)/2</code> enlaces (crescimento quadrático).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Topologias e Meios de Transmissão",
+          "Topologia em Estrela, Fibras e Classificação de Redes"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Utilização da fibra óptica multimodo na implementação de backbone WAN de dezenas de quilômetros, por permitir distâncias maiores sem regeneração de sinal do que a fibra monomodo.",
+          "is_correct": false,
+          "motivo_erro": "A afirmação inverte os tipos de fibra óptica: a fibra monomodo (núcleo mais fino, menor dispersão modal) é a que alcança dezenas de quilômetros sem regeneração, enquanto a multimodo destina-se a curtas distâncias.",
+          "justificativa_correta": "A alternativa correta é a D: na topologia física em estrela com switches, a falha de um cabo afeta apenas um host, mas o switch central é ponto único de falha do segmento.",
+          "assunto_revisao": "Fibra Óptica Monomodo vs Multimodo"
+        },
+        {
+          "label": "B",
+          "content_html": "Operação padrão da rede WAN que interliga a matriz à filial como um único domínio de broadcast, propagando quadros de difusão da camada de enlace de forma transparente entre os sites, sem necessidade de roteamento.",
+          "is_correct": false,
+          "motivo_erro": "Conexões WAN entre sites remotos operam por meio de roteadores (camada 3), que delimitam e bloqueiam domínios de broadcast da camada 2 justamente para evitar tempestades de difusão na WAN.",
+          "justificativa_correta": "A alternativa correta é a D: diferentemente de uma WAN (roteada em camada 3), a opção D descreve com exatidão o comportamento de falhas da topologia física em estrela na LAN.",
+          "assunto_revisao": "Domínio de Broadcast, Roteamento e Redes WAN"
+        },
+        {
+          "label": "C",
+          "content_html": "Utilização do padrão IEEE 802.11 para configurar uma infraestrutura de rede sem fio corporativa do tipo WPAN (Wireless Personal Area Network), ideal para cobrir as extensas áreas dos andares do prédio administrativo.",
+          "is_correct": false,
+          "motivo_erro": "O padrão IEEE 802.11 define redes locais sem fio do tipo WLAN (Wireless Local Area Network), e não WPAN (Wireless Personal Area Network), que é coberta pela família IEEE 802.15 (como Bluetooth e Zigbee).",
+          "justificativa_correta": "A alternativa correta é a D: o padrão 802.11 é WLAN (não WPAN), sendo a descrição da topologia em estrela com switches a única opção correta.",
+          "assunto_revisao": "Classificação de Redes Sem Fio: WPAN (802.15) vs WLAN (802.11)"
+        },
+        {
+          "label": "D",
+          "content_html": "Implementação da topologia física em estrela na LAN com switches, onde a ruptura do cabo de um terminal afeta apenas aquele equipamento, enquanto a falha do switch representa um ponto único de falha para os nós daquele segmento.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na topologia física em estrela com switches, cada estação tem cabo dedicado (isolando falhas de cabo individuais), porém a parada do switch interrompe a comunicação de todos os nós ligados a ele (ponto único de falha).",
+          "assunto_revisao": "Topologia Física em Estrela e Ponto Único de Falha"
+        },
+        {
+          "label": "E",
+          "content_html": "Aplicação de uma topologia em malha total (full-mesh) na LAN, interconectando todos os nós diretamente, destacando-se pela alta disponibilidade e baixo custo, uma vez que a quantidade de cabeamento escala linearmente com a adição de novos nós.",
+          "is_correct": false,
+          "motivo_erro": "A topologia em malha total (full-mesh) exige n(n-1)/2 enlaces, logo a quantidade de cabeamento cresce quadraticamente (e não linearmente) com o número de nós, tornando seu custo muito elevado em LANs.",
+          "justificativa_correta": "A alternativa correta é a D: a malha total tem crescimento quadrático e alto custo, ao passo que a topologia em estrela descrita em D está tecnicamente correta.",
+          "assunto_revisao": "Topologia Full-Mesh (Fórmula n(n-1)/2) vs Topologia em Estrela"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_seguranca-q41",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Segurança Cibernética (Q41)",
+      "support_text_html": "",
+      "statement_html": "<p>Um engenheiro de redes foi incumbido de atualizar a infraestrutura de comunicações de um grande complexo hospitalar. O projeto envolve o provimento de conectividade cabeada para equipamentos de monitoramento de pacientes e a modernização do acesso à rede sem fio.</p><p>De acordo com as diretrizes normativas, as quais o engenheiro deve seguir, mais precisamente a família IEEE 802, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>A família <strong>IEEE 802</strong> padroniza tecnologias de redes locais cabeadas e sem fio. O padrão <strong>IEEE 802.11n (Wi-Fi 4)</strong> marcou um salto relevante ao introduzir a tecnologia <strong>MIMO (Multiple Input Multiple Output)</strong> — múltiplas antenas e fluxos espaciais — e o suporte opcional à operação em <strong>banda dupla (2,4 GHz e 5 GHz)</strong>. Nos demais padrões: <strong>802.3</strong> tradicional utiliza CSMA/CD (e não CSMA/CA); <strong>802.11a</strong> opera em 5 GHz (54 Mbps) e <strong>802.11b</strong> em 2,4 GHz (11 Mbps); <strong>802.11ac</strong> opera exclusivamente em 5 GHz; e <strong>802.3ab (1000BASE-T)</strong> usa par trançado de cobre.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Infraestrutura de TI e Redes"
+        ],
+        "assunto": [
+          "Família de Padrões IEEE 802",
+          "IEEE 802.3 (Ethernet) e IEEE 802.11 (Wi-Fi)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O padrão IEEE 802.3 (Ethernet) utiliza nativamente o protocolo CSMA/CA (Collision Avoidance) para prevenir colisões na rede cabeada.",
+          "is_correct": false,
+          "motivo_erro": "O padrão IEEE 802.3 (Ethernet cabeado em modo half-duplex) utiliza CSMA/CD (Collision Detection); o protocolo CSMA/CA (Collision Avoidance) pertence às redes sem fio IEEE 802.11.",
+          "justificativa_correta": "A alternativa correta é a D: o IEEE 802.11n introduziu a tecnologia MIMO e o suporte opcional à operação em banda dupla (2,4 GHz e 5 GHz).",
+          "assunto_revisao": "Métodos de Acesso ao Meio: CSMA/CD (802.3) vs CSMA/CA (802.11)"
+        },
+        {
+          "label": "B",
+          "content_html": "O padrão IEEE 802.11a, já de uso legado, operava em 2,4 GHz com até 11 Mbps, características superadas pelo 802.11b, que atua em 5 GHz com até 54 Mbps.",
+          "is_correct": false,
+          "motivo_erro": "A afirmativa inverte completamente os padrões: o IEEE 802.11a operava em 5 GHz com até 54 Mbps, enquanto o IEEE 802.11b operava em 2,4 GHz com taxa máxima de 11 Mbps.",
+          "justificativa_correta": "A alternativa correta é a D: corrigindo a inversão entre 802.11a e 802.11b, a única assertiva correta é a que descreve MIMO e banda dupla no 802.11n.",
+          "assunto_revisao": "Comparativo IEEE 802.11a (5 GHz / 54 Mbps) vs 802.11b (2,4 GHz / 11 Mbps)"
+        },
+        {
+          "label": "C",
+          "content_html": "O padrão IEEE 802.11ac (Wi-Fi 5) entrega taxas na ordem de gigabits operando exclusivamente na frequência de 2,4 GHz com tecnologia MIMO (Multiple Input Multiple Output).",
+          "is_correct": false,
+          "motivo_erro": "O padrão IEEE 802.11ac (Wi-Fi 5) opera exclusivamente na faixa de 5 GHz, e não na faixa de 2,4 GHz.",
+          "justificativa_correta": "A alternativa correta é a D: o 802.11ac atua apenas em 5 GHz, enquanto o 802.11n introduziu MIMO com suporte a 2,4 GHz e 5 GHz.",
+          "assunto_revisao": "IEEE 802.11ac (Wi-Fi 5 — Banda Exclusiva de 5 GHz)"
+        },
+        {
+          "label": "D",
+          "content_html": "O padrão IEEE 802.11n introduziu a tecnologia MIMO (Multiple Input Multiple Output), oferecendo suporte opcional a operação em banda dupla, em 2,4 GHz e 5 GHz.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O padrão IEEE 802.11n (Wi-Fi 4) introduziu a tecnologia MIMO (múltiplas antenas e fluxos espaciais) e permitiu operação opcional em banda dupla (2,4 GHz e 5 GHz).",
+          "assunto_revisao": "IEEE 802.11n (Wi-Fi 4): MIMO e Banda Dupla"
+        },
+        {
+          "label": "E",
+          "content_html": "O padrão IEEE 802.3ab, que especifica conexões Gigabit Ethernet para redes locais, determina a utilização exclusiva de cabeamento de fibra óptica para garantir a integridade do sinal na taxa de transmissão de 1000 Mbps.",
+          "is_correct": false,
+          "motivo_erro": "O padrão IEEE 802.3ab (1000BASE-T) especifica Gigabit Ethernet sobre cabos de par trançado de cobre (Cat5e ou superior), e não sobre fibra óptica (que corresponde ao IEEE 802.3z — 1000BASE-SX/LX).",
+          "justificativa_correta": "A alternativa correta é a D: o 802.3ab usa par trançado de cobre, sendo a opção D sobre o IEEE 802.11n a única correta.",
+          "assunto_revisao": "Padrões Gigabit Ethernet: IEEE 802.3ab (Cobre) vs 802.3z (Fibra)"
+        }
+      ]
+    }
+  ]
+}

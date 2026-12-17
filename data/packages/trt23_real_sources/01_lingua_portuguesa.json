@@ -1,0 +1,2136 @@
+{
+  "discipline": "Língua Portuguesa",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_ana_ti-q01",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q1)",
+      "support_text_html": "",
+      "statement_html": "<p>Leia o texto a seguir.</p><p>O fato de uma opinião ser amplamente compartilhada não é nenhuma evidência de que não seja completamente absurda; de fato, tendo-se em vista a maioria da humanidade, é mais provável que uma opinião difundida seja mais tola do que sensata.</p><p><em>Bertrand Russell. Marriage and Morals. H. Liveright, 1929, p. 53.</em></p><p>Assinale a afirmativa que indica corretamente o significado ou a estruturação do texto citado.</p>",
+      "general_comment_html": "<p>No excerto, Bertrand Russell refuta a <strong>falácia <em>ad populum</em></strong> (argumento de consenso): o simples fato de muitas pessoas aceitarem uma ideia não comprova sua veracidade nem sensatez. O trecho combina tese e justificativa probabilística (<em>\"é mais provável\"</em>), sem apresentar certeza absoluta.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Interpretação de Texto",
+          "Estrutura Argumentativa e Falácia ad populum"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O texto se opõe ao pensamento de que um argumento seja considerado verdadeiro porque se apoia no que pensa a maioria das pessoas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O autor afirma que uma opinião amplamente compartilhada não constitui evidência de que não seja absurda, rejeitando explicitamente a ideia de que o consenso da maioria valide um argumento.",
+          "assunto_revisao": "Interpretação textual e refutação do argumento de consenso (ad populum)"
+        },
+        {
+          "label": "B",
+          "content_html": "O autor mostra a vantagem de uma opinião ser amplamente compartilhada a fim de que se torne mais segura.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa inverte totalmente o posicionamento do autor, que desconfia de opiniões difundidas e afirma ser mais provável que elas sejam tolas do que sensatas.",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois o texto combate a crença de que o apoio da maioria seja indício de veracidade ou sensatez.",
+          "assunto_revisao": "Identificação de tese e contradição de sentido na leitura"
+        },
+        {
+          "label": "C",
+          "content_html": "O texto é do tipo argumentativo, pois apresenta uma tese, ainda que não acompanhada de argumentos.",
+          "is_correct": false,
+          "motivo_erro": "Além de a argumentação pressupor fundamentação, o trecho apresenta justificativa para a tese ao mencionar 'tendo-se em vista a maioria da humanidade' após 'de fato'.",
+          "justificativa_correta": "O gabarito oficial é a letra A, que traduz fielmente a crítica central do texto à validação de ideias pela opinião da maioria.",
+          "assunto_revisao": "Tipologia dissertativo-argumentativa: tese e justificativa"
+        },
+        {
+          "label": "D",
+          "content_html": "A opinião final do texto é apresentada como certeza a fim de melhor convencer o leitor.",
+          "is_correct": false,
+          "motivo_erro": "O enunciador não usa tom de certeza absoluta, mas modalização probabilística expressa na locução 'é mais provável que...'.",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois sintetiza com fidelidade a oposição do autor à ideia de que o consenso majoritário prove a verdade.",
+          "assunto_revisao": "Modalizadores discursivos (probabilidade vs. certeza)"
+        },
+        {
+          "label": "E",
+          "content_html": "O texto se estrutura com a apresentação de um contra-argumento seguido da apresentação da opinião contrária.",
+          "is_correct": false,
+          "motivo_erro": "O texto não introduz um contra-argumento para depois refutá-lo; ele já inicia negando o valor probatório do consenso e, com 'de fato', reforça sua própria tese.",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois descreve corretamente a posição crítica do autor frente ao argumento baseado na maioria.",
+          "assunto_revisao": "Organização argumentativa e operadores de reforço ('de fato')"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q02",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q2)",
+      "support_text_html": "",
+      "statement_html": "<p>Observe a seguinte frase do escritor italiano Cesare Pavese:</p><p>É bom escrever porque reúne as duas alegrias: falar sozinho e falar a uma multidão.</p><p>Assinale a opção que mostra uma afirmação adequada a esse pensamento.</p>",
+      "general_comment_html": "<p>A frase de Cesare Pavese constrói um <strong>paradoxo expressivo</strong> para retratar a natureza dupla da escrita: no momento da produção, o autor escreve em recolhimento (<em>\"falar sozinho\"</em>, sem interlocutor presente); no momento da recepção, sua voz alcança numerosos leitores (<em>\"falar a uma multidão\"</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Interpretação de Texto",
+          "Linguagem Figurada e Paradoxo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "“falar sozinho” e “falar a uma multidão” mostra uma incoerência textual.",
+          "is_correct": false,
+          "motivo_erro": "O contraste entre as duas expressões não configura incoerência textual, mas um recurso estilístico deliberado (paradoxo/antítese) que explica a dualidade da escrita.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois 'falar sozinho' remete ao isolamento produtivo do escritor, sem a presença física de um interlocutor.",
+          "assunto_revisao": "Coerência textual vs. paradoxo e antítese"
+        },
+        {
+          "label": "B",
+          "content_html": "Com a expressão “falar sozinho”, o autor da frase se refere à possível ausência de um interlocutor no caso da escrita.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Diferentemente da conversação presencial, a escrita ocorre normalmente na solidão do autor, sem interlocutor imediato diante de si, o que explica a metáfora 'falar sozinho'.",
+          "assunto_revisao": "Leitura de metáforas e condições de produção da escrita"
+        },
+        {
+          "label": "C",
+          "content_html": "“falar sozinho” é certamente uma referência a um hábito pessoal do enunciador da frase.",
+          "is_correct": false,
+          "motivo_erro": "Trata-se de extrapolação biográfica sem apoio no texto; a expressão caracteriza a atividade de escrever em geral, e não uma mania particular de Pavese.",
+          "justificativa_correta": "O gabarito oficial é a letra B, porque 'falar sozinho' alude figuradamente à ausência de interlocutor presencial durante o ato de escrever.",
+          "assunto_revisao": "Extrapolação e inferência autorizada pelo texto"
+        },
+        {
+          "label": "D",
+          "content_html": "“falar a uma multidão” é uma referência ao fato de os textos se referirem a muitas realidades do mundo.",
+          "is_correct": false,
+          "motivo_erro": "A expressão 'a uma multidão' indica os destinatários/leitores do texto (objeto indireto de 'falar'), e não os temas ou realidades retratadas pela escrita.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que interpreta adequadamente o sentido metafórico de 'falar sozinho' no processo de escrita.",
+          "assunto_revisao": "Regência verbal e interpretação de papéis comunicativos (emissor/receptor)"
+        },
+        {
+          "label": "E",
+          "content_html": "Uma das alegrias referidas no texto é a de conseguir ser compreendido por uma multidão de pessoas.",
+          "is_correct": false,
+          "motivo_erro": "O texto menciona a alegria de 'falar a uma multidão' (dirigir-se a muitos leitores), sem afirmar nem garantir que todos compreenderão efetivamente a mensagem.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois 'falar sozinho' retrata com fidelidade a solidão do escritor sem interlocutor imediato.",
+          "assunto_revisao": "Precisão lexical na interpretação de enunciados curtos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q03",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q3)",
+      "support_text_html": "",
+      "statement_html": "<p>“...todas as espécies trabalham para proteger o nosso meio ambiente.”</p><p>A oração reduzida “para proteger o nosso meio ambiente” pode ser nominalizada do seguinte modo:</p>",
+      "general_comment_html": "<p>A <strong>nominalização</strong> consiste em transformar um núcleo verbal em um <strong>substantivo cognato</strong> (deverbal), preservando o sentido original. Assim, o verbo <em>proteger</em> + objeto direto (<em>o nosso meio ambiente</em>) passa ao substantivo <em>proteção</em> + complemento nominal (<em>do nosso meio ambiente</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Reescrita de Frases",
+          "Nominalização de Orações Reduzidas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "para a proteção do nosso meio ambiente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A estrutura substitui o verbo 'proteger' pelo substantivo abstrato cognato 'proteção' e converte o objeto direto em complemento nominal ('do nosso meio ambiente'), preservando o sentido final.",
+          "assunto_revisao": "Nominalização (conversão de verbo em substantivo deverbal)"
+        },
+        {
+          "label": "B",
+          "content_html": "para que protejam o nosso meio ambiente.",
+          "is_correct": false,
+          "motivo_erro": "Essa reescrita desenvolve a oração reduzida em uma oração subordinada adverbial final desenvolvida, mantendo um verbo conjugado ('protejam'); logo, não há nominalização.",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois substitui o verbo 'proteger' pelo substantivo correspondente 'proteção', formando um sintagma nominal.",
+          "assunto_revisao": "Diferença entre desenvolvimento de oração reduzida e nominalização"
+        },
+        {
+          "label": "C",
+          "content_html": "para que protegessem o nosso meio ambiente.",
+          "is_correct": false,
+          "motivo_erro": "Além de não nominalizar (mantém verbo conjugado), emprega o pretérito imperfeito do subjuntivo ('protegessem'), incompatível com o presente 'trabalham'.",
+          "justificativa_correta": "O gabarito oficial é a letra A, que realiza corretamente a nominalização com 'para a proteção do nosso meio ambiente'.",
+          "assunto_revisao": "Nominalização e correlação de tempos verbais"
+        },
+        {
+          "label": "D",
+          "content_html": "para o protecionismo do nosso meio ambiente.",
+          "is_correct": false,
+          "motivo_erro": "Embora use um substantivo, 'protecionismo' tem acepção econômico-política (defesa da produção interna ou favoritismo), distorcendo o significado de 'proteger'.",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois 'proteção' é o substantivo deverbal semanticamente fiel ao verbo 'proteger'.",
+          "assunto_revisao": "Semântica de substantivos cognatos e propriedade vocabular"
+        },
+        {
+          "label": "E",
+          "content_html": "para protegerem o nosso meio ambiente.",
+          "is_correct": false,
+          "motivo_erro": "A forma 'protegerem' apenas flexiona o infinitivo no plural, mantendo a estrutura como oração reduzida de infinitivo pessoal, sem transformá-la em nome.",
+          "justificativa_correta": "O gabarito oficial é a letra A, única alternativa que substitui o verbo por substantivo mantendo o sentido exato.",
+          "assunto_revisao": "Infinitivo pessoal vs. nominalização"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q03",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q3)",
+      "support_text_html": "",
+      "statement_html": "<p>Leia o seguinte trecho do escritor inglês Aldous Huxley.</p><p>O homem que pretende ser sempre coerente no seu pensamento e nas suas decisões morais ou é uma múmia ambulante ou, se não conseguir sufocar toda a sua vitalidade, um monomaníaco fanático.</p><p>Sobre o significado ou a estruturação do texto, é correto afirmar que</p>",
+      "general_comment_html": "<p>Aldous Huxley estrutura o período como uma <strong>disjunção alternativa</strong> (<em>ou... ou...</em>) para criticar a rigidez absoluta da coerência permanente: quem tenta ser sempre coerente ou sufoca totalmente a própria vitalidade (tornando-se uma <em>\"múmia ambulante\"</em>, sem vida interior), ou mantém vitalidade e se torna um <em>\"monomaníaco fanático\"</em> (obcecado por uma única ideia).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Interpretação de Texto",
+          "Relações Lógicas e Linguagem Figurada"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "infere-se do pensamento expresso no trecho que o homem é sempre incoerente em seu pensamento e decisões.",
+          "is_correct": false,
+          "motivo_erro": "Criticar a pretensão de ser 'sempre coerente' não equivale a afirmar que o ser humano seja 'sempre incoerente'; há exagero e generalização indevida.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois o contraste com 'se não conseguir sufocar toda a sua vitalidade' confirma que a 'múmia ambulante' representa quem perdeu a vida interior.",
+          "assunto_revisao": "Negação de quantificadores universais ('sempre') na interpretação"
+        },
+        {
+          "label": "B",
+          "content_html": "a comparação com uma “múmia ambulante” se justifica pela perda da vida interior.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A condição 'se não conseguir sufocar toda a sua vitalidade' aplicada à segunda opção pressupõe que a primeira ('múmia ambulante') corresponde justamente a quem sufocou a vitalidade, perdendo a vida interior.",
+          "assunto_revisao": "Pressuposição textual e interpretação de metáforas"
+        },
+        {
+          "label": "C",
+          "content_html": "a mania única aludida no texto é a de estar sempre à procura de tornar-se incoerente.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa inverte o sentido original: a obsessão descrita no texto é a pretensão de ser 'sempre coerente', e não a busca por incoerência.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que deduz corretamente o sentido de 'múmia ambulante' a partir da ideia de sufocar toda a vitalidade.",
+          "assunto_revisao": "Leitura atenta de antônimos (coerente vs. incoerente) e etimologia (monomaníaco)"
+        },
+        {
+          "label": "D",
+          "content_html": "a visão negativa do homem na frase é decorrente de sua vontade deformada de ser incoerente em suas ações.",
+          "is_correct": false,
+          "motivo_erro": "O texto não fala em vontade de ser incoerente, mas critica exatamente o homem que pretende ser inflexivelmente coerente em tudo.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois associa com precisão 'múmia ambulante' à perda da vitalidade/vida interior.",
+          "assunto_revisao": "Fidelidade às ideias explícitas do texto"
+        },
+        {
+          "label": "E",
+          "content_html": "segundo o texto, se o homem não conseguir sufocar toda a sua vitalidade, o homem vira uma múmia ambulante.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa troca os termos da disjunção: segundo Huxley, quem não consegue sufocar sua vitalidade torna-se um 'monomaníaco fanático', e não uma 'múmia ambulante'.",
+          "justificativa_correta": "O gabarito oficial é a letra B, porque a 'múmia ambulante' é justamente quem conseguiu sufocar a vitalidade, perdendo a vida interior.",
+          "assunto_revisao": "Análise de estruturas disjuntivas ('ou... ou...') e condicionais"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q04",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q4)",
+      "support_text_html": "",
+      "statement_html": "<p>Leia o segmento a seguir.</p><p>O colibri é um pequeno exemplo da colaboração dos pássaros nessa tarefa. Ele é um importante agente polinizador. Voando a uma velocidade de quase 50km por hora, cada espécie de beija-flor visita uma grande quantidade de flores em busca de néctar e insetos.</p><p>Sobre esse segmento, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>Na progressão textual do parágrafo, o primeiro período apresenta uma afirmação geral (o colibri como exemplo da colaboração dos pássaros) e o segundo período (<em>\"Ele é um importante agente polinizador\"</em>) esclarece/explica em que consiste essa colaboração. Vale lembrar ainda que demonstrativos com <strong>-ss-</strong> (<em>nessa</em>) têm valor anafórico e que símbolos do SI (como <code>km</code>) são invariáveis.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Coesão e Coerência Textual",
+          "Relações entre Períodos e Referenciação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O termo nessa tarefa se refere a uma tarefa citada na sequência do texto.",
+          "is_correct": false,
+          "motivo_erro": "O pronome demonstrativo 'nessa' (em + essa) tem função anafórica, retomando uma tarefa já mencionada anteriormente no texto, e não algo que virá na sequência.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois o segundo período ('Ele é um importante agente polinizador') explica de que modo o colibri colabora.",
+          "assunto_revisao": "Coesão referencial: anáfora ('esse/nessa') vs. catáfora ('este/nesta')"
+        },
+        {
+          "label": "B",
+          "content_html": "O segundo período explica o período anterior.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Ao afirmar 'Ele é um importante agente polinizador', o segundo período esclarece concretamente como o colibri exemplifica a colaboração dos pássaros anunciada no primeiro período.",
+          "assunto_revisao": "Progressão textual e relações lógico-semânticas entre períodos"
+        },
+        {
+          "label": "C",
+          "content_html": "A abreviatura 50km deveria estar grafada 50 kms.",
+          "is_correct": false,
+          "motivo_erro": "'km' é símbolo do Sistema Internacional de Unidades (não abreviatura comum), sendo invariável: nunca recebe '-s' de plural nem ponto final (o adequado seria apenas '50 km').",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois identifica corretamente a relação explicativa do segundo período em face do primeiro.",
+          "assunto_revisao": "Ortografia de símbolos de unidades de medida (SI)"
+        },
+        {
+          "label": "D",
+          "content_html": "O adjetivo pequeno refere-se ao tamanho diminuto do pássaro citado.",
+          "is_correct": false,
+          "motivo_erro": "No sintagma 'um pequeno exemplo', o adjetivo 'pequeno' modifica o substantivo 'exemplo' (indicando que é apenas uma amostra modesta), e não o porte físico do colibri.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que reconhece corretamente a função explicativa do segundo período.",
+          "assunto_revisao": "Sintaxe do sintagma nominal e escopo semântico do adjetivo"
+        },
+        {
+          "label": "E",
+          "content_html": "O adjetivo polinizador aparece explicado no próprio parágrafo.",
+          "is_correct": false,
+          "motivo_erro": "O parágrafo informa que o beija-flor visita flores em busca de néctar e insetos, mas não define nem explica explicitamente o conceito de polinização (transporte de pólen).",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois o segundo período explica diretamente a colaboração citada no primeiro período.",
+          "assunto_revisao": "Informação explícita vs. conhecimento prévio de mundo"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q05",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q5)",
+      "support_text_html": "",
+      "statement_html": "<p>A paciência torna mais leve o que não é possível remediar.</p><p>Assinale a opção que indica uma observação correta a respeito da significação e/ou da estruturação da frase acima.</p>",
+      "general_comment_html": "<p>Na frase <em>\"A paciência torna mais leve o que não é possível remediar\"</em>, o verbo <strong>tornar</strong> é transobjetivo: exige objeto direto (<em>o que não é possível remediar</em>) e predicativo do objeto (<em>mais leve</em>). A sequência <em>\"que não é possível remediar\"</em> equivale semanticamente ao adjetivo <strong>irremediável</strong> (<em>\"torna mais leve o irremediável\"</em>), com ganho de concisão e plena preservação de sentido.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Sintaxe do Período Composto",
+          "Redução de Oração Adjetiva e Predicativo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A forma verbal “remediar” poderia ser adequadamente substituída por “que se remedie”.",
+          "is_correct": false,
+          "motivo_erro": "Além de gerar redundância e agramaticalidade ('o que não é possível que se remedie'), a conjugação do presente do subjuntivo de 'remediar' é 'remedeie' (verbo em -iar do grupo MARIO).",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois 'o que não é possível remediar' equivale exatamente a 'o irremediável', com manutenção integral do sentido.",
+          "assunto_revisao": "Conjugação de verbos em -iar (grupo MARIO) e estrutura oracional"
+        },
+        {
+          "label": "B",
+          "content_html": "A oração adjetiva “que não é possível remediar” pode ser substituída adequadamente pelo adjetivo “irremediável”.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O sufixo '-vel' expressa possibilidade e o prefixo 'ir-' indica negação; logo, 'irremediável' significa exatamente 'que não é possível remediar', mantendo sentido e correção ('o irremediável').",
+          "assunto_revisao": "Formação de palavras (prefixação/sufixação) e condensação de orações adjetivas"
+        },
+        {
+          "label": "C",
+          "content_html": "A expressão “não é possível” poderia ser substituída corretamente pelo adjetivo “impossível”.",
+          "is_correct": false,
+          "motivo_erro": "Trocar literalmente 'não é possível' por 'impossível' suprimiria o verbo 'é', gerando a frase agramatical 'o que impossível remediar' (seria preciso manter o verbo: 'é impossível').",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois a substituição da oração por 'irremediável' produz construção gramatical e semanticamente perfeita ('o irremediável').",
+          "assunto_revisao": "Substituição literal de expressões e integridade sintática"
+        },
+        {
+          "label": "D",
+          "content_html": "A oração “que não é possível remediar” está adjetivando o pronome demonstrativo “o”.",
+          "is_correct": false,
+          "motivo_erro": "A estrutura 'que não é possível remediar' contém na verdade duas orações ('que não é possível' + 'remediar') e, além disso, delimita/restringe o antecedente pronominal neutro 'o' (= aquilo) em vez de atribuir-lhe qualidade como a um substantivo.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois a equivalência entre 'que não é possível remediar' e 'irremediável' é plena e gramaticalmente impecável.",
+          "assunto_revisao": "Classificação de orações subordinadas e pronome demonstrativo 'o'"
+        },
+        {
+          "label": "E",
+          "content_html": "O adjetivo “leve” representa uma qualidade e está em função de predicativo do sujeito.",
+          "is_correct": false,
+          "motivo_erro": "'Mais leve' não caracteriza o sujeito ('A paciência'), mas o objeto direto ('o que não é possível remediar'), exercendo portanto função de predicativo do objeto direto.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que apresenta corretamente a equivalência semântica e estrutural com o adjetivo 'irremediável'.",
+          "assunto_revisao": "Diferença entre predicativo do sujeito e predicativo do objeto"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q06",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q6)",
+      "support_text_html": "",
+      "statement_html": "<p>Leia o trecho a seguir.</p><p>Ao iniciar um romance, o escritor é semelhante ao capitão de um navio de guerra, partindo de viagem com ordens seladas no bolso. Mas, ao abrir o envelope, já em alto-mar, descobre ele que a mensagem foi escrita com tinta invisível. Não a pode ler. Está, entretanto, consciente do dever a cumprir, pois é comandante de um navio de guerra e não de um barco de recreio. As ordens indecifráveis, porém imperativas, que guarda no bolso, enchem-no com a consciência de sua responsabilidade. Nisso reside a missão do escritor.</p><p>Assinale a opção que não está de acordo com a significação ou a estruturação do texto.</p>",
+      "general_comment_html": "<p>O trecho emprega uma <strong>analogia sustentada</strong> entre o romancista e o capitão de um navio de guerra para enfatizar a seriedade e a responsabilidade do ofício literário (em contraste com o mero entretenimento do <em>\"barco de recreio\"</em>). Em questões que pedem a alternativa <strong>em desacordo</strong>, deve-se localizar a afirmação que extrapola ou contradiz as informações do texto.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Interpretação de Texto",
+          "Analogia e Extrapolação Textual"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O escritor tem uma missão nobre, que deve ser cumprida, independentemente dos obstáculos.",
+          "is_correct": false,
+          "motivo_erro": "Essa afirmativa está de acordo com o texto ('consciente do dever a cumprir', 'ordens indecifráveis, porém imperativas', 'missão do escritor'), e o enunciado pede a opção em desacordo.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois o texto jamais menciona Deus nem atribui origem divina às ordens invisíveis.",
+          "assunto_revisao": "Atenção ao comando negativo ('não está de acordo')"
+        },
+        {
+          "label": "B",
+          "content_html": "O texto é estruturado em linguagem figurada, apoiado na analogia de escrever com comandar um navio de guerra.",
+          "is_correct": false,
+          "motivo_erro": "Essa descrição estrutural está correta de acordo com o texto ('o escritor é semelhante ao capitão de um navio de guerra'), não atendendo ao comando de marcar a incorreta.",
+          "justificativa_correta": "O gabarito oficial é a letra C, única opção que introduz elemento alheio ao texto (o comando divino de Deus).",
+          "assunto_revisao": "Identificação de analogias e metáforas na construção textual"
+        },
+        {
+          "label": "C",
+          "content_html": "O ato de escrever é comandado por Deus, que escreve suas ordens com tinta invisível.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (por estar em desacordo com o texto)! O excerto não menciona Deus nem qualquer origem religiosa ou sobrenatural para as ordens escritas com tinta invisível; trata-se de clara extrapolação.",
+          "assunto_revisao": "Identificação de extrapolações sem lastro textual"
+        },
+        {
+          "label": "D",
+          "content_html": "Escrever não é essencialmente uma tarefa prazerosa (barco de recreio), mas uma tarefa responsável e cheia de obstáculos (navio de guerra).",
+          "is_correct": false,
+          "motivo_erro": "A afirmativa reproduz fielmente o contraste estabelecido no texto entre 'navio de guerra' e 'barco de recreio', estando de acordo com a passagem.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois inventa uma interferência divina inexistente no trecho citado.",
+          "assunto_revisao": "Leitura de pares antitéticos em analogias"
+        },
+        {
+          "label": "E",
+          "content_html": "No texto, a literatura é vista como uma missão de responsabilidade, ainda que o tipo de responsabilidade referida não esteja explícito.",
+          "is_correct": false,
+          "motivo_erro": "Isso confere com o texto: fala-se em 'consciência de sua responsabilidade' e 'ordens indecifráveis', sem especificar objetivamente qual é o conteúdo dessa responsabilidade.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois extrapola o texto ao afirmar que Deus comanda o ato de escrever.",
+          "assunto_revisao": "Distinção entre inferência válida e extrapolação"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q07",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q7)",
+      "support_text_html": "",
+      "statement_html": "<p>Assinale a opção que apresenta o termo que não faz parte do campo semântico da Medicina.</p>",
+      "general_comment_html": "<p><strong>Campo semântico</strong> é o conjunto de palavras ou expressões relacionadas a uma mesma área de significação ou domínio do conhecimento. Enquanto <em>insuficiência respiratória</em>, <em>colapso periférico</em>, <em>malária/febre amarela</em> e <em>doenças cardíacas</em> designam quadros clínicos ou patologias da <strong>Medicina</strong>, <strong>lobeliáceas</strong> pertence à <strong>Botânica</strong> (família de plantas).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Semântica",
+          "Campo Semântico e Vocabulário"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Insuficiência respiratória.",
+          "is_correct": false,
+          "motivo_erro": "'Insuficiência respiratória' é uma condição clínica grave do sistema pulmonar, pertencendo diretamente ao campo semântico da Medicina.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois 'Lobeliáceas' é um termo da Botânica (família de plantas), e não da Medicina.",
+          "assunto_revisao": "Campo semântico e terminologia de áreas do conhecimento"
+        },
+        {
+          "label": "B",
+          "content_html": "Colapso periférico.",
+          "is_correct": false,
+          "motivo_erro": "'Colapso periférico' designa falência circulatória aguda (choque circulatório), termo técnico próprio do campo semântico da Medicina.",
+          "justificativa_correta": "O gabarito oficial é a letra D, porque 'Lobeliáceas' designa uma família vegetal (Botânica), fora do domínio estrito da Medicina.",
+          "assunto_revisao": "Identificação de campos semânticos"
+        },
+        {
+          "label": "C",
+          "content_html": "Malária e febre amarela.",
+          "is_correct": false,
+          "motivo_erro": "'Malária' e 'febre amarela' são doenças infecciosas clássicas estudadas pela infectologia e pela saúde pública, dentro do campo semântico médico.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois 'Lobeliáceas' é termo taxonômico da Botânica (plantas), não da Medicina.",
+          "assunto_revisao": "Relações lexicais e campo semântico"
+        },
+        {
+          "label": "D",
+          "content_html": "Lobeliáceas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Lobeliáceas' (sufixo '-áceas', típico de famílias botânicas) designa uma família de plantas da qual se extrai a lobelina, pertencendo ao campo semântico da Botânica, e não da Medicina.",
+          "assunto_revisao": "Campo semântico e formação de palavras (sufixo botânico -áceas)"
+        },
+        {
+          "label": "E",
+          "content_html": "Doenças cardíacas.",
+          "is_correct": false,
+          "motivo_erro": "'Doenças cardíacas' refere-se a patologias do coração (cardiologia), integrando claramente o campo semântico da Medicina.",
+          "justificativa_correta": "O gabarito oficial é a letra D, já que 'Lobeliáceas' pertence à Botânica, divergindo dos demais termos médicos.",
+          "assunto_revisao": "Campo semântico e classificação vocabular"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q07",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q7)",
+      "support_text_html": "",
+      "statement_html": "<p>Assinale a opção cujo segmento, retirado do romance <em>Memórias de um Sargento de Milícias</em>, mostra uma mistura de texto narrativo e descritivo.</p>",
+      "general_comment_html": "<p>Um trecho combina <strong>narração</strong> e <strong>descrição</strong> quando articula a sucessão cronológica de acontecimentos/ações (verbos dinâmicos no pretérito perfeito e marcadores temporais como <em>quando</em>, <em>daí a um mês</em>, <em>sete meses depois</em>) com a caracterização detalhada de um ser, objeto ou espaço por meio de adjetivos e traços físicos/comportamentais.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Tipologia Textual",
+          "Combinação de Narração e Descrição"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A festa acabou tarde; a madrinha foi a última que saiu, deitando a bênção ao afilhado e pondo-lhe no cinteiro um raminho de arruda.",
+          "is_correct": false,
+          "motivo_erro": "O segmento é predominantemente narrativo, encadeando ações pontuais ('acabou', 'foi', 'saiu', 'deitando', 'pondo'), sem detalhamento descritivo relevante.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que reúne uma sequência narrativa temporal de eventos e uma rica caracterização descritiva do menino recém-nascido.",
+          "assunto_revisao": "Características da sequência narrativa pura"
+        },
+        {
+          "label": "B",
+          "content_html": "Quando saltaram em terra começou a Maria a sentir certos enojos: foram os dois morar juntos: e daí a um mês manifestaram-se claramente os efeitos da pisadela e do beliscão; sete meses depois teve a Maria um filho, formidável menino de quase três palmos de comprido, gordo e vermelho, cabeludo, esperneador e chorão.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O trecho narra uma sucessão cronológica de fatos ('saltaram', 'começou', 'foram morar', 'manifestaram-se', 'teve um filho') e, em seguida, descreve detalhadamente o bebê ('formidável menino de quase três palmos de comprido, gordo e vermelho, cabeludo, esperneador e chorão').",
+          "assunto_revisao": "Tipologia textual: hibridismo entre narração e descrição"
+        },
+        {
+          "label": "C",
+          "content_html": "Depois do minuete foi desaparecendo a cerimônia, e a brincadeira aferventou, como se dizia naquele tempo. Chegaram uns rapazes de viola e machete: o Leonardo, instado pelas senhoras, decidiu-se a romper a parte lírica do divertimento.",
+          "is_correct": false,
+          "motivo_erro": "Há predomínio claro da narração de fatos em progressão temporal ('foi desaparecendo', 'aferventou', 'chegaram', 'decidiu-se'), sem trecho descritivo estruturado.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois associa a cronologia de acontecimentos à descrição minuciosa de traços físicos e comportamentais do filho de Maria.",
+          "assunto_revisao": "Progressão narrativa vs. pausa descritiva"
+        },
+        {
+          "label": "D",
+          "content_html": "Uma das quatro esquinas que formam as ruas do Ouvidor e da Quitanda, cortando-se mutuamente, chamava-se nesse tempo o canto dos meirinhos; e bem lhe assentava o nome, porque era aí o lugar de encontro favorito de todos os indivíduos dessa classe (que gozava então de não pequena consideração).",
+          "is_correct": false,
+          "motivo_erro": "O segmento é predominantemente descritivo e explicativo, apresentando um quadro estático do espaço urbano no pretérito imperfeito ('chamava-se', 'era', 'gozava'), sem enredo narrativo.",
+          "justificativa_correta": "O gabarito oficial é a letra B, única que mescla claramente relato de eventos sucessivos e retrato descritivo de personagem.",
+          "assunto_revisao": "Descrição de espaços e uso do pretérito imperfeito"
+        },
+        {
+          "label": "E",
+          "content_html": "Espiar a vida alheia, inquirir dos escravos o que se passava no interior das casas, era naquele tempo coisa tão comum e enraizada nos costumes, que ainda hoje, depois de passados tantos anos, restam grandes vestígios desse belo hábito.",
+          "is_correct": false,
+          "motivo_erro": "O trecho tem caráter dissertativo-expositivo sobre costumes sociais de época e sua permanência no presente, não apresentando combinação de narração e descrição.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que combina fatos narrados em sequência temporal com adjetivação descritiva do recém-nascido.",
+          "assunto_revisao": "Distinção entre dissertação, narração e descrição"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q08",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q8)",
+      "support_text_html": "",
+      "statement_html": "<p>As doenças cardíacas e hepáticas referem-se, respectivamente, a</p>",
+      "general_comment_html": "<p>Os adjetivos eruditos da área médica derivam frequentemente de radicais gregos e latinos: <strong>cardíaco</strong> vem do grego <em>kardía</em> (<strong>coração</strong>), e <strong>hepático</strong> vem do grego <em>hépar/hépatos</em> (<strong>fígado</strong>). Para os demais órgãos: rins = <em>renais/nefríticas</em>; pulmão = <em>pulmonares</em>; pâncreas = <em>pancreáticas</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Morfologia e Semântica",
+          "Radicais Gregos e Adjetivos Eruditos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "coração e rins.",
+          "is_correct": false,
+          "motivo_erro": "Embora 'cardíacas' se refira corretamente ao coração, 'hepáticas' refere-se ao fígado — o adjetivo correspondente aos rins é 'renais' (ou 'nefríticas').",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois 'cardíacas' remete ao coração e 'hepáticas' remete ao fígado.",
+          "assunto_revisao": "Radicais gregos e latinos (hepar = fígado; ren/nephr = rim)"
+        },
+        {
+          "label": "B",
+          "content_html": "rins e pâncreas.",
+          "is_correct": false,
+          "motivo_erro": "Ambos os órgãos estão incorretos: doenças dos rins são 'renais' e do pâncreas são 'pancreáticas', sem relação com os radicais 'card-' e 'hepat-'.",
+          "justificativa_correta": "O gabarito oficial é a letra D, que associa corretamente 'cardíacas' a coração e 'hepáticas' a fígado.",
+          "assunto_revisao": "Formação de palavras por radicais eruditos"
+        },
+        {
+          "label": "C",
+          "content_html": "pâncreas e pulmão.",
+          "is_correct": false,
+          "motivo_erro": "Os termos correspondentes a pâncreas e pulmão são, respectivamente, 'pancreáticas' e 'pulmonares', não 'cardíacas' e 'hepáticas'.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois os radicais gregos 'kardía' e 'hépar' correspondem a coração e fígado.",
+          "assunto_revisao": "Vocabulário erudito e etimologia greco-latina"
+        },
+        {
+          "label": "D",
+          "content_html": "coração e fígado.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Cardíacas' deriva do radical grego 'kardía' (coração) e 'hepáticas' deriva do radical grego 'hépar/hépatos' (fígado), na exata ordem pedida ('respectivamente').",
+          "assunto_revisao": "Radicais gregos na formação de adjetivos (kardía e hépar)"
+        },
+        {
+          "label": "E",
+          "content_html": "pulmão e coração.",
+          "is_correct": false,
+          "motivo_erro": "Além de trocar o primeiro órgão (pulmão seria 'pulmonares'), coloca coração na segunda posição, quando 'hepáticas' refere-se ao fígado.",
+          "justificativa_correta": "O gabarito oficial é a letra D, correspondendo respectivamente a coração ('cardíacas') e fígado ('hepáticas').",
+          "assunto_revisao": "Correspondência lexical e leitura do advérbio 'respectivamente'"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q08",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q8)",
+      "support_text_html": "",
+      "statement_html": "<p>Assinale a frase que deve apresentar uma vírgula.</p>",
+      "general_comment_html": "<p>A <strong>vírgula</strong> é proibida entre sujeito e predicado ou entre verbo e complemento na ordem direta, mas é <strong>obrigatória</strong> para separar expressões modalizadoras/adjuntos adverbiais antepostos em sequência longa ou justapostos no início da oração, como em <em>\"Em geral, na natureza humana existe mais tolice do que sabedoria.\"</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Pontuação",
+          "Emprego Obrigatório da Vírgula"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A estrada do excesso conduz ao palácio da sabedoria.",
+          "is_correct": false,
+          "motivo_erro": "A frase está na ordem direta (sujeito + verbo transitivo indireto + objeto indireto), sendo vedado o uso de vírgula separando tais termos essenciais.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois exige vírgula após o adjunto adverbial/expressão inicial 'Em geral' (e/ou separando os adjuntos antepostos).",
+          "assunto_revisao": "Proibição de vírgula entre sujeito, verbo e complemento"
+        },
+        {
+          "label": "B",
+          "content_html": "A moderação é sempre a tática preferível.",
+          "is_correct": false,
+          "motivo_erro": "O período encontra-se em ordem direta com advérbio curto ('sempre') plenamente integrado ao predicado nominal, dispensando qualquer vírgula.",
+          "justificativa_correta": "O gabarito oficial é a letra D, em que a justaposição dos adjuntos adverbiais antepostos 'Em geral' e 'na natureza humana' impõe a vírgula.",
+          "assunto_revisao": "Pontuação de advérbios curtos integrados ao predicado"
+        },
+        {
+          "label": "C",
+          "content_html": "Ao homem sábio são mais úteis os seus inimigos do que ao tolo os seus amigos.",
+          "is_correct": false,
+          "motivo_erro": "A frase é perfeitamente legível sem vírgula obrigatória (a marcação da elipse verbal após 'tolo' é facultativa quando não há ambiguidade), não havendo lacuna pontuacional obrigatória como em D.",
+          "justificativa_correta": "O gabarito oficial é a letra D, na qual a vírgula é necessária para separar 'Em geral,' do adjunto adverbial seguinte 'na natureza humana'.",
+          "assunto_revisao": "Vírgula facultativa na zeugma vs. vírgula obrigatória em adjuntos deslocados"
+        },
+        {
+          "label": "D",
+          "content_html": "Em geral na natureza humana existe mais tolice do que sabedoria.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Há dois adjuntos adverbiais antepostos consecutivos ('Em geral' e 'na natureza humana'), exigindo vírgula para isolar a locução adverbial modalizadora inicial ('Em geral, na natureza humana...').",
+          "assunto_revisao": "Emprego da vírgula em adjuntos adverbiais antepostos e locuções modalizadoras"
+        },
+        {
+          "label": "E",
+          "content_html": "Um homem sábio viverá tanto nos limites da própria presença de espírito quanto nos da própria renda.",
+          "is_correct": false,
+          "motivo_erro": "A frase está na ordem direta com estrutura correlativa aditiva/comparativa ('tanto... quanto...'), não demandando vírgula entre seus termos.",
+          "justificativa_correta": "O gabarito oficial é a letra D, que demanda vírgula para separar os adjuntos adverbiais deslocados no início do período.",
+          "assunto_revisao": "Pontuação em estruturas correlativas ('tanto... quanto...')"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q09",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q9)",
+      "support_text_html": "",
+      "statement_html": "<p>As frases que transmitem um conceito relativo suscitam dúvidas, hesitações; entram em cena as opiniões e os pontos de vista diferentes e conflitantes.</p><p>Assinale a opção que apresenta a frase que está nesse caso.</p>",
+      "general_comment_html": "<p>A questão explora a distinção entre <strong>enunciados factuais/objetivos</strong> (verificáveis empiricamente na biologia ou na farmacologia) e <strong>enunciados de conceito relativo/opinativo</strong>. Afirmar que <em>\"todas as espécies trabalham para proteger o nosso meio ambiente\"</em> expressa uma interpretação teleológica e discutível, sujeita a pontos de vista divergentes.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Interpretação de Texto",
+          "Fato vs. Opinião e Conceito Relativo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Atrás de cada criatura do universo existe um segredo muito simples: todas as espécies trabalham para proteger o nosso meio ambiente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Atribuir intencionalidade a 'todas as espécies' ('trabalham para proteger o nosso meio ambiente') constitui uma tese opinativa e relativa, passível de questionamento e diferentes interpretações.",
+          "assunto_revisao": "Distinção entre fato verificável e tese/opinião relativa"
+        },
+        {
+          "label": "B",
+          "content_html": "O colibri é um pequeno exemplo da colaboração dos pássaros nessa tarefa.",
+          "is_correct": false,
+          "motivo_erro": "Aqui o enunciado apresenta apenas um exemplo específico ligado ao papel ecológico das aves, sem formular uma generalização filosófica ampla e controversa como em A.",
+          "justificativa_correta": "O gabarito oficial é a letra A, que traz a tese geral discutível de que 'todas as espécies trabalham para proteger o nosso meio ambiente'.",
+          "assunto_revisao": "Identificação de tese opinativa vs. exemplificação"
+        },
+        {
+          "label": "C",
+          "content_html": "Ele é um importante agente polinizador. Voando a uma velocidade de quase 50km por hora, cada espécie de beija-flor visita uma grande quantidade de flores em busca de néctar e insetos.",
+          "is_correct": false,
+          "motivo_erro": "Trata-se de dados biológicos objetivos e verificáveis sobre a polinização, velocidade de voo e alimentação do beija-flor, não de um conceito opinativo conflitante.",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois enuncia uma concepção ampla e subjetiva sobre o propósito de todas as espécies do universo.",
+          "assunto_revisao": "Informação factual/científica vs. juízo de valor"
+        },
+        {
+          "label": "D",
+          "content_html": "Essa ave presta também um grande serviço à medicina. Sem a sua ajuda as lobeliáceas não se poderiam reproduzir.",
+          "is_correct": false,
+          "motivo_erro": "A dependência reprodutiva das lobeliáceas em relação à polinização pelo colibri é um fato ecológico observável, não uma tese relativa aberta a conflito de opiniões.",
+          "justificativa_correta": "O gabarito oficial é a letra A, única que formula uma afirmação teleológica universalmente contestável sobre todas as criaturas.",
+          "assunto_revisao": "Reconhecimento de relações ecológicas factuais no texto"
+        },
+        {
+          "label": "E",
+          "content_html": "Dessa belíssima planta de flores azuis se extrai a lobelina, usada como ressuscitador na insuficiência respiratória e no colapso periférico.",
+          "is_correct": false,
+          "motivo_erro": "Apesar do adjetivo 'belíssima', o núcleo informacional da frase é um dado botânico e farmacológico objetivo (extração e aplicação clínica da lobelina).",
+          "justificativa_correta": "O gabarito oficial é a letra A, que enuncia o conceito amplo e opinativo sobre um suposto propósito protetor de todas as espécies.",
+          "assunto_revisao": "Análise do núcleo informativo: dado técnico vs. opinião"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q09",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q9)",
+      "support_text_html": "",
+      "statement_html": "<p>A frase em que seria mais adequado o emprego do pronome indefinido “mais” em lugar do adjetivo “maior” é:</p>",
+      "general_comment_html": "<p>Na norma culta, o adjetivo comparativo <strong>maior</strong> refere-se a <strong>dimensão, extensão ou valor/montante</strong> (<em>maior tamanho</em>, <em>maior largura</em>, <em>maior salário</em>, <em>maiores quantias</em>). Já quando a ideia é de <strong>quantidade adicional</strong> (número maior de informações ou pormenores), deve-se empregar o pronome indefinido <strong>mais</strong>: <em>\"mais detalhes\"</em> (ou <em>\"mais informações\"</em>), evitando o coloquialismo <em>\"maiores detalhes\"</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Morfossintaxe e Semântica",
+          "Emprego de Mais vs. Maior"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Para ver maiores detalhes, veja o vídeo anexo.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Detalhes' não são medidos em tamanho físico, mas em quantidade; portanto, na norma culta, o adequado é 'Para ver mais detalhes' (maior número de detalhes), e não 'maiores detalhes'.",
+          "assunto_revisao": "Adequação vocabular na norma culta: 'mais detalhes' vs. 'maiores detalhes'"
+        },
+        {
+          "label": "B",
+          "content_html": "Se deseja maiores quantias, trabalhe mais.",
+          "is_correct": false,
+          "motivo_erro": "'Quantia' expressa soma ou montante pecuniário, podendo ser perfeitamente qualificada quanto à grandeza pelo adjetivo 'maiores' (somas mais elevadas).",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois 'detalhes' exige ideia quantitativa ('mais detalhes') e não dimensional ('maiores').",
+          "assunto_revisao": "Compatibilidade semântica entre adjetivo de grandeza e substantivo"
+        },
+        {
+          "label": "C",
+          "content_html": "Uma estátua de maior tamanho custa muito caro.",
+          "is_correct": false,
+          "motivo_erro": "'Tamanho' designa dimensão espacial propriamente dita, exigindo exatamente o adjetivo 'maior' ('mais tamanho' seria inadequado).",
+          "justificativa_correta": "O gabarito oficial é a letra A, em que 'maiores detalhes' deve ser substituído por 'mais detalhes'.",
+          "assunto_revisao": "Emprego do comparativo 'maior' com substantivos de dimensão"
+        },
+        {
+          "label": "D",
+          "content_html": "Na fronteira, o rio atinge maior largura.",
+          "is_correct": false,
+          "motivo_erro": "'Largura' é uma grandeza mensurável em extensão física, combinando adequadamente com o adjetivo 'maior', e não com 'mais'.",
+          "justificativa_correta": "O gabarito oficial é a letra A, porque se deseja uma quantidade maior de detalhes ('mais detalhes'), e não detalhes fisicamente grandes.",
+          "assunto_revisao": "Diferença entre quantidade ('mais') e dimensão ('maior')"
+        },
+        {
+          "label": "E",
+          "content_html": "Todos almejam maior salário, ao trabalharem.",
+          "is_correct": false,
+          "motivo_erro": "'Salário' representa um valor monetário escalar, admitindo com total correção o adjetivo 'maior' (salário mais alto); usar 'mais salário' seria estilisticamente inferior.",
+          "justificativa_correta": "O gabarito oficial é a letra A, na qual 'maiores detalhes' constitui impropriedade evitada pelo uso de 'mais detalhes'.",
+          "assunto_revisao": "Propriedade lexical: 'mais' vs. 'maior' na escrita formal"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q10",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q10)",
+      "support_text_html": "",
+      "statement_html": "<p>Entre os textos a seguir, assinale aquele que pertence ao gênero narrativo.</p>",
+      "general_comment_html": "<p>O <strong>texto narrativo</strong> caracteriza-se pelo relato de acontecimentos concretos encadeados no tempo, com agentes/personagens e transformação de estado. Já os textos <strong>dissertativos</strong> defendem ideias, conceitos ou teses gerais (mesmo quando citam brevemente um exemplo histórico para ilustrar uma tese, como ocorre na letra D).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Tipologia Textual",
+          "Identificação do Texto Narrativo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Nunca a questão do olhar esteve tão no centro do debate da cultura e das sociedades contemporâneas. Um mundo onde tudo é produzido para ser visto coloca necessariamente o ver como problema.",
+          "is_correct": false,
+          "motivo_erro": "Trata-se de texto dissertativo-argumentativo que discute um tema conceitual da cultura contemporânea, sem relatar fatos ou episódios encadeados.",
+          "justificativa_correta": "O gabarito oficial é a letra C, única opção que narra uma sequência concreta de acontecimentos situados no tempo com mudança de estado.",
+          "assunto_revisao": "Diferença entre dissertação conceitual e narração"
+        },
+        {
+          "label": "B",
+          "content_html": "Manifestações públicas constituem um dos aspectos essenciais da vida democrática. Um regime político que é incapaz de tolerar a livre manifestação da população não pode ser considerado democrático.",
+          "is_correct": false,
+          "motivo_erro": "O segmento é puramente dissertativo-argumentativo, apresentando uma tese política sobre democracia no presente atemporal, sem enredo narrativo.",
+          "justificativa_correta": "O gabarito oficial é a letra C, que relata episódios específicos envolvendo a reunião do gabinete, o atraso do presidente e o adiamento.",
+          "assunto_revisao": "Características da tipologia dissertativo-argumentativa"
+        },
+        {
+          "label": "C",
+          "content_html": "A reunião do gabinete foi marcada para as sete horas da manhã, mas um pequeno atraso do presidente provocou a transferência da discussão sobre a redução dos impostos para amanhã.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O trecho apresenta marcas clássicas da narração: acontecimentos concretos no pretérito perfeito ('foi marcada', 'provocou'), agentes ('gabinete', 'presidente') e progressão temporal ('sete horas da manhã' -> 'amanhã').",
+          "assunto_revisao": "Elementos estruturais da narração (fatos, tempo, agentes)"
+        },
+        {
+          "label": "D",
+          "content_html": "O trabalho de arte é um processo. Resulta de uma vida. Em 1501, Michelangelo volta de viagem a Florença e concentra seu trabalho artístico em um grande bloco de mármore abandonado. Assim se faz arte.",
+          "is_correct": false,
+          "motivo_erro": "Embora contenha uma breve passagem factual sobre Michelangelo, o texto é predominantemente dissertativo-expositivo, subordinando o exemplo histórico à defesa da tese 'O trabalho de arte é um processo... Assim se faz arte'.",
+          "justificativa_correta": "O gabarito oficial é a letra C, cujo objetivo comunicativo principal é narrar um evento específico e seu desdobramento.",
+          "assunto_revisao": "Predominância tipológica: exemplificação narrativa dentro de dissertação"
+        },
+        {
+          "label": "E",
+          "content_html": "Solidariedade não faz bem apenas para quem recebe ajuda, mas também para quem a pratica.",
+          "is_correct": false,
+          "motivo_erro": "A frase é uma máxima dissertativa/reflexiva de caráter geral e atemporal, desprovida de personagens, tempo definido ou sucessão de acontecimentos.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois relata um acontecimento específico com causa e desfecho situados no tempo.",
+          "assunto_revisao": "Enunciados sentenciosos/dissertativos vs. relatos narrativos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q10",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q10)",
+      "support_text_html": "",
+      "statement_html": "<p>A gramática, a mesma árida gramática, transforma-se em algo parecido a uma feitiçaria evocatória; as palavras ressuscitam revestidas de carne e osso, o substantivo em sua majestade substancial, o adjetivo, roupa transparente que o veste e colore como um verniz, e o verbo, anjo do movimento que dá impulso à frase. (Baudelaire)</p><p>Sobre essa frase, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>Baudelaire recorre a <strong>metáforas poéticas</strong> para descrever o papel expressivo das classes gramaticais: o <strong>substantivo</strong> é a essência/base (<em>majestade substancial</em>), o <strong>adjetivo</strong> é a <em>roupa transparente que o veste e colore</em> (atribuindo qualidades, características ou relações sem esconder a essência do substantivo), e o <strong>verbo</strong> dinamiza a frase (<em>anjo do movimento</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Classes de Palavras e Interpretação",
+          "Funções Semânticas do Substantivo, Adjetivo e Verbo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Ao dizer que o verbo é o anjo do movimento, o autor se refere a todos os verbos da classe por meio de sua característica básica.",
+          "is_correct": false,
+          "motivo_erro": "A expressão é uma imagem poética, não uma definição rigorosa aplicável a todos os verbos, pois existem verbos de estado/ligação (como 'ser', 'estar', 'permanecer') que não indicam movimento.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois 'roupa transparente' traduz precisamente o papel do adjetivo de caracterizar/determinar o substantivo sem apagar sua essência.",
+          "assunto_revisao": "Classificação semântica dos verbos (ação, estado, fenômeno)"
+        },
+        {
+          "label": "B",
+          "content_html": "Ao usar a metáfora “roupa transparente”, o autor se refere ao fato de o adjetivo determinar o substantivo, dando-lhe qualidades, características ou relações.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O adjetivo 'veste e colore' o substantivo de modo 'transparente', isto é, acrescenta-lhe qualidades, características ou relações mantendo visível o núcleo substantivo que determina.",
+          "assunto_revisao": "Papel morfossintático e semântico do adjetivo"
+        },
+        {
+          "label": "C",
+          "content_html": "Ao afirmar que o adjetivo veste e colore o substantivo “como um verniz”, Baudelaire se refere à inutilidade semântica do adjetivo.",
+          "is_correct": false,
+          "motivo_erro": "O verniz confere brilho, acabamento e realce visual; Baudelaire exalta a força expressiva da gramática, jamais sugerindo que o adjetivo seja inútil.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que interpreta com precisão o papel determinativo e caracterizador sugerido por 'roupa transparente'.",
+          "assunto_revisao": "Interpretação de comparações e tom valorativo do autor"
+        },
+        {
+          "label": "D",
+          "content_html": "Ao dizer que o substantivo mostra “majestade substancial”, o autor aponta para o fato de o substantivo ser a palavra mais simples da frase.",
+          "is_correct": false,
+          "motivo_erro": "'Majestade substancial' remete à importância central, nobreza e solidez (substância) do substantivo na frase, e não à ideia de 'simplicidade'.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que explica corretamente a metáfora aplicada ao adjetivo como determinante do substantivo.",
+          "assunto_revisao": "Semântica de expressões metafóricas e função nuclear do substantivo"
+        },
+        {
+          "label": "E",
+          "content_html": "Ao empregar a metáfora de “feitiçaria” para o trabalho da gramática, o autor cita a propriedade que tem a gramática de mudar as classes das palavras.",
+          "is_correct": false,
+          "motivo_erro": "A 'feitiçaria evocatória' refere-se ao poder criativo de dar vida e concretude às palavras ('ressuscitam revestidas de carne e osso'), e não à derivação imprópria (mudança de classe).",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois conecta de forma exata a metáfora 'roupa transparente' à função qualificadora do adjetivo.",
+          "assunto_revisao": "Interpretação de metáforas em textos literários"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q01",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q1)",
+      "support_text_html": "<p><strong>Texto I. Mensagem Publicitária</strong></p><p>Atrás de cada criatura do universo existe um segredo muito simples: todas as espécies trabalham para proteger o nosso meio ambiente.</p><p>O colibri é um pequeno exemplo da colaboração dos pássaros nessa tarefa. Ele é um importante agente polinizador. Voando a uma velocidade de quase 50Km por hora, cada espécie de beija-flor visita uma grande quantidade de flores em busca de néctar e insetos.</p><p>Essa ave presta também um grande serviço à medicina. Sem a sua ajuda as lobeliáceas não se poderiam reproduzir. Dessa planta de belíssimas flores azuis se extrai a lobelina, usada como ressuscitador na insuficiência respiratória e no colapso periférico.</p><p>Entre os colibris há um gênero que se alimenta dos insetos transmissores da malária e febre amarela, desenvolvendo um combate biológico muito mais eficiente do que qualquer agente químico até hoje conhecido. Nos laboratórios, os beija-flores têm prestado relevantes serviços às pesquisas das doenças cardíacas e hepáticas.</p><p>Ajudando o homem nos estudos científicos ou trabalhando em liberdade na floresta, o pequeno beija-flor nos mostra a importância desta verdade: proteger a natureza é garantir o futuro.</p><p><em>Grupo Comind. 1977.</em></p>",
+      "statement_html": "<p>O texto acima é estruturado em cinco parágrafos, cada um deles com uma função textual.</p><p>Assinale a opção em que o conteúdo indicado está incorreto.</p>",
+      "general_comment_html": "<p>Na macroestrutura do <strong>Texto I</strong>, o 1º parágrafo apresenta a <strong>tese</strong> (<em>\"todas as espécies trabalham para proteger o nosso meio ambiente\"</em>); os 2º, 3º e 4º parágrafos trazem <strong>fatos/exemplos</strong> que comprovam essa tese (polinização, medicina e combate biológico/pesquisas); já o 5º parágrafo não é um resumo dos fatos, mas uma <strong>conclusão/mensagem final</strong> de apelo ambiental.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Estrutura e Organização Textual",
+          "Função dos Parágrafos na Argumentação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Primeiro parágrafo – apresentação da tese.",
+          "is_correct": false,
+          "motivo_erro": "Essa indicação está correta em relação ao Texto I, pois o 1º parágrafo enuncia a tese central ('todas as espécies trabalham para proteger o nosso meio ambiente'), e a questão pede o item incorreto.",
+          "justificativa_correta": "O gabarito oficial é a letra E, porque o quinto parágrafo apresenta uma conclusão/mensagem final, e não um resumo do texto.",
+          "assunto_revisao": "Identificação da tese na introdução de textos argumentativos"
+        },
+        {
+          "label": "B",
+          "content_html": "Segundo parágrafo – fato que comprova a tese.",
+          "is_correct": false,
+          "motivo_erro": "A indicação está correta: o 2º parágrafo exemplifica a tese mostrando o colibri como importante agente polinizador, não sendo a opção incorreta buscada.",
+          "justificativa_correta": "O gabarito oficial é a letra E, já que o último parágrafo não recapitula os dados expostos, mas formula uma lição conclusiva.",
+          "assunto_revisao": "Desenvolvimento argumentativo por exemplificação factual"
+        },
+        {
+          "label": "C",
+          "content_html": "Terceiro parágrafo – outro fato que comprova a tese.",
+          "is_correct": false,
+          "motivo_erro": "A indicação está correta: o 3º parágrafo acrescenta nova comprovação factual (ajuda do colibri na reprodução das lobeliáceas usadas na medicina).",
+          "justificativa_correta": "O gabarito oficial é a letra E, pois o quinto parágrafo expressa um fechamento conclusivo/publicitário, e não um resumo.",
+          "assunto_revisao": "Progressão de argumentos no desenvolvimento textual"
+        },
+        {
+          "label": "D",
+          "content_html": "Quarto parágrafo – outro fato que comprova a tese.",
+          "is_correct": false,
+          "motivo_erro": "A indicação está correta: o 4º parágrafo apresenta mais evidências (combate biológico a transmissores de doenças e contribuições em laboratórios).",
+          "justificativa_correta": "O gabarito oficial é a letra E, porque o 5º parágrafo encerra com uma conclusão valorativa ('proteger a natureza é garantir o futuro'), não com um resumo.",
+          "assunto_revisao": "Estruturação de parágrafos argumentativos"
+        },
+        {
+          "label": "E",
+          "content_html": "Quinto parágrafo – resumo do texto.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (pois a indicação está incorreta)! O 5º parágrafo não sintetiza os fatos descritos anteriormente (polinização, lobelina, malária); ele formula uma conclusão/mensagem moral publicitária ('proteger a natureza é garantir o futuro').",
+          "assunto_revisao": "Diferença entre resumo textual e conclusão/mensagem final"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q02",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q2)",
+      "support_text_html": "<p><strong>Texto I. Mensagem Publicitária</strong></p><p>Atrás de cada criatura do universo existe um segredo muito simples: todas as espécies trabalham para proteger o nosso meio ambiente.</p><p>O colibri é um pequeno exemplo da colaboração dos pássaros nessa tarefa. Ele é um importante agente polinizador. Voando a uma velocidade de quase 50Km por hora, cada espécie de beija-flor visita uma grande quantidade de flores em busca de néctar e insetos.</p><p>Essa ave presta também um grande serviço à medicina. Sem a sua ajuda as lobeliáceas não se poderiam reproduzir. Dessa planta de belíssimas flores azuis se extrai a lobelina, usada como ressuscitador na insuficiência respiratória e no colapso periférico.</p><p>Entre os colibris há um gênero que se alimenta dos insetos transmissores da malária e febre amarela, desenvolvendo um combate biológico muito mais eficiente do que qualquer agente químico até hoje conhecido. Nos laboratórios, os beija-flores têm prestado relevantes serviços às pesquisas das doenças cardíacas e hepáticas.</p><p>Ajudando o homem nos estudos científicos ou trabalhando em liberdade na floresta, o pequeno beija-flor nos mostra a importância desta verdade: proteger a natureza é garantir o futuro.</p><p><em>Grupo Comind. 1977.</em></p>",
+      "statement_html": "<p>Leia o trecho a seguir.</p><p>Atrás de cada criatura do universo existe um segredo muito simples: todas as espécies trabalham para proteger o nosso meio ambiente.</p><p>Assinale a frase em que a locução <em>atrás de</em> aparece com o mesmo sentido do trecho acima.</p>",
+      "general_comment_html": "<p>A locução prepositiva <strong>atrás de</strong> é polissêmica: pode indicar <strong>posição espacial posterior</strong> (<em>atrás do pimenteiro</em>), <strong>perseguição/busca</strong> (<em>correu atrás do gato</em>; <em>corria atrás do prêmio</em>) ou <strong>sentido figurado de algo subjacente/implícito à aparência</strong> (<em>atrás de cada criatura existe um segredo</em> = <em>atrás de cada livro há uma mensagem</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Semântica",
+          "Polissemia de Locuções Prepositivas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Atrás de cada porta há um segredo familiar.",
+          "is_correct": false,
+          "motivo_erro": "Embora mencione 'segredo', 'atrás de cada porta' preserva o sentido espacial concreto (do lado de dentro/atrás da barreira física da porta de uma casa).",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois 'atrás de cada livro há uma mensagem' usa 'atrás de' no mesmo sentido abstrato de 'subjacente/implícito a'.",
+          "assunto_revisao": "Sentido espacial concreto vs. sentido figurado/abstrato"
+        },
+        {
+          "label": "B",
+          "content_html": "O cachorro correu atrás do gato.",
+          "is_correct": false,
+          "motivo_erro": "Nessa frase, 'atrás de' indica perseguição física ou movimento em direção a alguém que foge, sentido distinto do trecho original.",
+          "justificativa_correta": "O gabarito oficial é a letra C, em que 'atrás de' expressa o mesmo sentido figurado de conteúdo oculto ou subjacente.",
+          "assunto_revisao": "Polissemia da locução 'atrás de'"
+        },
+        {
+          "label": "C",
+          "content_html": "Atrás de cada livro há uma mensagem.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Assim como em 'Atrás de cada criatura existe um segredo', a locução 'atrás de' assume valor figurado de 'subjacente a', 'contido de modo implícito por trás da aparência de'.",
+          "assunto_revisao": "Semântica contextual e sentido figurado de locuções prepositivas"
+        },
+        {
+          "label": "D",
+          "content_html": "Ela colocou o saleiro atrás do pimenteiro.",
+          "is_correct": false,
+          "motivo_erro": "Aqui 'atrás de' tem valor estritamente locativo/espacial (na parte posterior de um objeto físico), sem o valor metafórico presente no texto.",
+          "justificativa_correta": "O gabarito oficial é a letra C, que reproduz o valor figurado de sentido implícito ('há uma mensagem' / 'existe um segredo').",
+          "assunto_revisao": "Valor denotativo espacial vs. conotativo de preposições"
+        },
+        {
+          "label": "E",
+          "content_html": "O atleta corria atrás do prêmio mais alto.",
+          "is_correct": false,
+          "motivo_erro": "Em 'correr atrás do prêmio', a locução significa 'em busca de', 'esforçando-se para alcançar um objetivo', e não algo implícito ou subjacente.",
+          "justificativa_correta": "O gabarito oficial é a letra C, única que preserva o sentido de 'por trás da aparência de algo existe um significado/segredo'.",
+          "assunto_revisao": "Usos idiomáticos de locuções prepositivas"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q05",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q5)",
+      "support_text_html": "<p><strong>Texto I. Mensagem Publicitária</strong></p><p>Atrás de cada criatura do universo existe um segredo muito simples: todas as espécies trabalham para proteger o nosso meio ambiente.</p><p>O colibri é um pequeno exemplo da colaboração dos pássaros nessa tarefa. Ele é um importante agente polinizador. Voando a uma velocidade de quase 50Km por hora, cada espécie de beija-flor visita uma grande quantidade de flores em busca de néctar e insetos.</p><p>Essa ave presta também um grande serviço à medicina. Sem a sua ajuda as lobeliáceas não se poderiam reproduzir. Dessa planta de belíssimas flores azuis se extrai a lobelina, usada como ressuscitador na insuficiência respiratória e no colapso periférico.</p><p>Entre os colibris há um gênero que se alimenta dos insetos transmissores da malária e febre amarela, desenvolvendo um combate biológico muito mais eficiente do que qualquer agente químico até hoje conhecido. Nos laboratórios, os beija-flores têm prestado relevantes serviços às pesquisas das doenças cardíacas e hepáticas.</p><p>Ajudando o homem nos estudos científicos ou trabalhando em liberdade na floresta, o pequeno beija-flor nos mostra a importância desta verdade: proteger a natureza é garantir o futuro.</p><p><em>Grupo Comind. 1977.</em></p>",
+      "statement_html": "<p>Leia o trecho a seguir.</p><p>Essa ave presta também um grande serviço à medicina. Sem a sua ajuda as lobeliáceas não se poderiam reproduzir. Dessa planta de belíssimas flores azuis se extrai a lobelina, usada como ressuscitador na insuficiência respiratória e no colapso periférico.</p><p>Assinale a opção em que o adjetivo <em>grande</em> mostra o mesmo significado do trecho acima.</p>",
+      "general_comment_html": "<p>O adjetivo <strong>grande</strong> é altamente polissêmico conforme o substantivo a que se associa: pode indicar <em>extensão física</em> (casa grande), <em>intensidade de sentimento ou gravidade</em> (grande prazer, injúria tão grande), <em>ampla difusão</em> (grande popularidade) ou <strong>relevância/importância/valor qualitativo</strong> (<em>grande serviço</em> = <em>grande valor</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Semântica",
+          "Polissemia do Adjetivo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "“Minuete da corte – dança originária da França, caracterizada pela nobreza e leveza dos gestos. Gozou de grande popularidade na corte portuguesa.”",
+          "is_correct": false,
+          "motivo_erro": "Em 'grande popularidade', o adjetivo indica grande alcance, difusão ou quantidade de admiradores ('muita popularidade'), e não mérito/relevância qualitativa.",
+          "justificativa_correta": "O gabarito oficial é a letra E, pois 'grande valor' expressa relevância e importância, exatamente como 'grande serviço'.",
+          "assunto_revisao": "Polissemia de adjetivos conforme o contexto nominal"
+        },
+        {
+          "label": "B",
+          "content_html": "“— Grandessíssima!... E a injúria que ia soltar era tão grande que o engasgou... e pôs-se a tremer com todo o corpo.”",
+          "is_correct": false,
+          "motivo_erro": "Em 'injúria... tão grande', o adjetivo expressa grau elevado de gravidade ou intensidade ofensiva, distante do sentido positivo de relevância/utilidade em 'grande serviço'.",
+          "justificativa_correta": "O gabarito oficial é a letra E, em que 'grande valor' equivale semanticamente a 'elevada importância/relevância', tal como 'grande serviço'.",
+          "assunto_revisao": "Matizes semânticos do adjetivo 'grande' (intensidade vs. valor)"
+        },
+        {
+          "label": "C",
+          "content_html": "“E começou a procurar por toda a casa. Não era esta mui grande; em pouco a percorreu toda, e ficou tomado do mais cruel desapontamento por não encontrar a Maria.”",
+          "is_correct": false,
+          "motivo_erro": "Aplicado a 'casa', 'grande' possui sentido denotativo de dimensão espacial/tamanho físico, diferente do valor abstrato de importância em 'grande serviço'.",
+          "justificativa_correta": "O gabarito oficial é a letra E, pois tanto 'grande serviço' quanto 'grande valor' atribuem importância e mérito relevantes.",
+          "assunto_revisao": "Sentido físico/espacial vs. sentido avaliativo do adjetivo"
+        },
+        {
+          "label": "D",
+          "content_html": "“Uns enfureciam-se, outros riam sem querer; do que resultava que saíam muitas vezes com a cara cortada, com grande prazer do menino e descrédito do padrinho.”",
+          "is_correct": false,
+          "motivo_erro": "Em 'grande prazer', o adjetivo exprime intensidade subjetiva de um sentimento ('muito prazer'), e não importância ou relevância objetiva.",
+          "justificativa_correta": "O gabarito oficial é a letra E, que emprega 'grande' no mesmo sentido de relevância e importância ('grande valor').",
+          "assunto_revisao": "Semântica de adjetivos antepostos a substantivos abstratos"
+        },
+        {
+          "label": "E",
+          "content_html": "“...a comadre trouxe um par de bentinhos da Senhora do Monte do Carmo que tinham grande valor na história dos milagres, e o lançou ao pescoço da Chiquinha.”",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Tanto em 'presta um grande serviço à medicina' quanto em 'tinham grande valor', o adjetivo 'grande' significa 'relevante, importante, de elevado mérito ou valia'.",
+          "assunto_revisao": "Semântica contextual e equivalência de acepções de adjetivos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q06",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q6)",
+      "support_text_html": "<p><strong>Texto I. Mensagem Publicitária</strong></p><p>Atrás de cada criatura do universo existe um segredo muito simples: todas as espécies trabalham para proteger o nosso meio ambiente.</p><p>O colibri é um pequeno exemplo da colaboração dos pássaros nessa tarefa. Ele é um importante agente polinizador. Voando a uma velocidade de quase 50Km por hora, cada espécie de beija-flor visita uma grande quantidade de flores em busca de néctar e insetos.</p><p>Essa ave presta também um grande serviço à medicina. Sem a sua ajuda as lobeliáceas não se poderiam reproduzir. Dessa planta de belíssimas flores azuis se extrai a lobelina, usada como ressuscitador na insuficiência respiratória e no colapso periférico.</p><p>Entre os colibris há um gênero que se alimenta dos insetos transmissores da malária e febre amarela, desenvolvendo um combate biológico muito mais eficiente do que qualquer agente químico até hoje conhecido. Nos laboratórios, os beija-flores têm prestado relevantes serviços às pesquisas das doenças cardíacas e hepáticas.</p><p>Ajudando o homem nos estudos científicos ou trabalhando em liberdade na floresta, o pequeno beija-flor nos mostra a importância desta verdade: proteger a natureza é garantir o futuro.</p><p><em>Grupo Comind. 1977.</em></p>",
+      "statement_html": "<p>No fragmento a seguir,</p><p>“...presta também um grande serviço à medicina.”</p><p>o uso do acento grave indicativo da crase está correto.</p><p>Assinale a frase em que a utilização do acento grave indicativo da crase também está correta.</p>",
+      "general_comment_html": "<p>A <strong>crase</strong> resulta da fusão da preposição <strong>a</strong> com o artigo definido feminino <strong>a(s)</strong> (ou com o <em>a</em> inicial de <em>aquele/aquela/aquilo</em>). O verbo <strong>assistir</strong>, no sentido de <em>ver/presenciar</em>, é transitivo indireto e rege preposição <em>a</em>; diante do substantivo feminino <em>cena</em>, ocorre crase obrigatória: <em>\"Assistiu à cena\"</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Crase",
+          "Regência Verbal e Emprego do Acento Grave"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Todos queriam ver à cena de perto.",
+          "is_correct": false,
+          "motivo_erro": "O verbo 'ver' é transitivo direto (quem vê, vê algo) e não exige preposição 'a'; portanto, há apenas artigo definido e a crase é proibida ('ver a cena').",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois 'assistir' no sentido de presenciar é transitivo indireto com preposição 'a', que se funde ao artigo de 'cena'.",
+          "assunto_revisao": "Crase com verbos transitivos diretos (ver, observar)"
+        },
+        {
+          "label": "B",
+          "content_html": "Não à mal que sempre dure.",
+          "is_correct": false,
+          "motivo_erro": "Há erro ortográfico grave: no lugar de 'à' deveria figurar a forma verbal 'há' (do verbo haver impessoal, no sentido de existir: 'Não há mal que sempre dure').",
+          "justificativa_correta": "O gabarito oficial é a letra C, única frase que reúne preposição exigida pelo verbo ('assistir a') e artigo feminino ('a cena').",
+          "assunto_revisao": "Diferença entre 'há' (verbo haver), 'a' e 'à' (crase)"
+        },
+        {
+          "label": "C",
+          "content_html": "Assistiu à cena e se maravilhou.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No sentido de ver/presenciar, 'assistir' é verbo transitivo indireto regido pela preposição 'a', que se contrai com o artigo definido feminino 'a' antes de 'cena', tornando a crase obrigatória.",
+          "assunto_revisao": "Regência do verbo 'assistir' e crase obrigatória"
+        },
+        {
+          "label": "D",
+          "content_html": "Observou à paisagem de longe.",
+          "is_correct": false,
+          "motivo_erro": "'Observar' é verbo transitivo direto e dispensa preposição; logo, antes de 'paisagem' ocorre apenas o artigo 'a', sem crase ('Observou a paisagem').",
+          "justificativa_correta": "O gabarito oficial é a letra C, em que a regência indireta de 'assistir' ('assistir a') justifica o acento grave diante de 'cena'.",
+          "assunto_revisao": "Regência verbal e casos proibidos de crase"
+        },
+        {
+          "label": "E",
+          "content_html": "Falava palavrões à torto e a direito.",
+          "is_correct": false,
+          "motivo_erro": "Não ocorre crase antes de palavras masculinas como 'torto'; a locução adverbial correta escreve-se sem acento grave: 'a torto e a direito'.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois combina a preposição regida por 'assistir' com o artigo feminino de 'cena'.",
+          "assunto_revisao": "Proibição de crase diante de palavras masculinas"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q01",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q1)",
+      "support_text_html": "",
+      "statement_html": "<p>Todas as frases abaixo foram reescritas, com o deslocamento de termos.</p><p>Assinale a opção em que a frase reescrita apresenta incorreção ou modifica o sentido da frase original.</p>",
+      "general_comment_html": "<p>O deslocamento de termos ou orações pode manter intacto o sentido quando preserva o escopo dos operadores lógicos e restritivos (como <em>só</em>, <em>não</em>, <em>mas</em>). Quando o advérbio restritivo <strong>só</strong> passa a incidir sobre outro predicado — como ocorre na letra D —, há alteração clara do foco argumentativo e do sentido original.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Reescrita de Frases",
+          "Deslocamento de Termos e Escopo de Operadores"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Quando a população começa a raciocinar, tudo está perdido / Tudo está perdido quando a população começa a raciocinar.",
+          "is_correct": false,
+          "motivo_erro": "A reescrita apenas desloca a oração subordinada adverbial temporal para a posição canônica final, mantendo o sentido original e a pontuação correta.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois deslocar 'só' altera o termo restringido e modifica a ideia central da frase original.",
+          "assunto_revisao": "Deslocamento de orações adverbiais sem alteração de sentido"
+        },
+        {
+          "label": "B",
+          "content_html": "Os homens tropeçam em pedras, não em montanhas / Os homens não tropeçam em montanhas, mas em pedras.",
+          "is_correct": false,
+          "motivo_erro": "A inversão da oposição ('em pedras, não em montanhas' -> 'não em montanhas, mas em pedras') conserva rigorosamente a mesma informação e correção gramatical.",
+          "justificativa_correta": "O gabarito oficial é a letra D, na qual a mudança de posição de 'só' inverte qual predicado funciona como exceção/ressalva.",
+          "assunto_revisao": "Equivalência semântica em estruturas de contraste ('não... mas...')"
+        },
+        {
+          "label": "C",
+          "content_html": "O homem não vive só de pão, mas também não vive sem ele / O homem não vive sem o pão, mas também não vive só dele.",
+          "is_correct": false,
+          "motivo_erro": "A reescrita inverte as duas proposições coordenadas aditivas preservando ambas as condições necessárias e o sentido global do período.",
+          "justificativa_correta": "O gabarito oficial é a letra D, porque altera o escopo do advérbio 'só', mudando a afirmação original sobre o mundo.",
+          "assunto_revisao": "Coordenação aditiva e comutatividade de enunciados"
+        },
+        {
+          "label": "D",
+          "content_html": "O mundo não é ruim, só é muito mal frequentado / O mundo é muito mal frequentado, só não é ruim.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (pois modifica o sentido)! Na frase original, nega-se que o mundo seja ruim e restringe-se seu único problema a ser mal frequentado; na reescrita, 'só' passa a restringir 'não é ruim', sugerindo que ser mal frequentado é o traço central e 'não ser ruim' seria apenas uma ressalva.",
+          "assunto_revisao": "Escopo semântico de palavras denotativas de restrição ('só')"
+        },
+        {
+          "label": "E",
+          "content_html": "Os animais são amigos muito agradáveis, pois não fazem perguntas / Os animais não fazem perguntas, por isso são amigos muito agradáveis.",
+          "is_correct": false,
+          "motivo_erro": "A substituição da ordem efeito + causa ('pois') pela ordem causa + consequência ('por isso') mantém exatamente a mesma relação lógica e a correção gramatical.",
+          "justificativa_correta": "O gabarito oficial é a letra D, única em que o deslocamento altera o escopo de 'só' e distorce o sentido original.",
+          "assunto_revisao": "Reescrita entre conectivos de causa ('pois') e consequência ('por isso')"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q01",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q1)",
+      "support_text_html": "",
+      "statement_html": "<p>Abaixo estão cinco silogismos. Assinale a opção que mostra uma estruturação válida.</p>",
+      "general_comment_html": "<p>O <strong>silogismo categórico clássico</strong> (1ª figura — modelo aristotélico <em>Barbara/Darii</em>) estrutura-se com uma <strong>premissa maior universal afirmativa</strong> (<em>Todos os A são B</em>), uma <strong>premissa menor afirmativa</strong> que inclui um elemento ou subconjunto no termo médio (<em>X é A</em>) e uma <strong>conclusão dedutiva</strong> que atribui o predicado maior ao sujeito (<em>X é B</em>). Esse é exatamente o padrão exibido na alternativa A.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Argumentação e Lógica Textual",
+          "Estrutura do Silogismo Categórico"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Todos os brasileiros gostam de Copacabana / Pedro é brasileiro / Pedro gosta de Copacabana.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apresenta a forma canônica do silogismo categórico dedutivo: premissa maior universal afirmativa ('Todos os brasileiros...'), premissa menor de inclusão ('Pedro é brasileiro') e conclusão necessária ('Pedro gosta de Copacabana').",
+          "assunto_revisao": "Estrutura do silogismo categórico clássico (premissa maior, menor e conclusão)"
+        },
+        {
+          "label": "B",
+          "content_html": "Todos os brasileiros gostam de Copacabana / Pedro não gosta de Copacabana / Pedro não é brasileiro.",
+          "is_correct": false,
+          "motivo_erro": "Diferentemente do silogismo categórico afirmativo clássico de inclusão direta esperado pela banca, esta opção constrói uma inferência negativa por negação do predicado (estrutura contrapositiva/modus tollens).",
+          "justificativa_correta": "O gabarito oficial é a letra A, que exibe o silogismo categórico prototípico da 1ª figura (Todo A é B; X é A; logo, X é B).",
+          "assunto_revisao": "Silogismo categórico afirmativo vs. inferências negativas"
+        },
+        {
+          "label": "C",
+          "content_html": "Se você é brasileiro, gosta de Copacabana / Você é brasileiro / Você gosta de Copacabana.",
+          "is_correct": false,
+          "motivo_erro": "Esta estrutura parte de uma proposição condicional ('Se..., ...'), configurando um argumento hipotético (modus ponens), e não o silogismo categórico clássico com quantificador universal ('Todos os...').",
+          "justificativa_correta": "O gabarito oficial é a letra A, que emprega a forma categórica clássica com termo médio explícito ('brasileiros') e quantificador universal.",
+          "assunto_revisao": "Diferença entre silogismo categórico e argumento condicional (hipotético)"
+        },
+        {
+          "label": "D",
+          "content_html": "Ou você não é brasileiro ou você gosta de Copacabana / Você não é brasileiro / Você gosta de Copacabana.",
+          "is_correct": false,
+          "motivo_erro": "Incorre em falácia lógica: na disjunção exclusiva ('ou... ou...'), afirmar a primeira parte ('não é brasileiro') leva à negação da segunda ('não gosta'), e não à sua afirmação.",
+          "justificativa_correta": "O gabarito oficial é a letra A, único silogismo categórico afirmativo rigorosamente válido.",
+          "assunto_revisao": "Validade em silogismos disjuntivos e falácias formais"
+        },
+        {
+          "label": "E",
+          "content_html": "Ou você não é brasileiro ou você gosta de Copacabana / Você é brasileiro / Você não gosta de Copacabana.",
+          "is_correct": false,
+          "motivo_erro": "Trata-se de dedução logicamente inválida: como 'Você é brasileiro' nega o primeiro disjunto ('não é brasileiro'), a conclusão válida seria 'Você gosta de Copacabana', e não sua negação.",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois segue integralmente as regras dedutivas do silogismo categórico clássico.",
+          "assunto_revisao": "Silogismo disjuntivo (modus tollendo ponens) e erros de inferência"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q01",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q1)",
+      "support_text_html": "",
+      "statement_html": "<p>Observe o seguinte fragmento descritivo:</p><p>“Henriqueta era feia. Feliz, talvez ficasse bonita. Mas nós já traçamos o perfil desse personagem sombrio. Henriqueta era magra e pálida, tinha cerca de 8 anos, mas lhe davam apenas seis. Seus grandes olhos enfiados numa espécie de sombra profunda tinham seu brilho quase extinto em razão de ter chorado. Os cantos da boca mostravam uma curva de angústia habitual, o que também é observado nos condenados e nos doentes desesperados”.</p><p>Assinale a opção que indica uma característica de um texto descritivo que aparece inadequadamente identificada no texto acima.</p>",
+      "general_comment_html": "<p>A <strong>descrição</strong> pode ser <em>objetiva</em> (neutra, sem juízos de valor) ou <strong>subjetiva</strong> (marcada pelas impressões, hipóteses e avaliações do observador). No retrato de Henriqueta, expressões como <em>\"era feia\"</em>, <em>\"talvez ficasse bonita\"</em>, <em>\"personagem sombrio\"</em> e <em>\"curva de angústia... nos condenados\"</em> evidenciam forte subjetividade, refutando a ideia de isenção.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Tipologia Textual",
+          "Descrição Objetiva vs. Subjetiva"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "uma descrição nunca é exaustiva, ou seja, nunca mostra todos os elementos do objeto descrito, como neste caso, que se limita a alguns traços do corpo e do rosto.",
+          "is_correct": false,
+          "motivo_erro": "Essa característica está adequadamente identificada no texto: o narrador seleciona apenas alguns detalhes físicos e expressivos de Henriqueta, e o enunciado pede a opção inadequada.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois o observador não é isento — ele emite juízos subjetivos como 'era feia' e 'personagem sombrio'.",
+          "assunto_revisao": "Seletividade e não exaustividade do texto descritivo"
+        },
+        {
+          "label": "B",
+          "content_html": "a descrição de uma pessoa, como essa, pode apresentar traços físicos e psicológicos.",
+          "is_correct": false,
+          "motivo_erro": "A afirmação corresponde ao trecho, que combina aspectos físicos ('magra', 'pálida', 'grandes olhos') com aspectos psicológicos ('sombrio', 'angústia habitual').",
+          "justificativa_correta": "O gabarito oficial é a letra D, já que a postura do observador no fragmento é marcadamente opinativa e subjetiva, e não isenta.",
+          "assunto_revisao": "Retrato físico (prosopografia) e psicológico (etopeia) na descrição"
+        },
+        {
+          "label": "C",
+          "content_html": "um processo descritivo pode apoiar-se em diversos sentidos do observador e, nesse texto, predomina o visual.",
+          "is_correct": false,
+          "motivo_erro": "A identificação está correta: quase todas as marcas descritivas do fragmento ('feia', 'magra', 'pálida', 'olhos', 'sombra', 'brilho', 'cantos da boca') são de natureza visual.",
+          "justificativa_correta": "O gabarito oficial é a letra D, porque atribui falsamente isenção/neutralidade a um narrador altamente subjetivo.",
+          "assunto_revisao": "Recursos sensoriais na descrição literária"
+        },
+        {
+          "label": "D",
+          "content_html": "a posição do observador, nesse texto, é de isenção diante do que é descrito, sem interferir com suas opiniões.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (pois está inadequadamente identificada)! Não há isenção no trecho: o observador interfere explicitamente com juízos de valor e suposições ('era feia', 'talvez ficasse bonita', 'personagem sombrio', comparação com 'condenados').",
+          "assunto_revisao": "Descrição objetiva (isenta) vs. descrição subjetiva (opinativa)"
+        },
+        {
+          "label": "E",
+          "content_html": "a estratégia empregada nessa descrição é a de limitar-se a alguns dados do personagem descrito, partindo de observações sobre o corpo, seguidas de algumas outras sobre o rosto.",
+          "is_correct": false,
+          "motivo_erro": "Essa progressão espacial ocorre de fato no texto: primeiro descreve-se o aspecto corporal geral ('magra e pálida, tinha cerca de 8 anos') e depois detalhes do rosto ('olhos', 'cantos da boca').",
+          "justificativa_correta": "O gabarito oficial é a letra D, única afirmação incompatível com a postura subjetiva do observador no fragmento.",
+          "assunto_revisao": "Organização espacial na descrição (do geral para o particular)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q01",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q1)",
+      "support_text_html": "",
+      "statement_html": "<p>Em todas as frases a seguir foi usada a conjunção “porque”; as opções a seguir apresentam formas adequadas de reescrever essas frases, retirando-se essa conjunção, com a manutenção do sentido original, à exceção de uma. Assinale-a.</p>",
+      "general_comment_html": "<p>Ao eliminar a conjunção causal <strong>porque</strong> por meio da nominalização da causa (<em>por causa de</em>, <em>por</em>, <em>pela</em>), deve-se cuidar da posição dos termos comparativos e da negação. Na alternativa E, a inserção de <em>\", como as pessoas,\"</em> antes de <em>\"não envelhecem\"</em> inverte o sentido original, passando a afirmar que também as pessoas não envelhecem.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Reescrita de Frases",
+          "Nominalização de Orações Causais e Sentido"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O invejoso é tirano e verdugo de si próprio: ele sofre porque os outros gozam / Por causa do gozo dos outros, o invejoso sofre e é tirano e verdugo de si próprio.",
+          "is_correct": false,
+          "motivo_erro": "A reescrita preserva fielmente a relação de causa ('porque os outros gozam' -> 'Por causa do gozo dos outros') e o sentido original, não sendo a exceção pedida.",
+          "justificativa_correta": "O gabarito oficial é a letra E, pois a reescrita distorce a comparação ao sugerir que as pessoas também não envelhecem.",
+          "assunto_revisao": "Equivalência entre oração causal e adjunto adverbial de causa"
+        },
+        {
+          "label": "B",
+          "content_html": "Muitos homens são louvados porque são mal conhecidos / Pelo mau conhecimento que se tem de alguns homens, eles são louvados.",
+          "is_correct": false,
+          "motivo_erro": "A reescrita transforma adequadamente a oração causal em adjunto adverbial ('Pelo mau conhecimento...') mantendo o valor causal e o sentido global.",
+          "justificativa_correta": "O gabarito oficial é a letra E, única em que o reposicionamento de ', como as pessoas,' subverte completamente o sentido lógico da comparação.",
+          "assunto_revisao": "Nominalização de causa com a preposição 'por'"
+        },
+        {
+          "label": "C",
+          "content_html": "Arguimos a vaidade alheia porque ofende a nossa própria / Por ofensa à nossa própria vaidade, arguimos a vaidade alheia.",
+          "is_correct": false,
+          "motivo_erro": "A transformação de 'porque ofende a nossa própria' em 'Por ofensa à nossa própria vaidade' mantém corretamente a causa e o sentido do enunciado original.",
+          "justificativa_correta": "O gabarito oficial é a letra E, pois afirma erroneamente que as nações, assim como as pessoas, não envelhecem.",
+          "assunto_revisao": "Reescrita com substituição de conjunção por sintagma preposicionado"
+        },
+        {
+          "label": "D",
+          "content_html": "A mocidade é temerária; presume muito porque sabe pouco / Pela pouca sabedoria, a mocidade é temerária e presume muito.",
+          "is_correct": false,
+          "motivo_erro": "A causa ('porque sabe pouco') foi devidamente condensada em 'Pela pouca sabedoria', preservando o nexo causal e o significado geral da sentença.",
+          "justificativa_correta": "O gabarito oficial é a letra E, porque inverte o sentido da frase original quanto ao envelhecimento das pessoas.",
+          "assunto_revisao": "Manutenção do sentido em paráfrases de orações causais"
+        },
+        {
+          "label": "E",
+          "content_html": "As nações não envelhecem como as pessoas, porque todos os dias se renovam pelos nascimentos / Pela renovação diária por meio dos nascimentos, as nações, como as pessoas, não envelhecem.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (pois constitui a exceção que altera o sentido)! No original, as pessoas envelhecem e as nações não; ao intercalar ', como as pessoas,' antes de 'não envelhecem', a reescrita passa a afirmar que nem as pessoas nem as nações envelhecem.",
+          "assunto_revisao": "Escopo da negação e posicionamento de expressões comparativas"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q02",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q2)",
+      "support_text_html": "",
+      "statement_html": "<p>Observe a seguinte frase: “O Flamengo é, atualmente, o melhor time do Brasil, pois nenhum outro time consegue igualar-se a ele”.</p><p>Considerando a frase como argumentativa, o problema de sua estruturação é que</p>",
+      "general_comment_html": "<p>A frase incorre na falácia da <strong>tautologia</strong> (ou <em>raciocínio circular / petição de princípio</em>): o segmento introduzido pela conjunção explicativa <em>pois</em> não traz um dado ou justificativa independente, mas apenas repete com outras palavras o que já havia sido afirmado na tese (<em>ser o melhor</em> = <em>nenhum outro se igualar a ele</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Argumentação",
+          "Vícios Argumentativos e Tautologia (Circularidade)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "estabelece uma relação que confunde causa e efeito.",
+          "is_correct": false,
+          "motivo_erro": "Não há inversão entre causa e consequência: os dois segmentos expressam rigorosamente a mesma proposição parafraseada, e não dois eventos distintos.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois o segundo segmento apenas repete a mesma ideia do primeiro (circularidade/tautologia).",
+          "assunto_revisao": "Diferença entre inversão causal e tautologia argumentativa"
+        },
+        {
+          "label": "B",
+          "content_html": "apresenta um argumento autoritário, apoiado na palavra do enunciador.",
+          "is_correct": false,
+          "motivo_erro": "O erro estrutural não reside em apelo à autoridade nem em imposição hierárquica, mas na repetição vazia da tese sob forma de pseudoprova.",
+          "justificativa_correta": "O gabarito oficial é a letra C, porque dizer que nenhum time se iguala a ele é dizer novamente que ele é o melhor.",
+          "assunto_revisao": "Tipos de falácias argumentativas (apelo à autoridade vs. circularidade)"
+        },
+        {
+          "label": "C",
+          "content_html": "afirma a mesma coisa nos dois segmentos que compõem a frase.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Trata-se de argumento circular (tautologia ou petição de princípio): 'nenhum outro time consegue igualar-se a ele' equivale semanticamente a 'é o melhor time', repetindo a tese sem fundamentá-la.",
+          "assunto_revisao": "Petição de princípio (argumentação circular / tautologia)"
+        },
+        {
+          "label": "D",
+          "content_html": "mostra uma afirmação sem provas de sua veracidade.",
+          "is_correct": false,
+          "motivo_erro": "O vício específico de estruturação da frase vai além da simples falta de dados externos: ela simula uma justificativa ('pois...') que na verdade repete circularmente a própria tese.",
+          "justificativa_correta": "O gabarito oficial é a letra C, que identifica com precisão a redundância lógica entre os dois segmentos da frase.",
+          "assunto_revisao": "Análise estrutural da relação tese-argumento"
+        },
+        {
+          "label": "E",
+          "content_html": "se apoia em uma falsa analogia.",
+          "is_correct": false,
+          "motivo_erro": "A frase não compara o time com outro domínio ou realidade disparatada; não existe qualquer analogia em sua construção.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois aponta corretamente o problema da tautologia (dizer a mesma coisa de duas maneiras).",
+          "assunto_revisao": "Falsa analogia vs. argumentação circular"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q02",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q2)",
+      "support_text_html": "",
+      "statement_html": "<p>Observe o seguinte raciocínio: A gramática portuguesa é de difícil aprendizagem, por isso acho conveniente a contratação de novos professores.</p><p>Nesse caso, a premissa inicial do raciocínio corresponde a</p>",
+      "general_comment_html": "<p>Em um raciocínio argumentativo, a <strong>premissa inicial</strong> é o ponto de partida que sustenta a conclusão (introduzida por <em>por isso</em>). Qualificar a gramática como <em>\"de difícil aprendizagem\"</em> envolve um adjetivo avaliativo e subjetivo (<em>difícil</em>), caracterizando uma <strong>opinião do enunciador</strong>, e não um fato empiricamente comprovado.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Argumentação",
+          "Fato vs. Opinião na Construção de Premissas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "um fato comprovado.",
+          "is_correct": false,
+          "motivo_erro": "A dificuldade de aprendizagem é uma avaliação relativa e subjetiva, não um fato objetivo ou empiricamente comprovado no enunciado.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois 'de difícil aprendizagem' expressa um juízo de valor pessoal, ou seja, uma opinião do enunciador.",
+          "assunto_revisao": "Distinção entre fato comprovado e juízo de valor"
+        },
+        {
+          "label": "B",
+          "content_html": "uma opinião do enunciador.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O adjetivo avaliativo 'difícil' em 'A gramática portuguesa é de difícil aprendizagem' traduz uma percepção subjetiva do falante, configurando uma opinião pessoal como premissa do argumento.",
+          "assunto_revisao": "Identificação de marcas de subjetividade e opinião em premissas"
+        },
+        {
+          "label": "C",
+          "content_html": "um testemunho de autoridade.",
+          "is_correct": false,
+          "motivo_erro": "Não há citação de especialista, linguista, pesquisa acadêmica ou instituição que configure argumento de autoridade na frase.",
+          "justificativa_correta": "O gabarito oficial é a letra B, visto que a afirmação inicial parte unicamente da avaliação subjetiva do próprio enunciador.",
+          "assunto_revisao": "Argumento de autoridade vs. opinião pessoal"
+        },
+        {
+          "label": "D",
+          "content_html": "uma dúvida sobre um fato.",
+          "is_correct": false,
+          "motivo_erro": "A oração inicial é declarativa afirmativa categórica ('é de difícil aprendizagem'), sem nenhuma marca linguística de hesitação ou dúvida.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois a premissa apresenta uma opinião declarada pelo enunciador para embasar sua proposta.",
+          "assunto_revisao": "Modalidade declarativa vs. modalidade dubitativa"
+        },
+        {
+          "label": "E",
+          "content_html": "uma certeza comprovada.",
+          "is_correct": false,
+          "motivo_erro": "Embora o enunciador fale com convicção, não existe prova objetiva ou demonstração científica apresentada; trata-se de avaliação subjetiva.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois o adjetivo 'difícil' evidencia um posicionamento opinativo do falante.",
+          "assunto_revisao": "Subjetividade lexical em textos argumentativos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q02",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q2)",
+      "support_text_html": "",
+      "statement_html": "<p>Assinale a frase argumentativa que representa um raciocínio indutivo.</p>",
+      "general_comment_html": "<p>O <strong>raciocínio indutivo</strong> parte da observação de <strong>casos particulares ou experiências anteriores</strong> para formular uma <strong>generalização ou previsão provável</strong> sobre outros casos/situações futuras. Na letra B, a constatação de um histórico passado (<em>\"aprovou leis problemáticas antes\"</em>) embasa uma inferência projetada para o futuro (<em>\"não podemos acreditar que outras cortes vão admitir as novas leis\"</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Argumentação",
+          "Raciocínio Indutivo vs. Dedutivo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Muitos estudantes brasileiros terminam seu curso universitário e não conseguem arranjar um emprego. Por isso devemos aumentar nossos investimentos em educação.",
+          "is_correct": false,
+          "motivo_erro": "A frase relaciona um problema diagnosticado a uma proposta prescritiva de política pública ('devemos aumentar'), sem realizar generalização indutiva de casos passados para novos casos.",
+          "justificativa_correta": "O gabarito oficial é a letra B, pois parte de ocorrências anteriores (leis problemáticas aprovadas antes) para projetar um resultado provável sobre novas leis.",
+          "assunto_revisao": "Diferença entre argumento prescritivo (problema-solução) e indução"
+        },
+        {
+          "label": "B",
+          "content_html": "O Parlamento Europeu aprovou leis problemáticas antes, por isso não podemos acreditar que outras cortes vão admitir as novas leis.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Caracteriza um raciocínio indutivo porque parte de eventos particulares observados no passado ('aprovou leis problemáticas antes') para inferir uma expectativa geral/futura sobre novos casos ('outras cortes vão admitir as novas leis').",
+          "assunto_revisao": "Estrutura do raciocínio indutivo (do particular/passado para o geral/futuro)"
+        },
+        {
+          "label": "C",
+          "content_html": "Financiamento público de programas esportivos em tempos de crise econômica é uma perda de dinheiro.",
+          "is_correct": false,
+          "motivo_erro": "Trata-se apenas de uma tese opinativa isolada, sem premissas particulares nem encadeamento inferencial típico da indução.",
+          "justificativa_correta": "O gabarito oficial é a letra B, única que infere uma conclusão futura provável a partir da experiência de casos anteriores.",
+          "assunto_revisao": "Tese isolada vs. raciocínio inferencial"
+        },
+        {
+          "label": "D",
+          "content_html": "Em função do grande número de jovens desempregados devemos focalizar a educação no setor técnico, dirigida aos empregos agora existentes.",
+          "is_correct": false,
+          "motivo_erro": "Apresenta uma relação de motivação/causa seguida de uma recomendação prática ('devemos focalizar'), e não uma indução generalizante a partir de ocorrências anteriores.",
+          "justificativa_correta": "O gabarito oficial é a letra B, que projeta o comportamento provável de novas leis com base em antecedentes observados.",
+          "assunto_revisao": "Tipos de raciocínio argumentativo (indução, dedução e prescrição)"
+        },
+        {
+          "label": "E",
+          "content_html": "Os jovens europeus estão enfrentando dificuldades para conseguir emprego; na verdade eles mesmos são os culpados por não terem sido mais bem preparados para o mercado.",
+          "is_correct": false,
+          "motivo_erro": "O enunciado limita-se a atribuir culpa/causa a um grupo por um fenômeno atual, sem construir inferência indutiva de casos particulares para uma generalização ou previsão.",
+          "justificativa_correta": "O gabarito oficial é a letra B, em que o histórico anterior sustenta indutivamente uma conclusão sobre casos futuros.",
+          "assunto_revisao": "Identificação de inferência indutiva em textos argumentativos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q02",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q2)",
+      "support_text_html": "",
+      "statement_html": "<p>A oração “Acreditou que venceria facilmente o inimigo” poderia ser reescrita do seguinte modo: “Acreditou em fácil vitória contra o inimigo”.</p><p>Seguindo esse modelo, assinale a frase que realiza a mesma modificação de forma adequada.</p>",
+      "general_comment_html": "<p>O modelo de reescrita consiste em substituir <strong>verbo + advérbio em -mente</strong> por <strong>substantivo cognato + adjetivo correspondente</strong> sem perda nem distorção semântica (<em>venceria facilmente</em> → <em>fácil vitória</em>). A alternativa C aplica fielmente a regra: <em>será reinaugurado proximamente</em> → <em>terá uma reinauguração próxima</em>, evitando armadilhas de parônimos presentes nos distratores.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Reescrita de Frases",
+          "Nominalização e Parônimos Semânticos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O problema necessita ser resolvido urgentemente / o problema precisa de dissolução urgente.",
+          "is_correct": false,
+          "motivo_erro": "Há troca lexical inadequada: o substantivo cognato de 'resolver' é 'resolução'; 'dissolução' significa desfazer, diluir ou encerrar (como dissolver uma sociedade), alterando o sentido.",
+          "justificativa_correta": "O gabarito oficial é a letra C, que converte fielmente 'será reinaugurado proximamente' em 'terá uma reinauguração próxima'.",
+          "assunto_revisao": "Parônimos e substantivos cognatos (resolução vs. dissolução)"
+        },
+        {
+          "label": "B",
+          "content_html": "Essa questão merece ser examinada detidamente / essa questão merece um exame detalhado.",
+          "is_correct": false,
+          "motivo_erro": "'Detidamente' significa 'demoradamente, com calma e atenção prolongada', e não é sinônimo exato de 'detalhado' (que corresponderia a 'detalhadamente').",
+          "justificativa_correta": "O gabarito oficial é a letra C, única que preserva rigorosamente o significado tanto do substantivo cognato quanto do adjetivo.",
+          "assunto_revisao": "Precisão semântica entre advérbios em -mente e adjetivos"
+        },
+        {
+          "label": "C",
+          "content_html": "O Museu será reinaugurado proximamente / o museu terá uma reinauguração próxima.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Substitui com perfeição a locução verbal 'será reinaugurado' pelo substantivo cognato 'reinauguração' e o advérbio 'proximamente' pelo adjetivo correspondente 'próxima', mantendo intacto o sentido temporal.",
+          "assunto_revisao": "Nominalização de verbo + advérbio em substantivo + adjetivo"
+        },
+        {
+          "label": "D",
+          "content_html": "Vamos dividir os doces equitativamente / vamos dividir os doces de forma idêntica.",
+          "is_correct": false,
+          "motivo_erro": "Além de não nominalizar o verbo 'dividir' (não seguindo o modelo proposto), 'equitativamente' significa 'com justiça/equidade', o que não equivale necessariamente a 'de forma idêntica'.",
+          "justificativa_correta": "O gabarito oficial é a letra C, pois segue o modelo de nominalização e conserva exatamente o sentido original.",
+          "assunto_revisao": "Semântica de 'equitativamente' (equidade) e paralelismo de reescrita"
+        },
+        {
+          "label": "E",
+          "content_html": "O deputado declarou repentinamente que sairia do partido / o deputado fez uma declaração repetida de que sairia do partido.",
+          "is_correct": false,
+          "motivo_erro": "Ocorre erro paronímico grosseiro: 'repentinamente' significa 'subitamente, de repente' (adjetivo: 'repentina'), enquanto 'repetida' refere-se a algo feito várias vezes.",
+          "justificativa_correta": "O gabarito oficial é a letra C, em que 'reinauguração próxima' reproduz com exatidão 'será reinaugurado proximamente'.",
+          "assunto_revisao": "Parônimos ('repentina' vs. 'repetida') na reescrita de frases"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q03",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q3)",
+      "support_text_html": "",
+      "statement_html": "<p>A fim de tornar um texto mais conciso, um dos processos utilizados é a substituição de uma locução por uma só palavra.</p><p>Assinale a frase abaixo em que essa substituição foi feita de forma adequada.</p>",
+      "general_comment_html": "<p>A substituição de uma <strong>locução adjetiva</strong> por um <strong>adjetivo equivalente</strong> aumenta a concisão textual, desde que haja precisão semântica. <em>Sem clareza</em> equivale exatamente a <strong>obscuro</strong>; nos demais itens, os adjetivos escolhidos possuem sentidos diferentes (<em>anarquista</em>, <em>anônimo</em>, <em>acéfalo</em>, <em>inesgotável</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Semântica e Concisão",
+          "Substituição de Locução Adjetiva por Adjetivo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "pensamento sem clareza / pensamento obscuro.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O adjetivo 'obscuro', em sentido figurado, significa exatamente 'pouco claro, confuso, sem clareza', garantindo concisão com perfeita equivalência semântica.",
+          "assunto_revisao": "Equivalência entre locução adjetiva e adjetivo único"
+        },
+        {
+          "label": "B",
+          "content_html": "revolução sem chefia / revolução anarquista.",
+          "is_correct": false,
+          "motivo_erro": "'Anarquista' refere-se a uma corrente ideológica/política específica (o anarquismo), e não simplesmente à ausência de chefia ou liderança (cujo adjetivo adequado seria 'acéfala').",
+          "justificativa_correta": "O gabarito oficial é a letra A, pois 'obscuro' traduz com fidelidade 'sem clareza'.",
+          "assunto_revisao": "Precisão vocabular ('anarquista' vs. 'acéfala')"
+        },
+        {
+          "label": "C",
+          "content_html": "crime sem motivação / crime anônimo.",
+          "is_correct": false,
+          "motivo_erro": "'Anônimo' significa sem nome ou de autoria desconhecida; um crime sem motivação deve ser qualificado como 'imotivado' (ou 'gratuito').",
+          "justificativa_correta": "O gabarito oficial é a letra A, em que 'pensamento obscuro' corresponde exatamente a 'pensamento sem clareza'.",
+          "assunto_revisao": "Semântica lexical ('anônimo' vs. 'imotivado')"
+        },
+        {
+          "label": "D",
+          "content_html": "texto sem título / texto acéfalo.",
+          "is_correct": false,
+          "motivo_erro": "'Acéfalo' (a- + radical grego kephalé = cabeça) significa sem cabeça ou sem chefe/dirigente, não sendo empregado adequadamente para significar 'sem título'.",
+          "justificativa_correta": "O gabarito oficial é a letra A, única substituição lexical precisa e abonada pelo uso culto.",
+          "assunto_revisao": "Etimologia e uso próprio de adjetivos eruditos ('acéfalo')"
+        },
+        {
+          "label": "E",
+          "content_html": "cidade sem esgoto / cidade inesgotável.",
+          "is_correct": false,
+          "motivo_erro": "'Inesgotável' deriva de 'esgotar' (acabar, exaurir) e significa 'que não se esgota/não tem fim', não tendo nenhuma relação com ausência de rede de esgoto sanitário.",
+          "justificativa_correta": "O gabarito oficial é a letra A, porque 'obscuro' substitui corretamente 'sem clareza'.",
+          "assunto_revisao": "Falsa etimologia e derivação ('esgoto' vs. 'inesgotável')"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q03",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q3)",
+      "support_text_html": "",
+      "statement_html": "<p>Assinale a opção que mostra uma premissa antes de uma conclusão.</p>",
+      "general_comment_html": "<p>Na estrutura de um argumento, a <strong>premissa</strong> é o indício, dado ou evidência observada, e a <strong>conclusão</strong> é a inferência extraída dessa evidência. Para testar a ordem <em>premissa → conclusão</em>, insira <strong>\"logo / portanto\"</strong> entre as duas frases: <em>\"As ruas amanheceram inundadas, [logo] choveu durante a noite\"</em> (D). Nas outras quatro opções, o conector adequado seria <strong>\"pois / porque\"</strong>, revelando a ordem inversa (<em>conclusão → premissa</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Argumentação",
+          "Ordem de Premissa e Conclusão"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A passadeira não deve ter vindo / Minhas camisas estão amarrotadas.",
+          "is_correct": false,
+          "motivo_erro": "A ordem está invertida (conclusão antes de premissa): 'A passadeira não deve ter vindo' é a hipótese concluída a partir do indício 'Minhas camisas estão amarrotadas' ('pois...').",
+          "justificativa_correta": "O gabarito oficial é a letra D, em que a evidência ('As ruas amanheceram inundadas') antecede a conclusão inferida ('Choveu durante a noite').",
+          "assunto_revisao": "Identificação da ordem premissa -> conclusão com teste de conectivos ('logo' vs. 'pois')"
+        },
+        {
+          "label": "B",
+          "content_html": "É possível que o Vasco seja promovido para a série A / O Vasco tem ganho vários jogos.",
+          "is_correct": false,
+          "motivo_erro": "Primeiro surge a conclusão/previsão ('É possível que seja promovido') e só depois o argumento/premissa que a sustenta ('pois tem ganho vários jogos').",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois apresenta primeiro o fato observado (ruas inundadas) e depois a conclusão (choveu à noite).",
+          "assunto_revisao": "Estrutura argumentativa: conclusão seguida de justificativa"
+        },
+        {
+          "label": "C",
+          "content_html": "O governo deve lançar novo plano contra a inflação / A inflação é uma das preocupações do governo.",
+          "is_correct": false,
+          "motivo_erro": "O primeiro segmento enuncia a conclusão/expectativa ('deve lançar novo plano'), enquanto o segundo fornece a premissa que a fundamenta ('pois a inflação é uma das preocupações').",
+          "justificativa_correta": "O gabarito oficial é a letra D, única que segue a sequência premissa -> conclusão ('As ruas amanheceram inundadas, portanto choveu durante a noite').",
+          "assunto_revisao": "Reconhecimento de premissas e conclusões implícitas"
+        },
+        {
+          "label": "D",
+          "content_html": "As ruas amanheceram inundadas / Choveu durante a noite.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O primeiro enunciado traz a evidência observada (premissa: 'As ruas amanheceram inundadas') e o segundo apresenta a inferência lógica extraída desse indício (conclusão: '[logo,] Choveu durante a noite').",
+          "assunto_revisao": "Raciocínio abdutivo/inferencial: distinção entre premissa e conclusão"
+        },
+        {
+          "label": "E",
+          "content_html": "Pedro é mau professor / Muitos alunos de Pedro pediram transferência de turma.",
+          "is_correct": false,
+          "motivo_erro": "Apresenta primeiro a conclusão/avaliação ('Pedro é mau professor') e em seguida o indício/premissa que a sustenta ('pois muitos alunos pediram transferência').",
+          "justificativa_correta": "O gabarito oficial é a letra D, em que o indício observado vem antes da conclusão deduzida sobre a chuva noturna.",
+          "assunto_revisao": "Inversão de ordem em argumentos (conclusão -> premissa)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q03",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q3)",
+      "support_text_html": "",
+      "statement_html": "<p>Nas frases abaixo, houve a substituição do advérbio “onde” por um substantivo; assinale a frase em que essa substituição foi feita de forma inadequada.</p>",
+      "general_comment_html": "<p>O advérbio <strong>onde</strong> (e suas combinações <em>por onde</em>, <em>para onde</em>) pode ser substituído por substantivos locativos precisos (<em>entrada</em>, <em>sede</em>, <em>residência</em>, <em>destino</em>). Porém, na alternativa D, usou-se <strong>localização</strong> (ato de localizar ou posição/coordenadas abstratas) em vez de <strong>local</strong> (espaço físico concreto onde se coloca uma cruz), gerando impropriedade lexical.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Língua Portuguesa"
+        ],
+        "assunto": [
+          "Semântica e Reescrita",
+          "Propriedade Vocabular e Substituição de 'Onde'"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O estreito de Gibraltar é por onde se entra no Mediterrâneo / o estreito de Gibraltar é a entrada no Mediterrâneo.",
+          "is_correct": false,
+          "motivo_erro": "A substituição está adequada: 'por onde se entra' equivale precisamente ao substantivo 'a entrada', preservando o sentido geográfico original.",
+          "justificativa_correta": "O gabarito oficial é a letra D, pois 'na localização do acidente' é impropriedade lexical — o correto seria 'no local do acidente'.",
+          "assunto_revisao": "Nominalização de locuções adverbiais de lugar ('por onde' -> 'entrada')"
+        },
+        {
+          "label": "B",
+          "content_html": "Este edifício é onde está instalado o TSE / este edifício é a sede do TSE.",
+          "is_correct": false,
+          "motivo_erro": "A reescrita é perfeitamente adequada: 'sede' significa exatamente o lugar/edifício onde funciona oficialmente uma instituição.",
+          "justificativa_correta": "O gabarito oficial é a letra D, já que se põe uma cruz no 'local' (espaço físico), e não na 'localização' (posição abstrata/ato de localizar).",
+          "assunto_revisao": "Propriedade lexical na substituição de orações locativas"
+        },
+        {
+          "label": "C",
+          "content_html": "O Palácio de Buckingham é onde vivem os reis da Inglaterra / o palácio de Buckingham é a residência dos reis da Inglaterra.",
+          "is_correct": false,
+          "motivo_erro": "A substituição está correta e elegante: 'onde vivem' corresponde com exatidão semântica ao substantivo 'residência'.",
+          "justificativa_correta": "O gabarito oficial é a letra D, porque 'localização' não equivale adequadamente ao espaço concreto expresso por 'onde ocorreu o acidente'.",
+          "assunto_revisao": "Equivalência semântica entre orações com 'onde' e substantivos"
+        },
+        {
+          "label": "D",
+          "content_html": "Os motoristas puseram uma cruz onde ocorreu o acidente / os motoristas puseram uma cruz na localização do acidente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta (pois a substituição é inadequada)! 'Localização' designa o ato de localizar ou a posição relativa/coordenadas no mapa, não o espaço físico concreto onde se finca uma cruz — o substantivo adequado seria 'local' ('no local do acidente').",
+          "assunto_revisao": "Precisão vocabular: diferença entre 'local' e 'localização'"
+        },
+        {
+          "label": "E",
+          "content_html": "Eu gostaria de saber para onde vai essa mercadoria / eu gostaria de saber o destino dessa mercadoria.",
+          "is_correct": false,
+          "motivo_erro": "A substituição é plenamente adequada: 'para onde vai' expressa direção/ponto final de chegada, perfeitamente traduzido por 'o destino'.",
+          "justificativa_correta": "O gabarito oficial é a letra D, única que comete impropriedade lexical ao trocar 'onde ocorreu' por 'na localização'.",
+          "assunto_revisao": "Substituição de 'para onde' por 'destino'"
+        }
+      ]
+    }
+  ]
+}

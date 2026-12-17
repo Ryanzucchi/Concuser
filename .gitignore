@@ -1,0 +1,17 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Local SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.user
+*.swp
+*~
+compile_commands.json

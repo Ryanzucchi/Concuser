@@ -1,0 +1,1568 @@
+{
+  "discipline": "Nuvem Computacional",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "tjmt_2024_ana_ti-q48",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — TJ-MT — Analista Judiciário – TI (Q48)",
+      "support_text_html": "",
+      "statement_html": "<p>A computação em nuvem é uma tecnologia que permite o acesso remoto a recursos de computação, como armazenamento, processamento e software, por meio da internet. Existem diversos modelos de serviço em computação em nuvem. A ideia por trás dos Modelos de Serviço em Computação em Nuvem é fornecer diferentes níveis de abstração e gerenciamento de recursos de TI para atender às diversas necessidades das organizações e desenvolvedores.</p><p>Nos modelos de serviço em computação em nuvem, a Plataforma como Serviço (PaaS)</p>",
+      "general_comment_html": "<p>Segundo o padrão <strong>NIST SP 800-145</strong>, os três modelos clássicos de serviço em nuvem diferem pelo grau de abstração e responsabilidade: no <strong>IaaS</strong> o provedor entrega infraestrutura virtualizada (computação, rede e armazenamento) e o cliente gerencia SO e aplicações; no <strong>PaaS</strong> o provedor entrega o ambiente completo de desenvolvimento, teste e execução (runtime, middleware, SO e hardware), deixando o cliente focado no código e nos dados da aplicação; e no <strong>SaaS</strong> o provedor entrega o software pronto para uso final pela internet.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-MT"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelos de Serviço em Nuvem (IaaS, PaaS, SaaS)",
+          "Plataforma como Serviço (PaaS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "oferece ao usuário controle total sobre a infraestrutura física e virtual, permitindo que configure e gerencie servidores e armazenamento conforme necessário.",
+          "is_correct": false,
+          "motivo_erro": "Na computação em nuvem, o usuário não tem controle sobre a infraestrutura física do provedor; além disso, gerenciar servidores virtuais e armazenamento é típico de IaaS, não de PaaS.",
+          "justificativa_correta": "A alternativa correta é a B: no PaaS, o provedor gerencia a infraestrutura subjacente e oferece uma plataforma pronta para desenvolver, testar e implantar aplicações.",
+          "assunto_revisao": "Diferença entre IaaS, PaaS e infraestrutura on-premises"
+        },
+        {
+          "label": "B",
+          "content_html": "disponibiliza um ambiente para desenvolvimento, teste e implementação de aplicações, sem a necessidade de gerenciar a infraestrutura subjacente.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No modelo PaaS (Platform as a Service), o provedor fornece o ambiente completo de desenvolvimento, teste, implantação e execução de aplicações, abstraindo a gestão da infraestrutura subjacente (hardware, rede e sistema operacional).",
+          "assunto_revisao": "Plataforma como Serviço (PaaS) no NIST SP 800-145"
+        },
+        {
+          "label": "C",
+          "content_html": "oferece um software completo via internet, pronto para uso, como e-mails e ferramentas de produtividade, sem a necessidade de instalação local.",
+          "is_correct": false,
+          "motivo_erro": "Essa descrição corresponde ao modelo SaaS (Software as a Service), que entrega softwares prontos ao usuário final (como e-mail e suítes de escritório), e não ao PaaS.",
+          "justificativa_correta": "A alternativa correta é a B: enquanto o SaaS entrega aplicações prontas ao usuário final, o PaaS fornece um ambiente voltado ao desenvolvimento, teste e implantação de aplicações.",
+          "assunto_revisao": "Diferença entre SaaS e PaaS"
+        },
+        {
+          "label": "D",
+          "content_html": "fornece recursos básicos de armazenamento e rede para que os usuários possam instalar e executar seus próprios sistemas operacionais e aplicações.",
+          "is_correct": false,
+          "motivo_erro": "Fornecer recursos básicos de armazenamento, rede e computação para o cliente instalar seu próprio sistema operacional caracteriza IaaS (Infraestrutura como Serviço), não PaaS.",
+          "justificativa_correta": "A alternativa correta é a B: no PaaS, o sistema operacional e o ambiente de execução já são gerenciados pelo provedor para que a equipe apenas desenvolva e implante aplicações.",
+          "assunto_revisao": "Diferença entre IaaS e PaaS"
+        },
+        {
+          "label": "E",
+          "content_html": "permite ao usuário gerenciar somente a camada de segurança e backup, delegando o controle da infraestrutura para o provedor de nuvem.",
+          "is_correct": false,
+          "motivo_erro": "No PaaS, o cliente gerencia principalmente as aplicações implantadas e seus dados, não apenas segurança e backup; além disso, a segurança em nuvem segue o modelo de responsabilidade compartilhada.",
+          "justificativa_correta": "A alternativa correta é a B: o propósito central do PaaS é disponibilizar ambiente para desenvolvimento, teste e implantação de aplicações sem gerenciar a infraestrutura subjacente.",
+          "assunto_revisao": "Responsabilidade Compartilhada no modelo PaaS"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_seguranca-q47",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Segurança Cibernética (Q47)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma sociedade empresária que processa informações pessoais decidiu atualizar seu programa de governança em segurança da informação com base no NIST Cybersecurity Framework (CSF) versão 1.1.</p><p>Durante o mapeamento de processos, a equipe de segurança da informação constatou grande dependência de fornecedores externos para sustentação de sistemas legados, aquisição de componentes de software de terceiros (open source e proprietários) e hospedagem de serviços em nuvem pública.</p><p>Visando mitigar ameaças decorrentes desse cenário, os gestores de segurança da informação determinaram a estruturação formal de processos alinhados à Gestão de Riscos na Cadeia de Suprimentos Cibernética (Cyber Supply Chain Risk Management – C-SCRM).</p><p>Considerando as diretrizes do NIST CSF v1.1 para a gestão de riscos na cadeia de suprimentos cibernética, assinale a opção que apresenta condutas alinhadas aos objetivos do C-SCRM.</p>",
+      "general_comment_html": "<p>A versão 1.1 do <strong>NIST Cybersecurity Framework (CSF)</strong> incorporou a categoria <strong>Supply Chain Risk Management (ID.SC)</strong> dentro da função <em>Identify</em>. O C-SCRM exige que a organização identifique, avalie e monitore continuamente os riscos de fornecedores externos — incluindo provedores de nuvem pública e componentes de software de terceiros — por meio de due diligence prévia, cláusulas contratuais de segurança, auditorias periódicas e planejamento integrado de resposta a incidentes.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Segurança e Governança em Nuvem",
+          "Gestão de Riscos na Cadeia de Suprimentos Cibernética (NIST CSF C-SCRM)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Transferir formalmente a responsabilidade civil e técnica de resposta a incidentes para os fornecedores externos, desobrigando a empresa contratante de monitorar os riscos inerentes aos serviços terceirizados.",
+          "is_correct": false,
+          "motivo_erro": "A contratação de terceiros ou provedores de nuvem não elimina a responsabilidade de governança e monitoramento contínuo da contratante sobre os riscos da cadeia de suprimentos.",
+          "justificativa_correta": "A alternativa correta é a B: o NIST CSF v1.1 (ID.SC) exige avaliação prévia de fornecedores, cláusulas contratuais de cibersegurança e cooperação na resposta a incidentes.",
+          "assunto_revisao": "NIST CSF v1.1 (ID.SC) e Responsabilidade Compartilhada em Terceirização"
+        },
+        {
+          "label": "B",
+          "content_html": "Avaliar previamente os riscos associados aos fornecedores e estabelecer requisitos contratuais que os obriguem a implementar controles adequados de cibersegurança e a cooperar nos processos de resposta a incidentes.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As subcategorias de ID.SC do NIST CSF v1.1 preconizam avaliar previamente fornecedores e parceiros (ID.SC-2), estabelecer requisitos contratuais de segurança (ID.SC-3) e integrá-los aos planos de resposta e recuperação de incidentes (ID.SC-5).",
+          "assunto_revisao": "NIST CSF v1.1 — Categoria ID.SC (Cyber Supply Chain Risk Management)"
+        },
+        {
+          "label": "C",
+          "content_html": "Restringir a análise de vulnerabilidades cibernéticas unicamente aos códigos-fonte desenvolvidos pela equipe interna da organização, pressupondo a conformidade técnica dos softwares homologados de terceiros.",
+          "is_correct": false,
+          "motivo_erro": "Ignorar vulnerabilidades em softwares de terceiros ou open source viola diretamente o C-SCRM, pois componentes externos homologados também podem conter falhas críticas ou ataques na cadeia de suprimentos.",
+          "justificativa_correta": "A alternativa correta é a B: o C-SCRM trata justamente da gestão ativa de riscos de fornecedores e componentes externos por meio de avaliação prévia, contratos e resposta coordenada.",
+          "assunto_revisao": "Gestão de Vulnerabilidades em Componentes de Terceiros (SBOM/C-SCRM)"
+        },
+        {
+          "label": "D",
+          "content_html": "Adotar o isolamento físico irrestrito em toda a infraestrutura computacional, dispensando a aplicação de cláusulas de auditoria de segurança em contratos de prestação de serviços de TI.",
+          "is_correct": false,
+          "motivo_erro": "O isolamento físico irrestrito é incompatível com o uso de serviços em nuvem pública descrito no cenário e não substitui mecanismos formais de auditoria contratual de segurança.",
+          "justificativa_correta": "A alternativa correta é a B: o NIST CSF orienta gerenciar o risco por avaliação prévia, requisitos contratuais de cibersegurança e cooperação em resposta a incidentes, em vez de dispensar auditorias.",
+          "assunto_revisao": "Controles Contratuais e Auditoria em Serviços de Nuvem (ID.SC-4)"
+        },
+        {
+          "label": "E",
+          "content_html": "Dispensar a realização de auditorias ou revisões periódicas de conformidade para parceiros que já apresentem declarações prévias de conformidade com padrões de mercado.",
+          "is_correct": false,
+          "motivo_erro": "Declarações prévias de conformidade não garantem aderência contínua; a subcategoria ID.SC-4 do NIST CSF determina avaliação rotineira de fornecedores via auditorias, testes ou revisões periódicas.",
+          "justificativa_correta": "A alternativa correta é a B: o C-SCRM requer avaliação prévia de riscos, obrigações contratuais de segurança e monitoramento contínuo com cooperação em incidentes.",
+          "assunto_revisao": "Auditoria Periódica de Fornecedores no NIST CSF (ID.SC-4)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q51",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>A DATAPREV pretende migrar três sistemas institucionais para serviços de computação em nuvem.</p><p>Após a análise dos requisitos, foram definidas as soluções a seguir.</p><ul><li>Sistema A: os usuários utilizarão uma aplicação disponibilizada pelo próprio provedor, sem administrar os servidores, os sistemas operacionais ou o armazenamento que dão suporte ao serviço, nem controlar as capacidades individuais da aplicação, admitindo-se apenas configurações limitadas específicas dos usuários.</li><li>Sistema B: a equipe da DATAPREV administrará o sistema operacional, o armazenamento e as aplicações implantadas. O provedor disponibilizará recursos fundamentais de processamento, armazenamento e rede, sem que a equipe administre a infraestrutura de nuvem que dá suporte a esses recursos.</li><li>Sistema C: a equipe da DATAPREV implantará aplicações desenvolvidas por ela, utilizando linguagens de programação, bibliotecas, serviços e ferramentas suportadas pelo provedor. A equipe manterá o controle sobre as aplicações implantadas, mas não administrará os servidores, os sistemas operacionais e o armazenamento que dão suporte à plataforma.</li></ul><p>Considerando os modelos de serviço em computação em nuvem, os Sistemas A, B e C correspondem, respectivamente, a</p>",
+      "general_comment_html": "<p>Conforme o <strong>NIST SP 800-145</strong>, a classificação correta decorre de quem administra cada camada: no <strong>SaaS</strong> (Sistema A), o usuário consome a aplicação pronta do provedor com ajustes limitados; no <strong>IaaS</strong> (Sistema B), o cliente administra sistema operacional, armazenamento e aplicações sobre infraestrutura virtualizada; no <strong>PaaS</strong> (Sistema C), o cliente implanta suas próprias aplicações usando linguagens e ferramentas da plataforma sem administrar servidores ou sistema operacional.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelos de Serviço em Nuvem (IaaS, PaaS, SaaS)",
+          "Classificação de Sistemas Corporativos na Nuvem"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "SaaS, PaaS e IaaS.",
+          "is_correct": false,
+          "motivo_erro": "Inverte os Sistemas B e C: no Sistema B a equipe administra o sistema operacional (característica de IaaS, não de PaaS), enquanto no Sistema C ela não administra o SO (PaaS, não IaaS).",
+          "justificativa_correta": "A alternativa correta é a E: Sistema A é SaaS (aplicação pronta), Sistema B é IaaS (equipe gerencia SO e armazenamento) e Sistema C é PaaS (equipe implanta apps sem gerenciar SO).",
+          "assunto_revisao": "Diferença entre IaaS e PaaS quanto à gestão do Sistema Operacional"
+        },
+        {
+          "label": "B",
+          "content_html": "PaaS, IaaS e SaaS.",
+          "is_correct": false,
+          "motivo_erro": "Classifica incorretamente o Sistema A como PaaS e o Sistema C como SaaS, quando na verdade A é aplicação pronta ao usuário final (SaaS) e C é plataforma para implantar apps próprios (PaaS).",
+          "justificativa_correta": "A alternativa correta é a E: a sequência exata segundo o NIST SP 800-145 é SaaS (Sistema A), IaaS (Sistema B) e PaaS (Sistema C).",
+          "assunto_revisao": "Diferença entre SaaS e PaaS no NIST SP 800-145"
+        },
+        {
+          "label": "C",
+          "content_html": "IaaS, SaaS e PaaS.",
+          "is_correct": false,
+          "motivo_erro": "Atribui IaaS ao Sistema A e SaaS ao Sistema B, invertendo completamente o grau de controle: o Sistema A não administra nada da infraestrutura (SaaS) e o B administra SO e armazenamento (IaaS).",
+          "justificativa_correta": "A alternativa correta é a E: Sistema A corresponde a SaaS, Sistema B a IaaS e Sistema C a PaaS.",
+          "assunto_revisao": "Modelos de Serviço em Nuvem: IaaS vs SaaS"
+        },
+        {
+          "label": "D",
+          "content_html": "PaaS, SaaS e IaaS.",
+          "is_correct": false,
+          "motivo_erro": "Erra os três sistemas: atribui PaaS ao Sistema A (que é SaaS), SaaS ao Sistema B (que é IaaS) e IaaS ao Sistema C (que é PaaS).",
+          "justificativa_correta": "A alternativa correta é a E: analisando as camadas gerenciadas pela DATAPREV em cada caso, obtém-se SaaS (A), IaaS (B) e PaaS (C).",
+          "assunto_revisao": "Matriz de Responsabilidades nos Modelos IaaS, PaaS e SaaS"
+        },
+        {
+          "label": "E",
+          "content_html": "SaaS, IaaS e PaaS.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Sistema A descreve exatamente SaaS (uso de aplicação pronta do provedor), o Sistema B descreve IaaS (cliente administra SO, armazenamento e apps sobre computação/rede do provedor) e o Sistema C descreve PaaS (cliente implanta código próprio usando runtimes/ferramentas sem administrar SO ou servidores).",
+          "assunto_revisao": "Definições oficiais de SaaS, IaaS e PaaS (NIST SP 800-145)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q54",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q54)",
+      "support_text_html": "",
+      "statement_html": "<p>A DATAPREV usa serviços de computação em nuvem para aplicações que realizam tratamento de dados pessoais e são acessadas por empregados com diferentes atribuições.</p><p>Dessa forma, considerando aspectos de identidade, privacidade, conformidade e segurança nesse ambiente, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>Em ambientes de computação em nuvem que tratam dados pessoais, o <strong>IAM (Identity and Access Management)</strong> separa <strong>autenticação</strong> (provar quem o usuário é) de <strong>autorização</strong> (definir o que o usuário autenticado pode fazer), aplicando o <strong>princípio do menor privilégio</strong>. Além disso, pelo <strong>Modelo de Responsabilidade Compartilhada</strong>, os controles e certificações do provedor não transferem nem eliminam as obrigações da organização contratante quanto à proteção de dados, privacidade (LGPD) e conformidade.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Segurança e Conformidade em Nuvem",
+          "Gerenciamento de Identidades e Acessos (IAM) e Responsabilidade Compartilhada"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A autenticação bem-sucedida de um usuário é suficiente para determinar os recursos e as operações que ele poderá acessar, pois a autorização integra o próprio processo de verificação da identidade.",
+          "is_correct": false,
+          "motivo_erro": "Confunde autenticação com autorização: autenticar apenas verifica a identidade do usuário, sendo necessário um processo distinto de autorização para determinar quais recursos e operações ele pode acessar.",
+          "justificativa_correta": "A alternativa correta é a E: o IAM combina autenticação e autorização como mecanismos complementares, e o uso de controles do provedor não afasta as obrigações de proteção de dados e conformidade da contratante.",
+          "assunto_revisao": "Diferença entre Autenticação e Autorização em IAM"
+        },
+        {
+          "label": "B",
+          "content_html": "O princípio do menor privilégio pressupõe a concessão inicial das mesmas permissões a todos os usuários autenticados, com posterior restrição dos acessos de acordo com as atribuições de cada um.",
+          "is_correct": false,
+          "motivo_erro": "Inverte o princípio do menor privilégio: ele exige conceder desde o início apenas as permissões mínimas estritamente necessárias às atribuições de cada usuário (deny by default), e não permissões amplas iguais para depois restringir.",
+          "justificativa_correta": "A alternativa correta é a E: além de diferenciar corretamente autenticação e autorização no IAM, reafirma que a empresa segue responsável pela privacidade e conformidade dos seus dados na nuvem.",
+          "assunto_revisao": "Princípio do Menor Privilégio (Least Privilege)"
+        },
+        {
+          "label": "C",
+          "content_html": "A responsabilidade do provedor pela segurança da infraestrutura transfere para ele o gerenciamento das permissões de acesso às aplicações utilizadas pela DATAPREV, independentemente do modelo de serviço contratado.",
+          "is_correct": false,
+          "motivo_erro": "A segurança da infraestrutura física/subjacente pelo provedor nunca transfere a ele a gestão de identidades e permissões dos usuários da organização nas aplicações; essa responsabilidade permanece com o cliente em todos os modelos.",
+          "justificativa_correta": "A alternativa correta é a E: o cliente mantém responsabilidade pela gestão de acessos, proteção dos dados pessoais e observância dos requisitos legais e de privacidade na nuvem.",
+          "assunto_revisao": "Modelo de Responsabilidade Compartilhada em IAM"
+        },
+        {
+          "label": "D",
+          "content_html": "A adoção dos controles de conformidade disponibilizados pelo provedor garante que os recursos e as aplicações mantidas pela DATAPREV na nuvem atendam aos requisitos de conformidade aplicáveis, ainda que determinados controles permaneçam sob responsabilidade do consumidor.",
+          "is_correct": false,
+          "motivo_erro": "A conformidade na nuvem é compartilhada: adotar controles nativos do provedor não garante automaticamente que aplicações e dados do cliente estejam conformes se os controles sob responsabilidade do consumidor não forem devidamente configurados e operados.",
+          "justificativa_correta": "A alternativa correta é a E: os recursos do provedor apoiam a conformidade, mas não eliminam as responsabilidades próprias da organização quanto à proteção de dados e privacidade.",
+          "assunto_revisao": "Conformidade Compartilhada e Proteção de Dados em Nuvem"
+        },
+        {
+          "label": "E",
+          "content_html": "O gerenciamento de identidades e acessos envolve mecanismos de autenticação e autorização, permitindo verificar identidades e controlar o acesso a recursos e operações, enquanto a utilização de controles oferecidos pelo provedor não elimina as responsabilidades da empresa quanto à proteção dos dados e à observância dos requisitos de privacidade e conformidade aplicáveis.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Define adequadamente os dois pilares do IAM (autenticação para verificar identidade e autorização para controlar acesso a recursos/operações) e aplica corretamente o Modelo de Responsabilidade Compartilhada quanto à proteção de dados, privacidade e conformidade.",
+          "assunto_revisao": "IAM, Privacidade e Responsabilidade Compartilhada na Nuvem"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_dev-q61",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Desenvolvimento de Software (Q61)",
+      "support_text_html": "",
+      "statement_html": "<p>Analise o código Java a seguir:</p><pre><code>public class ExemploDataprev {\n    public static void main(String[] args) {\n        int limite = 10;\n        Runnable r = () -&gt; System.out.println(limite);\n        limite = 20;\n        r.run();\n    }\n}</code></pre><p>Considerando as regras da linguagem Java para expressões lambda, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>Em <strong>Java (a partir do Java 8)</strong>, expressões <em>lambda</em> implementam <strong>interfaces funcionais</strong> (interfaces com exatamente um método abstrato, como <code>java.lang.Runnable</code>). Ao referenciar variáveis locais do escopo envolvente, a especificação da linguagem (JLS §15.27.2) exige que elas sejam declaradas <code>final</code> ou sejam <strong>effectively final</strong> (nunca reatribuídas após a inicialização). Como <code>limite = 20;</code> altera a variável local capturada, ocorre erro de compilação.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Desenvolvimento de Software",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Desenvolvimento de Aplicações para Nuvem",
+          "Expressões Lambda e Captura de Variáveis em Java"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O código não compila, pois a variável local limite, utilizada pela expressão lambda, não é final nem effectively final.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Em Java, toda variável local referenciada dentro de uma expressão lambda precisa ser final ou effectively final. Como a variável limite recebe uma nova atribuição (limite = 20), o compilador rejeita o código com erro de compilação.",
+          "assunto_revisao": "Regras de captura de variáveis em Expressões Lambda (Java — effectively final)"
+        },
+        {
+          "label": "B",
+          "content_html": "O código compila e imprime 10, pois a expressão lambda captura o valor da variável local no momento em que lambda é criada.",
+          "is_correct": false,
+          "motivo_erro": "O código nem chega a compilar, pois a reatribuição limite = 20 viola a exigência de que variáveis locais capturadas por expressões lambda em Java sejam final ou effectively final.",
+          "justificativa_correta": "A alternativa correta é a A: o compilador Java impede a compilação quando uma variável local usada em uma lambda sofre modificação em qualquer ponto do escopo.",
+          "assunto_revisao": "Erro de compilação em captura de variável local por Lambda em Java"
+        },
+        {
+          "label": "C",
+          "content_html": "O código compila e imprime 20, pois a expressão lambda acessa o valor atualizado da variável local no momento de sua execução.",
+          "is_correct": false,
+          "motivo_erro": "Em Java, expressões lambda não podem capturar variáveis locais mutáveis nem acessar valores reatribuídos posteriormente; o código falha em tempo de compilação.",
+          "justificativa_correta": "A alternativa correta é a A: como limite é modificada após a inicialização, deixa de ser effectively final e o programa não compila.",
+          "assunto_revisao": "Restrição effectively final em Lambdas Java vs Closures mutáveis"
+        },
+        {
+          "label": "D",
+          "content_html": "O código não compila porque Runnable não é uma interface funcional e, portanto, não pode ser utilizada como alvo de uma expressão lambda.",
+          "is_correct": false,
+          "motivo_erro": "Runnable é, sim, uma interface funcional anotada com @FunctionalInterface na API padrão do Java, possuindo exatamente um método abstrato (void run()), sendo totalmente válida como alvo de lambda.",
+          "justificativa_correta": "A alternativa correta é a A: o motivo do erro de compilação não é a interface Runnable, mas sim o fato de a variável local limite não ser final nem effectively final.",
+          "assunto_revisao": "Interfaces Funcionais em Java (@FunctionalInterface e Runnable)"
+        },
+        {
+          "label": "E",
+          "content_html": "O código compila, mas a chamada r.run() provoca uma exceção em tempo de execução, porque o valor de limite foi alterado após a criação da expressão lambda.",
+          "is_correct": false,
+          "motivo_erro": "A verificação de que variáveis locais capturadas são final ou effectively final é feita estaticamente pelo compilador, impedindo a compilação; portanto, não gera exceção em tempo de execução.",
+          "justificativa_correta": "A alternativa correta é a A: trata-se de erro de compilação (compile-time error), e não de exceção em tempo de execução.",
+          "assunto_revisao": "Verificação em Tempo de Compilação vs Execução em Java"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_seguranca-q63",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Segurança Cibernética (Q63)",
+      "support_text_html": "",
+      "statement_html": "<p>A DATAPREV pretende migrar três sistemas institucionais para serviços de computação em nuvem. Após a análise dos requisitos, foram definidas as seguintes soluções:</p><ul><li>Sistema A: os usuários utilizarão uma aplicação disponibilizada pelo próprio provedor, sem administrar os servidores, os sistemas operacionais ou o armazenamento que dão suporte ao serviço, nem controlar as capacidades individuais da aplicação, admitindo-se apenas configurações limitadas específicas dos usuários.</li><li>Sistema B: a equipe da DATAPREV administrará o sistema operacional, o armazenamento e as aplicações implantadas. O provedor disponibilizará recursos fundamentais de processamento, armazenamento e rede, sem que a equipe administre a infraestrutura de nuvem que dá suporte a esses recursos.</li><li>Sistema C: a equipe da DATAPREV implantará aplicações desenvolvidas por ela, utilizando linguagens de programação, bibliotecas, serviços e ferramentas suportadas pelo provedor. A equipe manterá o controle sobre as aplicações implantadas, mas não administrará os servidores, os sistemas operacionais e o armazenamento que dão suporte à plataforma.</li></ul><p>Considerando os modelos do serviço de computação em nuvem, os sistemas A, B e C correspondem, respectivamente, a</p>",
+      "general_comment_html": "<p>Para classificar cenários reais nos modelos de serviço do <strong>NIST SP 800-145</strong>, basta observar o limite de controle do consumidor: quando usa aplicação pronta do provedor sem gerir infraestrutura nem capacidades da aplicação, tem-se <strong>SaaS</strong> (Sistema A); quando gerencia SO, armazenamento e aplicações sobre recursos básicos de computação/rede, tem-se <strong>IaaS</strong> (Sistema B); quando implanta código próprio usando runtimes/bibliotecas do provedor sem administrar servidores ou SO, tem-se <strong>PaaS</strong> (Sistema C).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelos de Serviço em Nuvem (IaaS, PaaS, SaaS)",
+          "Mapeamento de Requisitos para Modelos de Serviço"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "SaaS, PaaS e IaaS.",
+          "is_correct": false,
+          "motivo_erro": "Troca os modelos dos Sistemas B e C: administrar o sistema operacional sobre recursos de computação e rede é IaaS (não PaaS), enquanto implantar apps sem gerir SO é PaaS (não IaaS).",
+          "justificativa_correta": "A alternativa correta é a E: Sistema A corresponde a SaaS, Sistema B a IaaS e Sistema C a PaaS.",
+          "assunto_revisao": "Distinção prática entre IaaS e PaaS"
+        },
+        {
+          "label": "B",
+          "content_html": "PaaS, IaaS e SaaS.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente o Sistema A como PaaS e o Sistema C como SaaS, quando o Sistema A é consumo de aplicação pronta (SaaS) e o Sistema C envolve desenvolvimento e implantação própria (PaaS).",
+          "justificativa_correta": "A alternativa correta é a E: na ordem apresentada no enunciado, os sistemas A, B e C correspondem respectivamente a SaaS, IaaS e PaaS.",
+          "assunto_revisao": "Distinção prática entre SaaS e PaaS"
+        },
+        {
+          "label": "C",
+          "content_html": "IaaS, SaaS e PaaS.",
+          "is_correct": false,
+          "motivo_erro": "Atribui IaaS ao Sistema A e SaaS ao Sistema B, contrariando o enunciado: no Sistema A não há administração de SO/servidores (SaaS), enquanto no B a equipe administra o SO e o armazenamento (IaaS).",
+          "justificativa_correta": "A alternativa correta é a E: a associação fiel aos requisitos dos três sistemas é SaaS (A), IaaS (B) e PaaS (C).",
+          "assunto_revisao": "Características de SaaS, IaaS e PaaS"
+        },
+        {
+          "label": "D",
+          "content_html": "PaaS, SaaS e IaaS.",
+          "is_correct": false,
+          "motivo_erro": "Nenhuma das três posições corresponde ao cenário descrito: associa PaaS ao A (que é SaaS), SaaS ao B (que é IaaS) e IaaS ao C (que é PaaS).",
+          "justificativa_correta": "A alternativa correta é a E: conforme o nível de controle descrito em cada item, Sistema A é SaaS, Sistema B é IaaS e Sistema C é PaaS.",
+          "assunto_revisao": "Modelos de Serviço em Computação em Nuvem (NIST)"
+        },
+        {
+          "label": "E",
+          "content_html": "SaaS, IaaS e PaaS.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Sistema A entrega software pronto com configurações limitadas de usuário (SaaS); o Sistema B entrega recursos básicos de processamento, rede e armazenamento com gestão de SO pelo cliente (IaaS); o Sistema C fornece ambiente/linguagens para implantar apps próprios sem gerir SO ou servidores (PaaS).",
+          "assunto_revisao": "Modelos de Serviço em Nuvem: SaaS, IaaS e PaaS"
+        }
+      ]
+    },
+    {
+      "external_key": "tcepe_2025_adm-q42",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TCE-PE — Analista de Gestão – Administração (Q42)",
+      "support_text_html": "",
+      "statement_html": "<p>A Administração Pública Gerencial é uma filosofia de administração baseada em um conjunto de doutrinas (prescrições para a ação) e justificativas (valores normativos). Esses valores conferem sentido racional às doutrinas e se agrupam em três grupos: sigma, theta e lambda, cada um associado a diferentes lógicas de gestão e prioridades institucionais.</p><p>Considerando as características desses grupos de valores, assinale a opção que associa corretamente o grupo ao conjunto dos princípios que o qualificam.</p>",
+      "general_comment_html": "<p>Na tipologia clássica de <strong>Christopher Hood</strong> sobre os valores normativos da Administração Pública Gerencial, os valores organizam-se em três famílias: <strong>Sigma</strong> (economia, parcimônia, eficiência, eliminação de desperdícios e foco em desempenho mensurável), <strong>Theta</strong> (honestidade, justiça, equidade, legalidade, neutralidade, <em>accountability</em> e prevenção de abusos de poder) e <strong>Lambda</strong> (resiliência, robustez, confiabilidade, adaptabilidade e capacidade de manter operações diante de crises e falhas).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-PE"
+        ],
+        "cargo": [
+          "Analista de Gestão – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Governança Pública e Modelos de Gestão",
+          "Valores Administrativos de Christopher Hood (Sigma, Theta e Lambda)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O grupo sigma é mais compatível com sistemas políticos que valorizam a espontaneidade institucional, a improvisação e a resposta rápida a crises.",
+          "is_correct": false,
+          "motivo_erro": "O grupo sigma foca em eficiência, parcimônia e otimização de recursos em ambientes previsíveis; já a adaptabilidade e a capacidade de resposta a crises e adversidades caracterizam o grupo lambda.",
+          "justificativa_correta": "A alternativa correta é a C: o grupo theta reúne os valores voltados à accountability, legalidade, justiça e limitação de abusos por agentes públicos.",
+          "assunto_revisao": "Tipologia de Valores Administrativos de Christopher Hood (Sigma vs Lambda)"
+        },
+        {
+          "label": "B",
+          "content_html": "O grupo lambda sustenta doutrinas que priorizam eficiência e racionalização administrativa, mesmo que à custa da flexibilidade organizacional.",
+          "is_correct": false,
+          "motivo_erro": "Priorizar eficiência e racionalização administrativa (economia de recursos e foco em resultados) é a marca do grupo sigma, e não do grupo lambda (que prioriza resiliência, segurança e adaptabilidade).",
+          "justificativa_correta": "A alternativa correta é a C: enquanto sigma trata de eficiência e lambda de resiliência, theta fundamenta prescrições ligadas a accountability, legalidade e controle de abusos.",
+          "assunto_revisao": "Valores Sigma (Eficiência) vs Valores Lambda (Resiliência)"
+        },
+        {
+          "label": "C",
+          "content_html": "o grupo theta fundamenta prescrições preocupadas com a accountability, a legalidade e a limitação de abusos por parte dos agentes públicos.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na classificação de Christopher Hood, os valores do tipo theta (keep it honest and fair) têm como foco central a justiça, a equidade, a legalidade, a accountability e a prevenção de desvios ou abusos por parte dos agentes públicos.",
+          "assunto_revisao": "Valores Theta na Administração Pública Gerencial (Christopher Hood)"
+        },
+        {
+          "label": "D",
+          "content_html": "o grupo sigma enfatiza a promoção da justiça social, da neutralidade e do controle ético da burocracia, sendo central para doutrinas voltadas à equidade.",
+          "is_correct": false,
+          "motivo_erro": "Promoção da justiça social, neutralidade, equidade e controle ético da burocracia são atributos próprios do grupo theta, e não do grupo sigma (voltado à eficiência e economia de custos).",
+          "justificativa_correta": "A alternativa correta é a C: os valores de legalidade, accountability e limitação de abusos pertencem ao grupo theta.",
+          "assunto_revisao": "Valores Sigma vs Valores Theta (Eficiência vs Equidade)"
+        },
+        {
+          "label": "E",
+          "content_html": "o grupo lambda sustenta os princípios da impessoalidade e da moralidade administrativa, com foco no cumprimento estrito de normas.",
+          "is_correct": false,
+          "motivo_erro": "Impessoalidade, moralidade administrativa e cumprimento estrito de normas com foco em lisura correspondem ao grupo theta, enquanto o grupo lambda concentra-se em robustez, confiabilidade e sobrevivência institucional.",
+          "justificativa_correta": "A alternativa correta é a C: é o grupo theta que sustenta as prescrições normativas voltadas à legalidade, accountability e limitação de abusos.",
+          "assunto_revisao": "Valores Lambda (Robustez e Continuidade) vs Valores Theta"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_tec_inf-q51",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Técnico em Informática (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma instituição pública deseja adotar um modelo de computação em nuvem que permita aos usuários finais acessarem aplicativos diretamente por meio de um navegador web, sem a necessidade de instalação local ou gerenciamento da infraestrutura subjacente.</p><p>A equipe de tecnologia da informação da instituição decidiu optar pela arquitetura Saas (Software as a Service), pois ela</p>",
+      "general_comment_html": "<p>No modelo <strong>SaaS (Software as a Service)</strong>, conforme definido pelo <strong>NIST SP 800-145</strong>, o consumidor utiliza aplicações do provedor executadas em uma infraestrutura de nuvem, acessíveis a partir de dispositivos clientes por meio de interfaces leves como um navegador web. O usuário não gerencia nem controla a infraestrutura subjacente (rede, servidores, sistemas operacionais, armazenamento ou capacidades individuais da aplicação), salvo possíveis configurações limitadas específicas do usuário.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Técnico em Informática",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelos de Serviço em Nuvem (IaaS, PaaS, SaaS)",
+          "Software como Serviço (SaaS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "fornece infraestrutura sob demanda, permitindo ao usuário gerenciar sistemas operacionais e aplicações implantadas.",
+          "is_correct": false,
+          "motivo_erro": "Fornecer infraestrutura sob demanda para que o usuário gerencie sistemas operacionais e aplicações implantadas é a definição de IaaS, não de SaaS.",
+          "justificativa_correta": "A alternativa correta é a B: no SaaS, o usuário fica isento de gerenciar a infraestrutura subjacente da nuvem, realizando no máximo configurações específicas de usuário.",
+          "assunto_revisao": "Diferença entre IaaS e SaaS (NIST SP 800-145)"
+        },
+        {
+          "label": "B",
+          "content_html": "isenta de forma geral o usuário dos encargos de gerenciamento e controle subjacente da nuvem, com possível exceção de algumas configurações específicas do usuário.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Reproduz fielmente a definição do NIST SP 800-145 para SaaS: o usuário acessa o aplicativo pronto (ex.: via navegador) e fica isento dos encargos de gerenciamento e controle da infraestrutura subjacente, restando apenas eventuais configurações específicas de usuário.",
+          "assunto_revisao": "Definição oficial de SaaS no NIST SP 800-145"
+        },
+        {
+          "label": "C",
+          "content_html": "oferece a possibilidade de implantação de aplicações do consumidor por meio de linguagens de programação e ferramentas disponibilizadas pelo servidor.",
+          "is_correct": false,
+          "motivo_erro": "Permitir a implantação de aplicações criadas pelo consumidor usando linguagens de programação e ferramentas disponibilizadas pelo provedor descreve o modelo PaaS, não SaaS.",
+          "justificativa_correta": "A alternativa correta é a B: no SaaS não há implantação de código próprio pelo usuário, mas consumo direto do software pronto sem gerir a infraestrutura subjacente.",
+          "assunto_revisao": "Diferença entre PaaS e SaaS"
+        },
+        {
+          "label": "D",
+          "content_html": "permite o armazenamento e gerenciamento de bancos de dados na infraestrutura física do provedor de nuvem, segundo o modelo “pay-as-you-go”.",
+          "is_correct": false,
+          "motivo_erro": "Descreve um serviço focado em armazenamento e gerenciamento de bancos de dados (como DBaaS/PaaS), não capturando a essência da arquitetura SaaS voltada a aplicativos prontos para usuários finais via navegador.",
+          "justificativa_correta": "A alternativa correta é a B: o benefício central do SaaS no cenário é isentar o usuário dos encargos de gerenciamento da nuvem, mantendo apenas ajustes específicos de uso.",
+          "assunto_revisao": "SaaS vs DBaaS e Modelo Pay-as-You-Go"
+        },
+        {
+          "label": "E",
+          "content_html": "possibilita a desenvolvedores o provisionamento de seus próprios servidores pela virtualização e desenvolvimento nativo com blocos de construção.",
+          "is_correct": false,
+          "motivo_erro": "Provisionar servidores próprios por virtualização e desenvolver com blocos de construção é típico de IaaS/PaaS para desenvolvedores, e não de SaaS voltado a usuários finais.",
+          "justificativa_correta": "A alternativa correta é a B: no SaaS, o foco é entregar aplicações prontas via web isentando o usuário da gestão da infraestrutura subjacente.",
+          "assunto_revisao": "Modelos de Serviço em Nuvem: Virtualização (IaaS) vs SaaS"
+        }
+      ]
+    },
+    {
+      "external_key": "tcepe_2025_aud_ti-q58",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TCE-PE — Auditor de Controle Externo – TI (Q58)",
+      "support_text_html": "",
+      "statement_html": "<p>O TCE-PE tem adotado tecnologias de computação em nuvem como parte de sua estratégia de modernização da infraestrutura de TI, visando maior escalabilidade, eficiência e redução de encargos operacionais. No entanto, a escolha do modelo de serviço adequado impacta diretamente nas responsabilidades da equipe técnica quanto à gestão e à segurança do ambiente.</p><p>Dessa forma, com base nos modelos de serviço em nuvem e suas implicações para a segurança e a gestão de ambientes, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.</p><p>( ) No modelo Infrastructure as a Service (IaaS), cabe ao cliente a responsabilidade pela instalação, atualização e segurança do sistema operacional e das aplicações hospedadas.</p><p>( ) Em ambientes Software as a Service (SaaS), o cliente pode ser responsável por configurar políticas de acesso, autenticação e permissões de usuários, quando essas opções são disponibilizadas pelo provedor.</p><p>( ) No modelo Platform as a Service (PaaS), o provedor é responsável pelo ambiente de execução e pela infraestrutura, enquanto o cliente é responsável pelo código da aplicação e pela segurança das dependências utilizadas.</p><p>( ) Considerando os modelos de serviço IaaS, PaaS e SaaS, nessa ordem, a responsabilidade pela gestão da infraestrutura é gradualmente transferida ao provedor da nuvem.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>No <strong>Modelo de Responsabilidade Compartilhada</strong> em nuvem, à medida que se avança de <strong>IaaS → PaaS → SaaS</strong>, cresce a parcela de infraestrutura e plataforma gerenciada pelo provedor e reduz-se a carga operacional do cliente. Em <strong>IaaS</strong>, o cliente cuida do SO, patches e aplicações; em <strong>PaaS</strong>, o provedor cuida da infraestrutura e do ambiente de execução, restando ao cliente o código, dados e dependências; em <strong>SaaS</strong>, mesmo com a infraestrutura e o software geridos pelo provedor, o cliente segue responsável por dados e pela configuração de identidades, políticas de acesso e permissões disponibilizadas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-PE"
+        ],
+        "cargo": [
+          "Auditor de Controle Externo – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelo de Responsabilidade Compartilhada",
+          "Gestão e Segurança em IaaS, PaaS e SaaS"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "V – F – V – F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente como falsas a 2ª e a 4ª afirmativas: em SaaS o cliente configura políticas de acesso e permissões disponíveis, e na ordem IaaS→PaaS→SaaS a gestão de infraestrutura transfere-se gradualmente ao provedor.",
+          "justificativa_correta": "A alternativa correta é a B (V – V – V – V): todas as quatro afirmativas retratam fielmente o modelo de responsabilidade compartilhada nos serviços de nuvem.",
+          "assunto_revisao": "Responsabilidade Compartilhada em SaaS e Progressão IaaS → PaaS → SaaS"
+        },
+        {
+          "label": "B",
+          "content_html": "V – V – V –V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Todas as quatro afirmativas são verdadeiras (V – V – V – V): em IaaS o cliente gerencia SO e aplicações; em SaaS o cliente gerencia acessos e permissões ofertadas; em PaaS o provedor gerencia infraestrutura/runtime e o cliente o código e dependências; e a gestão da infraestrutura migra progressivamente ao provedor de IaaS para PaaS e SaaS.",
+          "assunto_revisao": "Modelo de Responsabilidade Compartilhada (IaaS, PaaS e SaaS)"
+        },
+        {
+          "label": "C",
+          "content_html": "F – V – V – V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente a 1ª afirmativa como falsa: no modelo IaaS, a instalação, atualização (patching) e segurança do sistema operacional convidado e das aplicações são responsabilidades diretas do cliente.",
+          "justificativa_correta": "A alternativa correta é a B (V – V – V – V): a 1ª afirmativa é verdadeira, assim como as demais, pois no IaaS o provedor protege até a camada de virtualização/infraestrutura física.",
+          "assunto_revisao": "Responsabilidades do Cliente no modelo IaaS"
+        },
+        {
+          "label": "D",
+          "content_html": "V – V – F – V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente a 3ª afirmativa como falsa: no PaaS, o provedor realmente cuida da infraestrutura e do ambiente de execução (runtime), cabendo ao cliente o código da aplicação e a segurança das bibliotecas/dependências embarcadas.",
+          "justificativa_correta": "A alternativa correta é a B (V – V – V – V): a 3ª afirmativa descreve com precisão a divisão de responsabilidades no modelo PaaS.",
+          "assunto_revisao": "Responsabilidades do Provedor e Cliente no modelo PaaS"
+        },
+        {
+          "label": "E",
+          "content_html": "F – F – F – V.",
+          "is_correct": false,
+          "motivo_erro": "Marca como falsas as três primeiras afirmativas, todas corretas segundo o modelo de responsabilidade compartilhada em IaaS, SaaS e PaaS.",
+          "justificativa_correta": "A alternativa correta é a B (V – V – V – V): todas as afirmações descrevem corretamente as fronteiras de gestão e segurança entre cliente e provedor na nuvem.",
+          "assunto_revisao": "Segurança e Gestão em Computação em Nuvem"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_sistemas-q59",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista de Sistemas (Q59)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação a arquitetura e desenvolvimento em nuvem, analise os itens a seguir.</p><p>I. IaaS, PaaS e SaaS são tecnologias populares conhecidas como modelos de serviço de nuvem (ou modelos de computação em nuvem) que fornecem, respectivamente, infraestrutura, plataforma e aplicações.</p><p>II. CaaS, é utilizado para desenvolver e implantar aplicativos usando contêineres como serviço, promovendo entrega e gerenciamento de todos os recursos de hardware e software.</p><p>III. O desenvolvimento em nuvem é a abordagem para criar aplicações e ferramentas de TI usando a computação em nuvem.</p><p>IV. A adoção da nuvem não é ideal para todos os casos, sendo necessário considerar que tipo de nuvem se quer criar com base nos investimentos em tecnologia, nos requisitos de negócios específicos e nas metas gerais que espera alcançar.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>A arquitetura moderna de nuvem abrange os modelos tradicionais (<strong>IaaS, PaaS e SaaS</strong>) e evoluções especializadas como <strong>CaaS (Containers as a Service)</strong>, voltada ao desenvolvimento, entrega e orquestração de aplicações em contêineres. Contudo, a adoção da nuvem não é universalmente ideal sem análise prévia: deve considerar investimentos existentes, requisitos específicos de negócio, conformidade, custos e escolha adequada do modelo de implantação (pública, privada ou híbrida).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Arquitetura e Desenvolvimento em Nuvem",
+          "Modelos IaaS, PaaS, SaaS, CaaS e Estratégia de Adoção"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Considera corretos apenas os itens I e IV, omitindo indevidamente os itens II (conceito de CaaS para entrega de apps em contêineres) e III (definição de desenvolvimento em nuvem), que também estão corretos.",
+          "justificativa_correta": "A alternativa correta é a E: todos os quatro itens (I, II, III e IV) apresentam afirmações válidas sobre modelos de serviço, CaaS, desenvolvimento e estratégia de adoção em nuvem.",
+          "assunto_revisao": "CaaS (Containers as a Service) e Desenvolvimento em Nuvem"
+        },
+        {
+          "label": "B",
+          "content_html": "I e, III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui apenas os itens I e III, deixando de fora os itens II (papel do CaaS) e IV (necessidade de avaliar requisitos de negócio e investimentos antes de adotar a nuvem), ambos corretos.",
+          "justificativa_correta": "A alternativa correta é a E: os quatro itens I, II, III e IV estão corretos.",
+          "assunto_revisao": "Estratégia de Adoção de Nuvem e CaaS"
+        },
+        {
+          "label": "C",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Restringe a resposta aos itens II e III, ignorando os itens I (definição clássica de IaaS, PaaS e SaaS) e IV (análise crítica da adequação da nuvem aos requisitos do negócio), que são verdadeiros.",
+          "justificativa_correta": "A alternativa correta é a E: além de II e III, os itens I e IV também estão plenamente corretos.",
+          "assunto_revisao": "Modelos de Serviço em Nuvem e Governança de Adoção"
+        },
+        {
+          "label": "D",
+          "content_html": "III e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Seleciona apenas os itens III e IV, excluindo os itens I (IaaS, PaaS e SaaS fornecendo infraestrutura, plataforma e aplicações) e II (CaaS para aplicativos em contêineres), ambos verdadeiros.",
+          "justificativa_correta": "A alternativa correta é a E: todos os itens (I, II, III e IV) são verdadeiros.",
+          "assunto_revisao": "IaaS, PaaS, SaaS e CaaS na Arquitetura de Nuvem"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II, III e IV.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Todos os quatro itens estão corretos: I define corretamente IaaS, PaaS e SaaS; II descreve o papel do CaaS (contêineres como serviço); III define desenvolvimento em nuvem; e IV destaca corretamente que a adoção de nuvem depende de análise de investimentos, requisitos de negócio e metas.",
+          "assunto_revisao": "Arquitetura de Nuvem, CaaS e Critérios de Adoção"
+        }
+      ]
+    },
+    {
+      "external_key": "tcepe_2025_aud_ti-q60",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TCE-PE — Auditor de Controle Externo – TI (Q60)",
+      "support_text_html": "",
+      "statement_html": "<p>A transformação digital tem ampliado o uso de arquiteturas baseadas em computação em nuvem e edge computing. Ambas oferecem vantagens operacionais, mas apresentam diferenças significativas quanto à localização do processamento, latência, controle de dados e impactos regulatórios.</p><p>Considerando essas diferenças, assinale a afirmativa que está de acordo com os princípios da conformidade legal e da soberania digital.</p>",
+      "general_comment_html": "<p>Enquanto a <strong>computação em nuvem</strong> centraliza processamento e armazenamento em grandes data centers (muitas vezes distribuídos globalmente), o <strong>edge computing</strong> (computação de borda) realiza o processamento próximo à fonte geradora dos dados. Do ponto de vista de <strong>soberania digital e LGPD</strong>, processar dados localmente na borda reduz o tráfego transfronteiriço, melhora o controle territorial e pode facilitar a supervisão e o cumprimento das obrigações do <strong>controlador</strong> (que não transfere sua responsabilidade decisória ao operador).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-PE"
+        ],
+        "cargo": [
+          "Auditor de Controle Externo – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Computação em Nuvem e Edge Computing",
+          "Conformidade Legal (LGPD) e Soberania Digital"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A computação em nuvem tradicional dispensa a análise sobre a transferência internacional de dados quando há adoção de mecanismos de segurança, como a criptografia.",
+          "is_correct": false,
+          "motivo_erro": "A adoção de criptografia não dispensa a análise jurídica nem os requisitos legais para transferência internacional de dados previstos na LGPD (art. 33), sendo medida técnica complementar, não substitutiva.",
+          "justificativa_correta": "A alternativa correta é a E: ao processar dados próximo ao ponto de coleta, o edge computing favorece a supervisão pelo controlador, a soberania digital e a conformidade com a LGPD.",
+          "assunto_revisao": "Transferência Internacional de Dados na Nuvem e LGPD (Art. 33)"
+        },
+        {
+          "label": "B",
+          "content_html": "Em contratos com operadores que utilizam computação em nuvem, a responsabilidade pelas decisões referentes ao tratamento de dados é transferida ao operador, desde que ele implemente medidas técnicas adequadas.",
+          "is_correct": false,
+          "motivo_erro": "Na LGPD, as decisões referentes ao tratamento de dados pessoais cabem sempre ao controlador; o operador atua em nome do controlador, não assumindo a responsabilidade decisória mesmo implementando medidas técnicas.",
+          "justificativa_correta": "A alternativa correta é a E: o controlador mantém suas obrigações legais de supervisão e conformidade, as quais podem ser facilitadas pelo processamento local via edge computing.",
+          "assunto_revisao": "Papéis de Controlador e Operador na LGPD em Serviços de Nuvem"
+        },
+        {
+          "label": "C",
+          "content_html": "A arquitetura distribuída do edge computing inviabiliza a rastreabilidade das operações de tratamento e dificulta o cumprimento dos requisitos legais de responsabilização.",
+          "is_correct": false,
+          "motivo_erro": "A natureza distribuída do edge computing não inviabiliza a rastreabilidade nem a prestação de contas (accountability); controles de logs, telemetria e auditoria podem ser implementados nos nós de borda.",
+          "justificativa_correta": "A alternativa correta é a E: longe de inviabilizar a conformidade, o edge computing pode facilitar a supervisão do tratamento e a aderência à LGPD ao manter os dados próximos à origem.",
+          "assunto_revisao": "Rastreabilidade, Governança e Edge Computing"
+        },
+        {
+          "label": "D",
+          "content_html": "O uso de infraestrutura de nuvem com armazenamento fora do território nacional amplia a proteção dos dados por submetê-los a legislações estrangeiras mais rígidas que a brasileira.",
+          "is_correct": false,
+          "motivo_erro": "Armazenar dados fora do território nacional não amplia automaticamente a proteção nem pressupõe leis estrangeiras mais rígidas; ao contrário, exige atenção à soberania digital e às hipóteses legais de transferência internacional da LGPD.",
+          "justificativa_correta": "A alternativa correta é a E: manter o tratamento próximo ao local de coleta (edge computing) reforça a soberania digital e apoia a conformidade com a legislação nacional (LGPD).",
+          "assunto_revisao": "Soberania Digital e Residência de Dados em Nuvem"
+        },
+        {
+          "label": "E",
+          "content_html": "O edge computing, ao possibilitar o tratamento de dados próximo ao local onde são coletados, pode facilitar o cumprimento das obrigações do controlador quanto à supervisão do tratamento e à conformidade com a LGPD.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O edge computing processa dados próximo à origem da coleta, reduzindo exposição em trânsito e transferências internacionais desnecessárias, o que facilita a supervisão pelo controlador, a soberania digital e a conformidade com a LGPD.",
+          "assunto_revisao": "Edge Computing, Soberania Digital e LGPD"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_seguranca-q65",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Segurança Cibernética (Q65)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma agência de MarketPlace está utilizando os serviços disponíveis do Google Cloud. No caso, os administradores do ambiente de nuvem inserido no Google Cloud apagaram um projeto que foi criado e se encontrava ativo.</p><p>O método da API usado para essa ação foi o</p>",
+      "general_comment_html": "<p>No <strong>Google Cloud Platform (GCP)</strong>, o ciclo de vida de projetos é gerenciado pela <strong>Cloud Resource Manager API</strong>, que segue os padrões REST/RPC da Google (AIP). Para encerrar e marcar um projeto ativo para exclusão, utiliza-se o método <code>projects.delete</code> (que inicia o período de recuperação de 30 dias antes da remoção definitiva, podendo ser revertido via <code>projects.undelete</code>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Provedores de Nuvem (GCP)",
+          "Google Cloud Resource Manager API"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "projects.clean",
+          "is_correct": false,
+          "motivo_erro": "Não existe método chamado projects.clean na Cloud Resource Manager API do Google Cloud; as operações padrão seguem verbos CRUD como create, get, list, patch, delete e undelete.",
+          "justificativa_correta": "A alternativa correta é a B: projects.delete é o método oficial da API do Google Cloud usado para apagar (marcar para exclusão) um projeto ativo.",
+          "assunto_revisao": "Google Cloud Resource Manager API — Métodos de Projects"
+        },
+        {
+          "label": "B",
+          "content_html": "projects.delete",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na Cloud Resource Manager API do Google Cloud (GCP), o método oficial para apagar um projeto ativo é projects.delete (equivalente ao comando gcloud projects delete).",
+          "assunto_revisao": "Google Cloud Platform — Método projects.delete"
+        },
+        {
+          "label": "C",
+          "content_html": "projects.erase",
+          "is_correct": false,
+          "motivo_erro": "projects.erase não faz parte da especificação da API do Google Cloud Resource Manager; o verbo padronizado pelo Google para remoção de recursos é delete.",
+          "justificativa_correta": "A alternativa correta é a B: a exclusão de um projeto ativo no GCP via API é realizada pelo método projects.delete.",
+          "assunto_revisao": "Convenções REST/AIP da Google Cloud API"
+        },
+        {
+          "label": "D",
+          "content_html": "projects.fade",
+          "is_correct": false,
+          "motivo_erro": "projects.fade é um nome fictício inexistente na documentação do Google Cloud Platform para exclusão ou desativação de projetos.",
+          "justificativa_correta": "A alternativa correta é a B: para apagar um projeto no Google Cloud utiliza-se o método oficial projects.delete.",
+          "assunto_revisao": "Gerenciamento de Ciclo de Vida de Projetos no GCP"
+        },
+        {
+          "label": "E",
+          "content_html": "projects.kill",
+          "is_correct": false,
+          "motivo_erro": "projects.kill não existe na API do Google Cloud; o termo kill está associado a processos em sistemas operacionais, não ao gerenciamento REST de projetos no GCP.",
+          "justificativa_correta": "A alternativa correta é a B: o método da Cloud Resource Manager API utilizado para excluir um projeto ativo no Google Cloud é projects.delete.",
+          "assunto_revisao": "Google Cloud Resource Manager API (projects.delete vs undelete)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q66",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q66)",
+      "support_text_html": "",
+      "statement_html": "<p>Um empreendimento de TI vai disponibilizar serviços de Nuvem do tipo IaaS.</p><p>Para o empreendimento disponibilizar esse tipo de serviço em ambiente de nuvem vai ser necessário um conjunto de recursos, entre os quais destacam-se</p>",
+      "general_comment_html": "<p>Para disponibilizar serviços de <strong>IaaS (Infraestrutura como Serviço)</strong>, um provedor precisa fornecer e sustentar a camada de infraestrutura física e virtualizada — incluindo <strong>data centers físicos</strong> (servidores, rede, energia, armazenamento) e tecnologias de virtualização/isolamento de cargas de trabalho, como máquinas virtuais e <strong>contêineres</strong>. Aplicativos de escritório, e-mail, calendário e navegadores situam-se na camada de usuário final (SaaS) ou cliente, enquanto compiladores e bancos gerenciados associam-se tipicamente a PaaS.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelos de Serviço em Nuvem (IaaS, PaaS, SaaS)",
+          "Recursos de Infraestrutura como Serviço (IaaS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Data centers globais físicos e Contêineres.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Para ofertar IaaS, o provedor sustenta a base de infraestrutura física (data centers globais físicos com computação, rede e armazenamento) e mecanismos de isolamento e execução de cargas de trabalho (como máquinas virtuais e contêineres).",
+          "assunto_revisao": "Componentes de Infraestrutura em Provedores IaaS"
+        },
+        {
+          "label": "B",
+          "content_html": "Dispositivos móveis configuráveis e Aplicativos de escritório.",
+          "is_correct": false,
+          "motivo_erro": "Aplicativos de escritório correspondem ao modelo SaaS (software pronto ao usuário final) e dispositivos móveis configuráveis são equipamentos clientes, não recursos de oferta IaaS.",
+          "justificativa_correta": "A alternativa correta é a A: a oferta de IaaS apoia-se em infraestrutura física (data centers globais) e recursos computacionais virtualizados/contêineres.",
+          "assunto_revisao": "Diferença entre recursos de IaaS e aplicações SaaS"
+        },
+        {
+          "label": "C",
+          "content_html": "Servidor de E-mail e Aplicativo de Calendário.",
+          "is_correct": false,
+          "motivo_erro": "Servidor de e-mail pronto e aplicativo de calendário são exemplos clássicos de SaaS (como Microsoft 365 ou Google Workspace), e não da camada de infraestrutura IaaS.",
+          "justificativa_correta": "A alternativa correta é a A: IaaS envolve a disponibilização de infraestrutura sustentada por data centers físicos e ambientes de execução como contêineres/VMs.",
+          "assunto_revisao": "Exemplos típicos de SaaS vs IaaS"
+        },
+        {
+          "label": "D",
+          "content_html": "Software aplicativo geral de código aberto e Compilador.",
+          "is_correct": false,
+          "motivo_erro": "Software aplicativo geral remete a SaaS e compilador remete a ferramentas de desenvolvimento em PaaS, não sendo os recursos centrais necessários para prover IaaS.",
+          "justificativa_correta": "A alternativa correta é a A: data centers físicos e contêineres representam recursos de infraestrutura/execução coerentes com a oferta de serviços de nuvem IaaS.",
+          "assunto_revisao": "Camadas de Nuvem: IaaS vs PaaS vs SaaS"
+        },
+        {
+          "label": "E",
+          "content_html": "Navegador Web e Servidor de Banco de Dados.",
+          "is_correct": false,
+          "motivo_erro": "Navegador web é software cliente utilizado pelo usuário final para consumir serviços, e servidor de banco de dados gerenciado está associado à camada de plataforma/dados (PaaS/DBaaS), não ao núcleo de oferta IaaS.",
+          "justificativa_correta": "A alternativa correta é a A: a oferta de IaaS requer infraestrutura física de data centers e recursos de computação/isolamento como contêineres.",
+          "assunto_revisao": "Arquitetura de Infraestrutura como Serviço (IaaS)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_seguranca-q66",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Segurança Cibernética (Q66)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma empresa de sistemas de informação deseja montar uma estrutura de nuvem privada no local.</p><p>Nesse caso, significa que</p>",
+      "general_comment_html": "<p>Segundo o <strong>NIST SP 800-145</strong>, os modelos de implantação em nuvem são: <strong>pública</strong> (infraestrutura aberta ao público geral e compartilhada/multilocatária), <strong>privada</strong> (uso exclusivo de uma única organização, podendo ser hospedada <em>no local / on-premises</em> ou externamente por terceiros), <strong>comunitária</strong> e <strong>híbrida</strong>. Na <strong>nuvem privada no local</strong>, toda a infraestrutura reside no data center interno da empresa e é operada por sua equipe de TI.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelos de Implantação em Nuvem",
+          "Nuvem Privada no Local (On-Premises)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a infraestrutura da nuvem será hospedada internamente no data center da empresa e gerenciada por sua equipe de TI.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Uma nuvem privada no local (on-premises private cloud) consiste em infraestrutura de nuvem dedicada exclusivamente à organização, hospedada internamente em seu próprio data center e gerenciada pela sua equipe de TI.",
+          "assunto_revisao": "Nuvem Privada no Local (On-Premises) — NIST SP 800-145"
+        },
+        {
+          "label": "B",
+          "content_html": "os recursos de nuvem pública serão de terceiros, inclusive com mando externo na operação de provedor de nuvem.",
+          "is_correct": false,
+          "motivo_erro": "Utilizar recursos de nuvem pública pertencentes e operados externamente por terceiros caracteriza a nuvem pública, sendo o oposto de uma nuvem privada no local.",
+          "justificativa_correta": "A alternativa correta é a A: na nuvem privada no local, a infraestrutura é hospedada no data center interno da empresa e administrada por sua equipe de TI.",
+          "assunto_revisao": "Diferença entre Nuvem Privada On-Premises e Nuvem Pública"
+        },
+        {
+          "label": "C",
+          "content_html": "os serviços de nuvem serão executados fora da empresa, em servidores de nuvem de um fornecedor terceirizado.",
+          "is_correct": false,
+          "motivo_erro": "Executar serviços fora da empresa em servidores de fornecedor terceirizado caracteriza nuvem privada hospedada externamente (off-premises) ou nuvem pública, contrariando a exigência de ser 'no local'.",
+          "justificativa_correta": "A alternativa correta é a A: o termo 'no local' (on-premises) indica hospedagem interna no data center próprio da organização, sob gestão da equipe de TI.",
+          "assunto_revisao": "Nuvem Privada On-Premises vs Off-Premises (Hosted Private Cloud)"
+        },
+        {
+          "label": "D",
+          "content_html": "todos os recursos e serviços da nuvem serão compartilhados entre vários clientes, de forma multilocatária.",
+          "is_correct": false,
+          "motivo_erro": "O compartilhamento multilocatário (multi-tenant) de recursos entre diversos clientes distintos é a característica definidora da nuvem pública, não da nuvem privada.",
+          "justificativa_correta": "A alternativa correta é a A: a nuvem privada no local possui infraestrutura exclusiva no data center da própria empresa, sem compartilhamento com outros clientes.",
+          "assunto_revisao": "Multilocação (Multi-tenancy) em Nuvem Pública vs Nuvem Privada"
+        },
+        {
+          "label": "E",
+          "content_html": "vai-se oferecer computadores da empresa, em um ambiente isolado, mas serão usados recursos compartilhados de infraestrutura de nuvem pública.",
+          "is_correct": false,
+          "motivo_erro": "Empregar recursos compartilhados de infraestrutura de nuvem pública em ambiente logicamente isolado descreve uma VPC (Virtual Private Cloud) ou nuvem híbrida, não uma nuvem privada no local.",
+          "justificativa_correta": "A alternativa correta é a A: na nuvem privada no local, a infraestrutura física é interna (data center da empresa) e gerenciada pela própria equipe de TI.",
+          "assunto_revisao": "Nuvem Privada On-Premises vs VPC e Nuvem Híbrida"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_seguranca-q67",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Segurança Cibernética (Q67)",
+      "support_text_html": "",
+      "statement_html": "<p>Um administrador de ambiente de nuvem baseado no Microsoft Azure vai instalar uma ferramenta que é um terminal interativo, autenticado e acessível por navegadores, usado para o gerenciamento de recursos do Azure, permitindo maior flexibilidade de controle.</p><p>Essa ferramenta do Azure é o</p>",
+      "general_comment_html": "<p>O <strong>Azure Cloud Shell</strong> é o shell interativo hospedado pela Microsoft, já autenticado com a conta do usuário e acessível diretamente por navegador web (dentro do Portal Azure ou em <code>shell.azure.com</code>). Ele oferece escolha entre <strong>Bash</strong> (com Azure CLI pré-instalada) e <strong>PowerShell</strong> (com módulo Az), permitindo gerenciar recursos sem instalar ferramentas locais.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Provedores de Nuvem (Microsoft Azure)",
+          "Ferramentas de Gerenciamento — Azure Cloud Shell"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Cloud Explorer.",
+          "is_correct": false,
+          "motivo_erro": "Cloud Explorer era uma extensão integrada ao Visual Studio para visualizar e inspecionar recursos do Azure na IDE, não um terminal interativo acessível por navegadores.",
+          "justificativa_correta": "A alternativa correta é a B: o Azure Cloud Shell é o terminal interativo autenticado e acessível via navegador para gerenciar recursos do Microsoft Azure.",
+          "assunto_revisao": "Ferramentas de Gerenciamento do Microsoft Azure"
+        },
+        {
+          "label": "B",
+          "content_html": "Cloud Shell.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Azure Cloud Shell é exatamente o terminal interativo (Bash ou PowerShell), autenticado automaticamente e acessível por navegador web, fornecido pela Microsoft para administrar recursos do Azure.",
+          "assunto_revisao": "Azure Cloud Shell (Bash e PowerShell no Navegador)"
+        },
+        {
+          "label": "C",
+          "content_html": "Portal Azure.",
+          "is_correct": false,
+          "motivo_erro": "O Portal Azure é a interface gráfica baseada em web (GUI) para administrar serviços do Azure, e não o terminal interativo de linha de comando descrito na questão (embora o Cloud Shell possa ser aberto dentro dele).",
+          "justificativa_correta": "A alternativa correta é a B: enquanto o Portal Azure é a interface gráfica, o terminal interativo autenticado acessível pelo navegador é o Azure Cloud Shell.",
+          "assunto_revisao": "Portal Azure (GUI) vs Azure Cloud Shell (CLI Web)"
+        },
+        {
+          "label": "D",
+          "content_html": "PowerShell Unix.",
+          "is_correct": false,
+          "motivo_erro": "PowerShell Unix não é o nome de nenhuma ferramenta web oficial do Microsoft Azure; o PowerShell multiplataforma é apenas um dos ambientes disponíveis dentro do Azure Cloud Shell.",
+          "justificativa_correta": "A alternativa correta é a B: a ferramenta oficial de terminal interativo autenticado em navegador no Azure é o Cloud Shell.",
+          "assunto_revisao": "Azure PowerShell vs Azure Cloud Shell"
+        },
+        {
+          "label": "E",
+          "content_html": "Resource Manager CLI.",
+          "is_correct": false,
+          "motivo_erro": "Resource Manager CLI não é o nome oficial da ferramenta (a interface de linha de comando chama-se Azure CLI, enquanto o Azure Resource Manager — ARM — é a camada de gerenciamento/API).",
+          "justificativa_correta": "A alternativa correta é a B: o terminal interativo acessível pelo navegador que já traz Azure CLI e Azure PowerShell autenticados é o Cloud Shell.",
+          "assunto_revisao": "Azure Resource Manager (ARM), Azure CLI e Cloud Shell"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_seguranca-q68",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Segurança Cibernética (Q68)",
+      "support_text_html": "",
+      "statement_html": "<p>Um grupo de desenvolvedores de sistemas de nuvem deseja utilizar um framework de desenvolvimento de software do AWS (Amazon Web Services) para definir a infraestrutura na nuvem em código e provisioná-la por meio do AWS CloudFormation.</p><p>Esse framework AWS possui a sigla</p>",
+      "general_comment_html": "<p>O <strong>AWS CDK (Cloud Development Kit)</strong> é o framework de desenvolvimento de software <em>open source</em> da Amazon Web Services voltado à <strong>Infraestrutura como Código (IaC)</strong>. Ele permite modelar recursos de nuvem usando linguagens de programação imperativas/orientadas a objetos (como TypeScript, Python, Java, C# e Go) e sintetizar automaticamente templates que são provisionados pelo <strong>AWS CloudFormation</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Provedores de Nuvem (AWS)",
+          "Infraestrutura como Código (IaC) — AWS CDK e CloudFormation"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "APINF",
+          "is_correct": false,
+          "motivo_erro": "APINF não é uma sigla oficial de framework da Amazon Web Services para Infraestrutura como Código integrada ao AWS CloudFormation.",
+          "justificativa_correta": "A alternativa correta é a C: o framework de desenvolvimento da AWS para definir infraestrutura em código e provisioná-la via CloudFormation é o AWS CDK (Cloud Development Kit).",
+          "assunto_revisao": "AWS CDK (Cloud Development Kit) e Infraestrutura como Código"
+        },
+        {
+          "label": "B",
+          "content_html": "APPR",
+          "is_correct": false,
+          "motivo_erro": "APPR não corresponde a nenhum framework da AWS de definição de infraestrutura em código para provisionamento com CloudFormation.",
+          "justificativa_correta": "A alternativa correta é a C: AWS CDK (Cloud Development Kit) é o framework que sintetiza código em linguagens como Python/TypeScript/Java para templates do AWS CloudFormation.",
+          "assunto_revisao": "Ferramentas de IaC na AWS (CloudFormation, SAM e CDK)"
+        },
+        {
+          "label": "C",
+          "content_html": "CDK",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! CDK significa Cloud Development Kit, o framework oficial da AWS que permite definir infraestrutura de nuvem em linguagens de programação familiares e provisioná-la por meio do AWS CloudFormation.",
+          "assunto_revisao": "AWS CDK (Cloud Development Kit) + AWS CloudFormation"
+        },
+        {
+          "label": "D",
+          "content_html": "SCS",
+          "is_correct": false,
+          "motivo_erro": "SCS não é a sigla do framework de Infraestrutura como Código da AWS utilizado junto ao AWS CloudFormation.",
+          "justificativa_correta": "A alternativa correta é a C: a sigla correta do framework de desenvolvimento de software da AWS para IaC com CloudFormation é CDK.",
+          "assunto_revisao": "Siglas e Serviços de Infraestrutura como Código na AWS"
+        },
+        {
+          "label": "E",
+          "content_html": "WARC",
+          "is_correct": false,
+          "motivo_erro": "WARC refere-se ao formato ISO de arquivamento web (Web ARChive), não tendo relação com o framework da AWS para definir infraestrutura em código no CloudFormation.",
+          "justificativa_correta": "A alternativa correta é a C: o framework oficial da AWS para definir infraestrutura em código e provisioná-la via CloudFormation é o CDK (Cloud Development Kit).",
+          "assunto_revisao": "AWS CDK e Provisionamento Declarativo via CloudFormation"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_seguranca-q69",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Segurança Cibernética (Q69)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma empresa de TI está instalando um sistema de segurança para um ambiente em nuvem de Plataforma como Serviço (PaaS). Nesse caso, precisa-se dividir as responsabilidades relativas à segurança de todo ambiente de nuvem (infraestrutura, acesso, banco de dados etc).</p><p>Nesse tipo de aplicação (a PaaS), cabe ao provedor de serviços de nuvem ser responsável por proteger</p>",
+      "general_comment_html": "<p>No <strong>Modelo de Responsabilidade Compartilhada</strong> aplicado a <strong>PaaS</strong>, o <strong>provedor de nuvem</strong> é responsável pela segurança da infraestrutura e da plataforma subjacente: <em>rede física, computação, armazenamento, virtualização, controles de rede virtual (infraestrutura) e sistema operacional/runtime</em>. Já o <strong>cliente</strong> permanece responsável pelos <em>dados, aplicativos desenvolvidos, configurações específicas da aplicação e gerenciamento de identidades e acessos de usuários e administradores</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Modelo de Responsabilidade Compartilhada",
+          "Segurança em Plataforma como Serviço (PaaS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "os dados, aplicativos, controles de rede virtual, sistema operacional e acessos de usuários.",
+          "is_correct": false,
+          "motivo_erro": "Atribui ao provedor a proteção de dados, aplicativos e acessos de usuários, itens que permanecem sob responsabilidade direta do cliente no modelo PaaS.",
+          "justificativa_correta": "A alternativa correta é a E: no PaaS, cabe ao provedor proteger rede física, computação, armazenamento, controles de rede virtual e sistema operacional.",
+          "assunto_revisao": "Responsabilidades do Cliente vs Provedor em PaaS"
+        },
+        {
+          "label": "B",
+          "content_html": "o controle de rede virtual, dados internos, middleware, rede física e aplicativos.",
+          "is_correct": false,
+          "motivo_erro": "Inclui dados internos e aplicativos na responsabilidade do provedor, quando no modelo PaaS tanto os dados quanto o código dos aplicativos são responsabilidade exclusiva do cliente.",
+          "justificativa_correta": "A alternativa correta é a E: o provedor de PaaS protege as camadas inferiores (rede física, computação, armazenamento, rede virtual e SO), deixando dados e apps com o cliente.",
+          "assunto_revisao": "Segurança de Dados e Aplicações no Modelo PaaS"
+        },
+        {
+          "label": "C",
+          "content_html": "a computação, acesso de usuários, acesso de administradores, middleware e configurações específicas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui acesso de usuários, acesso de administradores e configurações específicas como responsabilidade do provedor, mas o controle de identidades/acessos e configurações da aplicação pertence sempre ao cliente.",
+          "justificativa_correta": "A alternativa correta é a E: no PaaS, o provedor protege infraestrutura física, computação, armazenamento, controles de rede virtual e sistema operacional.",
+          "assunto_revisao": "Gestão de Acessos e Identidades no Modelo de Responsabilidade Compartilhada"
+        },
+        {
+          "label": "D",
+          "content_html": "o middleware, controle de rede virtual, dados internos, configurações específicas e aplicativos.",
+          "is_correct": false,
+          "motivo_erro": "Atribui ao provedor dados internos, configurações específicas e aplicativos, elementos que integram a parcela de responsabilidade do cliente em ambientes PaaS.",
+          "justificativa_correta": "A alternativa correta é a E: rede física, computação, armazenamento, controles de rede virtual e sistema operacional constituem as camadas protegidas pelo provedor no PaaS.",
+          "assunto_revisao": "Camadas de Segurança no PaaS (Infraestrutura/SO vs Aplicação/Dados)"
+        },
+        {
+          "label": "E",
+          "content_html": "a rede física, computação, armazenamento, os controles de rede virtual e o sistema operacional.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No modelo PaaS, o provedor assume a proteção de toda a pilha subjacente à aplicação do cliente: rede física, computação, armazenamento, controles de rede virtual e sistema operacional.",
+          "assunto_revisao": "Modelo de Responsabilidade Compartilhada em PaaS"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q70",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q70)",
+      "support_text_html": "",
+      "statement_html": "<p>No contexto de arquiteturas de aplicações, cada abordagem tem características próprias que determinam seu uso em diferentes cenários. Associe corretamente os tipos de arquitetura com suas respectivas características e exemplos de aplicação.</p><p>I. Cliente/Servidor<br>II. N Camadas<br>III. Arquitetura Orientada a Serviços (SOA)<br>IV. Distribuída<br>V. Peer-to-Peer (P2P)</p><p>Características:</p><p>( ) Estrutura composta por diferentes camadas, como apresentação, lógica de negócios e dados, facilitando a manutenção e a escalabilidade, especialmente em sistemas web.</p><p>( ) Utiliza uma centralização de recursos, onde o servidor responde às requisições dos clientes conectados, sendo comum em sistemas de gestão empresarial.</p><p>( ) Arquitetura voltada à integração e reutilização de serviços, promovendo interoperabilidade entre sistemas legados e novos, muito usada em corporações.</p><p>( ) Os nós da rede agem tanto como cliente quanto como servidor, sendo comum em redes de compartilhamento de arquivos e aplicações descentralizadas.</p><p>( ) Componentes espalhados geograficamente interagem entre si, possibilitando a execução de tarefas de forma distribuída, como ocorre em soluções de computação em nuvem.</p><p>A sequência correta da lista de caraterísticas é</p>",
+      "general_comment_html": "<p>A associação correta dos estilos arquiteturais parte de suas propriedades estruturais: <strong>N Camadas (II)</strong> separa apresentação, negócios e dados; <strong>Cliente/Servidor (I)</strong> centraliza recursos no servidor que atende requisições de clientes; <strong>SOA (III)</strong> integra e reutiliza serviços interoperáveis entre sistemas legados e novos; <strong>Peer-to-Peer (V)</strong> permite que cada nó atue simultaneamente como cliente e servidor; e <strong>Distribuída (IV)</strong> coordena componentes geograficamente dispersos, base da computação em nuvem.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Arquiteturas de Aplicações e Sistemas Distribuídos",
+          "N Camadas, Cliente/Servidor, SOA, P2P e Computação Distribuída"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "II – I – III – V – IV",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sequência II – I – III – V – IV associa exatamente: N Camadas (apresentação/negócios/dados), Cliente/Servidor (centralização no servidor), SOA (integração e reutilização de serviços), P2P (nós como cliente e servidor) e Distribuída (componentes geograficamente espalhados como na nuvem).",
+          "assunto_revisao": "Estilos Arquiteturais: N Camadas, Cliente/Servidor, SOA, P2P e Distribuída"
+        },
+        {
+          "label": "B",
+          "content_html": "I – III – II – V – IV",
+          "is_correct": false,
+          "motivo_erro": "Inverte as três primeiras associações: atribui Cliente/Servidor (I) à estrutura em camadas, SOA (III) à centralização cliente/servidor e N Camadas (II) à integração de serviços.",
+          "justificativa_correta": "A alternativa correta é a A (II – I – III – V – IV): a 1ª característica define N Camadas (II), a 2ª define Cliente/Servidor (I) e a 3ª define SOA (III).",
+          "assunto_revisao": "Diferença entre Arquitetura em N Camadas, Cliente/Servidor e SOA"
+        },
+        {
+          "label": "C",
+          "content_html": "IV – II – V – III – I",
+          "is_correct": false,
+          "motivo_erro": "Erra todas as cinco posições, associando Distribuída (IV) a camadas, N Camadas (II) à centralização em servidor, P2P (V) a serviços corporativos, SOA (III) a nós cliente/servidor e Cliente/Servidor (I) à nuvem.",
+          "justificativa_correta": "A alternativa correta é a A (II – I – III – V – IV), que alinha cada definição ao respectivo estilo arquitetural.",
+          "assunto_revisao": "Classificação de Arquiteturas de Software e Sistemas Distribuídos"
+        },
+        {
+          "label": "D",
+          "content_html": "V – III – I – IV – II",
+          "is_correct": false,
+          "motivo_erro": "Associa incorretamente P2P (V) a camadas, SOA (III) à centralização em servidor, Cliente/Servidor (I) à integração de serviços, Distribuída (IV) a nós cliente/servidor e N Camadas (II) a sistemas geograficamente distribuídos.",
+          "justificativa_correta": "A alternativa correta é a A (II – I – III – V – IV): cada característica corresponde exatamente à ordem N Camadas, Cliente/Servidor, SOA, P2P e Distribuída.",
+          "assunto_revisao": "Arquitetura Peer-to-Peer (P2P) vs Arquitetura Distribuída"
+        },
+        {
+          "label": "E",
+          "content_html": "II – V – IV – I – III",
+          "is_correct": false,
+          "motivo_erro": "Acerta apenas a 1ª associação (II – N Camadas), mas troca todas as quatro seguintes (atribuindo P2P à centralização em servidor, Distribuída à SOA, Cliente/Servidor a P2P e SOA à computação em nuvem).",
+          "justificativa_correta": "A alternativa correta é a A (II – I – III – V – IV): após N Camadas (II), seguem Cliente/Servidor (I), SOA (III), P2P (V) e Distribuída (IV).",
+          "assunto_revisao": "SOA, P2P e Arquitetura Distribuída em Computação em Nuvem"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_seguranca-q70",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Segurança Cibernética (Q70)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma equipe de implantação de serviços em nuvem está utilizando o Microsoft Azure para implantar serviços de nuvem para uma empresa pública.</p><p>No momento, eles estão organizando o que se chama no Azure de Grupo de Recursos, que é um</p>",
+      "general_comment_html": "<p>No <strong>Microsoft Azure</strong>, a hierarquia organizacional compreende Grupos de Gerenciamento, Assinaturas, <strong>Grupos de Recursos (Resource Groups)</strong> e Recursos individuais. Um <strong>Grupo de Recursos</strong> é um <em>contêiner lógico</em> que agrupa recursos relacionados de uma solução (VMs, bancos, redes, storage) para que compartilhem o mesmo ciclo de vida (implantação, atualização e exclusão em bloco), além de permitir aplicação unificada de controle de acesso (RBAC), políticas (Azure Policy) e controle de custos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Provedores de Nuvem (Microsoft Azure)",
+          "Hierarquia de Recursos — Grupo de Recursos (Resource Group)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "banco de dados que funciona como um repositório distribuído dos serviços configurados pelo Azure.",
+          "is_correct": false,
+          "motivo_erro": "Um Grupo de Recursos no Azure não é um banco de dados nem um repositório distribuído de dados, mas sim uma unidade lógica de agrupamento administrativo de recursos.",
+          "justificativa_correta": "A alternativa correta é a B: no Azure, o Grupo de Recursos é um contêiner lógico que reúne recursos relacionados para gerenciamento unificado de ciclo de vida e segurança.",
+          "assunto_revisao": "Microsoft Azure — Conceito de Grupo de Recursos (Resource Group)"
+        },
+        {
+          "label": "B",
+          "content_html": "um contêiner lógico que associa vários recursos para que possam ser gerenciados como uma única entidade, com base no ciclo de vida e na segurança.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na arquitetura do Microsoft Azure, um Grupo de Recursos (Resource Group) é um contêiner lógico que agrupa recursos relacionados para gerenciamento unificado de ciclo de vida, implantação, controle de acesso (RBAC) e políticas de segurança.",
+          "assunto_revisao": "Azure Resource Manager (ARM) e Grupos de Recursos"
+        },
+        {
+          "label": "C",
+          "content_html": "conjunto de aplicações que automatizam a tomada de decisões dentro dos serviços distribuídos pela plataforma.",
+          "is_correct": false,
+          "motivo_erro": "O Grupo de Recursos não executa lógica de automação de tomada de decisões; ele serve como contêiner organizacional para gerenciar e controlar recursos do Azure como uma unidade.",
+          "justificativa_correta": "A alternativa correta é a B: trata-se de um contêiner lógico usado para agrupar recursos com ciclo de vida e políticas de segurança em comum.",
+          "assunto_revisao": "Organização e Governança de Recursos no Microsoft Azure"
+        },
+        {
+          "label": "D",
+          "content_html": "elemento associado aos mecanismos de governança dos dados controlados pela plataforma Azure.",
+          "is_correct": false,
+          "motivo_erro": "A governança de dados no Azure é tratada por serviços específicos (como o Microsoft Purview), enquanto o Grupo de Recursos é um contêiner lógico de recursos de infraestrutura/serviços, não um mecanismo voltado especificamente a dados.",
+          "justificativa_correta": "A alternativa correta é a B: o Grupo de Recursos agrupa logicamente recursos do Azure para gerenciá-los conjuntamente segundo ciclo de vida e segurança.",
+          "assunto_revisao": "Escopos de Governança no Azure (Management Groups, Subscriptions e Resource Groups)"
+        },
+        {
+          "label": "E",
+          "content_html": "conjunto de máquinas físicas vistas como uma entidade virtual no sistema do Azure.",
+          "is_correct": false,
+          "motivo_erro": "O Grupo de Recursos não representa um cluster de máquinas físicas abstraídas como entidade virtual; ele é um agrupamento puramente lógico que pode inclusive conter recursos de diferentes tipos e regiões.",
+          "justificativa_correta": "A alternativa correta é a B: o Grupo de Recursos é um contêiner lógico de gerenciamento de ciclo de vida e segurança, não um conjunto físico de servidores.",
+          "assunto_revisao": "Diferença entre Agrupamento Lógico (Resource Group) e Infraestrutura Física no Azure"
+        }
+      ]
+    },
+    {
+      "external_key": "cgu_2022_affc_ti-q45",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — CGU — Auditor Federal – Tecnologia da Informação (Q45)",
+      "support_text_html": "",
+      "statement_html": "<p>Analise o código Python a seguir.</p><pre><code>x = lambda a, b: a + [a[-1] + a[-2] + b]\ny=[-1,0]\nfor i in range(7):\n    y = x(y, i)\nprint (y)</code></pre><p>O resultado produzido pela execução desse código na IDLE Shell 3.9.9 é:</p>",
+      "general_comment_html": "<p>A expressão <code>x = lambda a, b: a + [a[-1] + a[-2] + b]</code> cria uma nova lista concatenando ao final de <code>a</code> a soma dos seus dois últimos elementos (<code>a[-1] + a[-2]</code>) mais o índice <code>b</code>. Partindo de <code>y = [-1, 0]</code> e iterando <code>i</code> de <code>0</code> a <code>6</code> (<code>range(7)</code>), temos 7 novos elementos (total de 9): <code>i=0 → 0+(-1)+0 = -1</code>; <code>i=1 → -1+0+1 = 0</code>; <code>i=2 → 0+(-1)+2 = 1</code>; <code>i=3 → 1+0+3 = 4</code>; <code>i=4 → 4+1+4 = 9</code>; <code>i=5 → 9+4+5 = 18</code>; <code>i=6 → 18+9+6 = 33</code>, resultando em <code>[-1, 0, -1, 0, 1, 4, 9, 18, 33]</code>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "CGU"
+        ],
+        "cargo": [
+          "Auditor Federal – Tecnologia da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Desenvolvimento de Scripts e Automação em Nuvem",
+          "Funções Lambda e Manipulação de Listas em Python"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "[-1, 0, -1, -1, -2, -3, -5, -8, -13]",
+          "is_correct": false,
+          "motivo_erro": "Desconsidera a soma do parâmetro b (o índice i do laço) em cada iteração, calculando apenas a[-1] + a[-2] e gerando uma sequência negativa semelhante a Fibonacci.",
+          "justificativa_correta": "A alternativa correta é a D ([-1, 0, -1, 0, 1, 4, 9, 18, 33]): a partir de i=1, a parcela + b torna a soma crescente (0, 1, 4, 9, 18, 33).",
+          "assunto_revisao": "Teste de Mesa com Funções Lambda e Indexação Negativa em Python"
+        },
+        {
+          "label": "B",
+          "content_html": "[0, -1, 4, 9, 18, 33, 51, 84]",
+          "is_correct": false,
+          "motivo_erro": "Inverte os dois elementos iniciais (de [-1, 0] para [0, -1]), pula termos intermediários e apresenta apenas 8 elementos, quando a lista inicial (2) mais 7 iterações gera 9 elementos.",
+          "justificativa_correta": "A alternativa correta é a D: a lista começa com [-1, 0] e recebe exatamente 7 valores calculados por a[-1] + a[-2] + i, totalizando 9 elementos até 33.",
+          "assunto_revisao": "Concatenação de Listas e range(n) em Python"
+        },
+        {
+          "label": "C",
+          "content_html": "[-1, 0, -1, -2, -3, -5, -8, -13, -21]",
+          "is_correct": false,
+          "motivo_erro": "Calcula incorretamente o 4º termo como -2 em vez de 0 e continua acumulando apenas valores negativos sem adicionar o parâmetro positivo i (de 0 a 6).",
+          "justificativa_correta": "A alternativa correta é a D: para i=1, a[-1]+a[-2]+b resulta em -1 + 0 + 1 = 0, produzindo [-1, 0, -1, 0, 1, 4, 9, 18, 33].",
+          "assunto_revisao": "Avaliação de Expressões Lambda com Múltiplos Parâmetros em Python"
+        },
+        {
+          "label": "D",
+          "content_html": "[-1, 0, -1, 0, 1, 4, 9, 18, 33]",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Partindo de y = [-1, 0] e aplicando a[-1] + a[-2] + i para i = 0, 1, 2, 3, 4, 5, 6, os termos adicionados são -1, 0, 1, 4, 9, 18 e 33, formando exatamente [-1, 0, -1, 0, 1, 4, 9, 18, 33].",
+          "assunto_revisao": "Funções Lambda, Listas e Laços for em Python"
+        },
+        {
+          "label": "E",
+          "content_html": "[-1, 0, -1, 4, 9, 18, 33, 51]",
+          "is_correct": false,
+          "motivo_erro": "Omite os termos 0 e 1 após o terceiro elemento, inclui 51 indevidamente e apresenta apenas 8 elementos em vez dos 9 produzidos por 2 elementos iniciais + 7 iterações.",
+          "justificativa_correta": "A alternativa correta é a D: executando passo a passo as 7 iterações de range(7), a lista final possui 9 elementos: [-1, 0, -1, 0, 1, 4, 9, 18, 33].",
+          "assunto_revisao": "Rastreamento Iterativo de Listas em Python"
+        }
+      ]
+    },
+    {
+      "external_key": "cgu_2022_affc_ti-q65",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — CGU — Auditor Federal – Tecnologia da Informação (Q65)",
+      "support_text_html": "",
+      "statement_html": "<p>Marcos recebeu a tarefa de configurar as regras de entrada de três grupos de segurança (sg-1, sg-2 e sg-3) em uma nuvem do provedor AWS, a fim de atender as restrições descritas a seguir.</p><p>Um serviço ECS, associado ao primeiro grupo de segurança (sg-1), somente deve receber requisições HTTP de um balanceador de carga, associado ao segundo grupo de segurança (sg-2). Adicionalmente, as tarefas desse serviço ECS devem ser os únicos recursos a acessar uma instância de banco de dados PostgreSQL no serviço RDS, associada ao terceiro grupo de segurança (sg-3).</p><p>Portanto, as regras de entrada de cada grupo devem ser:</p>",
+      "general_comment_html": "<p>Na <strong>AWS</strong>, os <strong>Security Groups (SGs)</strong> funcionam como firewalls <em>stateful</em> por instância/tarefa, permitindo referenciar outro Security Group como <strong>origem</strong> de tráfego de entrada (princípio do menor privilégio em camadas). Para atender às restrições: o <code>sg-1</code> (ECS) deve permitir entrada apenas na porta HTTP (<strong>80</strong>) com origem <code>sg-2</code> (Load Balancer); o <code>sg-2</code> não possui restrição especificada no enunciado (<em>Indiferente</em>); e o <code>sg-3</code> (RDS PostgreSQL) deve permitir entrada apenas na porta padrão do PostgreSQL (<strong>5432</strong>) com origem <code>sg-1</code>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "CGU"
+        ],
+        "cargo": [
+          "Auditor Federal – Tecnologia da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Segurança de Rede em Nuvem (AWS)",
+          "Security Groups (ECS, Load Balancer e RDS PostgreSQL)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "(sg-1) Intervalo de portas: 5432, Origem: sg-2 (sg-2) Intervalo de portas: 80, Origem: 0.0.0.0/0 (sg-3) Intervalo de portas: 80, Origem: sg-1",
+          "is_correct": false,
+          "motivo_erro": "Inverte as portas dos serviços: configura a porta 5432 (PostgreSQL) no serviço HTTP ECS (sg-1) e a porta 80 (HTTP) no banco de dados PostgreSQL RDS (sg-3).",
+          "justificativa_correta": "A alternativa correta é a B: sg-1 (ECS) recebe porta 80 de sg-2, sg-2 é indiferente segundo o enunciado, e sg-3 (RDS PostgreSQL) recebe porta 5432 de sg-1.",
+          "assunto_revisao": "Portas Padrão (HTTP 80 e PostgreSQL 5432) em AWS Security Groups"
+        },
+        {
+          "label": "B",
+          "content_html": "(sg-1) Intervalo de portas: 80, Origem: sg-2 (sg-2) Indiferente (sg-3) Intervalo de portas: 5432, Origem: sg-1",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O ECS (sg-1) libera entrada HTTP (porta 80) exclusivamente a partir do balanceador (sg-2); o balanceador (sg-2) não teve regra de entrada restringida no enunciado (indiferente); e o RDS PostgreSQL (sg-3) libera entrada na porta 5432 exclusivamente a partir das tarefas ECS (sg-1).",
+          "assunto_revisao": "Encadeamento de Security Groups na AWS (ALB → ECS → RDS)"
+        },
+        {
+          "label": "C",
+          "content_html": "(sg-1) Indiferente (sg-2) Intervalo de portas: 80, Origem: sg-1 (sg-3) Intervalo de portas: 5432, Origem: sg-1",
+          "is_correct": false,
+          "motivo_erro": "Deixa a entrada de sg-1 indiferente (violando a restrição de que o ECS só pode receber HTTP de sg-2) e coloca sg-1 como origem do balanceador sg-2, invertendo o sentido da comunicação.",
+          "justificativa_correta": "A alternativa correta é a B: a regra de entrada do ECS (sg-1) deve restringir porta 80 à origem sg-2, e o RDS (sg-3) deve restringir porta 5432 à origem sg-1.",
+          "assunto_revisao": "Direção do Tráfego de Entrada (Inbound Rules) em Security Groups"
+        },
+        {
+          "label": "D",
+          "content_html": "(sg-1) Intervalo de portas: 5432, Origem: sg-3 (sg-2) Intervalo de portas: 80, Origem: 0.0.0.0/0 (sg-3) Indiferente",
+          "is_correct": false,
+          "motivo_erro": "Atribui porta 5432 com origem sg-3 ao ECS (sg-1), invertendo cliente e servidor de banco de dados, e deixa o banco RDS (sg-3) indiferente, violando a restrição de acesso exclusivo pelo ECS.",
+          "justificativa_correta": "A alternativa correta é a B: o banco RDS (sg-3) é o destino na porta 5432 com origem sg-1, enquanto o ECS (sg-1) é o destino HTTP na porta 80 com origem sg-2.",
+          "assunto_revisao": "Regras Stateful de Entrada em AWS Security Groups para RDS"
+        },
+        {
+          "label": "E",
+          "content_html": "(sg-1) Indiferente (sg-2) Intervalo de portas: 80, Origem: 0.0.0.0/0 (sg-3) Intervalo de portas: 5432, Origem: sg-1",
+          "is_correct": false,
+          "motivo_erro": "Deixa as regras de entrada do ECS (sg-1) como indiferentes, descumprindo o requisito explícito de que o serviço ECS somente deve receber requisições HTTP provenientes do balanceador sg-2.",
+          "justificativa_correta": "A alternativa correta é a B: sg-1 precisa obrigatoriamente restringir a porta 80 à origem sg-2, enquanto sg-2 é indiferente e sg-3 restringe a porta 5432 à origem sg-1.",
+          "assunto_revisao": "Isolamento em Camadas com Security Groups na AWS"
+        }
+      ]
+    },
+    {
+      "external_key": "cgu_2022_affc_ti-q66",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — CGU — Auditor Federal – Tecnologia da Informação (Q66)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma empresa desenvolveu um sistema de votação em massa para milhares de usuários concorrentes e o implantou na nuvem do provedor AWS. A API de cadastro e acesso à informação dos usuários foi disponibilizada por meio de um serviço ECS, que mantém de 10 a 100 instâncias registradas no balanceador de carga.</p><p>O cadastro de um usuário consiste nas seguintes informações: nome, e-mail, telefone e foto. As informações textuais são armazenadas em um banco de dados relacional, e os arquivos são armazenados no disco da instância. Recentemente foi identificada uma falha intermitente, na qual usuários reportam que a sua foto raramente é exibida.</p><p>Considerando que os serviços estão corretamente dimensionados, a causa dessa falha é:</p>",
+      "general_comment_html": "<p>Em arquiteturas escaláveis e balanceadas em nuvem (como <strong>AWS ECS</strong> com múltiplas instâncias/contêineres atrás de um <em>Load Balancer</em>), as instâncias de aplicação devem ser <strong>stateless</strong> (sem estado local persistente). Se arquivos enviados pelos usuários (como fotos) forem gravados no <strong>disco local da instância</strong> que recebeu o upload, as requisições seguintes distribuídas pelo balanceador para outras instâncias não encontrarão o arquivo — além de o disco ser efêmero em reinicializações ou <em>scale-in</em>. A prática correta é armazenar objetos em armazenamento compartilhado e durável, como <strong>Amazon S3</strong> ou <strong>Amazon EFS</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "CGU"
+        ],
+        "cargo": [
+          "Auditor Federal – Tecnologia da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Nuvem Computacional"
+        ],
+        "assunto": [
+          "Arquitetura Cloud-Native e Aplicações Stateless",
+          "Armazenamento Compartilhado vs Disco Local em Contêineres (AWS ECS)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a não utilização de uma abordagem serverless;",
+          "is_correct": false,
+          "motivo_erro": "Uma arquitetura em contêineres (ECS) atende perfeitamente ao cenário se os arquivos forem persistidos em storage externo (como Amazon S3); migrar para serverless não é pré-requisito para evitar a falha.",
+          "justificativa_correta": "A alternativa correta é a E: a falha intermitente ocorre porque a foto fica salva apenas no disco local de uma única instância entre as 10 a 100 atrás do balanceador.",
+          "assunto_revisao": "Aplicações Stateless em Contêineres (ECS) vs Serverless"
+        },
+        {
+          "label": "B",
+          "content_html": "a não utilização de um serviço de cache para os arquivos;",
+          "is_correct": false,
+          "motivo_erro": "Um serviço de cache (como CloudFront ou ElastiCache) otimiza latência e desempenho de leitura, mas não corrige o problema estrutural de o arquivo de origem existir apenas em uma instância isolada.",
+          "justificativa_correta": "A alternativa correta é a E: o armazenamento da foto no disco local da instância faz com que outras instâncias do ECS não encontrem o arquivo ao atender o usuário.",
+          "assunto_revisao": "Armazenamento Durável Compartilhado (S3/EFS) vs Cache em Nuvem"
+        },
+        {
+          "label": "C",
+          "content_html": "o número de instâncias no balanceador de carga ser muito alto;",
+          "is_correct": false,
+          "motivo_erro": "O enunciado afirma que os serviços estão corretamente dimensionados; manter dezenas de instâncias no balanceador é padrão em sistemas de alta concorrência e apenas evidencia a falha de estado local.",
+          "justificativa_correta": "A alternativa correta é a E: a causa raiz não é a quantidade de instâncias, mas sim gravar a foto no disco local de cada instância em vez de um armazenamento compartilhado.",
+          "assunto_revisao": "Escalabilidade Horizontal e Balanceamento de Carga na AWS"
+        },
+        {
+          "label": "D",
+          "content_html": "a utilização de um banco de dados relacional;",
+          "is_correct": false,
+          "motivo_erro": "O banco de dados relacional é compartilhado por todas as instâncias ECS e armazena adequadamente os dados textuais do cadastro, não sendo a causa do desaparecimento intermitente das fotos.",
+          "justificativa_correta": "A alternativa correta é a E: enquanto os textos estão centralizados no banco relacional, as fotos ficaram presas ao disco local da instância que processou o cadastro.",
+          "assunto_revisao": "Separação entre Dados Estruturados (RDS) e Objetos/Arquivos (S3)"
+        },
+        {
+          "label": "E",
+          "content_html": "o arquivo da foto ser armazenado no disco da instância.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Como o serviço ECS possui de 10 a 100 instâncias atrás de um balanceador de carga, salvar a foto no disco local da instância faz com que ela só exista naquela máquina específica; nas próximas requisições, o balanceador direciona o usuário a outras instâncias que não possuem o arquivo, gerando falha intermitente.",
+          "assunto_revisao": "Arquitetura Stateless na Nuvem e Armazenamento Compartilhado (Amazon S3/EFS)"
+        }
+      ]
+    }
+  ]
+}

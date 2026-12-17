@@ -1,0 +1,1781 @@
+{
+  "package": {
+    "code": "trt23_2026_tec_ti_fcc_v1",
+    "name": "TRT-23 (2026) — Técnico Judiciário TI (FCC)",
+    "description": "30 questões inéditas no padrão FCC (5 alternativas A–E) aderentes ao Edital TRT-23 (15/12/2026), Cargo 09 – Técnico Judiciário – Apoio Especializado – TI (21 Específicos peso 3 + 9 Básicos peso 1), com diagnóstico completo por alternativa.",
+    "version": "1.0.0",
+    "source": "Baseado no Edital TRT-23 / FCC (Cargo 09 — 15/12/2026)"
+  },
+  "questions": [
+    {
+      "external_key": "trt23-ti-001",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · DevOps",
+      "support_text_html": "",
+      "statement_html": "<p>Uma equipe de desenvolvimento do TRT-23 utiliza o modelo de ramificação <strong>Gitflow</strong> em seus repositórios no GitLab. Ao identificar uma falha crítica em produção que exige correção imediata sem incorporar funcionalidades ainda em desenvolvimento, o técnico deve criar uma branch do tipo <code>hotfix/*</code> a partir de qual branch e integrá-la (merge) em quais branches ao concluir a correção?</p>",
+      "general_comment_html": "<p>No <strong>Gitflow</strong>, branches <code>hotfix/*</code> nascem diretamente de <code>main</code> (ou <code>master</code>), recebem a correção emergencial e são mescladas de volta tanto em <code>main</code> (com nova tag de versão) quanto em <code>develop</code> (para que a correção não se perca nos próximos releases).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["DevOps e DevSecOps"],
+        "assunto": ["Gitflow", "Git e GitLab", "Gestão de Configuração"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Criar a partir de <code>develop</code> e mesclar apenas em <code>main</code>.",
+          "is_correct": false,
+          "motivo_erro": "Criar um hotfix a partir de 'develop' levaria funcionalidades inacabadas para produção, violando o objetivo do hotfix. Além disso, não mesclar de volta em 'develop' faria o bug reaparecer no próximo release.",
+          "justificativa_correta": "A correta é a alternativa C: no Gitflow, hotfix nasce de 'main' e deve ser mesclado de volta em 'main' e em 'develop'.",
+          "assunto_revisao": "Fluxo de branches no Gitflow (hotfix vs release)"
+        },
+        {
+          "label": "B",
+          "content_html": "Criar a partir de <code>feature/*</code> e mesclar em <code>release/*</code> e <code>main</code>.",
+          "is_correct": false,
+          "motivo_erro": "Branches 'feature/*' isolam novas funcionalidades derivadas de 'develop' e nunca servem de origem para correções emergenciais em produção.",
+          "justificativa_correta": "A correta é a alternativa C: 'hotfix/*' deriva de 'main' e retorna para 'main' e 'develop'.",
+          "assunto_revisao": "Papel das branches feature, release e hotfix no Gitflow"
+        },
+        {
+          "label": "C",
+          "content_html": "Criar a partir de <code>main</code> e mesclar em <code>main</code> e em <code>develop</code>.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No Gitflow, 'hotfix/*' é a única branch de correção criada diretamente de 'main' (código em produção). Ao finalizar, a correção vai para 'main' (com tag de patch) e também para 'develop' (ou para uma 'release/*' ativa, se houver), evitando regressões.",
+          "assunto_revisao": "Modelo Gitflow (branches de suporte e integração)"
+        },
+        {
+          "label": "D",
+          "content_html": "Criar a partir de <code>main</code> e mesclar exclusivamente em <code>main</code>, mantendo <code>develop</code> isolada.",
+          "is_correct": false,
+          "motivo_erro": "Se a correção for mesclada apenas em 'main' e não em 'develop', o bug voltará a existir em produção no próximo deploy da branch 'develop'.",
+          "justificativa_correta": "A correta é a alternativa C: o merge duplo (em 'main' e 'develop') é regra essencial do Gitflow para hotfixes.",
+          "assunto_revisao": "Sincronização de hotfixes no Gitflow"
+        },
+        {
+          "label": "E",
+          "content_html": "Criar a partir de <code>develop</code> e mesclar em <code>develop</code> e em <code>feature/*</code>.",
+          "is_correct": false,
+          "motivo_erro": "Esse fluxo descreve uma branch derivada de 'develop' que nem sequer atualiza 'main' (produção), não resolvendo o incidente em produção.",
+          "justificativa_correta": "A correta é a alternativa C: hotfixes nascem de 'main' e atualizam tanto 'main' quanto 'develop'.",
+          "assunto_revisao": "Gitflow: branches principais vs branches de suporte"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-002",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · DevOps",
+      "support_text_html": "",
+      "statement_html": "<p>Em uma arquitetura de sistemas judiciais publicada atrás de um <strong>proxy reverso</strong> com <strong>balanceamento de carga</strong>, a adoção de <strong>SSL/TLS offloading</strong> consiste em:</p>",
+      "general_comment_html": "<p>No <em>SSL/TLS offloading</em> (terminação TLS), o proxy reverso ou balanceador assume a descriptografia do tráfego HTTPS de entrada e a criptografia de saída, centralizando certificados e liberando CPU dos servidores de aplicação backend.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["DevOps e DevSecOps"],
+        "assunto": ["Proxy Reverso", "SSL Offloading", "Balanceamento de Carga"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Desativar completamente o uso de HTTPS entre o navegador do usuário e o tribunal para reduzir a latência.",
+          "is_correct": false,
+          "motivo_erro": "SSL offloading NÃO elimina o HTTPS no cliente! A comunicação externa (cliente ↔ proxy reverso) continua integralmente criptografada via TLS.",
+          "justificativa_correta": "A correta é a alternativa B: o proxy reverso assume a terminação TLS, reduzindo a sobrecarga criptográfica nos servidores backend e centralizando certificados.",
+          "assunto_revisao": "SSL/TLS Offloading vs. tráfego em texto claro"
+        },
+        {
+          "label": "B",
+          "content_html": "Realizar a terminação da conexão TLS/SSL no proxy reverso ou balanceador, aliviando o processamento criptográfico dos servidores de aplicação internos e centralizando a gestão de certificados.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O SSL/TLS offloading transfere o handshake e a criptografia/descriptografia do tráfego externo para o proxy reverso/load balancer, otimizando os backends e simplificando a renovação de certificados.",
+          "assunto_revisao": "Proxy reverso, SSL offloading e balanceamento de carga"
+        },
+        {
+          "label": "C",
+          "content_html": "Transferir os certificados privados de todos os usuários para o banco de dados PostgreSQL, dispensando o uso de chaves públicas.",
+          "is_correct": false,
+          "motivo_erro": "Chaves privadas dos usuários jamais são transferidas para o servidor ou banco de dados, e o SSL offloading trata da terminação TLS na borda da infraestrutura.",
+          "justificativa_correta": "A correta é a alternativa B: SSL offloading ocorre no proxy reverso/balanceador para descarregar o custo de TLS dos servidores de aplicação.",
+          "assunto_revisao": "Terminação TLS na borda e gestão de certificados"
+        },
+        {
+          "label": "D",
+          "content_html": "Substituir o balanceamento de carga em camada 7 (HTTP) por roteamento estático em camada 2 (MAC).",
+          "is_correct": false,
+          "motivo_erro": "SSL offloading não substitui balanceamento L7 por L2; pelo contrário, descriptografar o tráfego no proxy reverso é justamente o que permite inspecionar cabeçalhos HTTP e fazer balanceamento L7.",
+          "justificativa_correta": "A correta é a alternativa B: ao terminar o TLS no proxy reverso, alivia-se o backend e viabiliza-se roteamento/inspeção em camada de aplicação.",
+          "assunto_revisao": "Balanceamento de carga L4 vs L7 e SSL offloading"
+        },
+        {
+          "label": "E",
+          "content_html": "Impedir que o balanceador inspecione cabeçalhos HTTP, encaminhando pacotes criptografados sem alteração diretamente ao backend.",
+          "is_correct": false,
+          "motivo_erro": "Encaminhar o tráfego TLS intacto sem descriptografar no proxy é o conceito de SSL/TLS Passthrough — o oposto de SSL Offloading.",
+          "justificativa_correta": "A correta é a alternativa B: SSL offloading termina o TLS no proxy reverso; encaminhar sem abrir é SSL passthrough.",
+          "assunto_revisao": "Diferença entre SSL Offloading, SSL Bridging e SSL Passthrough"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-003",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · PDPJ-Br",
+      "support_text_html": "",
+      "statement_html": "<p>Na arquitetura de microsserviços baseada em Spring Cloud prevista nos normativos da <strong>Plataforma Digital do Poder Judiciário (PDPJ-Br)</strong>, qual par de componentes corresponde corretamente às funções de <strong>Service Discovery</strong> (registro e descoberta dinâmica de instâncias) e <strong>API Gateway</strong> (roteamento centralizado e filtros de borda), respectivamente?</p>",
+      "general_comment_html": "<p>No ecossistema clássico Spring Cloud citado no edital da PDPJ-Br, o <strong>Spring Cloud Netflix Eureka</strong> exerce o papel de <em>Service Discovery</em>, enquanto o <strong>Zuul</strong> (ou Spring Cloud Gateway) atua como <em>API Gateway</em>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Arquitetura PDPJ-Br e Desenvolvimento"],
+        "assunto": ["Spring Cloud", "Service Discovery", "API Gateway", "Microsserviços"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "MapStruct e Hibernate Envers.",
+          "is_correct": false,
+          "motivo_erro": "MapStruct é gerador de mappers entre DTOs e entidades Java em tempo de compilação; Hibernate Envers faz auditoria de entidades JPA.",
+          "justificativa_correta": "A correta é a alternativa D: Spring Cloud Netflix Eureka (Service Discovery) e Zuul (API Gateway).",
+          "assunto_revisao": "Componentes da stack Java/Spring na PDPJ-Br"
+        },
+        {
+          "label": "B",
+          "content_html": "Flyway e OpenAPI/Swagger.",
+          "is_correct": false,
+          "motivo_erro": "Flyway controla migrações versionadas de banco de dados; OpenAPI/Swagger especifica e documenta contratos de APIs REST.",
+          "justificativa_correta": "A correta é a alternativa D: Eureka provê registro/descoberta de serviços e Zuul atua como API Gateway.",
+          "assunto_revisao": "Ferramentas auxiliares vs padrões de microsserviços"
+        },
+        {
+          "label": "C",
+          "content_html": "Zuul e Spring Cloud Netflix Eureka.",
+          "is_correct": false,
+          "motivo_erro": "Atenção à palavra 'respectivamente'! Os papéis foram invertidos: Zuul é o API Gateway e Eureka é o Service Discovery.",
+          "justificativa_correta": "A correta é a alternativa D, que traz a ordem exata solicitada: Eureka (Service Discovery) e Zuul (API Gateway).",
+          "assunto_revisao": "Service Discovery (Eureka) vs API Gateway (Zuul)"
+        },
+        {
+          "label": "D",
+          "content_html": "Spring Cloud Netflix Eureka e Zuul.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Eureka mantém o registro dinâmico de endereços/instâncias dos microsserviços (Service Discovery), e o Zuul centraliza o ponto de entrada, roteamento e filtros transversais (API Gateway).",
+          "assunto_revisao": "Arquitetura distribuída de microsserviços da PDPJ-Br"
+        },
+        {
+          "label": "E",
+          "content_html": "Keycloak e RabbitMQ.",
+          "is_correct": false,
+          "motivo_erro": "Keycloak é servidor de identidade/SSO (OAuth 2.0/OIDC) e RabbitMQ é message broker para mensageria assíncrona.",
+          "justificativa_correta": "A correta é a alternativa D: Eureka (Service Discovery) e Zuul (API Gateway).",
+          "assunto_revisao": "Papel de cada componente na arquitetura PDPJ-Br"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-004",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · PDPJ-Br",
+      "support_text_html": "",
+      "statement_html": "<p>Em um microsserviço Java/Spring Boot conectado ao PostgreSQL na arquitetura da PDPJ-Br, a equipe precisa atender a dois requisitos distintos:</p><ol><li>Versionar e aplicar automaticamente scripts incrementais de evolução do esquema SQL entre ambientes (desenvolvimento, homologação e produção);</li><li>Manter automaticamente o histórico de auditoria (revisões de inclusão, alteração e exclusão) de determinadas entidades JPA.</li></ol><p>Quais ferramentas previstas no edital atendem, respectivamente, aos requisitos 1 e 2?</p>",
+      "general_comment_html": "<p><strong>Flyway</strong> gerencia migrações versionadas de schema SQL; <strong>Hibernate Envers</strong> audita alterações em entidades JPA (via anotação <code>@Audited</code>).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Arquitetura PDPJ-Br e Desenvolvimento"],
+        "assunto": ["Flyway", "Hibernate Envers", "JPA e Persistência"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Hibernate Envers e Flyway.",
+          "is_correct": false,
+          "motivo_erro": "A ordem foi invertida! Flyway cuida das migrações de schema SQL (requisito 1), enquanto Hibernate Envers faz a auditoria das entidades JPA (requisito 2).",
+          "justificativa_correta": "A correta é a alternativa B: Flyway (migrações versionadas de BD) e Hibernate Envers (auditoria de entidades).",
+          "assunto_revisao": "Diferença entre Flyway e Hibernate Envers"
+        },
+        {
+          "label": "B",
+          "content_html": "Flyway e Hibernate Envers.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Flyway controla o versionamento de scripts DDL/DML (tabela flyway_schema_history), e o Hibernate Envers registra automaticamente revisões de entidades JPA anotadas com @Audited.",
+          "assunto_revisao": "Persistência na PDPJ-Br: JPA, Hibernate Envers e Flyway"
+        },
+        {
+          "label": "C",
+          "content_html": "H2 Database e MapStruct.",
+          "is_correct": false,
+          "motivo_erro": "H2 Database é um banco relacional leve em Java (comumente usado em testes/desenvolvimento) e MapStruct gera mapeadores entre objetos Java.",
+          "justificativa_correta": "A correta é a alternativa B: Flyway para migrações de banco e Hibernate Envers para auditoria de entidades.",
+          "assunto_revisao": "H2 Database, MapStruct, Flyway e Hibernate Envers"
+        },
+        {
+          "label": "D",
+          "content_html": "MapStruct e Rancher.",
+          "is_correct": false,
+          "motivo_erro": "MapStruct mapeia DTOs/entidades e Rancher gerencia clusters Kubernetes; nenhum dos dois executa migração SQL ou auditoria JPA.",
+          "justificativa_correta": "A correta é a alternativa B: Flyway (requisito 1) e Hibernate Envers (requisito 2).",
+          "assunto_revisao": "Ecossistema de persistência Java/Spring"
+        },
+        {
+          "label": "E",
+          "content_html": "Kibana e JBoss/WildFly.",
+          "is_correct": false,
+          "motivo_erro": "Kibana é ferramenta de visualização do Elasticsearch e JBoss/WildFly é servidor de aplicações Jakarta EE.",
+          "justificativa_correta": "A correta é a alternativa B: Flyway versiona scripts de banco e Hibernate Envers audita alterações de entidades JPA.",
+          "assunto_revisao": "Ferramentas de persistência vs observabilidade e servidor de aplicações"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-005",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · PDPJ-Br / Segurança",
+      "support_text_html": "",
+      "statement_html": "<p>Considerando o framework de autorização <strong>OAuth 2.0 (RFC 6749)</strong> integrado ao <strong>Keycloak (SSO)</strong> e as <strong>boas práticas atuais de segurança para OAuth 2.0 (RFC 9700)</strong>, assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>A <strong>RFC 9700</strong> (OAuth 2.0 Security Best Current Practice) recomenda o <em>Authorization Code Grant</em> combinado com <strong>PKCE</strong> (para clientes públicos e confidenciais) e desaconselha/descontinua o <em>Implicit Grant</em> e o <em>Resource Owner Password Credentials (ROPC)</em>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Arquitetura PDPJ-Br e Desenvolvimento", "Segurança da Informação"],
+        "assunto": ["OAuth 2.0", "RFC 9700", "Keycloak e SSO"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A RFC 9700 recomenda o uso preferencial do <em>Implicit Grant</em> para aplicações SPA, por retornar o access token diretamente no fragmento da URL sem exigir troca de código.",
+          "is_correct": false,
+          "motivo_erro": "É exatamente o oposto! A RFC 9700 desaconselha/proíbe o uso do Implicit Grant justamente porque expor o access token na URL traz alto risco de vazamento (histórico, logs, Referer) e injeção de token.",
+          "justificativa_correta": "A correta é a alternativa D: a RFC 9700 recomenda Authorization Code com PKCE e rejeita o Implicit Grant e o ROPC.",
+          "assunto_revisao": "RFC 9700 — Depreciação do Implicit Grant e uso de PKCE"
+        },
+        {
+          "label": "B",
+          "content_html": "O fluxo <em>Resource Owner Password Credentials (ROPC)</em> é o padrão recomendado pela RFC 9700 para aplicativos móveis modernos, pois dispensa redirecionamento ao provedor de identidade.",
+          "is_correct": false,
+          "motivo_erro": "A RFC 9700 condena expressamente o ROPC, pois obriga a aplicação cliente a manipular diretamente a senha do usuário, quebrando o modelo de SSO/MFA e ampliando a superfície de ataque.",
+          "justificativa_correta": "A correta é a alternativa D: o fluxo recomendado para usuários finais em SPAs, apps móveis e web apps é Authorization Code + PKCE.",
+          "assunto_revisao": "Fluxos OAuth 2.0 obsoletos segundo a RFC 9700"
+        },
+        {
+          "label": "C",
+          "content_html": "O OAuth 2.0 é, por definição na RFC 6749, um protocolo exclusivo de autenticação biométrica de usuários, não servindo para delegação de autorização.",
+          "is_correct": false,
+          "motivo_erro": "O OAuth 2.0 é um framework de AUTORIZAÇÃO delegada; a camada padronizada de AUTENTICAÇÃO sobre ele é o OpenID Connect (OIDC).",
+          "justificativa_correta": "A correta é a alternativa D: OAuth 2.0 trata de autorização delegada e, com a RFC 9700, adota Authorization Code + PKCE como prática recomendada.",
+          "assunto_revisao": "Diferença entre OAuth 2.0 (autorização) e OpenID Connect (autenticação)"
+        },
+        {
+          "label": "D",
+          "content_html": "A RFC 9700 recomenda o fluxo <em>Authorization Code</em> combinado com <strong>PKCE</strong> (inclusive para clientes confidenciais), desaconselhando o <em>Implicit Grant</em> e o <em>Resource Owner Password Credentials</em>.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A RFC 9700 consolida o Authorization Code + PKCE contra interceptação/injeção de código de autorização (tanto em clientes públicos quanto confidenciais) e descontinua Implicit e ROPC.",
+          "assunto_revisao": "Boas práticas de segurança OAuth 2.0 (RFC 9700)"
+        },
+        {
+          "label": "E",
+          "content_html": "O parâmetro <code>redirect_uri</code> deve aceitar curingas (<em>wildcards</em>) amplos em produção para facilitar a integração dinâmica de novos microsserviços.",
+          "is_correct": false,
+          "motivo_erro": "A RFC 9700 exige correspondência exata (exact string matching) na validação de redirect_uri, pois wildcards facilitam ataques de Open Redirect e roubo de códigos de autorização.",
+          "justificativa_correta": "A correta é a alternativa D: a RFC 9700 reforça Authorization Code + PKCE e validação estrita de redirect_uri.",
+          "assunto_revisao": "Validação de redirect_uri e mitigação de ataques no OAuth 2.0"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-006",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · PDPJ-Br",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre o uso de <strong>JSON Web Tokens (JWT)</strong> em APIs RESTful autenticadas, assinale a afirmação tecnicamente correta.</p>",
+      "general_comment_html": "<p>Um JWT assinado (JWS) tem três partes separadas por ponto — <code>Header.Payload.Signature</code> — com Header e Payload codificados em <strong>Base64URL</strong> (legíveis por qualquer pessoa que intercepte o token). A assinatura garante integridade e autenticidade, mas não confidencialidade.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Arquitetura PDPJ-Br e Desenvolvimento"],
+        "assunto": ["JWT", "APIs REST", "OpenAPI/Swagger"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O <em>Payload</em> de um JWT assinado (JWS) é automaticamente criptografado em AES-256, permitindo armazenar senhas e segredos sensíveis com segurança sem TLS.",
+          "is_correct": false,
+          "motivo_erro": "Pegadinha clássica! Base64URL é CODIFICAÇÃO, não criptografia. Qualquer pessoa com o token JWS pode decodificar o Payload em texto claro; nunca se deve colocar senhas ou segredos no payload de um JWS.",
+          "justificativa_correta": "A correta é a alternativa C: Header e Payload em JWS são apenas codificados em Base64URL, enquanto a assinatura assegura integridade e autenticidade.",
+          "assunto_revisao": "Estrutura do JWT: Base64URL vs criptografia (JWS vs JWE)"
+        },
+        {
+          "label": "B",
+          "content_html": "Um JWT é estruturado em duas partes obrigatórias (<code>Header.Payload</code>), dispensando assinatura digital quando trafegado em redes privadas.",
+          "is_correct": false,
+          "motivo_erro": "Um JWT assinado (JWS) possui TRÊS partes (Header.Payload.Signature). Aceitar tokens sem assinatura ('alg: none') é uma vulnerabilidade crítica.",
+          "justificativa_correta": "A correta é a alternativa C: o JWS é composto por Header, Payload e Signature, sendo a assinatura essencial para detectar adulterações.",
+          "assunto_revisao": "Partes do JWT e vulnerabilidade 'alg: none'"
+        },
+        {
+          "label": "C",
+          "content_html": "No formato assinado padrão (JWS), <code>Header</code> e <code>Payload</code> são codificados em Base64URL — portanto legíveis sem chave —, cabendo à assinatura garantir integridade e autenticidade das declarações (<em>claims</em>).",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Em um JWS (Header.Payload.Signature), qualquer parte pode decodificar o Base64URL do Header e do Payload; a assinatura criptográfica impede adulteração sem a chave secreta/privada do emissor.",
+          "assunto_revisao": "JSON Web Tokens (RFC 7519): JWS, claims e validação"
+        },
+        {
+          "label": "D",
+          "content_html": "A especificação OpenAPI/Swagger substitui o protocolo JWT na emissão de tokens de acesso entre cliente e servidor.",
+          "is_correct": false,
+          "motivo_erro": "OpenAPI/Swagger é uma especificação de descrição/documentação de contratos de APIs REST; ele apenas documenta esquemas de segurança (como Bearer JWT), não emite tokens.",
+          "justificativa_correta": "A correta é a alternativa C, que descreve com precisão a codificação Base64URL e o papel da assinatura no JWT.",
+          "assunto_revisao": "OpenAPI/Swagger vs mecanismos de autenticação (JWT)"
+        },
+        {
+          "label": "E",
+          "content_html": "Um JWT válido nunca pode conter data de expiração (<code>exp</code>), pois sua revogação depende exclusivamente de consulta síncrona ao banco de dados a cada requisição.",
+          "is_correct": false,
+          "motivo_erro": "A claim 'exp' (expiration time) é uma das claims registradas mais importantes do JWT justamente para limitar a validade de tokens stateless.",
+          "justificativa_correta": "A correta é a alternativa C: o JWT carrega claims como 'iss', 'sub' e 'exp' em Base64URL protegidas por assinatura.",
+          "assunto_revisao": "Claims padrão do JWT (iss, sub, aud, exp, iat)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-007",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · PDPJ-Br",
+      "support_text_html": "",
+      "statement_html": "<p>No <strong>RabbitMQ</strong> (modelo AMQP utilizado para eventos negociais na PDPJ-Br), quando um microsserviço produtor envia uma mensagem de evento negocial, qual é o papel do componente <strong>Exchange</strong>?</p>",
+      "general_comment_html": "<p>No RabbitMQ, o produtor nunca envia diretamente para a fila: ele publica em uma <strong>Exchange</strong>, que encaminha a mensagem para zero, uma ou mais <strong>Queues</strong> com base no tipo da exchange (<code>direct</code>, <code>topic</code>, <code>fanout</code>, <code>headers</code>), nos <em>bindings</em> e na <em>routing key</em>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Arquitetura PDPJ-Br e Desenvolvimento"],
+        "assunto": ["RabbitMQ", "Mensageria e Webhooks", "Eventos Negociais"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Armazenar permanentemente o banco de dados relacional do sistema judicial, substituindo o PostgreSQL.",
+          "is_correct": false,
+          "motivo_erro": "RabbitMQ é um message broker para comunicação assíncrona, não um SGBD relacional; além disso, a Exchange não armazena filas — quem armazena mensagens são as Queues.",
+          "justificativa_correta": "A correta é a alternativa B: a Exchange recebe mensagens do produtor e as roteia para Queues conforme seu tipo, bindings e routing key.",
+          "assunto_revisao": "Arquitetura AMQP no RabbitMQ (Producer, Exchange, Binding, Queue)"
+        },
+        {
+          "label": "B",
+          "content_html": "Receber mensagens publicadas pelos produtores e roteá-las para uma ou mais filas (<em>Queues</em>) de acordo com seu tipo (<em>direct, topic, fanout</em> ou <em>headers</em>), <em>bindings</em> e <em>routing key</em>.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O desacoplamento do RabbitMQ baseia-se na Exchange como roteador central: produtores publicam na Exchange e consumidores leem das Queues vinculadas via Bindings.",
+          "assunto_revisao": "Tipos de Exchange no RabbitMQ (direct, topic, fanout, headers)"
+        },
+        {
+          "label": "C",
+          "content_html": "Executar consultas SQL diretamente sobre os consumidores antes de liberar a conexão TCP.",
+          "is_correct": false,
+          "motivo_erro": "Exchanges não executam SQL nem acessam bancos dos consumidores; apenas aplicam regras de roteamento de mensagens AMQP.",
+          "justificativa_correta": "A correta é a alternativa B: a Exchange roteia mensagens dos produtores para as filas vinculadas.",
+          "assunto_revisao": "Roteamento de mensagens no RabbitMQ"
+        },
+        {
+          "label": "D",
+          "content_html": "Converter automaticamente filas assíncronas em chamadas síncronas bloqueantes via protocolo FTP.",
+          "is_correct": false,
+          "motivo_erro": "Mensageria existe justamente para desacoplamento assíncrono (AMQP) e não tem relação com FTP.",
+          "justificativa_correta": "A correta é a alternativa B: a Exchange roteia mensagens assíncronas para as Queues conforme bindings.",
+          "assunto_revisao": "Mensageria assíncrona e Webhooks na PDPJ-Br"
+        },
+        {
+          "label": "E",
+          "content_html": "Atuar como consumidor final das mensagens, impedindo que qualquer fila seja criada no broker.",
+          "is_correct": false,
+          "motivo_erro": "A Exchange não consome mensagens para processamento negocial nem substitui Queues; se não houver Queue vinculada compatível, a mensagem é descartada ou devolvida.",
+          "justificativa_correta": "A correta é a alternativa B: Exchanges encaminham mensagens para Queues, de onde os consumidores efetivamente as leem.",
+          "assunto_revisao": "Fluxo completo de mensagens no RabbitMQ"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-008",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Observabilidade",
+      "support_text_html": "",
+      "statement_html": "<p>Na pilha de busca, indexação e análise de logs conhecida como <strong>ELK Stack</strong> (Elasticsearch, Logstash e Kibana), qual associação descreve corretamente a função principal de cada ferramenta?</p>",
+      "general_comment_html": "<p><strong>Logstash</strong> realiza ingestão, filtragem e transformação de dados; <strong>Elasticsearch</strong> atua como motor distribuído de indexação e busca; <strong>Kibana</strong> provê interface visual de exploração, gráficos e dashboards.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Arquitetura PDPJ-Br e Desenvolvimento"],
+        "assunto": ["ELK Stack", "Elasticsearch", "Logstash", "Kibana"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Kibana indexa documentos JSON; Elasticsearch coleta e transforma logs; Logstash exibe dashboards gráficos.",
+          "is_correct": false,
+          "motivo_erro": "As três funções foram trocadas entre si! Elasticsearch indexa/busca, Logstash coleta/transforma e Kibana exibe dashboards.",
+          "justificativa_correta": "A correta é a alternativa E: Logstash (ingestão/transformação), Elasticsearch (indexação/busca) e Kibana (visualização/dashboards).",
+          "assunto_revisao": "Papel de cada componente da pilha ELK"
+        },
+        {
+          "label": "B",
+          "content_html": "Elasticsearch é o orquestrador de contêineres; Logstash é o servidor web; Kibana é o banco relacional.",
+          "is_correct": false,
+          "motivo_erro": "Nenhuma das ferramentas da pilha ELK é orquestrador de contêineres (papel do Kubernetes) ou banco relacional.",
+          "justificativa_correta": "A correta é a alternativa E, que define corretamente Logstash, Elasticsearch e Kibana.",
+          "assunto_revisao": "Stack ELK vs infraestrutura de contêineres"
+        },
+        {
+          "label": "C",
+          "content_html": "Logstash substitui o Elasticsearch na busca distribuída, enquanto o Kibana substitui o RabbitMQ.",
+          "is_correct": false,
+          "motivo_erro": "Logstash é pipeline de ingestão/ETL de eventos, não motor de busca; Kibana é interface visual de análise, não message broker.",
+          "justificativa_correta": "A correta é a alternativa E: os três componentes são complementares no pipeline de logs e busca.",
+          "assunto_revisao": "Pipeline de dados na pilha ELK"
+        },
+        {
+          "label": "D",
+          "content_html": "Elasticsearch atua exclusivamente como antivírus de endpoint, Logstash como firewall e Kibana como proxy reverso.",
+          "is_correct": false,
+          "motivo_erro": "Embora a pilha ELK possa apoiar soluções de SIEM, seus componentes não são antivírus, firewall ou proxy reverso.",
+          "justificativa_correta": "A correta é a alternativa E: coleta/transformação (Logstash), indexação/busca (Elasticsearch) e visualização (Kibana).",
+          "assunto_revisao": "Arquitetura da stack ELK"
+        },
+        {
+          "label": "E",
+          "content_html": "Logstash coleta, filtra e transforma dados de múltiplas fontes; Elasticsearch armazena, indexa e realiza buscas distribuídas; Kibana fornece visualização e dashboards.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O fluxo clássico da pilha ELK é: fontes → Logstash (pipeline de ingestão/parsing) → Elasticsearch (armazenamento e busca full-text/analítica) → Kibana (dashboards e investigação).",
+          "assunto_revisao": "Elasticsearch, Logstash e Kibana (ELK)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-009",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Contêineres / Nuvem",
+      "support_text_html": "",
+      "statement_html": "<p>Em um ambiente de clusters gerenciado com <strong>Docker, Kubernetes e Rancher</strong>, qual afirmação descreve corretamente o conceito de <strong>Pod</strong> e de <strong>Service</strong> no Kubernetes?</p>",
+      "general_comment_html": "<p>No Kubernetes, o <strong>Pod</strong> é a menor unidade implantável (um ou mais contêineres compartilhando namespace de rede e volumes), enquanto o <strong>Service</strong> fornece um ponto de acesso/IP estável e balanceamento para um conjunto dinâmico de Pods (que são efêmeros).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Arquitetura PDPJ-Br e Desenvolvimento", "Nuvem Computacional"],
+        "assunto": ["Kubernetes", "Docker", "Rancher"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Um Pod representa obrigatoriamente um servidor físico dedicado, enquanto um Service equivale a uma imagem Docker imutável.",
+          "is_correct": false,
+          "motivo_erro": "Servidor físico/virtual no Kubernetes é um Node (nó), não um Pod. E Service é abstração de rede/descoberta, não imagem de contêiner.",
+          "justificativa_correta": "A correta é a alternativa B: Pod é a menor unidade implantável (contêineres que compartilham rede/armazenamento) e Service oferece endpoint estável para Pods efêmeros.",
+          "assunto_revisao": "Objetos fundamentais do Kubernetes: Node, Pod, Deployment e Service"
+        },
+        {
+          "label": "B",
+          "content_html": "O Pod é a menor unidade implantável no Kubernetes (abrigando um ou mais contêineres que compartilham rede e volumes), e o Service expõe um conjunto dinâmico de Pods sob um endpoint estável.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Como Pods são efêmeros e trocam de IP ao serem recriados, o Service (via selectors/labels) abstrai o acesso estável e distribui o tráfego entre os Pods saudáveis.",
+          "assunto_revisao": "Arquitetura Kubernetes: Pods, Services e Labels/Selectors"
+        },
+        {
+          "label": "C",
+          "content_html": "Pods possuem IPs permanentes que nunca mudam mesmo após destruição e recriação, tornando o recurso Service dispensável em clusters produtivos.",
+          "is_correct": false,
+          "motivo_erro": "Pods são efêmeros: quando um Pod morre e um Deployment cria outro substituto, o novo Pod recebe um novo IP. Por isso o Service é fundamental.",
+          "justificativa_correta": "A correta é a alternativa B: exatamente pela efemeridade dos Pods é que o Service provê IP/DNS estável.",
+          "assunto_revisao": "Ciclo de vida de Pods e abstração de rede via Service"
+        },
+        {
+          "label": "D",
+          "content_html": "O Rancher substitui o kernel do Linux para executar contêineres sem precisar de nenhum cluster Kubernetes.",
+          "is_correct": false,
+          "motivo_erro": "Rancher é uma plataforma de gerenciamento centralizado de múltiplos clusters Kubernetes (provisioning, RBAC, monitoramento), não um substituto de kernel ou de runtime de contêineres.",
+          "justificativa_correta": "A correta é a alternativa B, que conceitua corretamente Pod e Service no Kubernetes.",
+          "assunto_revisao": "Papel do Rancher no gerenciamento de clusters Kubernetes"
+        },
+        {
+          "label": "E",
+          "content_html": "Um Pod só pode conter exatamente um único contêiner, sendo tecnicamente impossível executar contêineres auxiliares (<em>sidecars</em>) no mesmo Pod.",
+          "is_correct": false,
+          "motivo_erro": "Embora o caso mais comum seja 1 contêiner por Pod, o Kubernetes permite múltiplos contêineres fortemente acoplados (como sidecars de log/proxy) compartilhando localhost e volumes no mesmo Pod.",
+          "justificativa_correta": "A correta é a alternativa B: um Pod comporta um ou mais contêineres compartilhando contexto de rede e volumes.",
+          "assunto_revisao": "Padrão Sidecar e Pods multi-contêiner no Kubernetes"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-010",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Infraestrutura de TI",
+      "support_text_html": "",
+      "statement_html": "<p>Um técnico de TI recebeu o bloco IPv4 <code>10.23.4.0/26</code> para configurar uma sub-rede de estações em uma Vara do Trabalho. Considerando o endereçamento <strong>CIDR</strong>, quais são, respectivamente, a <strong>máscara de sub-rede</strong> em notação decimal pontuada, o número máximo de <strong>endereços utilizáveis para hosts</strong> e o <strong>endereço de broadcast</strong> dessa sub-rede?</p>",
+      "general_comment_html": "<p>Um prefixo <code>/26</code> deixa <code>32 − 26 = 6</code> bits para host: <code>2⁶ = 64</code> endereços totais (<code>.0</code> a <code>.63</code>). Subtraindo rede (<code>.0</code>) e broadcast (<code>.63</code>), restam <strong>62 hosts válidos</strong>. No último octeto, 2 bits ligados (<code>11000000₂</code>) = <code>128 + 64 = 192</code> → máscara <code>255.255.255.192</code>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Infraestrutura de TI e Redes"],
+        "assunto": ["IPv4 e CIDR", "Cálculo de Sub-redes", "TCP/IP"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<code>255.255.255.128</code> · 126 hosts · <code>10.23.4.127</code>",
+          "is_correct": false,
+          "motivo_erro": "Esses valores correspondem a um prefixo /25 (7 bits de host: 2⁷−2 = 126), e não a /26.",
+          "justificativa_correta": "A correta é a alternativa C: /26 tem máscara 255.255.255.192, 62 hosts utilizáveis e broadcast 10.23.4.63.",
+          "assunto_revisao": "Tabela de máscaras CIDR (/24 a /30)"
+        },
+        {
+          "label": "B",
+          "content_html": "<code>255.255.255.192</code> · 64 hosts · <code>10.23.4.64</code>",
+          "is_correct": false,
+          "motivo_erro": "Você acertou a máscara, mas esqueceu de descontar os 2 endereços reservados (rede .0 e broadcast .63): 64 é o total de IPs, não de hosts utilizáveis. Além disso, .64 já é o endereço da próxima sub-rede.",
+          "justificativa_correta": "A correta é a alternativa C: 2⁶ − 2 = 62 hosts utilizáveis (.1 a .62) e broadcast em 10.23.4.63.",
+          "assunto_revisao": "Endereços reservados (rede e broadcast) em sub-redes IPv4"
+        },
+        {
+          "label": "C",
+          "content_html": "<code>255.255.255.192</code> · 62 hosts · <code>10.23.4.63</code>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! /26 usa 2 bits do último octeto (128 + 64 = 192 → 255.255.255.192), gerando blocos de 64 IPs (0 a 63): rede 10.23.4.0, hosts .1 a .62 (62 utilizáveis) e broadcast 10.23.4.63.",
+          "assunto_revisao": "Sub-redes IPv4 e notação CIDR"
+        },
+        {
+          "label": "D",
+          "content_html": "<code>255.255.255.224</code> · 30 hosts · <code>10.23.4.31</code>",
+          "is_correct": false,
+          "motivo_erro": "Esses valores correspondem a um prefixo /27 (5 bits de host: 2⁵−2 = 30), e não a /26.",
+          "justificativa_correta": "A correta é a alternativa C: /26 possui 6 bits de host (62 utilizáveis) e máscara 255.255.255.192.",
+          "assunto_revisao": "Conversão de prefixo CIDR para máscara decimal"
+        },
+        {
+          "label": "E",
+          "content_html": "<code>255.255.255.192</code> · 62 hosts · <code>10.23.4.255</code>",
+          "is_correct": false,
+          "motivo_erro": "10.23.4.255 seria o broadcast apenas de uma rede /24 (ou da quarta sub-rede /26, que vai de .192 a .255). Na primeira sub-rede (.0/26), o broadcast é .63.",
+          "justificativa_correta": "A correta é a alternativa C: o intervalo de 10.23.4.0/26 termina no endereço de broadcast 10.23.4.63.",
+          "assunto_revisao": "Cálculo de endereço de rede e broadcast em CIDR"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-011",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Infraestrutura de TI",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre segmentação lógica com <strong>VLAN (IEEE 802.1Q)</strong> e meios físicos de <strong>fibra óptica</strong> em redes corporativas, assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>O padrão <strong>IEEE 802.1Q</strong> insere uma tag de <strong>4 bytes</strong> no quadro Ethernet contendo um campo <strong>VID de 12 bits</strong> (até 4.094 VLANs utilizáveis). Fibras <strong>monomodo</strong> têm núcleo estreito (~9 µm), menor dispersão modal e atingem distâncias muito maiores que as <strong>multimodo</strong> (~50/62,5 µm).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Infraestrutura de TI e Redes"],
+        "assunto": ["VLAN (IEEE 802.1Q)", "Fibras Ópticas", "Switches e Camada 2"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O padrão IEEE 802.1Q opera na camada 4 (Transporte), inserindo uma tag no cabeçalho TCP para separar domínios de colisão.",
+          "is_correct": false,
+          "motivo_erro": "VLAN 802.1Q opera na camada 2 (Enlace) sobre quadros Ethernet e separa domínios de BROADCAST (não de transporte TCP).",
+          "justificativa_correta": "A correta é a alternativa D: 802.1Q marca quadros Ethernet com 4 bytes (VID de 12 bits) e fibra monomodo alcança maiores distâncias que multimodo.",
+          "assunto_revisao": "Funcionamento de VLANs na camada 2 (IEEE 802.1Q)"
+        },
+        {
+          "label": "B",
+          "content_html": "Fibras ópticas multimodo possuem núcleo menor que as monomodo e, por isso, são preferidas para enlaces de longa distância entre cidades (dezenas de quilômetros).",
+          "is_correct": false,
+          "motivo_erro": "Os conceitos foram invertidos! A fibra MONOMODO tem núcleo estreito (~9 µm) e é a indicada para longas distâncias; a MULTIMODO tem núcleo mais largo (50/62,5 µm) e sofre maior dispersão modal, sendo usada em curtas distâncias (backbones internos/datacenters).",
+          "justificativa_correta": "A correta é a alternativa D: fibra monomodo tem núcleo menor e menor dispersão, atingindo maiores distâncias.",
+          "assunto_revisao": "Fibra óptica monomodo vs multimodo"
+        },
+        {
+          "label": "C",
+          "content_html": "Duas estações em VLANs diferentes conectadas ao mesmo switch camada 2 conseguem trocar pacotes IP diretamente sem qualquer elemento de roteamento de camada 3.",
+          "is_correct": false,
+          "motivo_erro": "Cada VLAN corresponde a um domínio de broadcast (e geralmente sub-rede IP) isolado; a comunicação entre VLANs distintas exige roteamento em camada 3 (roteador ou switch L3).",
+          "justificativa_correta": "A correta é a alternativa D: VLANs segmentam domínios de broadcast na camada 2 via tag 802.1Q.",
+          "assunto_revisao": "Isolamento de VLANs e roteamento Inter-VLAN"
+        },
+        {
+          "label": "D",
+          "content_html": "O padrão IEEE 802.1Q adiciona uma tag de 4 bytes ao quadro Ethernet (com identificador VID de 12 bits) para trafegar múltiplas VLANs em enlaces <em>trunk</em>, enquanto a fibra óptica monomodo possui núcleo menor e atinge distâncias superiores às da multimodo.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A tag 802.1Q (32 bits = 4 bytes) traz TPID (0x8100), PCP, DEI e VID (12 bits = 4.094 VLANs utilizáveis). E a fibra monomodo reduz a dispersão modal pelo núcleo fino, alcançando dezenas de km.",
+          "assunto_revisao": "IEEE 802.1Q (estrutura da tag) e fibras ópticas"
+        },
+        {
+          "label": "E",
+          "content_html": "Em switches configurados com IEEE 802.1Q, um hub camada 1 pode substituir integralmente o switch mantendo o isolamento lógico entre VLANs.",
+          "is_correct": false,
+          "motivo_erro": "Hubs operam na camada 1 repetindo sinais elétricos para todas as portas no mesmo domínio de colisão e broadcast; eles não entendem quadros Ethernet nem tags 802.1Q.",
+          "justificativa_correta": "A correta é a alternativa D: VLANs dependem de switches inteligentes de camada 2/3 com suporte a 802.1Q.",
+          "assunto_revisao": "Diferença entre hub, bridge, switch e roteador"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-012",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Redes Sem Fio",
+      "support_text_html": "",
+      "statement_html": "<p>Ao modernizar a rede sem fio corporativa para o padrão <strong>IEEE 802.11ax (Wi-Fi 6 / Wi-Fi 6E)</strong> com segurança <strong>WPA3</strong>, assinale a alternativa que apresenta uma característica correta dessas tecnologias.</p>",
+      "general_comment_html": "<p>O <strong>Wi-Fi 6 (802.11ax)</strong> introduziu <strong>OFDMA</strong> e <em>Target Wake Time (TWT)</em> em 2,4 e 5 GHz, e o <strong>Wi-Fi 6E</strong> estendeu o 802.11ax para a faixa de <strong>6 GHz</strong>. O <strong>WPA3-Personal</strong> substituiu o PSK pelo protocolo <strong>SAE</strong> (<em>Simultaneous Authentication of Equals</em>), oferecendo <em>Forward Secrecy</em> e resistência a ataques de dicionário offline.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Infraestrutura de TI e Redes", "Segurança da Informação"],
+        "assunto": ["Wi-Fi 6 e 6E (802.11ax)", "WPA3", "Redes Sem Fio"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O Wi-Fi 6E amplia a operação do padrão IEEE 802.11ax para a faixa de 6 GHz, e o WPA3-Personal adota o protocolo SAE (<em>Simultaneous Authentication of Equals</em>) para mitigar ataques de dicionário offline.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O 'E' em Wi-Fi 6E refere-se à extensão para o espectro de 6 GHz (menos congestionado), e o WPA3-Personal substitui o handshake 4-way PSK vulnerável a captura offline pelo handshake SAE (Dragonfly) com Forward Secrecy.",
+          "assunto_revisao": "IEEE 802.11ax (Wi-Fi 6/6E) e segurança WPA3"
+        },
+        {
+          "label": "B",
+          "content_html": "O Wi-Fi 6 opera exclusivamente na faixa de 2,4 GHz e aboliu o uso de múltiplas antenas (MU-MIMO).",
+          "is_correct": false,
+          "motivo_erro": "O Wi-Fi 6 (802.11ax) opera em 2,4 GHz e 5 GHz (e 6 GHz no 6E) e aprimorou o MU-MIMO (suportando tanto downlink quanto uplink) junto com OFDMA.",
+          "justificativa_correta": "A correta é a alternativa A: Wi-Fi 6E estende o 802.11ax para 6 GHz e WPA3-Personal usa SAE.",
+          "assunto_revisao": "Recursos do padrão IEEE 802.11ax (OFDMA, MU-MIMO, TWT)"
+        },
+        {
+          "label": "C",
+          "content_html": "O WPA3 restaurou o uso da cifra RC4 e do protocolo TKIP do antigo WEP/WPA para garantir compatibilidade com placas antigas.",
+          "is_correct": false,
+          "motivo_erro": "RC4 e TKIP são obsoletos e inseguros (associados a WEP e WPA legado). O WPA3 exige criptografia moderna baseada em AES (CCMP/GCMP) e Protected Management Frames (PMF).",
+          "justificativa_correta": "A correta é a alternativa A: WPA3 elimina algoritmos legados inseguros e introduz SAE.",
+          "assunto_revisao": "Evolução da segurança Wi-Fi: WEP → WPA → WPA2 → WPA3"
+        },
+        {
+          "label": "D",
+          "content_html": "O WPA2-Enterprise e o WPA3-Enterprise dispensam servidores AAA/RADIUS, utilizando sempre a mesma senha compartilhada para todos os servidores do tribunal.",
+          "is_correct": false,
+          "motivo_erro": "Senha compartilhada única é característica dos modos PERSONAL (PSK/SAE). Os modos ENTERPRISE usam autenticação individual baseada em IEEE 802.1X / EAP integrada a um servidor RADIUS (AAA).",
+          "justificativa_correta": "A correta é a alternativa A; os modos Enterprise dependem de 802.1X/EAP e servidor AAA/RADIUS.",
+          "assunto_revisao": "WPA2/WPA3 Personal vs Enterprise (802.1X, EAP e RADIUS)"
+        },
+        {
+          "label": "E",
+          "content_html": "O Wi-Fi 6E substitui o cabeamento óptico de backbone entre prédios por operar com alcance superior a 10 km em 6 GHz.",
+          "is_correct": false,
+          "motivo_erro": "Frequências mais altas (como 6 GHz) oferecem maior largura de banda e menos interferência, mas têm MENOR alcance e menor penetração em obstáculos físicos.",
+          "justificativa_correta": "A correta é a alternativa A: a faixa de 6 GHz no Wi-Fi 6E destina-se a alta densidade e baixa interferência em ambientes locais.",
+          "assunto_revisao": "Propagação e espectro em redes Wi-Fi (2,4 GHz vs 5 GHz vs 6 GHz)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-013",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Infraestrutura / Segurança",
+      "support_text_html": "",
+      "statement_html": "<p>Para interligar de forma criptografada a sede do TRT-23 em Cuiabá a uma unidade do interior por meio de uma VPN <em>site-to-site</em> utilizando o framework <strong>IPsec</strong>, qual combinação de <strong>protocolo</strong> e <strong>modo de operação</strong> garante confidencialidade (criptografia) e protege integralmente o pacote IP original (incluindo seu cabeçalho IP interno)?</p>",
+      "general_comment_html": "<p>No IPsec: <strong>ESP</strong> (<em>Encapsulating Security Payload</em>) fornece confidencialidade (criptografia) + integridade/autenticação, ao passo que <strong>AH</strong> (<em>Authentication Header</em>) NÃO criptografa. No <strong>modo Túnel</strong>, o pacote IP inteiro (cabeçalho + payload) é encapsulado em um novo pacote IP — padrão em VPNs gateway-a-gateway.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Infraestrutura de TI e Redes", "Segurança da Informação"],
+        "assunto": ["IPsec", "VPN", "NAT e AAA"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Protocolo AH (<em>Authentication Header</em>) em modo Transporte.",
+          "is_correct": false,
+          "motivo_erro": "Dois erros: AH não oferece confidencialidade (não criptografa os dados) e o modo Transporte não encapsula o cabeçalho IP original (é voltado a comunicação host-a-host).",
+          "justificativa_correta": "A correta é a alternativa B: ESP (criptografia + integridade) em modo Túnel (encapsula o pacote IP completo entre gateways).",
+          "assunto_revisao": "IPsec: protocolos AH vs ESP e modos Transporte vs Túnel"
+        },
+        {
+          "label": "B",
+          "content_html": "Protocolo ESP (<em>Encapsulating Security Payload</em>) em modo Túnel.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O ESP garante criptografia (confidencialidade) além de integridade/autenticação, e o modo Túnel encapsula todo o pacote IP original dentro de um novo cabeçalho IP, ocultando o endereçamento interno na VPN site-to-site.",
+          "assunto_revisao": "Framework IPsec (ESP, AH, IKE, modo Túnel e modo Transporte)"
+        },
+        {
+          "label": "C",
+          "content_html": "Protocolo AH (<em>Authentication Header</em>) em modo Túnel.",
+          "is_correct": false,
+          "motivo_erro": "Embora o modo Túnel encapsule o pacote IP original, o protocolo AH provê apenas integridade e autenticação — ele NÃO provê criptografia (confidencialidade).",
+          "justificativa_correta": "A correta é a alternativa B: para confidencialidade no IPsec é obrigatório o protocolo ESP.",
+          "assunto_revisao": "Diferença de serviços de segurança entre AH e ESP no IPsec"
+        },
+        {
+          "label": "D",
+          "content_html": "Protocolo ESP em modo Transporte.",
+          "is_correct": false,
+          "motivo_erro": "O modo Transporte criptografa apenas a carga útil (payload), mantendo exposto o cabeçalho IP original. Para proteger o pacote IP integralmente em VPN site-to-site entre gateways, usa-se o modo Túnel.",
+          "justificativa_correta": "A correta é a alternativa B: ESP em modo Túnel protege tanto o cabeçalho IP original quanto o payload.",
+          "assunto_revisao": "IPsec modo Túnel vs modo Transporte"
+        },
+        {
+          "label": "E",
+          "content_html": "Protocolo NAT estático sem encapsulamento criptográfico.",
+          "is_correct": false,
+          "motivo_erro": "NAT traduz endereços IP (privado ↔ público), mas não criptografa nem autentica o tráfego na rede.",
+          "justificativa_correta": "A correta é a alternativa B: a proteção criptográfica em camada de rede na VPN site-to-site é provida pelo IPsec ESP em modo Túnel.",
+          "assunto_revisao": "NAT vs VPN IPsec"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-014",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Nuvem Computacional",
+      "support_text_html": "",
+      "statement_html": "<p>Considerando os modelos de serviço em <strong>Computação na Nuvem</strong> (IaaS, PaaS e SaaS) e o modelo de responsabilidade compartilhada, assinale a alternativa que caracteriza corretamente o modelo <strong>PaaS (Platform as a Service)</strong>.</p>",
+      "general_comment_html": "<p>No <strong>PaaS</strong>, o provedor gerencia infraestrutura física, rede, servidores, virtualização, sistema operacional e runtime/middleware; o cliente foca no desenvolvimento, deploy e gestão das suas <strong>aplicações e dados</strong>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Nuvem Computacional"],
+        "assunto": ["Modelos IaaS, PaaS e SaaS", "Arquitetura em Nuvem"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O cliente é responsável por instalar, atualizar e aplicar patches diretamente no sistema operacional e no hypervisor das máquinas virtuais.",
+          "is_correct": false,
+          "motivo_erro": "Gerenciar sistema operacional da VM é responsabilidade do cliente no modelo IaaS (e o hypervisor fica com o provedor mesmo em IaaS). Em PaaS, o SO já é gerenciado pelo provedor.",
+          "justificativa_correta": "A correta é a alternativa C: no PaaS, o provedor abstrai infraestrutura, SO e runtime, deixando aplicações e dados sob responsabilidade do cliente.",
+          "assunto_revisao": "Matriz de responsabilidade compartilhada (On-Premises, IaaS, PaaS, SaaS)"
+        },
+        {
+          "label": "B",
+          "content_html": "O cliente consome um software pronto pelo navegador sem desenvolver nem implantar código-fonte próprio, gerenciando apenas usuários e dados.",
+          "is_correct": false,
+          "motivo_erro": "Essa é a definição exata de SaaS (Software as a Service), como e-mail corporativo ou suítes de escritório em nuvem.",
+          "justificativa_correta": "A correta é a alternativa C: no PaaS o cliente desenvolve/implanta suas aplicações sobre uma plataforma gerenciada pelo provedor.",
+          "assunto_revisao": "Diferença entre PaaS e SaaS"
+        },
+        {
+          "label": "C",
+          "content_html": "O provedor gerencia a infraestrutura subjacente, o sistema operacional e o ambiente de execução (<em>runtime</em>), cabendo ao cliente gerenciar principalmente suas aplicações implantadas e seus dados.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O PaaS entrega uma plataforma pronta para desenvolvimento e hospedagem de aplicações (com runtime, escalonamento e SO gerenciados), reduzindo esforço operacional de infraestrutura.",
+          "assunto_revisao": "PaaS — características e responsabilidades"
+        },
+        {
+          "label": "D",
+          "content_html": "O modelo PaaS só existe em nuvens privadas locais, não podendo ser ofertado em nuvens públicas.",
+          "is_correct": false,
+          "motivo_erro": "IaaS, PaaS e SaaS são modelos de SERVIÇO independentes do modelo de IMPLANTAÇÃO (nuvem pública, privada ou híbrida).",
+          "justificativa_correta": "A correta é a alternativa C: PaaS é amplamente ofertado em nuvens públicas e privadas.",
+          "assunto_revisao": "Modelos de serviço vs modelos de implantação em nuvem (NIST)"
+        },
+        {
+          "label": "E",
+          "content_html": "No PaaS, o cliente adquire a propriedade física dos servidores no datacenter do provedor e realiza manutenção de hardware.",
+          "is_correct": false,
+          "motivo_erro": "Hardware físico e manutenção de datacenter pertencem ao provedor em todos os modelos de nuvem pública (IaaS, PaaS e SaaS).",
+          "justificativa_correta": "A correta é a alternativa C: no PaaS o cliente foca em aplicações e dados, sem gerenciar hardware nem SO.",
+          "assunto_revisao": "Fundamentos de computação em nuvem"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-015",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Backup e Continuidade",
+      "support_text_html": "",
+      "statement_html": "<p>Para proteger os bancos de dados do TRT-23 contra ataques de <strong>ransomware</strong> e falhas físicas no datacenter, a equipe definiu uma política baseada na <strong>estratégia 3-2-1</strong> combinada com <strong>backup imutável</strong> e comparou backups <strong>incremental</strong> e <strong>diferencial</strong>. Assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>Regra <strong>3-2-1</strong>: 3 cópias (produção + 2 backups), em 2 mídias/armazenamentos distintos, sendo 1 cópia <em>offsite</em>. O <strong>backup imutável (WORM)</strong> impede alteração/exclusão até o fim da retenção. Para restaurar: <strong>diferencial</strong> exige apenas o último completo + último diferencial; <strong>incremental</strong> exige o último completo + toda a cadeia de incrementais subsequentes.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Backup, Recuperação e Continuidade"],
+        "assunto": ["Estratégia 3-2-1", "Backup Imutável", "Backup Incremental e Diferencial"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Na estratégia 3-2-1, mantêm-se 3 cópias em 2 mídias/armazenamentos diferentes, com 1 cópia fora do local principal; além disso, o backup imutável impede modificação ou exclusão dos dados durante o período de retenção.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A regra 3-2-1 mitiga perda simultânea por desastre local ou falha de mídia, e a imutabilidade (WORM/Object Lock) impede que um ransomware — mesmo com credenciais elevadas — criptografe ou apague os backups.",
+          "assunto_revisao": "Regra 3-2-1 e backup imutável contra ransomware"
+        },
+        {
+          "label": "B",
+          "content_html": "O backup incremental exige apenas o último backup completo e o último backup incremental para restaurar integralmente o servidor.",
+          "is_correct": false,
+          "motivo_erro": "Você trocou incremental por DIFERENCIAL! O backup incremental exige o último completo MAIS todos os incrementais intermediários na ordem correta; o diferencial é que precisa apenas do último completo + último diferencial.",
+          "justificativa_correta": "A correta é a alternativa A: descreve exatamente a regra 3-2-1 e o backup imutável.",
+          "assunto_revisao": "Restauração em backup incremental vs diferencial"
+        },
+        {
+          "label": "C",
+          "content_html": "O backup diferencial copia apenas os arquivos modificados desde o último backup diferencial anterior, gerando conjuntos cada vez menores ao longo da semana.",
+          "is_correct": false,
+          "motivo_erro": "O backup diferencial copia tudo o que mudou desde o último backup COMPLETO, portanto cresce cumulativamente ao longo dos dias até o próximo completo. Quem copia apenas desde o último backup anterior é o incremental.",
+          "justificativa_correta": "A correta é a alternativa A; o comportamento descrito na C pertence ao backup incremental (não diferencial).",
+          "assunto_revisao": "Diferença entre backup completo, incremental e diferencial"
+        },
+        {
+          "label": "D",
+          "content_html": "A estratégia 3-2-1 significa realizar 3 backups completos por dia, manter retenção máxima de 2 dias e guardar 1 único arquivo na mesma máquina de produção.",
+          "is_correct": false,
+          "motivo_erro": "Os números 3-2-1 não se referem a frequência diária nem a retenção em dias, e guardar cópia única na própria máquina de produção viola o princípio de cópia offsite.",
+          "justificativa_correta": "A correta é a alternativa A: 3 cópias dos dados, 2 tipos de mídia/armazenamento, 1 cópia externa (offsite).",
+          "assunto_revisao": "Conceito da estratégia de backup 3-2-1"
+        },
+        {
+          "label": "E",
+          "content_html": "A replicação síncrona entre servidores substitui completamente o backup imutável contra ransomware, pois impede que arquivos criptografados sejam replicados.",
+          "is_correct": false,
+          "motivo_erro": "Erro gravíssimo muito cobrado em prova! Replicação síncrona provê alta disponibilidade, mas replica imediatamente também exclusões acidentais e arquivos criptografados por ransomware; ela NÃO substitui backup imutável.",
+          "justificativa_correta": "A correta é a alternativa A: somente backups isolados/imutáveis com pontos no tempo protegem contra corrupção lógica e ransomware.",
+          "assunto_revisao": "Replicação / Alta disponibilidade vs Backup contra ransomware"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-016",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Continuidade de Serviços",
+      "support_text_html": "<p><strong>Cenário de continuidade de negócios (PJe / Sistemas Críticos):</strong></p><ul><li>O plano de continuidade estabelece que, em caso de falha grave no datacenter principal, o sistema deve voltar a operar em no máximo <strong>2 horas</strong>.</li><li>Além disso, a perda máxima admissível de transações registradas antes da falha é de <strong>15 minutos</strong>.</li></ul>",
+      "statement_html": "<p>No cenário descrito, os parâmetros de <strong>2 horas</strong> e <strong>15 minutos</strong> correspondem, respectivamente, a:</p>",
+      "general_comment_html": "<p><strong>RTO (Recovery Time Objective)</strong> = tempo máximo tolerável para restaurar o serviço após a falha (2 horas). <strong>RPO (Recovery Point Objective)</strong> = janela máxima de perda de dados medida no passado antes da falha (15 minutos).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Backup, Recuperação e Continuidade"],
+        "assunto": ["RTO e RPO", "Recuperação de Desastres", "Continuidade de Serviços"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "RPO e RTO.",
+          "is_correct": false,
+          "motivo_erro": "Você inverteu os conceitos! 'Tempo para voltar a operar' (2 horas) é RTO (Time); 'perda máxima de dados' (15 minutos) é RPO (Point).",
+          "justificativa_correta": "A correta é a alternativa D: RTO = 2 horas (tempo de recuperação) e RPO = 15 minutos (ponto de recuperação / perda máxima de dados).",
+          "assunto_revisao": "Distinção entre RTO (Time) e RPO (Point)"
+        },
+        {
+          "label": "B",
+          "content_html": "MTBF e MTTR.",
+          "is_correct": false,
+          "motivo_erro": "MTBF é tempo médio entre falhas e MTTR é tempo médio de reparo (métricas de confiabilidade/manutenibilidade, não metas de continuidade para perda de dados).",
+          "justificativa_correta": "A correta é a alternativa D: RTO (2 horas) e RPO (15 minutos).",
+          "assunto_revisao": "Métricas de continuidade (RTO/RPO) vs confiabilidade (MTBF/MTTR)"
+        },
+        {
+          "label": "C",
+          "content_html": "SLA e Deduplicação.",
+          "is_correct": false,
+          "motivo_erro": "SLA é acordo de nível de serviço amplo e deduplicação é técnica de redução de blocos redundantes em armazenamento/backup.",
+          "justificativa_correta": "A correta é a alternativa D: RTO (tempo máximo de parada) e RPO (perda máxima de dados).",
+          "assunto_revisao": "Terminologia de recuperação de desastres"
+        },
+        {
+          "label": "D",
+          "content_html": "RTO e RPO.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! RTO (Recovery Time Objective) define o prazo máximo para restabelecer o serviço (2h), e RPO (Recovery Point Objective) define a perda máxima aceitável de dados (15min), orientando a frequência de backups/replicação.",
+          "assunto_revisao": "Objetivos de recuperação de desastres: RTO e RPO"
+        },
+        {
+          "label": "E",
+          "content_html": "WORM e Retenção.",
+          "is_correct": false,
+          "motivo_erro": "WORM (Write Once Read Many) refere-se à imutabilidade de mídia/backup e Retenção define por quanto tempo as cópias são guardadas.",
+          "justificativa_correta": "A correta é a alternativa D: RTO (2 horas) e RPO (15 minutos).",
+          "assunto_revisao": "Conceitos de continuidade de serviços de TI"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-017",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Segurança da Informação",
+      "support_text_html": "",
+      "statement_html": "<p>Em relação à revisão <strong>ABNT NBR ISO/IEC 27002:2022</strong> (que também atualizou o Anexo A da ISO/IEC 27001:2022), os controles de segurança da informação foram reorganizados em:</p>",
+      "general_comment_html": "<p>A <strong>ISO/IEC 27002:2022</strong> consolidou os antigos 114 controles distribuídos em 14 seções (versão 2013) em <strong>93 controles</strong> organizados em <strong>4 temas</strong>: Organizacionais (37), Pessoas (8), Físicos (14) e Tecnológicos (34).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Segurança da Informação"],
+        "assunto": ["ISO/IEC 27001:2022 e 27002:2022", "Normas de Segurança"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "114 controles distribuídos em 14 seções temáticas fixas.",
+          "is_correct": false,
+          "motivo_erro": "Essa era a estrutura da versão ANTERIOR (ISO/IEC 27002:2013)! A edição 2022 reduziu/consolidou para 93 controles em 4 temas.",
+          "justificativa_correta": "A correta é a alternativa B: 93 controles agrupados em 4 temas (Organizacionais, Pessoas, Físicos e Tecnológicos).",
+          "assunto_revisao": "Mudanças da ISO/IEC 27002:2013 para a versão 2022"
+        },
+        {
+          "label": "B",
+          "content_html": "93 controles agrupados em 4 temas: Organizacionais, Pessoas, Físicos e Tecnológicos.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A ABNT NBR ISO/IEC 27002:2022 reorganizou os controles em 93 itens divididos em 4 grandes temas (Organizacionais, Pessoas, Físicos e Tecnológicos), com atributos (como tipo de controle e propriedades de segurança) para facilitar filtragem.",
+          "assunto_revisao": "Estrutura da ABNT NBR ISO/IEC 27002:2022 e Anexo A da 27001:2022"
+        },
+        {
+          "label": "C",
+          "content_html": "18 controles obrigatórios divididos em 3 grupos de implementação (IG1, IG2 e IG3).",
+          "is_correct": false,
+          "motivo_erro": "18 controles e grupos IG1/IG2/IG3 pertencem ao CIS Controls v8 / v8.1, não à ISO/IEC 27002:2022!",
+          "justificativa_correta": "A correta é a alternativa B: a ISO/IEC 27002:2022 tem 93 controles em 4 temas (Organizacionais, Pessoas, Físicos e Tecnológicos).",
+          "assunto_revisao": "Diferença entre ISO/IEC 27002:2022 e CIS Controls v8.1"
+        },
+        {
+          "label": "D",
+          "content_html": "5 funções sequenciais: Identificar, Proteger, Detectar, Responder e Recuperar.",
+          "is_correct": false,
+          "motivo_erro": "Essas são as funções núcleo do NIST Cybersecurity Framework (CSF — que na versão 2.0 incluiu ainda 'Govern'), não a estrutura de temas da ISO/IEC 27002:2022.",
+          "justificativa_correta": "A correta é a alternativa B: 93 controles em 4 temas na ISO/IEC 27002:2022.",
+          "assunto_revisao": "ISO/IEC 27002:2022 vs frameworks de cibersegurança"
+        },
+        {
+          "label": "E",
+          "content_html": "3 pilares exclusivamente técnicos: Criptografia, Firewall e Antivírus.",
+          "is_correct": false,
+          "motivo_erro": "A ISO/IEC 27002 abrange governança, pessoas, segurança física e tecnologia — jamais se restringe a 3 controles técnicos.",
+          "justificativa_correta": "A correta é a alternativa B: 93 controles em 4 temas (Organizacionais, Pessoas, Físicos e Tecnológicos).",
+          "assunto_revisao": "Abrangência dos controles na ISO/IEC 27002:2022"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-018",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Segurança / LGPD",
+      "support_text_html": "",
+      "statement_html": "<p>À luz da <strong>Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018)</strong>, assinale a alternativa correta sobre agentes de tratamento e dados pessoais sensíveis.</p>",
+      "general_comment_html": "<p>Na LGPD (art. 5º): <strong>Controlador</strong> toma decisões referentes ao tratamento; <strong>Operador</strong> realiza o tratamento em nome do controlador; <strong>Encarregado (DPO)</strong> atua como canal de comunicação entre controlador, titulares e ANPD. <strong>Dados pessoais sensíveis</strong> (art. 5º, II) incluem origem racial/étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, dado genético ou biométrico vinculado a pessoa natural.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Segurança da Informação"],
+        "assunto": ["LGPD (Lei 13.709/2018)", "Agentes de Tratamento", "Dados Sensíveis"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O Operador é o agente a quem competem exclusivamente as decisões estratégicas sobre a finalidade do tratamento de dados pessoais.",
+          "is_correct": false,
+          "motivo_erro": "As decisões sobre o tratamento competem ao CONTROLADOR (art. 5º, VI). O Operador realiza o tratamento em nome do controlador, seguindo suas instruções (art. 5º, VII).",
+          "justificativa_correta": "A correta é a alternativa E: dado biométrico vinculado a pessoa natural é dado pessoal sensível, e o Encarregado atua como canal entre controlador, titulares e ANPD.",
+          "assunto_revisao": "Papéis na LGPD: Controlador, Operador e Encarregado (art. 5º)"
+        },
+        {
+          "label": "B",
+          "content_html": "A LGPD não se aplica ao Poder Judiciário nem a órgãos públicos federais, restringindo-se exclusivamente a empresas privadas com fins lucrativos.",
+          "is_correct": false,
+          "motivo_erro": "A LGPD aplica-se tanto ao setor privado quanto ao Poder Público (Capítulo IV, arts. 23 a 30), observadas as exceções específicas do art. 4º (ex.: segurança pública, investigação penal).",
+          "justificativa_correta": "A correta é a alternativa E; órgãos públicos como os TRTs são submetidos à LGPD.",
+          "assunto_revisao": "Tratamento de dados pelo Poder Público na LGPD (arts. 23–30)"
+        },
+        {
+          "label": "C",
+          "content_html": "O consentimento do titular é a única base legal válida na LGPD para que um tribunal realize o tratamento de dados pessoais.",
+          "is_correct": false,
+          "motivo_erro": "O consentimento é apenas UMA das 10 hipóteses do art. 7º. Órgãos públicos frequentemente tratam dados por cumprimento de obrigação legal/regulatória, execução de políticas públicas ou exercício regular de direitos em processo judicial.",
+          "justificativa_correta": "A correta é a alternativa E; há diversas bases legais além do consentimento (arts. 7º e 11).",
+          "assunto_revisao": "Bases legais para tratamento de dados na LGPD (arts. 7º e 11)"
+        },
+        {
+          "label": "D",
+          "content_html": "Dados anonimizados são sempre considerados dados pessoais sensíveis sujeitos a todas as obrigações da LGPD, mesmo quando o processo de anonimização não puder ser revertido.",
+          "is_correct": false,
+          "motivo_erro": "Segundo o art. 12 da LGPD, dados anonimizados NÃO serão considerados dados pessoais para fins da lei, salvo quando o processo puder ser revertido utilizando exclusivamente meios próprios ou esforços razoáveis.",
+          "justificativa_correta": "A correta é a alternativa E: dados biométricos vinculados a pessoa natural são sensíveis, e o Encarregado é o canal de comunicação com titulares e ANPD.",
+          "assunto_revisao": "Dados anonimizados na LGPD (art. 12)"
+        },
+        {
+          "label": "E",
+          "content_html": "Dado biométrico vinculado a uma pessoa natural classifica-se como dado pessoal sensível, e o Encarregado atua como canal de comunicação entre o controlador, os titulares dos dados e a ANPD.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Reproduz fielmente o art. 5º, II (dado biométrico vinculado a pessoa natural é dado pessoal sensível) e o art. 5º, VIII (função do Encarregado/DPO).",
+          "assunto_revisao": "Conceitos fundamentais da LGPD (art. 5º)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-019",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Segurança / Criptografia",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre comunicação segura com <strong>TLS 1.3</strong>, <strong>assinatura digital</strong> e controles de segurança de rede (<strong>IDS, IPS, WAF e SIEM</strong>), assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>O <strong>TLS 1.3</strong> reduziu o handshake para <strong>1-RTT</strong>, eliminou algoritmos legados vulneráveis (RC4, SHA-1, CBC, troca RSA estática) e tornou obrigatório o <em>Perfect Forward Secrecy (PFS)</em>. Na <strong>assinatura digital</strong>, cifra-se o hash com a chave privada do remetente (verificada com a chave pública), garantindo integridade, autenticidade e <strong>irretratabilidade</strong>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Segurança da Informação"],
+        "assunto": ["TLS 1.2 e TLS 1.3", "Assinatura Digital", "WAF, IDS, IPS e SIEM"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Na assinatura digital de um documento eletrônico, o remetente cifra o resumo criptográfico (<em>hash</em>) com sua chave pública, e qualquer destinatário valida a assinatura com a chave privada do remetente.",
+          "is_correct": false,
+          "motivo_erro": "As chaves foram invertidas! Na assinatura digital, o remetente assina com sua CHAVE PRIVADA (secreta) e o destinatário verifica com a CHAVE PÚBLICA do remetente. Cifrar com a chave pública do destinatário é usado para confidencialidade, não assinatura.",
+          "justificativa_correta": "A correta é a alternativa C: TLS 1.3 impõe Forward Secrecy e reduz o handshake para 1-RTT, e o WAF inspeciona tráfego HTTP/HTTPS contra ataques web.",
+          "assunto_revisao": "Criptografia assimétrica: confidencialidade vs assinatura digital"
+        },
+        {
+          "label": "B",
+          "content_html": "Um IDS (<em>Intrusion Detection System</em>) atua obrigatoriamente em linha (<em>inline</em>) bloqueando pacotes maliciosos, enquanto o IPS apenas gera alertas passivos sem intervir no tráfego.",
+          "is_correct": false,
+          "motivo_erro": "Você inverteu IDS e IPS! O IDS (Detection) monitora passivamente e gera alertas; o IPS (Prevention) atua em linha (inline) podendo bloquear/descartar tráfego malicioso ativamente.",
+          "justificativa_correta": "A correta é a alternativa C: TLS 1.3 + WAF descritos corretamente.",
+          "assunto_revisao": "Diferença entre IDS (detecção) e IPS (prevenção)"
+        },
+        {
+          "label": "C",
+          "content_html": "O TLS 1.3 reduziu o handshake inicial para 1-RTT e tornou obrigatório o <em>Perfect Forward Secrecy</em> ao remover cifras legadas obsoletas, enquanto o WAF atua na camada de aplicação filtrando ataques HTTP/HTTPS como SQL Injection e XSS.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O TLS 1.3 (RFC 8446) trouxe handshake 1-RTT e PFS obrigatório (ECDHE/DHE), removendo RC4/SHA-1/CBC/RSA estático; e o WAF (Web Application Firewall) protege aplicações web em camada 7 contra vulnerabilidades como OWASP Top 10 (SQLi, XSS).",
+          "assunto_revisao": "TLS 1.3 (RFC 8446) e Web Application Firewall (WAF)"
+        },
+        {
+          "label": "D",
+          "content_html": "Um SIEM (<em>Security Information and Event Management</em>) substitui o firewall de borda no bloqueio físico de portas TCP, dispensando correlação de logs.",
+          "is_correct": false,
+          "motivo_erro": "SIEM é justamente a plataforma de coleta, normalização e CORRELAÇÃO de logs e eventos de segurança para detecção de incidentes e auditoria — não substitui firewall de borda.",
+          "justificativa_correta": "A correta é a alternativa C: TLS 1.3 (1-RTT, PFS) e WAF (proteção de camada de aplicação web).",
+          "assunto_revisao": "Função do SIEM na gestão de incidentes de segurança"
+        },
+        {
+          "label": "E",
+          "content_html": "Os protocolos SSL 3.0 e TLS 1.0 são recomendados atualmente para sistemas judiciais por possuírem maior compatibilidade e nenhuma vulnerabilidade conhecida.",
+          "is_correct": false,
+          "motivo_erro": "SSL 3.0 (POODLE) e TLS 1.0/1.1 são oficialmente depreciados (RFC 8996) por vulnerabilidades graves; o padrão atual exige TLS 1.2 (bem configurado) ou TLS 1.3.",
+          "justificativa_correta": "A correta é a alternativa C: TLS 1.3 removeu mecanismos legados vulneráveis e aprimorou desempenho e segurança.",
+          "assunto_revisao": "Limitações históricas do SSL e migração para TLS 1.2/1.3"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-020",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Normativos PDPJ-Br",
+      "support_text_html": "",
+      "statement_html": "<p>No conjunto de normativos do Conselho Nacional de Justiça (CNJ) cobrados para a especialidade de TI do TRT-23, associe corretamente o ato normativo ao seu objeto principal:</p>",
+      "general_comment_html": "<p>Principais normativos CNJ no edital: <strong>Res. CNJ 396/2021</strong> (ENSEC-PJ — Estratégia Nacional de Segurança Cibernética), <strong>Res. CNJ 522/2023</strong> (MoReq-Jus), <strong>Res. CNJ 443/2022</strong> (PDPJ-Br em editais de concursos de TIC), <strong>Res. CNJ 574/2024</strong> (acesso a dados judiciais públicos consolidados e serviços privados na PDPJ-Br) e <strong>Portaria CNJ 253/2020</strong> (critérios e diretrizes técnicas de desenvolvimento de módulos na PDPJ-Br).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Normativos da PDPJ-Br"],
+        "assunto": ["Resolução CNJ 396/2021 (ENSEC-PJ)", "Resolução CNJ 522/2023 (MoReq-Jus)", "Portaria CNJ 253/2020"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A Resolução CNJ nº 396/2021 institui o MoReq-Jus, enquanto a Resolução CNJ nº 522/2023 institui a Estratégia Nacional de Segurança Cibernética (ENSEC-PJ).",
+          "is_correct": false,
+          "motivo_erro": "Os dois normativos foram invertidos! A Res. CNJ nº 396/2021 institui a ENSEC-PJ, e a Res. CNJ nº 522/2023 institui o MoReq-Jus.",
+          "justificativa_correta": "A correta é a alternativa D: Res. CNJ 396/2021 (ENSEC-PJ), Res. CNJ 522/2023 (MoReq-Jus) e Portaria CNJ 253/2020 (diretrizes técnicas de desenvolvimento na PDPJ-Br).",
+          "assunto_revisao": "Mapa de normativos CNJ da PDPJ-Br e Segurança Cibernética"
+        },
+        {
+          "label": "B",
+          "content_html": "A Portaria CNJ nº 131/2021 define as regras de licenciamento do software proprietário Microsoft Office nos tribunais trabalhistas.",
+          "is_correct": false,
+          "motivo_erro": "A Portaria CNJ nº 131/2021 institui o Grupo Revisor de Código-Fonte das soluções da PDPJ-Br e do PJe.",
+          "justificativa_correta": "A correta é a alternativa D, que associa exatamente Res. CNJ 396/2021, Res. CNJ 522/2023 e Portaria CNJ 253/2020.",
+          "assunto_revisao": "Portaria CNJ nº 131/2021 (Grupo Revisor de Código-Fonte)"
+        },
+        {
+          "label": "C",
+          "content_html": "A Resolução CNJ nº 443/2022 proíbe a cobrança de conhecimentos sobre a PDPJ-Br em concursos públicos para cargos de TIC do Poder Judiciário.",
+          "is_correct": false,
+          "motivo_erro": "A Res. CNJ nº 443/2022 faz justamente o oposto: dispõe sobre a aplicação e disseminação obrigatória dos conhecimentos sobre a PDPJ-Br nos editais de concursos públicos, seleções e capacitações para cargos de TIC.",
+          "justificativa_correta": "A correta é a alternativa D: Res. 396/2021 (ENSEC-PJ), Res. 522/2023 (MoReq-Jus) e Portaria 253/2020 (diretrizes técnicas da PDPJ-Br).",
+          "assunto_revisao": "Resolução CNJ nº 443/2022"
+        },
+        {
+          "label": "D",
+          "content_html": "A Resolução CNJ nº 396/2021 institui a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ), a Resolução CNJ nº 522/2023 institui o MoReq-Jus e a Portaria CNJ nº 253/2020 estabelece critérios e diretrizes técnicas para desenvolvimento de módulos e serviços na PDPJ-Br.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As três associações correspondem integralmente aos normativos estruturantes de segurança cibernética (ENSEC-PJ), gestão documental informatizada (MoReq-Jus) e desenvolvimento técnico na PDPJ-Br.",
+          "assunto_revisao": "Normativos da PDPJ-Br (Res. 396/2021, Res. 522/2023, Portaria 253/2020)"
+        },
+        {
+          "label": "E",
+          "content_html": "A Resolução CNJ nº 574/2024 extingue a Plataforma Digital do Poder Judiciário (PDPJ-Br) e impede qualquer acesso a dados judiciais públicos consolidados.",
+          "is_correct": false,
+          "motivo_erro": "A Res. CNJ nº 574/2024 não extingue a PDPJ-Br; ela dispõe sobre o acesso a dados judiciais públicos consolidados pelo CNJ, prevê o depósito de serviços privados na PDPJ-Br e institui o portal unificado para usuários internos.",
+          "justificativa_correta": "A correta é a alternativa D, que traz as correlações exatas dos três normativos.",
+          "assunto_revisao": "Resolução CNJ nº 574/2024"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-021",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Específicos · Inglês Técnico",
+      "support_text_html": "<p><em>Excerpt from a Cloud &amp; DevSecOps Technical Guide:</em></p><blockquote>“In a zero-trust microservices deployment, east-west traffic between containers should never be trusted solely because it originates inside the private cluster network. Mutual TLS (mTLS) enforces both encryption in transit and bidirectional identity verification, preventing lateral movement even if a single workload is compromised.”</blockquote>",
+      "statement_html": "<p>De acordo com o trecho técnico em inglês apresentado acima, assinale a afirmação que traduz fielmente a recomendação arquitetural descrita.</p>",
+      "general_comment_html": "<p><em>East-west traffic</em> = tráfego interno entre serviços/contêineres dentro do cluster; <em>solely because</em> = unicamente porque; <em>bidirectional identity verification</em> = verificação bidirecional de identidade; <em>lateral movement</em> = movimentação lateral após comprometimento de um workload.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Inglês Técnico"],
+        "assunto": ["Interpretação de Texto Técnico em Inglês", "Zero Trust e mTLS"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O tráfego interno entre contêineres (<em>east-west</em>) pode trafegar sem criptografia desde que permaneça isolado na rede privada do cluster.",
+          "is_correct": false,
+          "motivo_erro": "O texto afirma exatamente o contrário ('should never be trusted solely because it originates inside the private cluster network').",
+          "justificativa_correta": "A correta é a alternativa B: mTLS impõe criptografia em trânsito e verificação bidirecional de identidade para impedir movimentação lateral mesmo em rede privada.",
+          "assunto_revisao": "Vocabulário técnico em inglês: negação e expressões restritivas ('never', 'solely')"
+        },
+        {
+          "label": "B",
+          "content_html": "Em um ambiente de microsserviços <em>zero-trust</em>, o tráfego interno entre contêineres não deve ser considerado confiável apenas por estar na rede privada; o mTLS impõe criptografia em trânsito e verificação mútua de identidade para conter movimentação lateral caso uma carga de trabalho seja comprometida.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Sintetiza com precisão os quatro pontos do trecho: desconfiança da rede privada interna (zero-trust), proteção do tráfego east-west, criptografia + autenticação bidirecional via mTLS e mitigação de lateral movement.",
+          "assunto_revisao": "Inglês técnico aplicado a segurança em nuvem e microsserviços"
+        },
+        {
+          "label": "C",
+          "content_html": "O uso de mTLS garante que nenhuma carga de trabalho (<em>workload</em>) jamais sofrerá vulnerabilidades de software, eliminando a necessidade de atualizações.",
+          "is_correct": false,
+          "motivo_erro": "O texto diz que o mTLS previne movimentação lateral MESMO SE um workload for comprometido ('even if a single workload is compromised'), não que elimine vulnerabilidades.",
+          "justificativa_correta": "A correta é a alternativa B: o foco do mTLS no trecho é conter movimentação lateral e autenticar os dois lados do tráfego interno.",
+          "assunto_revisao": "Conjunções concessivas em inglês técnico ('even if')"
+        },
+        {
+          "label": "D",
+          "content_html": "O termo <em>bidirectional identity verification</em> indica que apenas o cliente valida o certificado do servidor, dispensando a identificação do cliente.",
+          "is_correct": false,
+          "motivo_erro": "Verificação apenas do servidor pelo cliente é TLS unidirecional. 'Bidirectional' (mTLS) significa que AMBOS os lados (cliente e servidor) autenticam mutuamente suas identidades.",
+          "justificativa_correta": "A correta é a alternativa B: verificação mútua/bidirecional de identidade com criptografia em trânsito.",
+          "assunto_revisao": "Terminologia em inglês: mTLS e bidirectional verification"
+        },
+        {
+          "label": "E",
+          "content_html": "O trecho recomenda substituir contêineres por servidores monolíticos para evitar o tráfego <em>north-south</em> na internet.",
+          "is_correct": false,
+          "motivo_erro": "O texto não propõe abandonar contêineres nem menciona tráfego north-south; trata especificamente de proteger o tráfego interno east-west entre contêineres.",
+          "justificativa_correta": "A correta é a alternativa B: proteção do tráfego east-west em microsserviços com mTLS.",
+          "assunto_revisao": "Interpretação fiel de textos técnicos em inglês"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-022",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Língua Portuguesa",
+      "support_text_html": "",
+      "statement_html": "<p>No estilo clássico da banca FCC, assinale a frase em que a <strong>concordância verbal</strong>, a <strong>regência</strong> e o emprego do <strong>sinal indicativo de crase</strong> atendem integralmente à norma-padrão.</p>",
+      "general_comment_html": "<p>Atenção aos verbos <em>haver</em> (impessoal no sentido de existir), <em>assistir</em> (no sentido de presenciar/ver rege preposição <em>a</em>), <em>visar</em> (no sentido de almejar rege <em>a</em>) e à concordância com pronome apassivador <em>se</em>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Língua Portuguesa"],
+        "assunto": ["Concordância Verbal", "Regência Verbal", "Crase"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Devem haver novas atualizações de segurança antes da migração do sistema judicial.",
+          "is_correct": false,
+          "motivo_erro": "Na locução verbal com o verbo impessoal 'haver' (no sentido de existir), o auxiliar herda a impessoalidade e fica no singular: 'Deve haver novas atualizações'.",
+          "justificativa_correta": "A correta é a alternativa D: 'Implementaram-se' concorda com o sujeito paciente plural ('novas medidas'), e 'visando à continuidade' emprega corretamente regência + crase.",
+          "assunto_revisao": "Locuções verbais com o verbo haver impessoal"
+        },
+        {
+          "label": "B",
+          "content_html": "Os técnicos assistiram o treinamento sobre a PDPJ-Br, dedicando-se à aprimorar os serviços.",
+          "is_correct": false,
+          "motivo_erro": "Dois desvios: 'assistir' no sentido de presenciar/ver exige preposição 'a' ('assistiram ao treinamento'), e não ocorre crase antes de verbo no infinitivo ('a aprimorar').",
+          "justificativa_correta": "A correta é a alternativa D, integralmente correta em concordância, regência e crase.",
+          "assunto_revisao": "Regência do verbo assistir e crase proibida antes de verbo"
+        },
+        {
+          "label": "C",
+          "content_html": "Trata-se de normas técnicas que obedecem os critérios estabelecidos pela presidência.",
+          "is_correct": false,
+          "motivo_erro": "O verbo 'obedecer' é transitivo indireto e exige preposição 'a' ('obedecem aos critérios'). ('Trata-se' no singular está correto, mas 'obedecem os' invalida a frase.)",
+          "justificativa_correta": "A correta é a alternativa D: tanto a voz passiva sintética quanto a regência de 'visar' com crase estão corretas.",
+          "assunto_revisao": "Regência dos verbos obedecer e desobedecer"
+        },
+        {
+          "label": "D",
+          "content_html": "Implementaram-se novas medidas de redundância no datacenter, visando à continuidade dos serviços jurisdicionais.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Implementar' é VTD + 'se' apassivador, concordando com o sujeito paciente plural ('novas medidas'); 'visar' no sentido de objetivar/almejar rege preposição 'a', que se funde ao artigo de 'continuidade' ('à continuidade').",
+          "assunto_revisao": "Voz passiva sintética, regência de visar e crase"
+        },
+        {
+          "label": "E",
+          "content_html": "Preferiu-se mais o armazenamento em nuvem do que o servidor local, face à custos elevados.",
+          "is_correct": false,
+          "motivo_erro": "Dois desvios: o verbo 'preferir' rejeita intensificador ('mais') e 'do que' (o correto é 'preferir X a Y'), além de não haver crase antes de palavra masculina plural ('a custos').",
+          "justificativa_correta": "A correta é a alternativa D, que cumpre integralmente concordância, regência e crase.",
+          "assunto_revisao": "Regência do verbo preferir e crase antes de masculinos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-023",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Redação Oficial",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com o <strong>Manual de Redação da Presidência da República</strong> (3ª edição), sobre os atributos e padrões da <strong>Redação Oficial</strong>, assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>A 3ª edição do MRPR consolidou o <strong>Padrão Ofício</strong> (eliminando a distinção formal entre ofício, aviso e memorando) e manteve dois fechos padrão: <strong>Respeitosamente</strong> (para autoridades superiores, inclusive o Presidente da República) e <strong>Atenciosamente</strong> (para autoridades de mesma hierarquia ou hierarquia inferior).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Língua Portuguesa"],
+        "assunto": ["Redação Oficial", "Padrão Ofício e Fechos"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O fecho <em>Atenciosamente</em> deve ser empregado para autoridades superiores e o fecho <em>Respeitosamente</em> para autoridades de mesma hierarquia ou inferior.",
+          "is_correct": false,
+          "motivo_erro": "Você inverteu os fechos! 'Respeitosamente' é usado para autoridades SUPERIORES; 'Atenciosamente' para autoridades de mesma hierarquia ou INFERIOR.",
+          "justificativa_correta": "A correta é a alternativa C: 'Respeitosamente' (superiores) e 'Atenciosamente' (mesma hierarquia ou inferior), além da unificação no Padrão Ofício.",
+          "assunto_revisao": "Fechos das comunicações oficiais (MRPR)"
+        },
+        {
+          "label": "B",
+          "content_html": "A redação oficial valoriza o uso de linguagem subjetiva, impressões pessoais do servidor e figuras de linguagem elaboradas para demonstrar erudição.",
+          "is_correct": false,
+          "motivo_erro": "A redação oficial rege-se por impessoalidade, clareza, precisão, objetividade, concisão, coesão, coerência e formalidade — rejeitando subjetividade e rebuscamento gratuito.",
+          "justificativa_correta": "A correta é a alternativa C, que traz corretamente a unificação do Padrão Ofício e a regra dos fechos.",
+          "assunto_revisao": "Atributos da redação oficial (impessoalidade, clareza e concisão)"
+        },
+        {
+          "label": "C",
+          "content_html": "A 3ª edição do Manual unificou os antigos ofício, aviso e memorando no Padrão Ofício, mantendo o fecho <em>Respeitosamente</em> para autoridades superiores e <em>Atenciosamente</em> para autoridades de mesma hierarquia ou de hierarquia inferior.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Padrão Ofício simplificou a nomenclatura das comunicações administrativas e preservou a regra objetiva dos dois fechos padrão conforme a relação hierárquica.",
+          "assunto_revisao": "Padrão Ofício e fechos na 3ª edição do MRPR"
+        },
+        {
+          "label": "D",
+          "content_html": "Quando se emprega o pronome de tratamento <em>Vossa Excelência</em>, o verbo e os pronomes possessivos devem ir obrigatoriamente para a 2ª pessoa do plural (ex.: 'Vossa Excelência enviastes vosso parecer').",
+          "is_correct": false,
+          "motivo_erro": "Embora se refiram à 2ª pessoa (com quem se fala), os pronomes de tratamento exigem concordância verbal e pronominal na 3ª PESSOA ('Vossa Excelência enviou seu parecer').",
+          "justificativa_correta": "A correta é a alternativa C; os pronomes de tratamento concordam sempre na 3ª pessoa.",
+          "assunto_revisao": "Concordância com pronomes de tratamento na Redação Oficial"
+        },
+        {
+          "label": "E",
+          "content_html": "A grafia por extenso de <em>Vossa Senhoria</em> deve ser substituída por <em>Vossa Magnificência</em> em qualquer ofício encaminhado a servidores técnicos.",
+          "is_correct": false,
+          "motivo_erro": "'Vossa Magnificência' é tratamento tradicionalmente reservado a reitores de universidades, não a servidores técnicos em geral.",
+          "justificativa_correta": "A correta é a alternativa C: unificação no Padrão Ofício e uso correto de Respeitosamente/Atenciosamente.",
+          "assunto_revisao": "Emprego dos pronomes de tratamento (MRPR)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-024",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Raciocínio Lógico",
+      "support_text_html": "<p><strong>Premissas:</strong></p><ol><li>Quem atua em <strong>Redes</strong> utiliza <strong>Linux</strong>.</li><li><strong>Ana</strong> não utiliza Linux e não atua em <strong>Banco de Dados</strong>.</li><li><strong>Bruno</strong> utiliza <strong>macOS</strong>.</li></ol>",
+      "statement_html": "<p>Três técnicos de TI do TRT-23 — <strong>Ana, Bruno e Carlos</strong> — atuam em equipes distintas (<strong>Redes, Banco de Dados e Segurança</strong>, uma para cada) e utilizam sistemas operacionais distintos (<strong>Linux, Windows e macOS</strong>, um para cada).</p><p>Com base nas premissas acima, conclui-se necessariamente que:</p>",
+      "general_comment_html": "<p>Dedução (use o quadro de rascunho!): Bruno usa macOS e Ana não usa Linux → <strong>Ana usa Windows</strong> e <strong>Carlos usa Linux</strong>. Pela premissa 1, quem usa Linux atua em Redes → <strong>Carlos = Redes (Linux)</strong>. Sobram BD e Segurança para Ana e Bruno; como Ana não atua em BD → <strong>Ana = Segurança (Windows)</strong> e <strong>Bruno = Banco de Dados (macOS)</strong>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Matemática e Raciocínio Lógico"],
+        "assunto": ["Estrutura Lógica de Relações Arbitrárias", "Dedução Lógica"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Bruno atua em Segurança e utiliza macOS.",
+          "is_correct": false,
+          "motivo_erro": "Como Carlos fica em Redes (Linux) e Ana não atua em Banco de Dados, Ana obrigatoriamente atua em Segurança, restando Banco de Dados para Bruno.",
+          "justificativa_correta": "A correta é a alternativa E: Ana = Segurança/Windows, Bruno = Banco de Dados/macOS e Carlos = Redes/Linux.",
+          "assunto_revisao": "Tabela de associação lógica (relações arbitrárias)"
+        },
+        {
+          "label": "B",
+          "content_html": "Carlos atua em Banco de Dados e utiliza Linux.",
+          "is_correct": false,
+          "motivo_erro": "A premissa 1 determina que quem atua em Redes usa Linux (e como cada um tem apenas um SO e uma equipe, somente Carlos usa Linux → logo Carlos é de Redes).",
+          "justificativa_correta": "A correta é a alternativa E: Carlos atua em Redes com Linux, e Bruno atua em Banco de Dados com macOS.",
+          "assunto_revisao": "Eliminação por grade lógica (estilo FCC)"
+        },
+        {
+          "label": "C",
+          "content_html": "Ana atua em Redes e utiliza Windows.",
+          "is_correct": false,
+          "motivo_erro": "Pela premissa 1, quem atua em Redes usa Linux, e pela premissa 2 Ana não usa Linux — logo Ana não pode atuar em Redes.",
+          "justificativa_correta": "A correta é a alternativa E: Ana atua em Segurança (Windows) e Carlos em Redes (Linux).",
+          "assunto_revisao": "Aplicação de premissas restritivas em associação lógica"
+        },
+        {
+          "label": "D",
+          "content_html": "Carlos utiliza Windows e atua em Segurança.",
+          "is_correct": false,
+          "motivo_erro": "Bruno já usa macOS e Ana não usa Linux → Ana fica com Windows, sobrando exclusivamente Linux para Carlos.",
+          "justificativa_correta": "A correta é a alternativa E: Carlos usa Linux (Redes), Ana usa Windows (Segurança) e Bruno usa macOS (Banco de Dados).",
+          "assunto_revisao": "Dedução sequencial de correspondência biunívoca"
+        },
+        {
+          "label": "E",
+          "content_html": "Ana atua em Segurança usando Windows, e Bruno atua em Banco de Dados usando macOS.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Montando a grade 3×3: Bruno = macOS; Ana ≠ Linux → Ana = Windows → Carlos = Linux → Carlos = Redes; Ana ≠ BD → Ana = Segurança → Bruno = Banco de Dados.",
+          "assunto_revisao": "Estrutura lógica de relações arbitrárias"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-025",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Estatística",
+      "support_text_html": "<p><strong>Tempos de resolução (em minutos) de 5 chamados de suporte de TI registrados em um plantão:</strong></p><table border=\"1\" cellspacing=\"0\" cellpadding=\"6\"><thead><tr><th>Chamado</th><th>#1</th><th>#2</th><th>#3</th><th>#4</th><th>#5</th></tr></thead><tbody><tr><td>Tempo (min)</td><td>16</td><td>10</td><td>24</td><td>14</td><td>16</td></tr></tbody></table>",
+      "statement_html": "<p>Considerando a tabela de tempos de atendimento acima, quais são, respectivamente, a <strong>média aritmética</strong>, a <strong>mediana</strong>, a <strong>moda</strong> e a <strong>amplitude</strong> desse conjunto de dados (em minutos)?</p>",
+      "general_comment_html": "<p>Ordenando os dados: <code>10, 14, 16, 16, 24</code>. Média = <code>(10+14+16+16+24)/5 = 80/5 = 16</code>. Mediana (termo central, 3º de 5) = <code>16</code>. Moda (mais frequente) = <code>16</code>. Amplitude = <code>máximo − mínimo = 24 − 10 = 14</code>.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Matemática e Raciocínio Lógico"],
+        "assunto": ["Noções de Estatística", "Medidas de Tendência Central e Dispersão"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "16 · 24 · 16 · 14",
+          "is_correct": false,
+          "motivo_erro": "Você pegou o elemento do meio da tabela SEM ordená-la primeiro (24 era o 3º na tabela bruta)! Para calcular a mediana é obrigatório ordenar os dados: 10, 14, [16], 16, 24.",
+          "justificativa_correta": "A correta é a alternativa B: média = 16, mediana = 16, moda = 16 e amplitude = 14.",
+          "assunto_revisao": "Cálculo da mediana (ordenação prévia obrigatória)"
+        },
+        {
+          "label": "B",
+          "content_html": "16 · 16 · 16 · 14",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Dados ordenados: 10, 14, 16, 16, 24 → Média = 80/5 = 16; Mediana = 16 (3º termo); Moda = 16 (aparece 2 vezes); Amplitude = 24 − 10 = 14.",
+          "assunto_revisao": "Média, mediana, moda e amplitude"
+        },
+        {
+          "label": "C",
+          "content_html": "15 · 16 · 16 · 14",
+          "is_correct": false,
+          "motivo_erro": "Erro na soma ou divisão da média aritmética: 16 + 10 + 24 + 14 + 16 = 80, e 80 ÷ 5 = 16 (não 15).",
+          "justificativa_correta": "A correta é a alternativa B: 80 ÷ 5 = 16 para a média aritmética.",
+          "assunto_revisao": "Cálculo da média aritmética simples"
+        },
+        {
+          "label": "D",
+          "content_html": "16 · 16 · 24 · 14",
+          "is_correct": false,
+          "motivo_erro": "Moda NÃO é o maior valor do conjunto (24), e sim o valor que ocorre com maior frequência (16 aparece duas vezes).",
+          "justificativa_correta": "A correta é a alternativa B: a moda é 16 (frequência 2).",
+          "assunto_revisao": "Conceito de moda estatística"
+        },
+        {
+          "label": "E",
+          "content_html": "16 · 16 · 16 · 24",
+          "is_correct": false,
+          "motivo_erro": "Amplitude não é o valor máximo isolado (24), mas a diferença entre o maior e o menor valor do conjunto: 24 − 10 = 14.",
+          "justificativa_correta": "A correta é a alternativa B: amplitude = máx − mín = 24 − 10 = 14.",
+          "assunto_revisao": "Medidas de dispersão: amplitude, variância e desvio padrão"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-026",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Legislação",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com a <strong>Resolução CNJ nº 400/2021</strong>, que dispõe sobre a Política de Sustentabilidade no âmbito do Poder Judiciário, qual é o instrumento vinculado ao planejamento estratégico de cada órgão destinado a estabelecer e acompanhar metas, indicadores e ações de sustentabilidade, racionalização e qualidade do gasto público?</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 400/2021</strong> estrutura a Política de Sustentabilidade no Poder Judiciário por meio do <strong>Plano de Logística Sustentável (PLS)</strong>, vinculado ao planejamento estratégico, acompanhado por unidade/núcleo socioambiental e com monitoramento periódico de indicadores.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Noções de Legislação"],
+        "assunto": ["Resolução CNJ nº 400/2021", "Sustentabilidade no Poder Judiciário"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Plano Diretor de Segurança Cibernética (PDSC).",
+          "is_correct": false,
+          "motivo_erro": "Segurança cibernética é objeto da Res. CNJ nº 396/2021 (ENSEC-PJ), não o instrumento central de sustentabilidade da Res. CNJ nº 400/2021.",
+          "justificativa_correta": "A correta é a alternativa C: Plano de Logística Sustentável (PLS).",
+          "assunto_revisao": "Instrumentos da Resolução CNJ nº 400/2021"
+        },
+        {
+          "label": "B",
+          "content_html": "Relatório de Impacto à Proteção de Dados Pessoais (RIPD).",
+          "is_correct": false,
+          "motivo_erro": "O RIPD é instrumento da LGPD (Lei nº 13.709/2018) relativo a riscos de tratamento de dados pessoais, não da política de sustentabilidade.",
+          "justificativa_correta": "A correta é a alternativa C: Plano de Logística Sustentável (PLS).",
+          "assunto_revisao": "Resolução CNJ nº 400/2021 vs LGPD"
+        },
+        {
+          "label": "C",
+          "content_html": "Plano de Logística Sustentável (PLS).",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Plano de Logística Sustentável (PLS), previsto na Res. CNJ nº 400/2021, é o instrumento vinculado ao planejamento estratégico que consolida objetivos, responsabilidades, ações, metas e indicadores de sustentabilidade (como consumo de energia, água, papel, resíduos e contratações sustentáveis).",
+          "assunto_revisao": "Plano de Logística Sustentável (PLS) na Resolução CNJ nº 400/2021"
+        },
+        {
+          "label": "D",
+          "content_html": "Código de Processo Ético-Disciplinar (CPED).",
+          "is_correct": false,
+          "motivo_erro": "A conduta ética dos servidores do TRT-23 é regida por norma própria (RA nº 299/2017), distinta do instrumento de gestão sustentável da Res. CNJ nº 400/2021.",
+          "justificativa_correta": "A correta é a alternativa C: Plano de Logística Sustentável (PLS).",
+          "assunto_revisao": "Política de Sustentabilidade no Poder Judiciário"
+        },
+        {
+          "label": "E",
+          "content_html": "Inventário Nacional de Contratos de Terceirização (INCT).",
+          "is_correct": false,
+          "motivo_erro": "Nomenclatura inexistente na Res. CNJ nº 400/2021; o instrumento previsto expressamente é o PLS.",
+          "justificativa_correta": "A correta é a alternativa C: Plano de Logística Sustentável (PLS).",
+          "assunto_revisao": "Resolução CNJ nº 400/2021 — definições e governança"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-027",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Legislação",
+      "support_text_html": "",
+      "statement_html": "<p>Conforme a <strong>Resolução CNJ nº 351/2020</strong> (Política de Prevenção e Enfrentamento do Assédio Moral, do Assédio Sexual e da Discriminação no Poder Judiciário), assinale a alternativa correta sobre sua abrangência e conceitos.</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 351/2020</strong> alcança todas as condutas de assédio e discriminação no âmbito das relações socioprofissionais e de organização do trabalho no Poder Judiciário — inclusive em ambiente virtual/remoto e envolvendo magistrados, servidores, estagiários, aprendizes, prestadores de serviços e voluntários.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Noções de Legislação"],
+        "assunto": ["Resolução CNJ nº 351/2020", "Prevenção ao Assédio e Discriminação"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Aplica-se exclusivamente a servidores concursados em trabalho presencial, não abrangendo estagiários, terceirizados nem condutas ocorridas por meios digitais ou em teletrabalho.",
+          "is_correct": false,
+          "motivo_erro": "A Res. CNJ nº 351/2020 tem alcance amplo: protege magistrados, servidores, estagiários, aprendizes, terceirizados e voluntários, e abrange expressamente condutas praticadas por meios eletrônicos ou em trabalho remoto.",
+          "justificativa_correta": "A correta é a alternativa D: a política abrange todas as relações de trabalho no Poder Judiciário, inclusive em meios virtuais, prevendo comissões de prevenção e enfrentamento.",
+          "assunto_revisao": "Abrangência subjetiva e territorial da Resolução CNJ nº 351/2020"
+        },
+        {
+          "label": "B",
+          "content_html": "O assédio moral somente se configura quando praticado por superior hierárquico contra subordinado, sendo juridicamente impossível entre colegas de mesma hierarquia.",
+          "is_correct": false,
+          "motivo_erro": "O assédio moral pode ser vertical descendente (chefe → subordinado), vertical ascendente (subordinado → chefe) ou horizontal (entre colegas de mesmo nível hierárquico).",
+          "justificativa_correta": "A correta é a alternativa D: a política acolhe todas as modalidades de assédio e discriminação nas relações socioprofissionais.",
+          "assunto_revisao": "Modalidades de assédio moral na Resolução CNJ nº 351/2020"
+        },
+        {
+          "label": "C",
+          "content_html": "A política proíbe que o tribunal institua Comissões de Prevenção e Enfrentamento do Assédio, concentrando toda a triagem exclusivamente no Conselho Nacional de Justiça.",
+          "is_correct": false,
+          "motivo_erro": "Pelo contrário: a Resolução determina a instituição de Comissões de Prevenção e Enfrentamento do Assédio Moral e do Assédio Sexual em cada tribunal (em 1º e 2º graus).",
+          "justificativa_correta": "A correta é a alternativa D: cada tribunal deve manter comissões específicas e canais de acolhimento.",
+          "assunto_revisao": "Comissões de Prevenção e Enfrentamento (Res. CNJ nº 351/2020)"
+        },
+        {
+          "label": "D",
+          "content_html": "Aplica-se a todas as condutas de assédio e discriminação no âmbito das relações socioprofissionais do Poder Judiciário — inclusive por meios virtuais e envolvendo estagiários e terceirizados —, prevendo a atuação de Comissões de Prevenção e Enfrentamento e o acolhimento sigiloso.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Reflete o escopo abrangente da Res. CNJ nº 351/2020 (presencial e remoto, todos os vínculos de trabalho) e a estrutura institucional de prevenção, acolhimento e sigilo.",
+          "assunto_revisao": "Resolução CNJ nº 351/2020 — princípios, alcance e comissões"
+        },
+        {
+          "label": "E",
+          "content_html": "A notícia de assédio deve ser divulgada publicamente com o nome da pessoa noticiante na intranet do órgão para estimular a transparência administrativa.",
+          "is_correct": false,
+          "motivo_erro": "A Resolução assegura sigilo, proteção contra retaliação e preservação da intimidade e dignidade das pessoas envolvidas — jamais a exposição pública do noticiante.",
+          "justificativa_correta": "A correta é a alternativa D: o procedimento garante sigilo e acolhimento adequado.",
+          "assunto_revisao": "Sigilo e proteção contra retaliação na Res. CNJ nº 351/2020"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-028",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Direitos Humanos",
+      "support_text_html": "",
+      "statement_html": "<p>Segundo a Constituição Federal de 1988 (art. 5º, § 3º) e a jurisprudência consolidada do Supremo Tribunal Federal sobre a <strong>hierarquia dos tratados internacionais de Direitos Humanos</strong> no ordenamento brasileiro, assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>Os tratados de Direitos Humanos aprovados em cada Casa do Congresso Nacional, em <strong>2 turnos</strong>, por <strong>3/5 dos votos</strong>, equivalem a <strong>emendas constitucionais</strong>. Os demais tratados de Direitos Humanos (não submetidos a esse rito qualificado) têm status <strong>supralegal</strong> (acima das leis, abaixo da Constituição — RE 466.343/STF).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Noções de Direitos Humanos"],
+        "assunto": ["Hierarquia dos Tratados de Direitos Humanos", "Controle de Convencionalidade"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Todo e qualquer tratado internacional ratificado pelo Brasil adquire automaticamente status de emenda constitucional, independentemente do quórum de aprovação.",
+          "is_correct": false,
+          "motivo_erro": "Apenas tratados sobre DIREITOS HUMANOS aprovados pelo rito qualificado do art. 5º, § 3º (2 turnos, 3/5 em cada Casa) equivalem a emendas constitucionais. Tratados comuns têm status de lei ordinária.",
+          "justificativa_correta": "A correta é a alternativa B: rito do art. 5º, § 3º gera equivalência a emenda constitucional; sem esse rito, tratados de direitos humanos têm status supralegal.",
+          "assunto_revisao": "Teoria do duplo estatuto dos tratados de Direitos Humanos (STF)"
+        },
+        {
+          "label": "B",
+          "content_html": "Os tratados de Direitos Humanos aprovados em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos, equivalem a emendas constitucionais; os demais tratados de Direitos Humanos possuem status supralegal.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Essa é a posição pacificada pelo STF (RE 466.343) conjugada com o art. 5º, § 3º, da CF/88 (incluído pela EC nº 45/2004). Exemplo de tratado com status constitucional: Convenção sobre os Direitos das Pessoas com Deficiência (Decreto nº 6.949/2009).",
+          "assunto_revisao": "Art. 5º, § 3º da CF/88 e status supralegal dos tratados de Direitos Humanos"
+        },
+        {
+          "label": "C",
+          "content_html": "Os tratados internacionais de Direitos Humanos não aprovados pelo rito do art. 5º, § 3º, possuem hierarquia inferior à das leis ordinárias federais.",
+          "is_correct": false,
+          "motivo_erro": "Eles têm hierarquia SUPERIOR às leis ordinárias (status supralegal), paralisando a eficácia de legislação infraconstitucional incompatível.",
+          "justificativa_correta": "A correta é a alternativa B: acima das leis (supralegal), mas abaixo da Constituição Federal.",
+          "assunto_revisao": "Efeito paralisante e controle de convencionalidade"
+        },
+        {
+          "label": "D",
+          "content_html": "O rito especial do art. 5º, § 3º, da CF/88 exige aprovação em turno único por maioria simples na Câmara dos Deputados, dispensando deliberação do Senado Federal.",
+          "is_correct": false,
+          "motivo_erro": "O rito é o mesmo das emendas constitucionais: DOIS turnos em CADA Casa do Congresso Nacional (Câmara e Senado), por 3/5 dos votos dos respectivos membros.",
+          "justificativa_correta": "A correta é a alternativa B: 2 turnos e 3/5 em cada Casa para equivalência a emenda constitucional.",
+          "assunto_revisao": "Quórum de aprovação do art. 5º, § 3º da CF/88"
+        },
+        {
+          "label": "E",
+          "content_html": "O controle de convencionalidade impede que o juiz brasileiro verifique a compatibilidade entre leis internas e tratados de Direitos Humanos ratificados pelo Brasil.",
+          "is_correct": false,
+          "motivo_erro": "O controle de convencionalidade consiste exatamente em aferir a compatibilidade das normas internas com os tratados internacionais de Direitos Humanos vigentes no país.",
+          "justificativa_correta": "A correta é a alternativa B, que descreve fielmente a hierarquia constitucional e supralegal dos tratados.",
+          "assunto_revisao": "Conceito de controle de convencionalidade"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-029",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Direitos das Pessoas com Deficiência",
+      "support_text_html": "",
+      "statement_html": "<p>À luz da <strong>Lei Brasileira de Inclusão da Pessoa com Deficiência — LBI (Lei nº 13.146/2015)</strong>, assinale a alternativa correta sobre o conceito de pessoa com deficiência, sua avaliação e a acessibilidade digital/tecnológica.</p>",
+      "general_comment_html": "<p>Na LBI (art. 2º, § 1º), a avaliação da deficiência, quando necessária, será <strong>biopsicossocial</strong>, realizada por equipe <strong>multiprofissional e interdisciplinar</strong>. O <strong>desenho universal</strong> (art. 3º, II) busca produtos, ambientes, programas e serviços usáveis por todas as pessoas, sem necessidade de adaptação ou projeto específico.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Noções dos Direitos das Pessoas com Deficiência"],
+        "assunto": ["LBI (Lei 13.146/2015)", "Avaliação Biopsicossocial", "Acessibilidade e Desenho Universal"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A avaliação da deficiência, quando necessária, será exclusivamente médica, restrita à identificação da doença ou lesão biológica.",
+          "is_correct": false,
+          "motivo_erro": "A LBI superou o modelo estritamente médico: a avaliação deve ser BIOPSICOSSOCIAL (considerando impedimentos, fatores socioambientais, psicológicos, pessoais e restrição de participação), conduzida por equipe multiprofissional e interdisciplinar.",
+          "justificativa_correta": "A correta é a alternativa C: avaliação biopsicossocial por equipe multiprofissional e conceito de desenho universal.",
+          "assunto_revisao": "Avaliação biopsicossocial da deficiência (art. 2º, § 1º da LBI)"
+        },
+        {
+          "label": "B",
+          "content_html": "A acessibilidade prevista na LBI restringe-se a barreiras arquitetônicas físicas, não abrangendo sistemas informatizados nem sítios eletrônicos governamentais.",
+          "is_correct": false,
+          "motivo_erro": "A LBI inclui expressamente barreiras nas comunicações e na informação e determina (art. 63) a obrigatoriedade de acessibilidade nos sítios da internet mantidos por empresas com sede no país ou por órgãos de governo.",
+          "justificativa_correta": "A correta é a alternativa C; a acessibilidade tecnológica/digital é eixo central da LBI.",
+          "assunto_revisao": "Acessibilidade digital e barreiras na LBI (arts. 3º e 63)"
+        },
+        {
+          "label": "C",
+          "content_html": "A avaliação da deficiência, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar; e o desenho universal visa conceber produtos, ambientes, programas e serviços a serem usados por todas as pessoas sem necessidade de adaptação ou projeto específico.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Corresponde literalmente ao art. 2º, § 1º (avaliação biopsicossocial por equipe multiprofissional e interdisciplinar) e ao art. 3º, II (desenho universal) da Lei nº 13.146/2015.",
+          "assunto_revisao": "Lei nº 13.146/2015 — arts. 2º e 3º (avaliação biopsicossocial e desenho universal)"
+        },
+        {
+          "label": "D",
+          "content_html": "A deficiência afeta automaticamente a plena capacidade civil da pessoa, impedindo-a de casar-se ou exercer direitos patrimoniais sem curatela prévia.",
+          "is_correct": false,
+          "motivo_erro": "O art. 6º da LBI afirma expressamente que a deficiência NÃO afeta a plena capacidade civil da pessoa; a curatela é medida extraordinária e proporcional (art. 84).",
+          "justificativa_correta": "A correta é a alternativa C; a LBI consagrou a plena capacidade civil da pessoa com deficiência.",
+          "assunto_revisao": "Capacidade civil e curatela extraordinária na LBI (arts. 6º e 84)"
+        },
+        {
+          "label": "E",
+          "content_html": "A Convenção Internacional sobre os Direitos das Pessoas com Deficiência foi incorporada ao Brasil apenas como decreto administrativo de status infralegal.",
+          "is_correct": false,
+          "motivo_erro": "Ela foi o primeiro tratado aprovado pelo rito do art. 5º, § 3º, da CF/88 (Decreto nº 6.949/2009), possuindo status equivalente a EMENDA CONSTITUCIONAL.",
+          "justificativa_correta": "A correta é a alternativa C; o Decreto nº 6.949/2009 tem hierarquia constitucional.",
+          "assunto_revisao": "Status constitucional da Convenção sobre os Direitos das Pessoas com Deficiência"
+        }
+      ]
+    },
+    {
+      "external_key": "trt23-ti-030",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "Padrão FCC — TRT-23 (Edital 2026) — Conhecimentos Básicos · Gestão de Pessoas",
+      "support_text_html": "",
+      "statement_html": "<p>Em <strong>Gestão de Pessoas</strong> no setor público, ao analisar a <strong>gestão por competências</strong> e a diferença entre <strong>cultura</strong> e <strong>clima organizacional</strong>, assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>Na gestão por competências, o modelo <strong>CHA</strong> engloba <strong>C</strong>onhecimentos (saber), <strong>H</strong>abilidades (saber fazer) e <strong>A</strong>titudes (querer fazer/postura). <strong>Cultura organizacional</strong> é mais profunda, duradoura e formada por valores/crenças compartilhados; <strong>clima organizacional</strong> reflete a percepção momentânea e mais dinâmica dos colaboradores sobre o ambiente de trabalho.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT-23"],
+        "cargo": ["Técnico Judiciário – TI"],
+        "disciplina": ["Noções de Gestão de Pessoas"],
+        "assunto": ["Gestão por Competências", "Cultura e Clima Organizacional"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Cultura e clima organizacional são sinônimos perfeitos, alterando-se completamente a cada semana em função de eventos pontuais.",
+          "is_correct": false,
+          "motivo_erro": "O clima organizacional é mais volátil e reflete percepções momentâneas; já a cultura organizacional é construída historicamente, sendo mais profunda e estável/difícil de mudar.",
+          "justificativa_correta": "A correta é a alternativa D: distingue corretamente cultura (profunda/estável) de clima (percepção conjuntural) e conceitua o CHA.",
+          "assunto_revisao": "Diferença entre cultura organizacional e clima organizacional"
+        },
+        {
+          "label": "B",
+          "content_html": "Na gestão por competências (modelo CHA), o componente 'Atitude' refere-se exclusivamente aos diplomas técnicos e certificações formais do servidor.",
+          "is_correct": false,
+          "motivo_erro": "Saberes teóricos e formação técnica correspondem a CONHECIMENTOS (saber); HABILIDADES correspondem ao saber fazer na prática; ATITUDES correspondem à disposição/comportamento (querer fazer).",
+          "justificativa_correta": "A correta é a alternativa D: CHA = Conhecimentos (saber), Habilidades (saber fazer) e Atitudes (querer fazer).",
+          "assunto_revisao": "Modelo CHA na gestão por competências"
+        },
+        {
+          "label": "C",
+          "content_html": "A gestão de desempenho tem finalidade unicamente punitiva, devendo substituir integralmente ações de capacitação e desenvolvimento.",
+          "is_correct": false,
+          "motivo_erro": "A gestão de desempenho moderna tem caráter diagnóstico, orientador e desenvolvimental, gerando subsídios justamente para planos de capacitação e feedback contínuo.",
+          "justificativa_correta": "A correta é a alternativa D, que define corretamente gestão por competências e cultura vs clima.",
+          "assunto_revisao": "Gestão de desempenho e capacitação no setor público"
+        },
+        {
+          "label": "D",
+          "content_html": "A gestão por competências articula conhecimentos (saber), habilidades (saber fazer) e atitudes (querer fazer), enquanto a cultura organizacional expressa valores e pressupostos mais profundos e estáveis do que o clima organizacional, que traduz a percepção mais dinâmica do ambiente de trabalho.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Resume com precisão os dois temas mais recorrentes da FCC em Gestão de Pessoas: a tríade CHA das competências e a distinção clássica entre cultura (estrutural/duradoura) e clima (percepção conjuntural).",
+          "assunto_revisao": "Gestão por competências (CHA), cultura e clima organizacional"
+        },
+        {
+          "label": "E",
+          "content_html": "Na avaliação de desempenho 360 graus, o servidor é avaliado unicamente por sua chefia imediata, vedando-se autoavaliação e feedback de pares.",
+          "is_correct": false,
+          "motivo_erro": "A avaliação 360 graus (feedback em rede) caracteriza-se justamente por combinar múltiplas fontes: chefia, pares, subordinados (quando houver), clientes/usuários e autoavaliação.",
+          "justificativa_correta": "A correta é a alternativa D; a avaliação restrita à chefia imediata é a avaliação tradicional (90 graus).",
+          "assunto_revisao": "Métodos de avaliação de desempenho (90°, 180° e 360°)"
+        }
+      ]
+    }
+  ]
+}

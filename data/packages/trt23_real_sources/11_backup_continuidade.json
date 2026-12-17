@@ -1,0 +1,929 @@
+{
+  "discipline": "Backup, Recuperação e Continuidade",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "trt16_2022_ana_ti-q62",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q62)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação aos tipos de backup suportados pelo SQL Server 2016, analise as afirmativas a seguir.</p><p>I. Um backup incremental de transações inclui todos os registros de log dos quais não foi feito backup de dados anteriores.</p><p>II. Um backup de logs registra apenas as extensões de dados que foram alteradas nos grupos de arquivos desde o último backup, conhecido como base para o backup diferencial.</p><p>III. Os backups de banco de dados completos representam todo o banco de dados quando o backup foi concluído.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>No <strong>Microsoft SQL Server</strong>, os três principais tipos de backup para recuperação de dados são: <strong>backup completo de banco de dados</strong> (captura todo o banco de dados e parte do log de transações necessária para recuperá-lo no estado existente ao término do backup), <strong>backup diferencial</strong> (registra apenas as extensões de dados alteradas desde a última base diferencial, isto é, o último backup completo) e <strong>backup de log de transações</strong> (captura todos os registros de log gerados desde o último backup de log, disponível nos modelos de recuperação Completo e Bulk-Logged). A questão inverte conceitos nos itens I e II e apresenta corretamente a definição de backup completo no item III.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Tipos de Backup em Bancos de Dados",
+          "Backup Completo, Diferencial e de Log no SQL Server"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item I está incorreto porque o SQL Server utiliza backup de log de transações (não 'backup incremental de transações'), e esse backup captura os registros desde o último backup de log, não desde backups de dados anteriores.",
+          "justificativa_correta": "A alternativa correta é a C (III, apenas): conforme a documentação do SQL Server, o backup completo representa todo o banco de dados no momento em que o backup é concluído.",
+          "assunto_revisao": "Backup de Log de Transações no SQL Server"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item II está incorreto porque descreve o backup diferencial (extensões de dados alteradas nos grupos de arquivos desde a base diferencial), atribuindo-o erroneamente ao backup de logs.",
+          "justificativa_correta": "A alternativa correta é a C (III, apenas): somente a afirmativa III define corretamente o backup completo de banco de dados no SQL Server 2016.",
+          "assunto_revisao": "Diferença entre Backup Diferencial e Backup de Log no SQL Server"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas o item III está certo: um backup completo de banco de dados no SQL Server representa todo o banco de dados no momento da conclusão do backup, enquanto I e II confundem backup de log com backup diferencial.",
+          "assunto_revisao": "Tipos de Backup no Microsoft SQL Server (Completo, Diferencial e Log)"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Tanto o item I quanto o item II estão incorretos: o item I descreve erroneamente o backup de log como incremental relativo a backups de dados, e o item II confunde backup de logs com backup diferencial.",
+          "justificativa_correta": "A alternativa correta é a C (III, apenas): o item III é o único verdadeiro ao conceituar o backup completo de banco de dados no SQL Server.",
+          "assunto_revisao": "Políticas e Tipos de Backup no SQL Server"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Embora o item III esteja correto, o item II está incorreto porque capturar extensões alteradas desde a base diferencial é definição de backup diferencial, e não de backup de logs.",
+          "justificativa_correta": "A alternativa correta é a C (III, apenas): apenas o item III descreve corretamente um tipo de backup suportado pelo SQL Server 2016.",
+          "assunto_revisao": "Backup Completo vs Backup Diferencial no SQL Server"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q67",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q67)",
+      "support_text_html": "",
+      "statement_html": "<p>O RAID é um subsistema de armazenamento de dados composto por várias unidades de discos individuais de baixo custo.</p><p>Com relação ao RAID 6, analise os itens a seguir.</p><p>I. Provê elevada tolerância a falhas e pode sustentar várias falhas simultâneas em suas unidades, efetua dois cálculos independentes de paridades que são armazenados em duas unidades distintas.</p><p>II. Como desvantagem requer controladoras de disco mais complexas, que em geral, possuem alta sobrecarga para computar os endereçamentos das paridades.</p><p>III. Essa configuração é recomendada para aplicações de missão crítica pois os dados dos usuários são espelhados unidades de disco pareadas.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>RAID 6</strong> utiliza distribuição de dados em faixas (<em>striping</em>) com <strong>dupla paridade distribuída</strong> (dois blocos de paridade calculados de forma independente, geralmente P e Q, armazenados em discos distintos). Essa arquitetura exige no mínimo 4 discos, suporta até <strong>duas falhas simultâneas de unidades</strong> e, em contrapartida, demanda controladoras mais complexas com maior sobrecarga de processamento nas operações de escrita. O espelhamento em pares de discos não pertence ao RAID 6, mas sim ao RAID 1 (ou RAID 10/0+1).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Armazenamento e Alta Disponibilidade",
+          "Níveis de RAID (RAID 6 e Dupla Paridade)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa está incompleta porque omite o item II, que também é verdadeiro: o cálculo de dupla paridade no RAID 6 exige controladoras mais complexas e impõe maior sobrecarga nas escritas.",
+          "justificativa_correta": "A alternativa correta é a D (I e II, apenas): o RAID 6 utiliza dois cálculos independentes de paridade para tolerar até duas falhas simultâneas e tem como desvantagem a maior complexidade e sobrecarga na controladora.",
+          "assunto_revisao": "Desvantagens e Overhead de Escrita no RAID 6"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A alternativa está incompleta porque desconsidera o item I, que descreve corretamente o mecanismo de dupla paridade independente em duas unidades distintas e a tolerância a falhas simultâneas do RAID 6.",
+          "justificativa_correta": "A alternativa correta é a D (I e II, apenas): tanto a tolerância a falhas com dupla paridade (I) quanto a maior complexidade da controladora (II) caracterizam o RAID 6.",
+          "assunto_revisao": "Tolerância a Falhas e Dupla Paridade no RAID 6"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item III está incorreto porque descreve espelhamento em unidades pareadas (característico de RAID 1 ou RAID 10), e não de RAID 6, que emprega striping com dupla paridade distribuída.",
+          "justificativa_correta": "A alternativa correta é a D (I e II, apenas): os itens I e II apresentam corretamente a dupla paridade e a sobrecarga de controladora do RAID 6.",
+          "assunto_revisao": "Comparação entre RAID 1, RAID 5, RAID 6 e RAID 10"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No RAID 6, dois cálculos independentes de paridade em discos distintos permitem suportar até duas falhas simultâneas (I), exigindo controladoras mais complexas com maior sobrecarga de cálculo (II); já o espelhamento pareado do item III refere-se a RAID 1/10.",
+          "assunto_revisao": "Arquitetura, Vantagens e Desvantagens do RAID 6"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Embora o item II seja verdadeiro, o item III é falso porque o RAID 6 não realiza espelhamento em discos pareados (técnica própria de RAID 1 e RAID 10), mas sim paridade dupla distribuída.",
+          "justificativa_correta": "A alternativa correta é a D (I e II, apenas): apenas os itens I e II correspondem às características reais do subsistema RAID 6.",
+          "assunto_revisao": "Espelhamento (RAID 1/10) vs Paridade Distribuída (RAID 5/6)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q27",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q27)",
+      "support_text_html": "",
+      "statement_html": "<p>No contexto do aplicativo pg_dump no PostgreSQL, analise as afirmativas a seguir.</p><p>I. O acionamento do pg_dump deve ser feito no servidor onde o PostgreSQL está instalado.</p><p>II. Na recuperação do backup, o banco de dados não pode existir, uma vez que é totalmente recriado.</p><p>III. As informações a respeito de roles e tablespaces do banco de dados não são incluídas no backup.</p><p>Está correto somente o que se afirma em:</p>",
+      "general_comment_html": "<p>O utilitário <strong><code>pg_dump</code></strong> do PostgreSQL realiza backups lógicos consistentes de um <strong>único banco de dados</strong> e funciona como cliente PostgreSQL, podendo ser acionado tanto localmente quanto remotamente via rede (invalidando o item I). Na restauração padrão, o banco de destino pode e normalmente já existe antes da carga do dump, pois o comando <code>CREATE DATABASE</code> só é gerado quando a opção <code>-C</code>/<code>--create</code> é utilizada (invalidando o item II). Por atuar no escopo de um único banco, o <code>pg_dump</code> não exporta objetos globais do cluster, como <strong>roles</strong> e <strong>tablespaces</strong> — para isso utiliza-se o <code>pg_dumpall</code> (validando o item III).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Backup e Restauração de Bancos de Dados",
+          "PostgreSQL (pg_dump e pg_dumpall)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "II;",
+          "is_correct": false,
+          "motivo_erro": "O item II está incorreto porque na restauração padrão de um arquivo gerado pelo pg_dump o banco de dados de destino geralmente já existe previamente criado, sem ser obrigatório inexistir.",
+          "justificativa_correta": "A alternativa correta é a B (III): o pg_dump exporta apenas um banco de dados específico e não inclui objetos globais do cluster, como roles e tablespaces.",
+          "assunto_revisao": "Restauração de Backups Lógicos no PostgreSQL (psql e pg_restore)"
+        },
+        {
+          "label": "B",
+          "content_html": "III;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas o item III está certo: o pg_dump opera sobre um único banco de dados e não inclui objetos globais do cluster PostgreSQL (roles e tablespaces), que exigem o uso do pg_dumpall.",
+          "assunto_revisao": "Escopo do pg_dump vs pg_dumpall no PostgreSQL"
+        },
+        {
+          "label": "C",
+          "content_html": "I e II;",
+          "is_correct": false,
+          "motivo_erro": "Tanto o item I quanto o item II estão errados: o pg_dump é um cliente que pode ser executado remotamente de outra máquina, e o banco de dados de destino pode já existir durante a restauração.",
+          "justificativa_correta": "A alternativa correta é a B (III): somente a afirmativa III sobre a exclusão de roles e tablespaces no pg_dump é verdadeira.",
+          "assunto_revisao": "Execução Remota e Restauração com pg_dump no PostgreSQL"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III;",
+          "is_correct": false,
+          "motivo_erro": "O item I está incorreto porque o pg_dump não precisa ser executado no próprio servidor do PostgreSQL; como cliente padrão, pode conectar-se remotamente usando parâmetros como -h e -p.",
+          "justificativa_correta": "A alternativa correta é a B (III): apenas o item III está correto ao afirmar que roles e tablespaces não são incluídos no backup do pg_dump.",
+          "assunto_revisao": "Arquitetura Cliente-Servidor do pg_dump no PostgreSQL"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III.",
+          "is_correct": false,
+          "motivo_erro": "Embora o item III seja verdadeiro, o item II é falso porque o pg_dump por padrão não recria o banco de dados inteiro, exigindo inclusive que o banco de destino já exista para restaurar os objetos.",
+          "justificativa_correta": "A alternativa correta é a B (III): apenas o item III retrata corretamente o comportamento do utilitário pg_dump no PostgreSQL.",
+          "assunto_revisao": "Opções de Backup e Restore no PostgreSQL (pg_dump vs pg_dumpall)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q45",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q45)",
+      "support_text_html": "",
+      "statement_html": "<p>A equipe de Tecnologia da Informação (TI) de um órgão público recebeu uma solicitação para implementar um backup de uma máquina virtual hospedada em seu cluster de virtualização. O cliente solicitou que fossem realizadas cópias diárias dos dados alterados em relação ao último backup completo da pasta /importante .</p><p>O tipo de backup a ser implementado pela equipe de TI para atender a solicitação do cliente é:</p>",
+      "general_comment_html": "<p>A distinção entre <strong>backup diferencial</strong> e <strong>backup incremental</strong> é um dos temas mais cobrados em provas de TI. O <strong>backup diferencial</strong> copia todos os dados criados ou alterados desde o <strong>último backup completo</strong> (sem limpar o bit de arquivo/archive), o que torna a restauração mais rápida (basta o último completo + o último diferencial). Já o <strong>backup incremental</strong> copia apenas os dados alterados desde o <strong>último backup de qualquer tipo</strong> (completo ou incremental anterior).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Tipos de Backup",
+          "Backup Completo, Diferencial e Incremental"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "imagem da máquina virtual;",
+          "is_correct": false,
+          "motivo_erro": "O backup de imagem da máquina virtual copia o estado integral dos discos/snapshots da VM inteira, e não especificamente apenas os arquivos alterados em uma pasta em relação ao último backup completo.",
+          "justificativa_correta": "A alternativa correta é a B (diferencial): cópias diárias de todos os dados alterados em relação ao último backup completo correspondem exatamente à definição de backup diferencial.",
+          "assunto_revisao": "Backup de Imagem de VM vs Backup em Nível de Arquivos"
+        },
+        {
+          "label": "B",
+          "content_html": "diferencial;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O backup diferencial registra todos os dados modificados desde o último backup completo de referência (no caso, da pasta /importante), sem depender de backups intermediários na restauração.",
+          "assunto_revisao": "Definição e Funcionamento do Backup Diferencial"
+        },
+        {
+          "label": "C",
+          "content_html": "completo;",
+          "is_correct": false,
+          "motivo_erro": "O backup completo copia integralmente todos os dados selecionados da pasta a cada execução, independentemente de terem sido alterados ou não desde o backup anterior.",
+          "justificativa_correta": "A alternativa correta é a B (diferencial): o cliente solicitou especificamente cópias dos dados alterados em relação ao último backup completo.",
+          "assunto_revisao": "Backup Completo (Full) vs Backup Diferencial"
+        },
+        {
+          "label": "D",
+          "content_html": "incremental;",
+          "is_correct": false,
+          "motivo_erro": "O backup incremental copia apenas os dados alterados desde o último backup realizado (seja completo ou incremental anterior), e não em relação ao último backup completo como pediu o enunciado.",
+          "justificativa_correta": "A alternativa correta é a B (diferencial): a referência fixa ao 'último backup completo' é a marca registrada do backup diferencial.",
+          "assunto_revisao": "Diferença entre Backup Diferencial e Backup Incremental"
+        },
+        {
+          "label": "E",
+          "content_html": "offline.",
+          "is_correct": false,
+          "motivo_erro": "Backup offline (ou cold backup) refere-se ao modo de execução com o serviço/sistema parado durante a cópia, e não ao critério de seleção de dados alterados desde o último backup completo.",
+          "justificativa_correta": "A alternativa correta é a B (diferencial): o critério solicitado pelo cliente (dados alterados em relação ao último completo) define o tipo diferencial.",
+          "assunto_revisao": "Backup Online (Hot) vs Offline (Cold) e Tipos de Cópia"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q46",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q46)",
+      "support_text_html": "",
+      "statement_html": "<p>Um órgão do Poder Judiciário está realizando a análise de impacto em seu negócio, identificando os efeitos de uma interrupção das suas atividades, a fim de subsidiar o seu processo de gestão de continuidade de negócios.</p><p>Uma das atividades a ser executada pelo órgão durante o seu processo de análise de impacto de negócio é:</p>",
+      "general_comment_html": "<p>De acordo com a <strong>ABNT NBR ISO 22301</strong> (Sistema de Gestão de Continuidade de Negócios), a <strong>Análise de Impacto nos Negócios (BIA)</strong> identifica as atividades que suportam produtos e serviços, avalia os impactos da interrupção ao longo do tempo e determina parâmetros críticos como o <strong>Período Máximo Tolerável de Disrupção (MTPD)</strong>, o tempo priorizado de recuperação (<strong>RTO</strong>), o objetivo de ponto de recuperação (<strong>RPO</strong>) e as dependências internas e externas (inclusive fornecedores). A seleção de estratégias de recuperação e a estrutura de resposta/comunicação pertencem a etapas posteriores da norma.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Gestão de Continuidade de Negócios (GCN)",
+          "Análise de Impacto nos Negócios (BIA) — ISO 22301"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "identificar as atividades internas de seus colaboradores, desconsiderando os relacionamentos com os fornecedores;",
+          "is_correct": false,
+          "motivo_erro": "A BIA não pode desconsiderar relacionamentos com fornecedores; pelo contrário, a ISO 22301 exige mapear dependências internas e externas, incluindo fornecedores, parceiros e recursos críticos.",
+          "justificativa_correta": "A alternativa correta é a D: uma das atividades centrais da Análise de Impacto nos Negócios (BIA) é identificar o Período Máximo Tolerável de Disrupção (MTPD) para as atividades do órgão.",
+          "assunto_revisao": "Mapeamento de Dependências na Análise de Impacto nos Negócios (BIA)"
+        },
+        {
+          "label": "B",
+          "content_html": "identificar os requisitos para continuar e recuperar as atividades priorizadas dentro do prazo e na capacidade aceitável;",
+          "is_correct": false,
+          "motivo_erro": "Definir e selecionar opções/estratégias para continuar e recuperar atividades priorizadas dentro do prazo e capacidade aceitáveis corresponde à etapa de Estratégias e Soluções de Continuidade (cláusula 8.3 da ISO 22301), posterior à BIA.",
+          "justificativa_correta": "A alternativa correta é a D: durante a BIA (cláusula 8.2.2 da ISO 22301), determina-se o Período Máximo Tolerável de Disrupção (MTPD) e a priorização das atividades.",
+          "assunto_revisao": "ISO 22301: BIA (8.2.2) vs Estratégias de Continuidade (8.3)"
+        },
+        {
+          "label": "C",
+          "content_html": "implementar e manter uma estrutura de respostas que permita aviso e comunicação oportuna às partes do órgão atingido pela disrupção;",
+          "is_correct": false,
+          "motivo_erro": "Implementar e manter uma estrutura de respostas para aviso e comunicação oportuna às partes interessadas pertence à etapa de Planos e Procedimentos de Continuidade / Estrutura de Resposta (cláusula 8.4 da ISO 22301), não à BIA.",
+          "justificativa_correta": "A alternativa correta é a D: cabe à BIA avaliar os efeitos temporais de uma interrupção e identificar o período máximo tolerável de disrupção (MTPD).",
+          "assunto_revisao": "ISO 22301: Estrutura de Resposta e Comunicação (8.4) vs BIA"
+        },
+        {
+          "label": "D",
+          "content_html": "identificar o período máximo tolerável de disrupção para as atividades do órgão;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na Análise de Impacto nos Negócios (BIA), conforme a ABNT NBR ISO 22301, identifica-se o Período Máximo Tolerável de Disrupção (MTPD), ou seja, o tempo após o qual os impactos da interrupção se tornam inaceitáveis para o órgão.",
+          "assunto_revisao": "Análise de Impacto nos Negócios (BIA) e MTPD na ISO 22301"
+        },
+        {
+          "label": "E",
+          "content_html": "estabelecer prazo padrão para recuperação das atividades identificadas na análise.",
+          "is_correct": false,
+          "motivo_erro": "A BIA não estabelece um prazo padrão único para todas as atividades; ela define prazos individualizados e priorizados de recuperação (RTO/MTPD) conforme a criticidade e o impacto específico de cada atividade.",
+          "justificativa_correta": "A alternativa correta é a D: o foco da BIA é mensurar o impacto ao longo do tempo e determinar o período máximo tolerável de disrupção (MTPD) para cada atividade.",
+          "assunto_revisao": "Priorização de Atividades, MTPD e RTO na ISO 22301"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q52",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q52)",
+      "support_text_html": "",
+      "statement_html": "<p>A DATAPREV pretende ampliar o uso de computação em nuvem para aplicações institucionais, buscando aproveitar características desse ambiente para responder a variações de demanda e aumentar a continuidade dos serviços.</p><p>Considerando os benefícios associados à computação em nuvem, analise as afirmativas a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa.</p><p>( ) A utilização de recursos de nuvem pode favorecer estratégias de recuperação de desastres ao possibilitar, conforme a arquitetura adotada, a replicação de dados e a recuperação de cargas de trabalho em ambiente distinto daquele afetado pelo evento.</p><p>( ) A elasticidade permite que capacidades computacionais sejam provisionadas e liberadas rapidamente em função da demanda, podendo esse ajuste ocorrer automaticamente.</p><p>( ) O escalonamento horizontal permite aumentar ou diminuir a capacidade computacional de uma única instância, por exemplo, alterando a quantidade de memória ou de capacidade de processamento a ela atribuída.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A <strong>computação em nuvem</strong> fortalece a continuidade de negócios e a <strong>recuperação de desastres (DR)</strong> ao permitir replicação de dados e recuperação de cargas de trabalho em regiões ou zonas geograficamente distintas. Além disso, a <strong>elasticidade rápida</strong> (NIST SP 800-145) possibilita provisionar e liberar recursos rapidamente conforme a demanda, inclusive de forma automatizada. Por fim, aumentar ou diminuir CPU/memória de uma <strong>única instância</strong> é <strong>escalonamento vertical</strong> (<em>scale up/down</em>), enquanto o <strong>escalonamento horizontal</strong> (<em>scale out/in</em>) consiste em adicionar ou remover instâncias/nós.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Computação em Nuvem e Recuperação de Desastres",
+          "Elasticidade e Escalonamento Horizontal vs Vertical"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "V – V – F.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As duas primeiras afirmativas são verdadeiras (DR em nuvem com replicação em ambiente distinto e elasticidade rápida automática) e a terceira é falsa, pois alterar CPU/memória de uma única instância é escalonamento vertical, não horizontal.",
+          "assunto_revisao": "DR em Nuvem, Elasticidade e Escalonamento Vertical vs Horizontal"
+        },
+        {
+          "label": "B",
+          "content_html": "V – F – V.",
+          "is_correct": false,
+          "motivo_erro": "A segunda afirmativa é verdadeira (define corretamente a elasticidade em nuvem) e a terceira é falsa (descreve escalonamento vertical, e não horizontal), invertendo os valores dessa opção.",
+          "justificativa_correta": "A alternativa correta é a A (V – V – F): DR em nuvem e elasticidade estão corretos, enquanto o terceiro item confunde escalonamento horizontal com vertical.",
+          "assunto_revisao": "Elasticidade Rápida e Escalonamento em Nuvem (NIST)"
+        },
+        {
+          "label": "C",
+          "content_html": "F – V – F.",
+          "is_correct": false,
+          "motivo_erro": "A primeira afirmativa é verdadeira, pois ambientes de nuvem suportam replicação e recuperação de desastres em zonas ou regiões separadas daquela afetada pelo incidente.",
+          "justificativa_correta": "A alternativa correta é a A (V – V – F): as duas primeiras afirmações são verdadeiras e apenas a terceira é falsa.",
+          "assunto_revisao": "Recuperação de Desastres (DR) em Computação em Nuvem"
+        },
+        {
+          "label": "D",
+          "content_html": "V – V – V.",
+          "is_correct": false,
+          "motivo_erro": "A terceira afirmativa é falsa porque aumentar ou diminuir memória ou CPU de uma única instância é escalonamento vertical (scale up/down), e não escalonamento horizontal (que adiciona/remove instâncias).",
+          "justificativa_correta": "A alternativa correta é a A (V – V – F): somente a terceira afirmativa é falsa por trocar os conceitos de escalonamento vertical e horizontal.",
+          "assunto_revisao": "Escalonamento Horizontal (Scale Out) vs Vertical (Scale Up)"
+        },
+        {
+          "label": "E",
+          "content_html": "F – V – V.",
+          "is_correct": false,
+          "motivo_erro": "Erra tanto na primeira afirmativa (que é verdadeira sobre DR em nuvem) quanto na terceira (que é falsa ao chamar escalonamento vertical de escalonamento horizontal).",
+          "justificativa_correta": "A alternativa correta é a A (V – V – F): a nuvem favorece DR (V), a elasticidade ajusta recursos rapidamente (V) e alterar capacidade de uma única instância é escalonamento vertical (F).",
+          "assunto_revisao": "Características Essenciais da Nuvem e Escalabilidade"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_redes-q41",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista de Redes e Comunicação de Dados (Q41)",
+      "support_text_html": "",
+      "statement_html": "<p>Os endereços IP virtuais oferecem flexibilidade, escalabilidade e alta disponibilidade em redes de computadores.</p><p>Com relação aos endereços IP virtuais, analise os itens a seguir.</p><p>I. Um endereço IP virtual pode ser compartilhado entre vários domínios ou vários servidores.</p><p>II. O endereçamento IP virtual permite que um endereço IP seja usado quando vários sites são hospedados em um mesmo servidor. IPs virtuais também são amplamente usados para balancear o tráfego de entrada para vários servidores.</p><p>III. Os pacotes de entrada são enviados para o IP virtual e encaminhados para o endereço IP real de um servidor.</p><p>Está correto, o que se afirma em</p>",
+      "general_comment_html": "<p>Um <strong>endereço IP virtual (VIP)</strong> não está vinculado permanentemente a uma única interface física de rede. Em arquiteturas de <strong>alta disponibilidade</strong> e <strong>balanceamento de carga</strong>, o VIP atua como ponto único de entrada compartilhado entre múltiplos domínios ou servidores: os pacotes destinados ao VIP são recebidos pelo balanceador ou cluster (como VRRP/Keepalived) e encaminhados ao <strong>endereço IP real</strong> de um dos servidores de backend, permitindo failover transparente e distribuição de carga sem reconfiguração nos clientes.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista de Redes e Comunicação de Dados",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Alta Disponibilidade e Balanceamento de Carga",
+          "Endereços IP Virtuais (VIP)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A opção está incompleta porque desconsidera os itens II e III, que também descrevem corretamente o uso de IPs virtuais em hospedagem/balanceamento de tráfego e o encaminhamento para o IP real do servidor.",
+          "justificativa_correta": "A alternativa correta é a E (I, II e III): todas as três afirmativas retratam com precisão o funcionamento e os usos de endereços IP virtuais.",
+          "assunto_revisao": "Funcionamento de Endereços IP Virtuais (VIP) em Balanceadores"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A opção está incompleta ao omitir os itens I e III, que são igualmente verdadeiros quanto ao compartilhamento do VIP entre servidores/domínios e ao encaminhamento de pacotes ao IP real.",
+          "justificativa_correta": "A alternativa correta é a E (I, II e III): os três itens descrevem propriedades verdadeiras dos endereços IP virtuais em alta disponibilidade.",
+          "assunto_revisao": "IP Virtual (VIP), Virtual Hosting e Failover"
+        },
+        {
+          "label": "C",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A opção está incompleta porque exclui o item III, que é verdadeiro: o tráfego de entrada endereçado ao IP virtual é traduzido/encaminhado ao IP real de um servidor de destino.",
+          "justificativa_correta": "A alternativa correta é a E (I, II e III): além de I e II, o encaminhamento do VIP para o IP real descrito no item III é a base do balanceamento de carga.",
+          "assunto_revisao": "Encaminhamento VIP para Real IP em Clusters e Load Balancers"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "A opção está incompleta porque desconsidera o item I, que é verdadeiro: um mesmo endereço IP virtual pode ser compartilhado entre múltiplos domínios ou servidores em clusters de alta disponibilidade.",
+          "justificativa_correta": "A alternativa correta é a E (I, II e III): todas as afirmações sobre compartilhamento, balanceamento e encaminhamento de IPs virtuais estão corretas.",
+          "assunto_revisao": "Compartilhamento de VIP em Alta Disponibilidade"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Todos os itens estão certos: um VIP pode ser compartilhado por vários domínios ou servidores (I), suporta múltiplos sites e balanceamento de tráfego (II) e encaminha pacotes recebidos ao endereço IP real de um servidor (III).",
+          "assunto_revisao": "Endereços IP Virtuais (VIP), Balanceamento de Carga e Alta Disponibilidade"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_redes-q50",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista de Redes e Comunicação de Dados (Q50)",
+      "support_text_html": "",
+      "statement_html": "<p>Um analista necessita fazer um backup completo no MS SQL Server 2022.</p><p>O procedimento armazenado que auxiliará o analista a estimar o tamanho de um backup de banco de dados do tipo completo é o</p>",
+      "general_comment_html": "<p>Na documentação oficial do <strong>Microsoft SQL Server</strong> (inclusive SQL Server 2022), para <strong>estimar o tamanho de um backup completo de banco de dados</strong>, recomenda-se executar o procedimento armazenado de sistema <strong><code>sp_spaceused</code></strong>. Ele exibe o número de linhas, o espaço em disco reservado e o espaço efetivamente utilizado pelos dados e índices no banco (que corresponde à porção copiada em um backup completo, já que páginas não alocadas não são copiadas).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista de Redes e Comunicação de Dados",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Backup de Bancos de Dados",
+          "Procedimentos Armazenados no MS SQL Server (sp_spaceused)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "sp_showsize.",
+          "is_correct": false,
+          "motivo_erro": "O procedimento armazenado sp_showsize não existe como procedimento padrão de sistema no Microsoft SQL Server 2022 para consulta de espaço ou estimativa de backup.",
+          "justificativa_correta": "A alternativa correta é a D (sp_spaceused): esse é o procedimento armazenado nativo do SQL Server recomendado pela Microsoft para estimar o tamanho de um backup completo.",
+          "assunto_revisao": "Procedimentos Armazenados de Sistema do SQL Server"
+        },
+        {
+          "label": "B",
+          "content_html": "sp_dump_bkp.",
+          "is_correct": false,
+          "motivo_erro": "O procedimento sp_dump_bkp é inexistente no MS SQL Server; trata-se de um distrator criado pela banca a partir de termos relacionados a backup (dump/bkp).",
+          "justificativa_correta": "A alternativa correta é a D (sp_spaceused): a estimativa de espaço ocupado para planejar o backup completo é feita por meio do sp_spaceused.",
+          "assunto_revisao": "Estimativa de Tamanho de Backup no SQL Server (sp_spaceused)"
+        },
+        {
+          "label": "C",
+          "content_html": "sp_db_spaces.",
+          "is_correct": false,
+          "motivo_erro": "O procedimento armazenado sp_db_spaces não faz parte das stored procedures de sistema do SQL Server 2022 para verificar o espaço utilizado pelo banco de dados.",
+          "justificativa_correta": "A alternativa correta é a D (sp_spaceused): é o procedimento oficial do SQL Server que retorna o espaço reservado e usado pelo banco de dados.",
+          "assunto_revisao": "Stored Procedures de Diagnóstico de Espaço no SQL Server"
+        },
+        {
+          "label": "D",
+          "content_html": "sp_spaceused.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O procedimento armazenado de sistema sp_spaceused exibe o espaço reservado e utilizado no banco de dados atual, sendo a ferramenta indicada na documentação oficial do MS SQL Server para estimar o tamanho de um backup completo.",
+          "assunto_revisao": "Planejamento e Estimativa de Backup no MS SQL Server (sp_spaceused)"
+        },
+        {
+          "label": "E",
+          "content_html": "sp_updatstats.",
+          "is_correct": false,
+          "motivo_erro": "Além da grafia alterada (o procedimento real no SQL Server é sp_updatestats), sua função é atualizar estatísticas de otimização de consultas das tabelas, e não estimar o tamanho de backup.",
+          "justificativa_correta": "A alternativa correta é a D (sp_spaceused): enquanto sp_updatestats atualiza estatísticas do otimizador, sp_spaceused mede o espaço usado para estimar backups completos.",
+          "assunto_revisao": "Diferença entre sp_spaceused e sp_updatestats no SQL Server"
+        }
+      ]
+    },
+    {
+      "external_key": "tcepe_2025_aud_ti-q53",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TCE-PE — Auditor de Controle Externo – TI (Q53)",
+      "support_text_html": "",
+      "statement_html": "<p>Os logs são fundamentais em TI para monitorar sistemas, detectar falhas e identificar atividades suspeitas. Eles ajudam na auditoria, na segurança e na tomada de decisões técnicas.</p><p>A tabela a seguir apresenta 10 registros extraídos dos logs de acesso a um servidor web, contendo informações como IP, horário, endereço solicitado e o código de status HTTP retornado.</p><table><thead><tr><th>IPv4 Solicitante</th><th>Horário</th><th>Endereço solicitado</th><th>Código de Status HTTP</th></tr></thead><tbody><tr><td>45.87.21.14</td><td>28/Jun/2025 10:14:32</td><td><code>/admin</code></td><td>200</td></tr><tr><td>203.0.13.56</td><td>28/Jun/2025 16:45:11</td><td><code>/site</code></td><td>301</td></tr><tr><td>91.18.14.92</td><td>29/Jun/2025 02:33:56</td><td><code>/login</code></td><td>200</td></tr><tr><td>18.51.10.88</td><td>29/Jun/2025 05:07:13</td><td><code>/docs</code></td><td>403</td></tr><tr><td>23.95.16.4</td><td>29/Jun/2025 19:22:12</td><td><code>/config</code></td><td>401</td></tr><tr><td>64.23.16.19</td><td>29/Jun/2025 21:55:42</td><td><code>/backup</code></td><td>404</td></tr><tr><td>20.20.10.56</td><td>30/Jun/2025 00:12:18</td><td><code>/dashboard</code></td><td>200</td></tr><tr><td>15.19.10.13</td><td>30/Jun/2025 03:03:34</td><td><code>/status</code></td><td>302</td></tr><tr><td>34.17.59.81</td><td>30/Jun/2025 09:40:57</td><td><code>/.git</code></td><td>403</td></tr><tr><td>13.45.67.89</td><td>30/Jun/2025 13:29:14</td><td><code>/test</code></td><td>400</td></tr></tbody></table><p>Analise os dados da tabela e assinale a opção correspondente ao endereço que foi redirecionado permanentemente para outro.</p>",
+      "general_comment_html": "<p>A análise de <strong>logs de acesso web</strong> é essencial para monitoramento, detecção de falhas e auditoria de continuidade dos serviços. Nos códigos de status <strong>HTTP (RFC 9110)</strong>, a família <code>2xx</code> indica sucesso (<code>200 OK</code>), a família <code>3xx</code> indica redirecionamento — destacando-se <strong><code>301 Moved Permanently</code></strong> (redirecionamento permanente) e <code>302 Found</code> (redirecionamento temporário) — e a família <code>4xx</code> indica erro do cliente (<code>400 Bad Request</code>, <code>401 Unauthorized</code>, <code>403 Forbidden</code>, <code>404 Not Found</code>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-PE"
+        ],
+        "cargo": [
+          "Auditor de Controle Externo – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Monitoramento, Logs e Auditoria de Serviços",
+          "Códigos de Status HTTP em Logs de Acesso"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "/admin",
+          "is_correct": false,
+          "motivo_erro": "Na tabela de logs, o endereço /admin retornou código HTTP 200 (OK), o que indica requisição bem-sucedida, e não redirecionamento permanente.",
+          "justificativa_correta": "A alternativa correta é a B (/site): nos logs apresentados, /site retornou status HTTP 301 (Moved Permanently), que corresponde a redirecionamento permanente.",
+          "assunto_revisao": "Códigos de Status HTTP: 200 (OK) vs 301 (Moved Permanently)"
+        },
+        {
+          "label": "B",
+          "content_html": "/site",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O registro do endereço /site apresenta o código de status HTTP 301 (Moved Permanently), que indica que o recurso solicitado foi redirecionado permanentemente para outra URI.",
+          "assunto_revisao": "Análise de Logs Web e Códigos de Status HTTP (301 vs 302)"
+        },
+        {
+          "label": "C",
+          "content_html": "/backup",
+          "is_correct": false,
+          "motivo_erro": "Na tabela de logs, o endereço /backup retornou código HTTP 404 (Not Found), indicando que o recurso não foi encontrado no servidor, e não um redirecionamento.",
+          "justificativa_correta": "A alternativa correta é a B (/site): apenas /site apresenta o código 301, responsável por sinalizar redirecionamento permanente.",
+          "assunto_revisao": "Códigos de Status HTTP: Erros 4xx (404 Not Found)"
+        },
+        {
+          "label": "D",
+          "content_html": "/status",
+          "is_correct": false,
+          "motivo_erro": "O endereço /status retornou código HTTP 302 (Found), que representa um redirecionamento temporário, e não um redirecionamento permanente (que é o código 301).",
+          "justificativa_correta": "A alternativa correta é a B (/site): o código 301 indica redirecionamento permanente, diferentemente do 302 (temporário) registrado em /status.",
+          "assunto_revisao": "Diferença entre HTTP 301 (Permanente) e HTTP 302 (Temporário)"
+        },
+        {
+          "label": "E",
+          "content_html": "/test",
+          "is_correct": false,
+          "motivo_erro": "O endereço /test retornou código HTTP 400 (Bad Request), indicando erro de sintaxe ou requisição malformada enviada pelo cliente, sem relação com redirecionamento.",
+          "justificativa_correta": "A alternativa correta é a B (/site): o código HTTP 301 associado a /site é o único que indica redirecionamento permanente na tabela.",
+          "assunto_revisao": "Códigos de Status HTTP: 400 (Bad Request) vs 3xx (Redirecionamento)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_tec_inf-q63",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Técnico em Informática (Q63)",
+      "support_text_html": "",
+      "statement_html": "<p>Avalie as alternativas a seguir e assinale a correta relacionada às estratégias de restauração de backups.</p>",
+      "general_comment_html": "<p>Uma rotina de backup só cumpre seu papel na continuidade de negócios quando existe uma <strong>estratégia de restauração planejada e testada</strong>, pois é por meio do plano e dos testes de recuperação que a organização comprova a eficácia real das cópias. Armazenar dados na nuvem não elimina a responsabilidade de validar integridade/precisão (modelo de responsabilidade compartilhada), falhas de SO exigem recuperação do ambiente completo além dos dados e aplicativos, e a política de backup deve ser formalmente documentada e conhecida pelas equipes pertinentes — não mantida em sigilo restrito.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Técnico em Informática",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Política e Estratégias de Backup e Restauração",
+          "Testes de Restauração, Integridade e Governança de Backup"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Toda organização precisa ter uma estratégia de restauração planejada para entender a eficácia de seus backups.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Sem uma estratégia de restauração planejada e validada periodicamente, a organização não tem garantia de que seus backups são íntegros, recuperáveis dentro do RTO/RPO e efetivamente eficazes.",
+          "assunto_revisao": "Planejamento e Testes de Estratégias de Restauração de Backup"
+        },
+        {
+          "label": "B",
+          "content_html": "Os backups online precisam ser auditados para garantir a integridade dos dados, mas a infraestrutura de nuvem já garante a precisão dos dados.",
+          "is_correct": false,
+          "motivo_erro": "A infraestrutura de nuvem não garante automaticamente a precisão lógica dos dados; sob o modelo de responsabilidade compartilhada, dados corrompidos ou excluídos erroneamente podem ser copiados se não houver validação e auditoria.",
+          "justificativa_correta": "A alternativa correta é a A: toda organização precisa planejar sua estratégia de restauração para verificar e assegurar a eficácia real de seus backups.",
+          "assunto_revisao": "Modelo de Responsabilidade Compartilhada em Backups na Nuvem"
+        },
+        {
+          "label": "C",
+          "content_html": "Em caso de falha de servidor, incluindo falha do sistema operacional e/ou falha de aplicativo, basta ter o backup dos dados e uma cópia limpa (não infectada e legítima) do software de aplicação.",
+          "is_correct": false,
+          "motivo_erro": "Em uma falha completa do servidor envolvendo o sistema operacional, não basta ter apenas os dados e o instalador do aplicativo; também são necessários o SO (ou imagem bare-metal), configurações, dependências, patches e estado do ambiente.",
+          "justificativa_correta": "A alternativa correta é a A: a eficácia de qualquer estratégia de backup depende diretamente de um plano estruturado de restauração que contemple todos os componentes necessários.",
+          "assunto_revisao": "Recuperação Bare-Metal (BMR) e Componentes de Restauração de Servidores"
+        },
+        {
+          "label": "D",
+          "content_html": "Os meios de armazenamento devem ser auditados periodicamente para evitar os riscos causados pela expiração.",
+          "is_correct": false,
+          "motivo_erro": "A auditoria periódica dos meios de armazenamento visa detectar degradação física, falhas de leitura e corrupção de mídia para manter a recuperabilidade, e não 'evitar a expiração' (que é um parâmetro planejado de retenção).",
+          "justificativa_correta": "A alternativa correta é a A: planejar e validar a estratégia de restauração é o requisito fundamental para comprovar a eficácia dos backups organizacionais.",
+          "assunto_revisao": "Política de Retenção, Expiração e Verificação de Integridade de Mídias"
+        },
+        {
+          "label": "E",
+          "content_html": "A Política e Estratégia de Backup deve ser mantida segura e apenas conhecida pelos administradores de sistema responsáveis pelos backups.",
+          "is_correct": false,
+          "motivo_erro": "A política e a estratégia de backup não devem ser secretas nem conhecidas apenas pelos administradores de backup; precisam ser documentadas e divulgadas às partes interessadas, equipes de TI e planos de continuidade para evitar dependência de pessoas específicas.",
+          "justificativa_correta": "A alternativa correta é a A: uma estratégia de restauração planejada e documentada é indispensável para mensurar e garantir a eficácia dos backups.",
+          "assunto_revisao": "Governança e Documentação da Política de Backup"
+        }
+      ]
+    },
+    {
+      "external_key": "mprj_2025_ana_ti-q77",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MP-RJ — Analista MP-RJ – TI (Q77)",
+      "support_text_html": "",
+      "statement_html": "<p>A replicação em bancos de dados em ambientes distribuídos é um tema de grande importância na atualidade.</p><p>Em relação aos problemas relacionados à replicação de dados, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.</p><p>( ) Existem três principais problemas relacionados à consistência de um banco de dados replicado. O primeiro é a consistência mútua de dados, ela trata da convergência dos valores de itens de dados físicos correspondentes a um item de dados lógicos. O segundo é consistência da transação, que é um critério de consistência que precisa ser estudado caso a caso em bancos de dados replicados. O terceiro é a consistência de segurança pois envolve a dificuldade de alinhas o conjunto de permissões e atributos que asseguram a confidencialidade, integridade e disponibilidade dos dados em ambientes heterogêneos e distribuídos.</p><p>( ) A consistência mútua em bancos de dados replicados podem ser de dois tipos, onde cada tipo é adequado para diferentes classes de aplicações com diferentes requisitos de consistência. O primeiro tipo é a consistência mútua do tipo forte exige que todas as cópias de um item de dados tenham o mesmo valor no final da execução de uma transação de atualização de dados. Isto é alcançado por uma variedade de meios, mas a execução de 2PC no ponto de confirmação de uma transação de atualização é uma maneira comum de alcançar esse tipo de consistência mútua.</p><p>( ) O outro tipo de consistência mútua em bancos de dados replicados é do tipo fraca, ela não requer os valores das réplicas de um item de dado precisa ser idêntico a outro ao término de uma transação de atualização de dados. O que é necessário é que, ao cessar a atividade de atualização, os dados eventualmente se tornarão idênticos ao longo do tempo.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>Na literatura clássica de bancos de dados distribuídos (<em>Özsu &amp; Valduriez</em>), existem <strong>dois</strong> (e não três) problemas centrais de consistência em bancos replicados: a <strong>consistência mútua de dados</strong> (convergência das cópias físicas de um mesmo item lógico) e a <strong>consistência de transações</strong> (execução concorrente equivalente a uma ordem serial, como serializabilidade 1-cópia). A <strong>consistência mútua forte</strong> exige que todas as réplicas possuam o mesmo valor ao fim da transação de atualização (frequentemente com <strong>2PC — Two-Phase Commit</strong>), enquanto a <strong>consistência mútua fraca</strong> tolera divergência temporária, garantindo convergência eventual quando cessam as atualizações.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MP-RJ"
+        ],
+        "cargo": [
+          "Analista MP-RJ – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Replicação e Alta Disponibilidade de Bancos de Dados",
+          "Consistência Mútua Forte, Consistência Fraca e 2PC"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "V – V – V.",
+          "is_correct": false,
+          "motivo_erro": "A primeira afirmativa é falsa porque na teoria de bancos de dados replicados existem dois problemas principais de consistência (consistência mútua e consistência de transação), não existindo um terceiro pilar chamado 'consistência de segurança'.",
+          "justificativa_correta": "A alternativa correta é a E (F – V – V): a primeira afirmação erra ao inventar a 'consistência de segurança', enquanto a segunda e a terceira definem corretamente consistência mútua forte (com 2PC) e fraca (eventual).",
+          "assunto_revisao": "Consistência Mútua e Consistência de Transações em BDs Replicados"
+        },
+        {
+          "label": "B",
+          "content_html": "V – F – V.",
+          "is_correct": false,
+          "motivo_erro": "Erra na primeira afirmativa (que é falsa por incluir 'consistência de segurança' como terceiro problema) e na segunda (que é verdadeira ao descrever a consistência mútua forte com protocolo 2PC).",
+          "justificativa_correta": "A alternativa correta é a E (F – V – V): apenas a primeira afirmação é falsa; as definições de consistência mútua forte e fraca estão corretas.",
+          "assunto_revisao": "Consistência Mútua Forte e Protocolo Two-Phase Commit (2PC)"
+        },
+        {
+          "label": "C",
+          "content_html": "F – F – V.",
+          "is_correct": false,
+          "motivo_erro": "A segunda afirmativa é verdadeira: a consistência mútua forte exige igualdade de todas as réplicas ao término da transação de atualização e costuma empregar o protocolo 2PC no ponto de commit.",
+          "justificativa_correta": "A alternativa correta é a E (F – V – V): tanto a consistência mútua forte (2ª afirmativa) quanto a fraca/eventual (3ª afirmativa) estão descritas corretamente.",
+          "assunto_revisao": "Protocolo 2PC e Replicação Síncrona em Bancos Distribuídos"
+        },
+        {
+          "label": "D",
+          "content_html": "F – V – F.",
+          "is_correct": false,
+          "motivo_erro": "A terceira afirmativa é verdadeira: na consistência mútua fraca (eventual), as réplicas não precisam ficar idênticas imediatamente ao fim da transação, mas convergem para o mesmo estado quando cessam as atualizações.",
+          "justificativa_correta": "A alternativa correta é a E (F – V – V): a primeira é falsa, mas a segunda (consistência forte) e a terceira (consistência fraca) são verdadeiras.",
+          "assunto_revisao": "Consistência Mútua Fraca e Consistência Eventual"
+        },
+        {
+          "label": "E",
+          "content_html": "F – V – V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A 1ª afirmativa é falsa porque há dois problemas principais de consistência na replicação (mútua e de transação, sem 'consistência de segurança'); a 2ª é verdadeira (consistência mútua forte, frequentemente via 2PC) e a 3ª é verdadeira (consistência mútua fraca/eventual).",
+          "assunto_revisao": "Replicação de Bancos de Dados Distribuídos: Consistência Mútua Forte vs Fraca"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_seguranca-q44",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Segurança Cibernética (Q44)",
+      "support_text_html": "",
+      "statement_html": "<p>O gerenciamento de redes envolve o conjunto de práticas, ferramentas e processos utilizados para monitorar, controlar e otimizar o desempenho de uma rede de computadores. Ele abrange diversas áreas, como a detecção e solução de falhas, controle de tráfego, segurança e a configuração de dispositivos de rede. O objetivo é garantir que a rede opere de forma eficiente, segura e com alta disponibilidade, minimizando interrupções e otimizando a comunicação entre dispositivos e usuários.</p><p>Sobre o gerenciamento de redes de computadores, é correto afirmar que</p>",
+      "general_comment_html": "<p>No gerenciamento de redes voltado à <strong>alta disponibilidade</strong> e à detecção precoce de falhas, o <strong>SNMP (Simple Network Management Protocol)</strong> opera por padrão nas portas <strong>UDP 161</strong> (requisições/respostas entre NMS e agentes) e <strong>UDP 162</strong> (recepção de <em>traps</em> e <em>informs</em>). Os <em>traps</em> são alertas assíncronos enviados espontaneamente pelo agente ao NMS, sem solicitação prévia. Já o <strong>RMON (Remote Network Monitoring)</strong> estende a MIB do SNMP permitindo coleta contínua, histórico e alarmes locais em segmentos de rede, viabilizando o <strong>gerenciamento proativo</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Monitoramento e Disponibilidade de Redes",
+          "Gerenciamento de Redes: SNMP e RMON"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a comunicação entre o sistema de gerenciamento de rede (NMS) e os agentes usa a porta reservada TCP 121.",
+          "is_correct": false,
+          "motivo_erro": "A comunicação padrão SNMP entre o NMS e os agentes utiliza as portas UDP 161 (mensagens Get/Set/Response) e UDP 162 (Traps/Informs), e não a porta TCP 121.",
+          "justificativa_correta": "A alternativa correta é a C: o RMON (Remote Network Monitoring) permite monitoramento contínuo de segmentos e disparo de alarmes, viabilizando o gerenciamento proativo da rede.",
+          "assunto_revisao": "Portas e Funcionamento do Protocolo SNMP (UDP 161 e 162)"
+        },
+        {
+          "label": "B",
+          "content_html": "o padrão SMNP define qual o problema em um ponto da rede.",
+          "is_correct": false,
+          "motivo_erro": "Além de grafar incorretamente a sigla (o padrão é SNMP — Simple Network Management Protocol), o SNMP é um protocolo de coleta e troca de informações de gerenciamento (MIB), não definindo por si só qual é a causa raiz do problema.",
+          "justificativa_correta": "A alternativa correta é a C: o RMON estende o gerenciamento SNMP para monitorar tráfego e anomalias de forma proativa na rede.",
+          "assunto_revisao": "Arquitetura SNMP (NMS, Agente e MIB)"
+        },
+        {
+          "label": "C",
+          "content_html": "o protocolo RMON permite o gerenciamento proativo da rede.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O RMON (Remote Network Monitoring) emprega sondas (probes) que monitoram continuamente estatísticas, eventos e limiares nos segmentos de rede, permitindo detectar tendências e falhas antes de interrupções graves (gerenciamento proativo).",
+          "assunto_revisao": "Protocolo RMON (Remote Network Monitoring) e Gerenciamento Proativo"
+        },
+        {
+          "label": "D",
+          "content_html": "RMON deve ser utilizada em redes baseadas no protocolo UDP.",
+          "is_correct": false,
+          "motivo_erro": "O RMON não exige que a rede seja baseada exclusivamente no protocolo UDP; ele monitora o tráfego de segmentos de rede (RMON1 nas camadas 1 e 2 e RMON2 até a camada de aplicação) independentemente de o tráfego ser TCP, UDP ou outro protocolo.",
+          "justificativa_correta": "A alternativa correta é a C: o grande diferencial do RMON é possibilitar o gerenciamento proativo por meio de monitoramento remoto contínuo e alarmes.",
+          "assunto_revisao": "Camadas de Atuação do RMON1 e RMON2"
+        },
+        {
+          "label": "E",
+          "content_html": "Traps são notificações de eventos solicitados pelo sistema de gerenciamento.",
+          "is_correct": false,
+          "motivo_erro": "Traps são notificações assíncronas geradas espontaneamente pelo agente quando ocorre um evento relevante, sem solicitação prévia (polling) do sistema de gerenciamento (NMS).",
+          "justificativa_correta": "A alternativa correta é a C: enquanto traps são alertas assíncronos não solicitados, o RMON habilita o gerenciamento proativo de redes.",
+          "assunto_revisao": "Mensagens SNMP: Polling (Get) vs Traps Assíncronos"
+        }
+      ]
+    },
+    {
+      "external_key": "cgu_2022_affc_ti-q73",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — CGU — Auditor Federal – Tecnologia da Informação (Q73)",
+      "support_text_html": "",
+      "statement_html": "<p>A equipe de Tecnologia da Informação (TI) de um órgão da Administração Pública Federal (APF), ao definir sua Política de Gestão de Continuidade de Negócios (PGCN), precisará restringir o escopo inicial da PGCN, devido a restrições orçamentárias.</p><p>Considerando que o órgão oferta serviços web essenciais para a população e que a indisponibilidade desses serviços poderia acarretar grandes prejuízos para seus usuários, a alta administração do órgão definiu o escopo inicial de sua PGCN, incluindo os dez principais serviços web ofertados.</p><p>Para assegurar a implementação e a sustentação da PGCN, de acordo com a ABNT 22301 (Segurança e resiliência – Sistema de gestão de continuidade de negócios), a equipe de TI deve optar por uma estratégia de recuperação de negócios que:</p>",
+      "general_comment_html": "<p>Conforme a <strong>ABNT NBR ISO 22301</strong> (cláusula 8.3 — Estratégias e soluções de continuidade de negócios), a organização deve identificar e selecionar estratégias baseadas nos resultados da <strong>BIA</strong> e da <strong>avaliação de riscos</strong>. Essas estratégias devem contemplar ações e recursos necessários para a operação <strong>antes</strong> (prevenção/mitigação), <strong>durante</strong> (resposta/continuidade) e <strong>após</strong> (recuperação/restauração) uma disrupção, sempre ponderando os <strong>custos e benefícios</strong> associados e respeitando a priorização dos serviços críticos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "CGU"
+        ],
+        "cargo": [
+          "Auditor Federal – Tecnologia da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Backup, Recuperação e Continuidade"
+        ],
+        "assunto": [
+          "Gestão de Continuidade de Negócios (GCN)",
+          "ABNT NBR ISO 22301 — Estratégias de Continuidade e Recuperação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "utilize uma solução de continuidade adotada em outro órgão da APF e incluí-la no Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) para contratação/aquisição emergencial;",
+          "is_correct": false,
+          "motivo_erro": "Adotar uma solução de outro órgão sem baseá-la na BIA e nos riscos próprios — e depender de contratação emergencial — contraria a ISO 22301, que exige estratégias adequadas ao contexto, escopo e orçamento do próprio órgão.",
+          "justificativa_correta": "A alternativa correta é a D: segundo a ABNT NBR ISO 22301, a estratégia de continuidade deve abranger orientações e recursos para antes, durante e após a disrupção, avaliando custos e benefícios.",
+          "assunto_revisao": "Seleção de Estratégias de Continuidade na ISO 22301 (Cláusula 8.3)"
+        },
+        {
+          "label": "B",
+          "content_html": "impeça a disrupção dos serviços de TI ofertados pelo órgão por mapearem os processos e utilizarem replicação de dados assíncrona em um Centro de Dados de contingência;",
+          "is_correct": false,
+          "motivo_erro": "Nenhuma estratégia de continuidade garante impedir integralmente todas as disrupções, e a replicação assíncrona de dados ainda implica janela potencial de perda de dados (RPO > 0) e não elimina indisponibilidades de infraestrutura ou aplicação.",
+          "justificativa_correta": "A alternativa correta é a D: a ISO 22301 orienta definir recursos e procedimentos para atuar antes, durante e após a disrupção, equilibrando custos e benefícios.",
+          "assunto_revisao": "Replicação Síncrona vs Assíncrona e Limites da Prevenção de Disrupções"
+        },
+        {
+          "label": "C",
+          "content_html": "contemple planos e procedimentos para a operação durante a disrupção, incluindo os custos com a aquisição dos equipamentos necessários;",
+          "is_correct": false,
+          "motivo_erro": "Restringir a estratégia apenas à operação 'durante' a disrupção e somente aos custos de equipamentos é incompleto; a ISO 22301 requer cobertura antes, durante e após o incidente, com análise de custo-benefício.",
+          "justificativa_correta": "A alternativa correta é a D: a norma exige abranger os três momentos (antes, durante e após a disrupção) e considerar recursos, custos e benefícios associados.",
+          "assunto_revisao": "Ciclo Completo de Continuidade: Antes, Durante e Após a Disrupção"
+        },
+        {
+          "label": "D",
+          "content_html": "inclua as orientações e os recursos necessários para a operação antes, durante e após a disrupção, considerando os custos e benefícios associados;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! De acordo com a ABNT NBR ISO 22301, as estratégias e soluções de continuidade de negócios devem definir orientações e recursos para a operação antes, durante e após a disrupção, considerando sempre a relação entre custos e benefícios.",
+          "assunto_revisao": "ABNT NBR ISO 22301: Estratégias e Soluções de Continuidade de Negócios"
+        },
+        {
+          "label": "E",
+          "content_html": "considere todos os serviços a serem recuperados com a mesma prioridade, variando apenas o seu tempo de recuperação ou dependência de outros serviços.",
+          "is_correct": false,
+          "motivo_erro": "Tratar todos os serviços com a mesma prioridade viola o princípio fundamental da BIA e da ISO 22301, que exige priorizar atividades e serviços críticos conforme o impacto da interrupção e as restrições de recursos.",
+          "justificativa_correta": "A alternativa correta é a D: a ISO 22301 preconiza estratégias priorizadas com orientações e recursos para antes, durante e após a disrupção, sob análise de custo-benefício.",
+          "assunto_revisao": "Priorização de Serviços Críticos na PGCN e ISO 22301"
+        }
+      ]
+    }
+  ]
+}

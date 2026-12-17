@@ -1,0 +1,1994 @@
+{
+  "discipline": "Matemática e Raciocínio Lógico",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_tec_ti-q11",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q11)",
+      "support_text_html": "",
+      "statement_html": "<p>Um palíndromo numérico, ou capicua, é um número que lido de trás para a frente é igual ao número original. Por exemplo: 121, 35653, 8778, 108801 são palíndromos.</p><p>Entre os números de seis algarismos, a quantidade de palíndromos numéricos é igual a</p>",
+      "general_comment_html": "<p>Um palíndromo de seis algarismos tem a forma simétrica <strong>a b c c b a</strong>, ficando completamente determinado pelos seus três primeiros dígitos. Como se trata de um número de seis algarismos, o primeiro dígito <em>a</em> não pode ser zero (9 opções: 1 a 9), enquanto <em>b</em> e <em>c</em> admitem qualquer dígito de 0 a 9 (10 opções cada). Pelo Princípio Fundamental da Contagem: 9 × 10 × 10 = <strong>900</strong> palíndromos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Análise Combinatória",
+          "Princípio Fundamental da Contagem"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "600.",
+          "is_correct": false,
+          "motivo_erro": "600 subestima a quantidade de combinações válidas, como se o candidato restringisse indevidamente os dígitos disponíveis ou usasse uma contagem sem repetição parcial.",
+          "justificativa_correta": "A alternativa correta é a B (900): fixados os 3 primeiros algarismos (9 opções para o 1º, 10 para o 2º e 10 para o 3º), os 3 últimos ficam univocamente determinados.",
+          "assunto_revisao": "Princípio Fundamental da Contagem com restrição no primeiro dígito"
+        },
+        {
+          "label": "B",
+          "content_html": "900.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Um palíndromo de 6 dígitos tem estrutura a-b-c-c-b-a, com 9 escolhas para 'a' (1 a 9, excluindo zero à esquerda), 10 para 'b' e 10 para 'c', totalizando 9 × 10 × 10 = 900 números.",
+          "assunto_revisao": "Princípio Fundamental da Contagem aplicado a palíndromos numéricos"
+        },
+        {
+          "label": "C",
+          "content_html": "8.100.",
+          "is_correct": false,
+          "motivo_erro": "8.100 resulta de multiplicar 9 × 10 × 10 × 9 (ou 90 × 90), contando novamente dígitos que na verdade já estão fixados pela simetria do palíndromo.",
+          "justificativa_correta": "A alternativa correta é a B (900): os três últimos algarismos apenas espelham os três primeiros, não gerando novas escolhas independentes.",
+          "assunto_revisao": "Simetria em contagem de palíndromos (evitar dupla contagem)"
+        },
+        {
+          "label": "D",
+          "content_html": "18.000.",
+          "is_correct": false,
+          "motivo_erro": "18.000 corresponde a 20 vezes o total correto, erro típico de multiplicar indevidamente por fatores extras ou confundir o número de posições livres.",
+          "justificativa_correta": "A alternativa correta é a B (900): em um número de 6 dígitos do tipo abccba, existem apenas 3 posições livres, resultando em 9 × 10 × 10 = 900.",
+          "assunto_revisao": "Identificação de graus de liberdade no Princípio Multiplicativo"
+        },
+        {
+          "label": "E",
+          "content_html": "180.000.",
+          "is_correct": false,
+          "motivo_erro": "180.000 equivale a 1/5 de todos os números de seis dígitos (900.000), ignorando que a condição de palíndromo fixa os 3 dígitos finais e reduz drasticamente o total.",
+          "justificativa_correta": "A alternativa correta é a B (900): apenas metade das posições (as 3 primeiras) pode ser escolhida livremente, gerando 9 × 10 × 10 = 900 palíndromos.",
+          "assunto_revisao": "Princípio Multiplicativo e restrições de simetria"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q12",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q12)",
+      "support_text_html": "",
+      "statement_html": "<p>A negação de “Se luto, não perco.” é:</p>",
+      "general_comment_html": "<p>A proposição “Se luto, não perco” é uma condicional da forma <strong>P → ¬Q</strong>, onde P = “luto” e ¬Q = “não perco”. A negação de uma condicional <strong>¬(A → B)</strong> é logicamente equivalente a <strong>A ∧ ¬B</strong> (mantém-se o antecedente e nega-se o consequente, ligados por “e” — regra mnemônica <em>MANÉ</em>). Portanto, ¬(P → ¬Q) ≡ <strong>P ∧ Q</strong>: “Luto e perco”.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Lógica Proposicional",
+          "Negação de Condicional"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Não luto e perco.",
+          "is_correct": false,
+          "motivo_erro": "“Não luto e perco” nega tanto o antecedente quanto o consequente (¬P ∧ Q), violando a regra de negação da condicional que exige manter o antecedente verdadeiro.",
+          "justificativa_correta": "A alternativa correta é a B (“Luto e perco”): para negar 'Se P, então não Q', mantém-se P e nega-se 'não Q', obtendo 'P e Q'.",
+          "assunto_revisao": "Negação da proposição condicional (regra MANÉ)"
+        },
+        {
+          "label": "B",
+          "content_html": "Luto e perco.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na condicional P → ¬Q ('Se luto, não perco'), a negação mantém a primeira parte ('luto'), troca o conectivo por 'e' e nega a segunda parte ('perco'), resultando em 'Luto e perco'.",
+          "assunto_revisao": "Negação de proposições compostas condicionais"
+        },
+        {
+          "label": "C",
+          "content_html": "Se luto, posso perder.",
+          "is_correct": false,
+          "motivo_erro": "“Se luto, posso perder” mantém a estrutura condicional e ainda introduz modalidade ('posso'), quando a negação de uma condicional é sempre uma conjunção (conectivo 'e').",
+          "justificativa_correta": "A alternativa correta é a B (“Luto e perco”): a única situação que torna P → ¬Q falsa é ocorrer P e, simultaneamente, ocorrer Q.",
+          "assunto_revisao": "Tabela-verdade da condicional e sua negação"
+        },
+        {
+          "label": "D",
+          "content_html": "Se não luto, perco.",
+          "is_correct": false,
+          "motivo_erro": "“Se não luto, perco” é a inversa (¬P → Q) da condicional original, que não é equivalente nem à condicional nem à sua negação.",
+          "justificativa_correta": "A alternativa correta é a B (“Luto e perco”): a negação de uma implicação nunca resulta em outra implicação, mas sim na conjunção P ∧ ¬(¬Q).",
+          "assunto_revisao": "Diferença entre negação, recíproca, inversa e contrapositiva"
+        },
+        {
+          "label": "E",
+          "content_html": "Se não luto, não perco.",
+          "is_correct": false,
+          "motivo_erro": "“Se não luto, não perco” nega apenas o antecedente e mantém a condicional (¬P → ¬Q), o que não representa a negação lógica da proposição dada.",
+          "justificativa_correta": "A alternativa correta é a B (“Luto e perco”): negar 'Se P, então ¬Q' exige afirmar o antecedente P e negar o consequente ¬Q simultaneamente.",
+          "assunto_revisao": "Equivalências e negações da condicional na lógica proposicional"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q13",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q13)",
+      "support_text_html": "",
+      "statement_html": "<p>Seis homens e oito mulheres estão reunidos. Uma comissão de três pessoas será formada, entre essas pessoas, para compor um grupo de trabalho.</p><p>A probabilidade de que a comissão seja composta por duas mulheres e um homem é igual a</p>",
+      "general_comment_html": "<p>Há 14 pessoas no total (6 homens e 8 mulheres) e a ordem na comissão não importa, logo usamos combinações simples. O total de comissões de 3 pessoas é C(14,3) = (14 × 13 × 12) / 6 = <strong>364</strong>. O número de comissões com 2 mulheres e 1 homem é C(8,2) × C(6,1) = 28 × 6 = <strong>168</strong>. Assim, a probabilidade pedida é 168 / 364 = <strong>6/13</strong> (dividindo numerador e denominador por 28).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Probabilidade",
+          "Combinação Simples"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "3/8.",
+          "is_correct": false,
+          "motivo_erro": "3/8 (= 0,375) não corresponde à razão C(8,2)·C(6,1) / C(14,3) = 168/364; ocorre frequentemente quando se simplifica incorretamente a fração ou se ignoram as permutações das posições.",
+          "justificativa_correta": "A alternativa correta é a C (6/13): os casos favoráveis somam C(8,2)×C(6,1) = 168 e o espaço amostral tem C(14,3) = 364, resultando em 168/364 = 6/13.",
+          "assunto_revisao": "Probabilidade clássica com combinações simples"
+        },
+        {
+          "label": "B",
+          "content_html": "5/12.",
+          "is_correct": false,
+          "motivo_erro": "5/12 (≈ 0,417) não contém o fator primo 13 no denominador, que surge obrigatoriamente de C(14,3) = 14×13×12/6 = 364 e não é cancelado pelo numerador 168.",
+          "justificativa_correta": "A alternativa correta é a C (6/13): dividindo 168 e 364 pelo MDC (28), obtém-se exatamente 6/13.",
+          "assunto_revisao": "Cálculo de combinações C(n,k) e simplificação de frações"
+        },
+        {
+          "label": "C",
+          "content_html": "6/13.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Escolhendo 2 mulheres entre 8 temos C(8,2) = 28, e 1 homem entre 6 temos C(6,1) = 6, dando 168 casos favoráveis sobre C(14,3) = 364 totais; 168/364 = 6/13.",
+          "assunto_revisao": "Probabilidade hipergeométrica (amostragem sem reposição)"
+        },
+        {
+          "label": "D",
+          "content_html": "8/15.",
+          "is_correct": false,
+          "motivo_erro": "8/15 (≈ 0,533) superestima a probabilidade real (≈ 0,462) e apresenta denominador 15 incompatível com o espaço amostral de 14 pessoas tomadas 3 a 3.",
+          "justificativa_correta": "A alternativa correta é a C (6/13): o cálculo exato resulta em (28 × 6) / 364 = 168/364 = 6/13.",
+          "assunto_revisao": "Espaço amostral em seleções de comissões sem ordem"
+        },
+        {
+          "label": "E",
+          "content_html": "9/16.",
+          "is_correct": false,
+          "motivo_erro": "9/16 (= 0,5625) corresponde a um erro de cálculo como estimar probabilidades com reposição ou confundir o número total de participantes.",
+          "justificativa_correta": "A alternativa correta é a C (6/13): sem reposição, P = [C(8,2) × C(6,1)] / C(14,3) = 168/364 = 6/13.",
+          "assunto_revisao": "Probabilidade sem reposição versus com reposição"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q13",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q13)",
+      "support_text_html": "",
+      "statement_html": "<p>Em um Tribunal, está em vigor uma normativa referente ao uso de crachás para identificação dos indivíduos nas suas dependências. Dentro desse Tribunal:</p><ul><li>juízes podem não portar crachás;</li><li>advogados devem portar crachás;</li><li>não-juízes e não-advogados não podem portar crachá.</li></ul><p>Qualquer pessoa, para entrar no Tribunal, é associada a uma única categoria entre as três citadas.</p><p>Em certo momento, duas pessoas estão paradas, conversando no corredor interno do Tribunal: uma com crachá e, a outra, sem.</p><p>Sobre essas duas pessoas, é correto afirmar que</p>",
+      "general_comment_html": "<p>Há três categorias mutuamente exclusivas: <strong>Juízes (J)</strong>, <strong>Advogados (A)</strong> e <strong>Outros (O)</strong>. Pelas regras: A sempre usa crachá; O nunca usa crachá; J pode usar ou não usar crachá. Logo, a pessoa <em>com crachá</em> pertence a {J, A} e a pessoa <em>sem crachá</em> pertence a {J, O}. As quatro duplas possíveis são (J, J), (J, O), (A, J) e (A, O). Como há cenários com duas, uma ou nenhuma pessoa juíza, a única conclusão necessariamente verdadeira é que <strong>uma delas pode não ser juiz</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Lógica de Argumentação",
+          "Dedução e Possibilidades"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "ambas são juízes.",
+          "is_correct": false,
+          "motivo_erro": "Afirmar que ambas são juízes é precipitado: embora o par (Juiz, Juiz) seja possível, também são compatíveis os pares (Advogado, Juiz), (Juiz, Outro) e (Advogado, Outro).",
+          "justificativa_correta": "A alternativa correta é a E ('uma delas pode não ser juiz'): a pessoa com crachá pode ser advogado e a sem crachá pode ser da categoria 'outros'.",
+          "assunto_revisao": "Distinção entre conclusão necessária e conclusão meramente possível"
+        },
+        {
+          "label": "B",
+          "content_html": "uma delas não pode ser juiz.",
+          "is_correct": false,
+          "motivo_erro": "Afirmar que uma delas não pode ser juiz é falso, porque juízes podem tanto portar crachá quanto não portar crachá; logo, ambas podem perfeitamente ser juízes.",
+          "justificativa_correta": "A alternativa correta é a E ('uma delas pode não ser juiz'): não há proibição de ambas serem juízes, mas existe a possibilidade de não serem.",
+          "assunto_revisao": "Interpretação de operadores modais ('pode' vs. 'deve' vs. 'não pode')"
+        },
+        {
+          "label": "C",
+          "content_html": "pelo menos uma é juiz.",
+          "is_correct": false,
+          "motivo_erro": "Não é obrigatório que pelo menos uma seja juiz, pois a pessoa com crachá pode ser advogado e a pessoa sem crachá pode pertencer à categoria não-juiz/não-advogado.",
+          "justificativa_correta": "A alternativa correta é a E ('uma delas pode não ser juiz'): o cenário (Advogado com crachá, Outro sem crachá) respeita todas as regras sem nenhum juiz.",
+          "assunto_revisao": "Construção de contraexemplos em deduções lógicas"
+        },
+        {
+          "label": "D",
+          "content_html": "ambas não são juízes.",
+          "is_correct": false,
+          "motivo_erro": "Afirmar que ambas não são juízes desconsidera que juízes estão autorizados a portar ou não crachá, podendo ocupar qualquer uma das duas posições (ou ambas).",
+          "justificativa_correta": "A alternativa correta é a E ('uma delas pode não ser juiz'): apenas a possibilidade de não ser juiz é garantida, não a certeza de que nenhuma seja.",
+          "assunto_revisao": "Análise exaustiva de casos em raciocínio dedutivo"
+        },
+        {
+          "label": "E",
+          "content_html": "uma delas pode não ser juiz.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Como quem usa crachá pode ser advogado e quem não usa crachá pode ser não-juiz/não-advogado, é logicamente correto concluir que uma delas pode não ser juiz.",
+          "assunto_revisao": "Lógica de argumentação com permissões e obrigações"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q14",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>Na distante galáxia de XPTO3 será disputado o torneio de YZW. Cada jogo do torneio reúne dois contendores. O vencedor segue para a próxima etapa, o perdedor é eliminado. O torneio segue até que o campeão vença a última contenda e, portanto, o torneio.</p><p>Se 23.987 contendores participarão do torneio, o número total de jogos que será disputado é igual a</p>",
+      "general_comment_html": "<p>Em qualquer torneio de eliminação simples (mata-mata) com <strong>N</strong> participantes, cada partida elimina exatamente <strong>1</strong> competidor. Como ao final restará apenas <strong>1 campeão</strong>, é indispensável eliminar exatamente <strong>N − 1</strong> competidores. Com N = 23.987 contendores, serão disputados 23.987 − 1 = <strong>23.986 jogos</strong>, independentemente do chaveamento ou de eventuais folgas (<em>byes</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Raciocínio Lógico-Matemático",
+          "Problemas de Contagem e Invariantes"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "18.560.",
+          "is_correct": false,
+          "motivo_erro": "18.560 é menor que o número de eliminações necessárias (23.986); com apenas 18.560 jogos restariam 5.427 contendores invictos sem definir um único campeão.",
+          "justificativa_correta": "A alternativa correta é a B (23.986): cada jogo elimina exatamente 1 contendor, logo são necessários N − 1 = 23.986 jogos para restar 1 campeão.",
+          "assunto_revisao": "Invariante de eliminação em torneios mata-mata (N − 1)"
+        },
+        {
+          "label": "B",
+          "content_html": "23.986.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Em um torneio eliminatório, há correspondência biunívoca entre cada jogo e o participante eliminado; para eliminar 23.986 dos 23.987 contendores e restar 1 campeão, ocorrem 23.986 jogos.",
+          "assunto_revisao": "Princípio da bijeção e invariantes em problemas lógicos"
+        },
+        {
+          "label": "C",
+          "content_html": "383.792.",
+          "is_correct": false,
+          "motivo_erro": "383.792 equivale a 16 × 23.987, erro típico de multiplicar o número de participantes pela quantidade aproximada de rodadas (log₂ 23.987 ≈ 15 ou 16), ignorando que os eliminados não jogam mais.",
+          "justificativa_correta": "A alternativa correta é a B (23.986): os participantes não disputam todas as rodadas, pois metade é eliminada a cada jogo, resultando sempre em N − 1 partidas.",
+          "assunto_revisao": "Contagem em árvores binárias eliminatórias"
+        },
+        {
+          "label": "D",
+          "content_html": "767.584.",
+          "is_correct": false,
+          "motivo_erro": "767.584 equivale a 32 × 23.987, superestimando em muito a quantidade de partidas ao confundir o formato eliminatório com um torneio de múltiplas partidas por participante.",
+          "justificativa_correta": "A alternativa correta é a B (23.986): como cada partida elimina exatamente 1 competidor, o total de jogos é necessariamente 23.987 − 1 = 23.986.",
+          "assunto_revisao": "Modelagem de torneios eliminatórios vs. pontos corridos"
+        },
+        {
+          "label": "E",
+          "content_html": "1.535.168.",
+          "is_correct": false,
+          "motivo_erro": "1.535.168 equivale a 64 × 23.987, número completamente incompatível com a eliminação imediata de um participante a cada partida disputada.",
+          "justificativa_correta": "A alternativa correta é a B (23.986): em torneios de eliminação simples, o número de partidas é sempre uma unidade menor que o número de competidores.",
+          "assunto_revisao": "Raciocínio de invariantes em problemas de torneios"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q14",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>Um barco está parado em um ponto A e começa a navegar, em linha reta, até um ponto B, a 20 km de distância, de modo que esse trajeto faz 20°, no sentido horário, com o Norte geográfico.</p><p>Ao chegar ao ponto B, esse barco para, muda a sua rota e começa a navegar, em linha reta, até um ponto C, a 15 km de distância, de modo que esse trajeto faz 125°, no sentido horário, com o Norte geográfico.</p><p>O ângulo formado pelos segmentos imaginários AB e BC é de</p>",
+      "general_comment_html": "<p>Traçando duas retas paralelas apontando para o Norte geográfico nos pontos A e B: o segmento AB faz <strong>20°</strong> no sentido horário com o Norte em A; logo, por ângulos alternos internos (ou invertendo o sentido da trajetória), o segmento <strong>BA</strong> faz 20° + 180° = <strong>200°</strong> no sentido horário com o Norte em B. Como o segmento <strong>BC</strong> faz <strong>125°</strong> no sentido horário com o Norte em B, o ângulo entre BA e BC (ângulo interno formado pelos segmentos AB e BC) mede 200° − 125° = <strong>75°</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Geometria Plana",
+          "Ângulos e Retas Paralelas (Azimutes)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "60°.",
+          "is_correct": false,
+          "motivo_erro": "60° não corresponde à diferença entre os azimutes de BA (200°) e BC (125°); surge quando se erra a composição dos ângulos suplementares em torno do ponto B.",
+          "justificativa_correta": "A alternativa correta é a D (75°): em B, o azimute de retorno BA é 20° + 180° = 200° e o de BC é 125°, resultando no ângulo 200° − 125° = 75°.",
+          "assunto_revisao": "Ângulos entre retas paralelas cortadas por transversal"
+        },
+        {
+          "label": "B",
+          "content_html": "65°.",
+          "is_correct": false,
+          "motivo_erro": "65° geralmente decorre de confundir 125° com 135° ou calcular 180° − 115°, esquecendo de incorporar corretamente os 20° da direção inicial AB.",
+          "justificativa_correta": "A alternativa correta é a D (75°): a mudança de rumo foi de 125° − 20° = 105°, portanto o ângulo suplementar formado pelos segmentos AB e BC é 180° − 105° = 75°.",
+          "assunto_revisao": "Ângulos suplementares e desvio de trajetória (azimutes)"
+        },
+        {
+          "label": "C",
+          "content_html": "70°.",
+          "is_correct": false,
+          "motivo_erro": "70° é obtido ao fazer 90° − 20°, ignorando que o segundo trajeto faz 125° (e não 90°) com o Norte geográfico.",
+          "justificativa_correta": "A alternativa correta é a D (75°): o desvio angular em B é 125° − 20° = 105°, e o ângulo entre AB e BC é seu suplemento, 180° − 105° = 75°.",
+          "assunto_revisao": "Geometria de navegação e ângulos orientados"
+        },
+        {
+          "label": "D",
+          "content_html": "75°.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O prolongamento de AB além de B mantém azimute de 20°; como BC tem azimute 125°, o ângulo de deflexão é 125° − 20° = 105°, e o ângulo formado pelos segmentos AB e BC é 180° − 105° = 75°.",
+          "assunto_revisao": "Ângulos em paralelas e ângulos suplementares"
+        },
+        {
+          "label": "E",
+          "content_html": "85°.",
+          "is_correct": false,
+          "motivo_erro": "85° pode resultar de erro aritmético ao subtrair 105° de 190° ou ao somar 20° ao suplemento de 125° (55°) de modo incorreto (55° + 30°).",
+          "justificativa_correta": "A alternativa correta é a D (75°): o suplemento de 125° (ângulo de BC com o Sul) é 55°, que somado aos 20° alternos internos (ângulo de BA com o Sul) dá 55° + 20° = 75°.",
+          "assunto_revisao": "Ângulos alternos internos com eixos Norte-Sul paralelos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q15",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q15)",
+      "support_text_html": "",
+      "statement_html": "<p>Na minha terra, quem gosta de caju, gosta de ameixa e quem gosta de banana, não gosta de caju.</p><p>Nesse caso, avalie se, na minha terra, as afirmativas a seguir estão corretas e assinale (V) para a verdadeira e (F) para a falsa.</p><p>I. Quem gosta de ameixa, gosta de caju.</p><p>II. Quem gosta de caju, gosta de banana.</p><p>III. Quem gosta de banana, gosta de ameixa.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>Traduzindo as premissas: (1) <strong>Caju → Ameixa</strong> (todo quem gosta de caju gosta de ameixa) e (2) <strong>Banana → ¬Caju</strong> (equivalente à contrapositiva <strong>Caju → ¬Banana</strong>). Analisando os itens: <strong>I</strong> afirma Ameixa → Caju (recíproca inválida: <strong>F</strong>); <strong>II</strong> afirma Caju → Banana, o que contradiz Caju → ¬Banana (<strong>F</strong>); <strong>III</strong> afirma Banana → Ameixa, que não decorre das premissas pois gostar de banana apenas implica não gostar de caju, nada garantindo sobre ameixa (<strong>F</strong>). Sequência: <strong>F – F – F</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Lógica Proposicional",
+          "Condicionais e Diagramas Lógicos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F – F – F.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! I é falsa (recíproca de Caju → Ameixa não é válida); II é falsa (pela contrapositiva, quem gosta de caju NÃO gosta de banana); III é falsa (nada vincula gostar de banana a gostar de ameixa). Logo, F – F – F.",
+          "assunto_revisao": "Inferências válidas com condicionais e diagramas de Venn"
+        },
+        {
+          "label": "B",
+          "content_html": "F – V – F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica a afirmativa II como verdadeira, quando na verdade 'quem gosta de banana não gosta de caju' tem como contrapositiva 'quem gosta de caju NÃO gosta de banana', tornando II falsa.",
+          "justificativa_correta": "A alternativa correta é a A (F – F – F): nenhuma das três conclusões decorre logicamente das duas premissas dadas.",
+          "assunto_revisao": "Contrapositiva de proposições condicionais"
+        },
+        {
+          "label": "C",
+          "content_html": "V – F – F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica a afirmativa I como verdadeira, incorrendo na falácia da recíproca: de 'Caju → Ameixa' não se pode concluir 'Ameixa → Caju' (o conjunto Caju está contido em Ameixa, não o inverso).",
+          "justificativa_correta": "A alternativa correta é a A (F – F – F): tanto a recíproca (I) quanto as inferências II e III são falsas.",
+          "assunto_revisao": "Falácia da recíproca em proposições categóricas"
+        },
+        {
+          "label": "D",
+          "content_html": "V – V – F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica I e II como verdadeiras, cometendo simultaneamente a falácia da recíproca em I e a inversão do sentido de negação em II.",
+          "justificativa_correta": "A alternativa correta é a A (F – F – F): todas as três afirmativas falham sob os diagramas lógicos das premissas.",
+          "assunto_revisao": "Diagramas lógicos de inclusão e disjunção (Todo / Nenhum)"
+        },
+        {
+          "label": "E",
+          "content_html": "F – V – V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica II e III como verdadeiras, mas quem gosta de caju não gosta de banana (II é falsa) e quem gosta de banana pode ou não gostar de ameixa (III também é falsa).",
+          "justificativa_correta": "A alternativa correta é a A (F – F – F): nenhuma das afirmativas I, II ou III é conclusão válida das premissas.",
+          "assunto_revisao": "Silogismo categórico e validade de conclusões"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q15",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q15)",
+      "support_text_html": "",
+      "statement_html": "<p>Sejam A, B e C números inteiros e positivos tais que A × B = 20 e A × C = 36.</p><p>A soma A + B + C vale</p>",
+      "general_comment_html": "<p>Como A, B e C são inteiros positivos com <strong>A × B = 20</strong> e <strong>A × C = 36</strong>, o número A é necessariamente um divisor comum positivo de 20 e 36. Como MDC(20, 36) = 4, os valores possíveis para A são 1, 2 e 4:</p><ul><li>Se A = 1: B = 20 e C = 36 ⇒ A + B + C = 57;</li><li>Se A = 2: B = 10 e C = 18 ⇒ A + B + C = <strong>30</strong>;</li><li>Se A = 4: B = 5 e C = 9 ⇒ A + B + C = 18.</li></ul><p>Entre as alternativas apresentadas pela banca, o único valor possível para a soma A + B + C é <strong>30</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Aritmética",
+          "Divisores Comuns e MDC"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "20.",
+          "is_correct": false,
+          "motivo_erro": "20 não é obtido por nenhum divisor comum positivo de 20 e 36: os três valores possíveis de A + B + C são 57 (A=1), 30 (A=2) e 18 (A=4); 20 apenas repete o produto A × B.",
+          "justificativa_correta": "A alternativa correta é a B (30): para A = 2, temos B = 10 e C = 18, cuja soma é 2 + 10 + 18 = 30.",
+          "assunto_revisao": "Divisores comuns e Máximo Divisor Comum (MDC)"
+        },
+        {
+          "label": "B",
+          "content_html": "30.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Sendo A divisor comum de 20 e 36, A ∈ {1, 2, 4}, o que produz as somas A + B + C ∈ {57, 30, 18}. Assim, para A = 2, B = 10 e C = 18, temos A + B + C = 30.",
+          "assunto_revisao": "Fatoração de inteiros positivos e divisores comuns"
+        },
+        {
+          "label": "C",
+          "content_html": "40.",
+          "is_correct": false,
+          "motivo_erro": "40 não corresponde a nenhuma tripla inteira positiva satisfazendo A·B = 20 e A·C = 36, pois A só pode ser 1, 2 ou 4, gerando apenas as somas 57, 30 ou 18.",
+          "justificativa_correta": "A alternativa correta é a B (30): testando os divisores comuns de 20 e 36, apenas A = 2 gera um valor listado nas opções (2 + 10 + 18 = 30).",
+          "assunto_revisao": "Equações diofantinas multiplicativas simples"
+        },
+        {
+          "label": "D",
+          "content_html": "50.",
+          "is_correct": false,
+          "motivo_erro": "50 não é atingível por nenhuma escolha inteira de A que divida simultaneamente 20 e 36; o valor mais próximo com A = 1 seria 1 + 20 + 36 = 57.",
+          "justificativa_correta": "A alternativa correta é a B (30): com A = 2, obtém-se B = 10 e C = 18, resultando em A + B + C = 30.",
+          "assunto_revisao": "Análise de divisibilidade em números naturais"
+        },
+        {
+          "label": "E",
+          "content_html": "60.",
+          "is_correct": false,
+          "motivo_erro": "60 excede inclusive a maior soma possível (57, quando A = 1, B = 20 e C = 36), sendo matematicamente impossível para inteiros positivos que satisfaçam os produtos dados.",
+          "justificativa_correta": "A alternativa correta é a B (30): entre as somas admissíveis {18, 30, 57}, somente 30 figura entre as alternativas.",
+          "assunto_revisao": "Propriedades dos divisores e soma de fatores"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q16",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q16)",
+      "support_text_html": "",
+      "statement_html": "<p>Um conjunto de dez idades tem média 6,0 e mediana 6,0. Se acrescentarmos duas idades, uma de 4 anos, outra de 14 anos, a esse conjunto, os valores da média e da mediana desse conjunto de 12 idades serão, respectivamente, iguais a</p>",
+      "general_comment_html": "<p>Para 10 idades com média 6,0, a soma inicial é 10 × 6,0 = <strong>60</strong>. Ao acrescentar 4 e 14 anos, a nova soma passa a 60 + 4 + 14 = <strong>78</strong> para 12 idades, resultando em nova média 78 / 12 = <strong>6,5</strong>. Quanto à mediana, inserindo um valor abaixo da mediana original (4 &lt; 6,0) e um valor acima dela (14 &gt; 6,0), os dois elementos centrais do rol mantêm sua posição relativa, preservando a mediana em <strong>6,0</strong> (ademais, entre as alternativas com média 6,5, apenas 6,0 é compatível com a mediana de um conjunto par de inteiros).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Estatística Descritiva",
+          "Média Aritmética e Mediana"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "6,2 e 6,2.",
+          "is_correct": false,
+          "motivo_erro": "Apresenta média 6,2 e mediana 6,2, ambos incorretos: a nova média é exatamente (60 + 4 + 14) / 12 = 78 / 12 = 6,5, e a mediana de 12 inteiros não pode terminar em 0,2.",
+          "justificativa_correta": "A alternativa correta é a D (6,5 e 6,0): a soma sobe de 60 para 78 (média 78/12 = 6,5) e a mediana permanece 6,0.",
+          "assunto_revisao": "Recálculo de média aritmética após inserção de elementos"
+        },
+        {
+          "label": "B",
+          "content_html": "6,3 e 6,6.",
+          "is_correct": false,
+          "motivo_erro": "Traz média 6,3 e mediana 6,6, errando o quociente 78/12 = 6,5 e atribuindo um aumento indevido à mediana (que além disso não poderia ter parte decimal 0,6 para idades inteiras).",
+          "justificativa_correta": "A alternativa correta é a D (6,5 e 6,0): a nova média é 78/12 = 6,5 e a mediana se mantém em 6,0.",
+          "assunto_revisao": "Propriedades da média e da mediana em conjuntos ordenados"
+        },
+        {
+          "label": "C",
+          "content_html": "6,5 e 6,3.",
+          "is_correct": false,
+          "motivo_erro": "Acerta a nova média (6,5), mas erra a mediana ao indicar 6,3: ao incluir um valor menor (4) e outro maior (14) que 6,0, os termos centrais não se deslocam e, sendo inteiros, sua média só pode ser inteira ou terminada em 0,5.",
+          "justificativa_correta": "A alternativa correta é a D (6,5 e 6,0): a média aumenta para 6,5 por ser sensível ao valor extremo 14, enquanto a mediana permanece 6,0.",
+          "assunto_revisao": "Sensibilidade da média versus robustez da mediana a valores extremos"
+        },
+        {
+          "label": "D",
+          "content_html": "6,5 e 6,0.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A soma das 10 idades é 60; somando 4 e 14 obtém-se 78, e 78/12 = 6,5 para a nova média. Como entra um valor abaixo (4) e outro acima (14) da mediana 6,0, a mediana permanece 6,0.",
+          "assunto_revisao": "Medidas de tendência central: média aritmética e mediana"
+        },
+        {
+          "label": "E",
+          "content_html": "6,8 e 6,0.",
+          "is_correct": false,
+          "motivo_erro": "Mantém corretamente a mediana em 6,0, mas superestima a nova média em 6,8 (o que exigiria soma 81,6), quando a soma real é 60 + 4 + 14 = 78 e 78 / 12 = 6,5.",
+          "justificativa_correta": "A alternativa correta é a D (6,5 e 6,0): dividindo a nova soma 78 pelos 12 elementos obtém-se exatamente 6,5.",
+          "assunto_revisao": "Cálculo da média aritmética a partir da soma total"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q18",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q18)",
+      "support_text_html": "",
+      "statement_html": "<p>O professor mostrou uma caixa repleta de bolas: há, na caixa, 12 bolas amarelas, 14 bolas brancas, 26 bolas pretas, 28 bolas vermelhas e 8 bolas verdes.</p><p>O professor então desafiou a turma:</p><p>- Se, de olhos vendados, vocês tivessem de retirar bolas da caixa, uma a uma, quantas bolas no mínimo vocês teriam de retirar para ter certeza de que já retiraram ao menos uma bola de cada cor?</p><p>João pensou um pouco e respondeu corretamente:</p>",
+      "general_comment_html": "<p>Para ter <strong>certeza</strong> (garantia absoluta) de retirar ao menos uma bola de cada uma das 5 cores, analisa-se o <strong>pior caso</strong>: retirar todas as bolas das 4 cores mais numerosas antes de conseguir a primeira bola da cor menos numerosa (verde, com 8 bolas). Assim, no pior cenário saem 28 (vermelhas) + 26 (pretas) + 14 (brancas) + 12 (amarelas) = <strong>80 bolas</strong> sem nenhuma verde. A retirada da próxima bola (<strong>81ª</strong>) será obrigatoriamente verde, garantindo ao menos uma de cada cor.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Princípio da Casa dos Pombos",
+          "Análise de Pior Caso"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "9.",
+          "is_correct": false,
+          "motivo_erro": "9 equivale a 8 + 1, considerando apenas a cor de menor quantidade (verde) e ignorando que é possível retirar dezenas de bolas das outras quatro cores antes de ver qualquer bola verde.",
+          "justificativa_correta": "A alternativa correta é a E (81): no pior caso esgotam-se as 4 cores mais numerosas (28+26+14+12 = 80), exigindo a 81ª bola para garantir a 5ª cor.",
+          "assunto_revisao": "Princípio da Casa dos Pombos (raciocínio do pior caso)"
+        },
+        {
+          "label": "B",
+          "content_html": "15.",
+          "is_correct": false,
+          "motivo_erro": "15 (14 + 1) ou soma parcial não impede que todas as bolas retiradas pertençam apenas a uma única cor mais numerosa (como 15 bolas vermelhas).",
+          "justificativa_correta": "A alternativa correta é a E (81): apenas após retirar 80 bolas das 4 maiores cores e somar +1 tem-se certeza absoluta de obter todas as 5 cores.",
+          "assunto_revisao": "Problemas de certeza absoluta em retiradas sem reposição"
+        },
+        {
+          "label": "C",
+          "content_html": "29.",
+          "is_correct": false,
+          "motivo_erro": "29 (= 28 + 1) garante apenas que haja bolas de pelo menos duas cores distintas (esgotando a cor mais numerosa), mas não garante ao menos uma bola de todas as cinco cores.",
+          "justificativa_correta": "A alternativa correta é a E (81): para garantir todas as 5 cores, é preciso superar a soma das 4 maiores quantidades (80), chegando a 81 retiradas.",
+          "assunto_revisao": "Diferença entre garantir 2 cores e garantir todas as cores"
+        },
+        {
+          "label": "D",
+          "content_html": "80.",
+          "is_correct": false,
+          "motivo_erro": "80 é exatamente o número máximo de retiradas em que ainda é possível faltar uma cor (todas as vermelhas, pretas, brancas e amarelas, sem nenhuma verde), faltando somar 1.",
+          "justificativa_correta": "A alternativa correta é a E (81): com 80 bolas ainda se pode ficar sem nenhuma verde; a 81ª bola elimina essa possibilidade.",
+          "assunto_revisao": "Passo final (+1) no Princípio da Casa dos Pombos"
+        },
+        {
+          "label": "E",
+          "content_html": "81.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Somando as 4 maiores quantidades (28 + 26 + 14 + 12 = 80), pode-se ainda não ter retirado nenhuma das 8 bolas verdes. Com a 81ª bola, garante-se ao menos uma de cada cor.",
+          "assunto_revisao": "Princípio da Casa dos Pombos aplicado a garantias mínimas"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q19",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q19)",
+      "support_text_html": "",
+      "statement_html": "<p>Em um campeonato de futebol, em cada jogo a equipe vencedora faz três pontos e a perdedora, nenhum ponto. Em caso de empate, cada equipe faz um ponto.</p><p>Um torneio reuniu dez equipes no formato usual de turno e returno em pontos corridos, ou seja, cada equipe jogou duas vezes com cada uma das demais.</p><p>Ao final do torneio, a soma de todos os pontos conquistados foi igual a 242.</p><p>Assim, se V foi o número de jogos que terminou com vitória de uma equipe e se E foi o número de jogos empatados, então a diferença V – E foi igual a</p>",
+      "general_comment_html": "<p>Em um campeonato com 10 equipes em turno e returno, cada uma das 10 equipes enfrenta as outras 9 como mandante (ou 2 × C(10,2)), totalizando 10 × 9 = <strong>90 jogos</strong>. Logo, <strong>V + E = 90</strong>. Cada jogo com vitória distribui 3 pontos (3 + 0) e cada empate distribui 2 pontos (1 + 1), logo <strong>3V + 2E = 242</strong>. Subtraindo 2V + 2E = 180 da segunda equação, encontra-se <strong>V = 62</strong> e, consequentemente, <strong>E = 90 − 62 = 28</strong>. Portanto, V − E = 62 − 28 = <strong>34</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Sistemas Lineares",
+          "Análise Combinatória Aplicada"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "28.",
+          "is_correct": false,
+          "motivo_erro": "28 corresponde exatamente ao número de empates (E = 28), e não à diferença V − E pedida no enunciado — distrator clássico para quem responde o valor intermediário.",
+          "justificativa_correta": "A alternativa correta é a B (34): encontrados V = 62 e E = 28 a partir do sistema V + E = 90 e 3V + 2E = 242, calcula-se V − E = 62 − 28 = 34.",
+          "assunto_revisao": "Interpretação da pergunta final em sistemas de equações"
+        },
+        {
+          "label": "B",
+          "content_html": "34.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! São 10 × 9 = 90 jogos (V + E = 90) e 3V + 2E = 242 pontos. Resolvendo, V = 242 − 180 = 62 e E = 28, de modo que V − E = 62 − 28 = 34.",
+          "assunto_revisao": "Sistemas lineares 2×2 e contagem de jogos em turno e returno"
+        },
+        {
+          "label": "C",
+          "content_html": "38.",
+          "is_correct": false,
+          "motivo_erro": "38 resulta de erro na resolução do sistema linear (por exemplo, encontrar V = 64 e E = 26, o que geraria 3×64 + 2×26 = 244 pontos, e não 242).",
+          "justificativa_correta": "A alternativa correta é a B (34): conferindo com V = 62 e E = 28, temos 62 + 28 = 90 jogos e 3(62) + 2(28) = 186 + 56 = 242 pontos; logo V − E = 34.",
+          "assunto_revisao": "Verificação de solução em sistemas lineares"
+        },
+        {
+          "label": "D",
+          "content_html": "40.",
+          "is_correct": false,
+          "motivo_erro": "40 exigiria V = 65 e E = 25 (para soma 90), o que totalizaria 3(65) + 2(25) = 245 pontos, contrariando a soma real de 242 pontos.",
+          "justificativa_correta": "A alternativa correta é a B (34): com 90 jogos e 242 pontos, a única solução inteira é V = 62 e E = 28, cuja diferença é 34.",
+          "assunto_revisao": "Modelagem algébrica de pontuação em campeonatos"
+        },
+        {
+          "label": "E",
+          "content_html": "42.",
+          "is_correct": false,
+          "motivo_erro": "42 corresponderia a V = 66 e E = 24, totalizando 198 + 48 = 246 pontos — quatro pontos acima do valor informado no enunciado.",
+          "justificativa_correta": "A alternativa correta é a B (34): a pontuação total 242 fixa V = 62 e E = 28, resultando em V − E = 34.",
+          "assunto_revisao": "Sistemas de equações do 1º grau com duas incógnitas"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q20",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q20)",
+      "support_text_html": "",
+      "statement_html": "<p>A negação de “Maria sabe cozinhar ou falar inglês,” é</p>",
+      "general_comment_html": "<p>A proposição “Maria sabe cozinhar ou falar inglês” é uma disjunção inclusiva da forma <strong>P ∨ Q</strong>. Pela <strong>1ª Lei de De Morgan</strong>, a negação da disjunção é <strong>¬(P ∨ Q) ≡ ¬P ∧ ¬Q</strong>: negam-se ambas as proposições simples e troca-se o conectivo “ou” pelo conectivo “e” (expresso naturalmente em português por “nem” = “e não”). Assim, obtém-se: <strong>“Maria não sabe cozinhar nem falar inglês.”</strong></p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Lógica Proposicional",
+          "Leis de De Morgan"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Pode ser que Maria saiba cozinhar ou falar inglês.",
+          "is_correct": false,
+          "motivo_erro": "Introduzir 'Pode ser que...' cria uma expressão modal vaga que não equivale à negação lógica de P ∨ Q e ainda mantém o conectivo 'ou'.",
+          "justificativa_correta": "A alternativa correta é a D ('Maria não sabe cozinhar nem falar inglês'): pela Lei de De Morgan, ¬(P ∨ Q) equivale a ¬P ∧ ¬Q.",
+          "assunto_revisao": "Leis de De Morgan na negação de disjunções"
+        },
+        {
+          "label": "B",
+          "content_html": "Se Maria não sabe cozinhar, então sabe falar inglês.",
+          "is_correct": false,
+          "motivo_erro": "“Se Maria não sabe cozinhar, então sabe falar inglês” (¬P → Q) é logicamente EQUIVALENTE à proposição original (P ∨ Q), e não à sua negação!",
+          "justificativa_correta": "A alternativa correta é a D ('Maria não sabe cozinhar nem falar inglês'): negar P ∨ Q exige negar ambas as partes ligadas por 'e' (¬P ∧ ¬Q).",
+          "assunto_revisao": "Equivalência entre disjunção e condicional (P ∨ Q ≡ ¬P → Q) vs. negação"
+        },
+        {
+          "label": "C",
+          "content_html": "Maria não sabe cozinhar mas sabe falar inglês.",
+          "is_correct": false,
+          "motivo_erro": "“Maria não sabe cozinhar mas sabe falar inglês” (¬P ∧ Q) nega apenas a primeira parte e afirma a segunda, o que ainda torna a disjunção original P ∨ Q verdadeira.",
+          "justificativa_correta": "A alternativa correta é a D ('Maria não sabe cozinhar nem falar inglês'): uma disjunção só é falsa quando ambas as componentes são falsas simultaneamente.",
+          "assunto_revisao": "Tabela-verdade da disjunção inclusiva (∨)"
+        },
+        {
+          "label": "D",
+          "content_html": "Maria não sabe cozinhar nem falar inglês.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Aplicando a Lei de De Morgan a ¬(P ∨ Q), obtemos ¬P ∧ ¬Q ('Maria não sabe cozinhar e não sabe falar inglês'), que em português equivale exatamente a 'Maria não sabe cozinhar nem falar inglês'.",
+          "assunto_revisao": "Leis de De Morgan e equivalência linguística do conectivo 'nem'"
+        },
+        {
+          "label": "E",
+          "content_html": "Maria sabe cozinhar mas não sabe falar inglês.",
+          "is_correct": false,
+          "motivo_erro": "“Maria sabe cozinhar mas não sabe falar inglês” (P ∧ ¬Q) afirma a primeira proposição, mantendo verdadeira a disjunção original P ∨ Q em vez de negá-la.",
+          "justificativa_correta": "A alternativa correta é a D ('Maria não sabe cozinhar nem falar inglês'): pela Lei de De Morgan, ambas as parcelas devem ser negadas com conectivo conjuntivo.",
+          "assunto_revisao": "Negação da disjunção (¬P ∧ ¬Q)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q11",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q11)",
+      "support_text_html": "",
+      "statement_html": "<p>Cinco amigos, A, B, C, D e E, marcaram um encontro em data e hora determinados, mas todos chegaram em horários diferentes. Sabe-se que</p><ul><li>A chegou depois de B.</li><li>C chegou antes de A.</li><li>Quando D chegou, C já estava, mas B não.</li><li>Quando E chegou somente 2 amigos já haviam chegado.</li></ul><p>É correto concluir que</p>",
+      "general_comment_html": "<p>Organizando as relações de precedência (&lt; significa “chegou antes de”): (1) B &lt; A; (2) C &lt; A; (3) “Quando D chegou, C já estava, mas B não” ⇒ <strong>C &lt; D &lt; B</strong>. Combinando (3) com (1), obtemos a cadeia completa dos quatro amigos: <strong>C &lt; D &lt; B &lt; A</strong>. Por fim, (4) “Quando E chegou, somente 2 amigos já haviam chegado” indica que <strong>E foi o 3º</strong>. Encaixando E na 3ª posição, a ordem exata de chegada é: <strong>1º C, 2º D, 3º E, 4º B, 5º A</strong>. Logo, B foi o 4º a chegar.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Raciocínio Lógico",
+          "Ordenação Temporal e Sequências"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A não foi o último a chegar.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: como C < D < B < A e E ocupa a 3ª posição, A está atrás de todos os demais, sendo necessariamente o 5º (último) a chegar.",
+          "justificativa_correta": "A alternativa correta é a E ('B foi o 4º a chegar'): a ordenação completa determinada pelas premissas é 1º C, 2º D, 3º E, 4º B e 5º A.",
+          "assunto_revisao": "Problemas de ordenação com relações transitivas"
+        },
+        {
+          "label": "B",
+          "content_html": "E chegou antes de D.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: E chegou em 3º lugar (após exatamente 2 amigos), e os dois amigos que necessariamente precedem B e A são C (1º) e D (2º); logo E chegou depois de D.",
+          "justificativa_correta": "A alternativa correta é a E ('B foi o 4º a chegar'): a ordem exata é C (1º), D (2º), E (3º), B (4º) e A (5º).",
+          "assunto_revisao": "Encadeamento lógico de ordem de chegada"
+        },
+        {
+          "label": "C",
+          "content_html": "C foi o 2º a chegar.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: como C precede D, que precede B, que precede A, e E é o 3º, C não tem ninguém à sua frente e é obrigatoriamente o 1º a chegar.",
+          "justificativa_correta": "A alternativa correta é a E ('B foi o 4º a chegar'): na sequência única C, D, E, B, A, C é o 1º e B é o 4º.",
+          "assunto_revisao": "Dedução de posições fixas em problemas de ordenação"
+        },
+        {
+          "label": "D",
+          "content_html": "D chegou depois de B.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: a terceira premissa afirma diretamente que, quando D chegou, B ainda não estava, o que implica que D chegou ANTES de B (2º contra 4º).",
+          "justificativa_correta": "A alternativa correta é a E ('B foi o 4º a chegar'): D foi o 2º e B foi o 4º, chegando depois de C, D e E.",
+          "assunto_revisao": "Leitura precisa de relações temporais ('já estava' / 'ainda não')"
+        },
+        {
+          "label": "E",
+          "content_html": "B foi o 4º a chegar.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Das premissas obtém-se a ordem rígida C < D < B < A; inserindo E na 3ª posição (após 2 chegadas), resulta 1º C, 2º D, 3º E, 4º B e 5º A, confirmando que B foi o 4º.",
+          "assunto_revisao": "Ordenação linear e transitividade em raciocínio lógico"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q11",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q11)",
+      "support_text_html": "",
+      "statement_html": "<p>Cinco pessoas formam uma fila. Essa fila será modificada com a seguinte sequência de trocas de posição: o 2º com o 4º, o 1º com o 3º, o 2º com o 5º e o 1º com o 4º.</p><p>A pessoa que estava no 3º lugar na fila inicial estará, na fila final, no</p>",
+      "general_comment_html": "<p>Acompanhe apenas a posição da pessoa <strong>X</strong> que começa no <strong>3º lugar</strong> (ou simule a fila [1, 2, X, 4, 5]):</p><ul><li>Troca 1 (2º com 4º): X não participa ⇒ continua no <strong>3º lugar</strong>;</li><li>Troca 2 (1º com 3º): X vai do 3º para o <strong>1º lugar</strong>;</li><li>Troca 3 (2º com 5º): X não participa ⇒ continua no <strong>1º lugar</strong>;</li><li>Troca 4 (1º com 4º): X vai do 1º para o <strong>4º lugar</strong>.</li></ul><p>Portanto, na fila final essa pessoa estará no <strong>4º lugar</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Raciocínio Lógico",
+          "Permutações e Simulação de Trocas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "1º lugar.",
+          "is_correct": false,
+          "motivo_erro": "1º lugar é a posição ocupada pela pessoa após a segunda troca (e mantida na terceira), mas esquece-se a última troca (1º com 4º), que a move para o 4º lugar.",
+          "justificativa_correta": "A alternativa correta é a D (4º lugar): rastreando o elemento inicial da 3ª posição, ele faz 3º → 3º → 1º → 1º → 4º.",
+          "assunto_revisao": "Rastreamento passo a passo de permutações (transposições)"
+        },
+        {
+          "label": "B",
+          "content_html": "2º lugar.",
+          "is_correct": false,
+          "motivo_erro": "2º lugar é a posição final ocupada por quem iniciou no 5º lugar (P5 vai do 5º para o 2º na terceira troca e lá permanece), e não por quem começou no 3º lugar.",
+          "justificativa_correta": "A alternativa correta é a D (4º lugar): aplicando as quatro trocas à fila [P1, P2, P3, P4, P5], chega-se a [P2, P5, P1, P3, P4], com P3 no 4º lugar.",
+          "assunto_revisao": "Composição de trocas de posição em sequência"
+        },
+        {
+          "label": "C",
+          "content_html": "3º lugar.",
+          "is_correct": false,
+          "motivo_erro": "3º lugar era a posição inicial de P3; após as trocas sucessivas, o 3º lugar final passa a ser ocupado por P1 (que estava inicialmente em 1º).",
+          "justificativa_correta": "A alternativa correta é a D (4º lugar): P3 sai do 3º para o 1º na segunda troca e vai do 1º para o 4º na quarta troca.",
+          "assunto_revisao": "Simulação sequencial de estados sem confundir índice e elemento"
+        },
+        {
+          "label": "D",
+          "content_html": "4º lugar.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Seguindo a trajetória de quem iniciou no 3º lugar: troca (2º,4º) mantém no 3º; troca (1º,3º) leva ao 1º; troca (2º,5º) mantém no 1º; troca (1º,4º) leva finalmente ao 4º lugar.",
+          "assunto_revisao": "Rastreamento de elemento em permutações de posições"
+        },
+        {
+          "label": "E",
+          "content_html": "5º lugar.",
+          "is_correct": false,
+          "motivo_erro": "5º lugar final é ocupado por P4 (4º → 2º → 2º → 5º → 5º), erro que ocorre quando se confunde a posição da pessoa 3 com o elemento que passou pela 2ª posição.",
+          "justificativa_correta": "A alternativa correta é a D (4º lugar): a pessoa originalmente em 3º nunca ocupa a 2ª ou a 5ª posição, terminando em 4º.",
+          "assunto_revisao": "Distinção entre posição fixa e identidade do objeto nas trocas"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q11",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q11)",
+      "support_text_html": "",
+      "statement_html": "<p>Considere as frações:</p><p><em>a</em> = 5/6, <em>b</em> = 7/9, <em>c</em> = 13/18.</p><p>Colocando essas frações em ordem crescente a sequência correta é</p>",
+      "general_comment_html": "<p>Para comparar <em>a</em> = 5/6, <em>b</em> = 7/9 e <em>c</em> = 13/18 sem aproximações, reduzimos as três frações ao mesmo denominador comum, MMC(6, 9, 18) = <strong>18</strong>:</p><ul><li><em>a</em> = 5/6 = <strong>15/18</strong></li><li><em>b</em> = 7/9 = <strong>14/18</strong></li><li><em>c</em> = 13/18 = <strong>13/18</strong></li></ul><p>Como 13/18 &lt; 14/18 &lt; 15/18, a ordem crescente correta é <strong><em>c</em> &lt; <em>b</em> &lt; <em>a</em></strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Números Racionais",
+          "Comparação de Frações"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<em>a</em> &lt; <em>b</em> &lt; <em>c</em>.",
+          "is_correct": false,
+          "motivo_erro": "Apresenta exatamente a ordem DECRESCENTE (a > b > c) invertida como se fosse crescente, erro clássico de comparar apenas os numeradores (5 < 7 < 13) ignorando os denominadores diferentes.",
+          "justificativa_correta": "A alternativa correta é a E (c < b < a): igualando os denominadores a 18, temos c = 13/18, b = 14/18 e a = 15/18.",
+          "assunto_revisao": "Comparação de frações com denominadores distintos (redução ao MMC)"
+        },
+        {
+          "label": "B",
+          "content_html": "<em>b</em> &lt; <em>a</em> &lt; <em>c</em>.",
+          "is_correct": false,
+          "motivo_erro": "Coloca c (= 13/18) como a maior fração, quando na realidade 13/18 é a menor das três (menor que 14/18 e 15/18).",
+          "justificativa_correta": "A alternativa correta é a E (c < b < a): em denominador 18, a ordem dos numeradores é 13 < 14 < 15.",
+          "assunto_revisao": "Frações equivalentes e ordenação de números racionais"
+        },
+        {
+          "label": "C",
+          "content_html": "<em>b</em> &lt; <em>c</em> &lt; <em>a</em>.",
+          "is_correct": false,
+          "motivo_erro": "Inverte b e c, colocando b (14/18) como menor que c (13/18), o que é falso pois 14/18 > 13/18.",
+          "justificativa_correta": "A alternativa correta é a E (c < b < a): 13/18 < 14/18 < 15/18 implica c < b < a.",
+          "assunto_revisao": "Redução de frações ao mesmo denominador"
+        },
+        {
+          "label": "D",
+          "content_html": "<em>c</em> &lt; <em>a</em> &lt; <em>b</em>.",
+          "is_correct": false,
+          "motivo_erro": "Identifica corretamente c como a menor, mas inverte a e b ao afirmar a < b, quando a = 15/18 é maior que b = 14/18.",
+          "justificativa_correta": "A alternativa correta é a E (c < b < a): convertendo ao denominador 18, verifica-se que c = 13/18 < b = 14/18 < a = 15/18.",
+          "assunto_revisao": "Comparação de frações por MMC ou forma decimal"
+        },
+        {
+          "label": "E",
+          "content_html": "<em>c</em> &lt; <em>b</em> &lt; <em>a</em>.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Reduzindo ao denominador comum 18, obtemos a = 15/18, b = 14/18 e c = 13/18. Portanto, em ordem crescente, c < b < a.",
+          "assunto_revisao": "Ordenação de frações via MMC"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q11",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q11)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma distribuidora de produtos químicos recebeu 1600 litros de certo composto e deve distribuir toda essa quantidade entre 5 laboratórios em partes proporcionais aos números 3, 4, 5, 6 e 7.</p><p>O laboratório que receber a menor quantidade receberá</p>",
+      "general_comment_html": "<p>Na divisão diretamente proporcional a 3, 4, 5, 6 e 7, a soma das partes é 3 + 4 + 5 + 6 + 7 = <strong>25</strong>. A constante de proporcionalidade vale <em>k</em> = 1600 / 25 = <strong>64 litros</strong> por parte. O laboratório que recebe a menor quantidade corresponde ao menor peso (3), totalizando 3 × 64 = <strong>192 litros</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Razão e Proporção",
+          "Divisão Diretamente Proporcional"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "190 litros.",
+          "is_correct": false,
+          "motivo_erro": "190 litros não é múltiplo de 3 (1+9+0 = 10) e resulta de erro de arredondamento ou de divisão incorreta de 1600 por 25.",
+          "justificativa_correta": "A alternativa correta é a B (192 litros): 1600 / (3+4+5+6+7) = 1600 / 25 = 64, e a menor cota é 3 × 64 = 192.",
+          "assunto_revisao": "Divisão em partes diretamente proporcionais"
+        },
+        {
+          "label": "B",
+          "content_html": "192 litros.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A soma dos índices proporcionais é 3 + 4 + 5 + 6 + 7 = 25. Dividindo 1600 por 25 encontra-se k = 64, de modo que a menor parcela é 3 × 64 = 192 litros.",
+          "assunto_revisao": "Constante de proporcionalidade em partilhas proporcionais"
+        },
+        {
+          "label": "C",
+          "content_html": "194 litros.",
+          "is_correct": false,
+          "motivo_erro": "194 litros não é divisível por 3 e conduziria a uma constante k ≈ 64,67, cuja soma das 25 partes ultrapassaria 1600 litros.",
+          "justificativa_correta": "A alternativa correta é a B (192 litros): como 1600 / 25 = 64 exatos, a menor parte é 3 × 64 = 192.",
+          "assunto_revisao": "Cálculo exato da constante k em divisão proporcional"
+        },
+        {
+          "label": "D",
+          "content_html": "196 litros.",
+          "is_correct": false,
+          "motivo_erro": "196 litros não é múltiplo de 3; corresponde a um erro aritmético na multiplicação 3 × 64 ou na soma dos pesos (3+4+5+6+7 = 25).",
+          "justificativa_correta": "A alternativa correta é a B (192 litros): 3/25 de 1600 equivale a 3 × 64 = 192 litros.",
+          "assunto_revisao": "Propriedade das proporções e divisibilidade"
+        },
+        {
+          "label": "E",
+          "content_html": "198 litros.",
+          "is_correct": false,
+          "motivo_erro": "198 litros corresponderia a k = 66, o que exigiria um volume total de 25 × 66 = 1650 litros, superior aos 1600 litros recebidos pela distribuidora.",
+          "justificativa_correta": "A alternativa correta é a B (192 litros): para total de 1600 litros divididos em 25 partes, cada parte vale 64 e 3 partes valem 192.",
+          "assunto_revisao": "Verificação da soma total em problemas de divisão proporcional"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q12",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q12)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma empresa de engenharia está realizando as obras X, Y e Z. Foram comprados 360 sacos de cimento que deverão ser repartidos entre as obras X, Y e Z em partes proporcionais aos números 4, 7 e 9, respectivamente.</p><p>O número de sacos de cimento que a obra Y receberá é</p>",
+      "general_comment_html": "<p>Dividindo 360 sacos de cimento em partes diretamente proporcionais a 4, 7 e 9 (obras X, Y e Z): a soma das partes é 4 + 7 + 9 = <strong>20</strong>. Cada parte vale 360 / 20 = <strong>18 sacos</strong>. Como a obra Y corresponde ao índice 7, ela receberá 7 × 18 = <strong>126 sacos</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Razão e Proporção",
+          "Divisão Diretamente Proporcional"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "108.",
+          "is_correct": false,
+          "motivo_erro": "108 equivale a 6 × 18 (erro ao usar índice 6 em vez de 7 para Y ou erro na soma dos índices proporcionais).",
+          "justificativa_correta": "A alternativa correta é a D (126): a constante de proporcionalidade é 360 / (4+7+9) = 18, logo a obra Y recebe 7 × 18 = 126 sacos.",
+          "assunto_revisao": "Divisão proporcional direta (constante de proporcionalidade)"
+        },
+        {
+          "label": "B",
+          "content_html": "112.",
+          "is_correct": false,
+          "motivo_erro": "112 equivale a 7 × 16, resultante de erro ao calcular 360 / 20 como 16 em vez de 18.",
+          "justificativa_correta": "A alternativa correta é a D (126): como 360 / 20 = 18, a obra Y recebe 7 × 18 = 126 sacos.",
+          "assunto_revisao": "Aritmética básica em problemas de razão e proporção"
+        },
+        {
+          "label": "C",
+          "content_html": "120.",
+          "is_correct": false,
+          "motivo_erro": "120 equivale a dividir 360 igualmente entre as 3 obras (360 / 3 = 120), ignorando que a partilha é proporcional a 4, 7 e 9, e não igualitária.",
+          "justificativa_correta": "A alternativa correta é a D (126): Y fica com 7/20 do total, e (7/20) × 360 = 126 sacos.",
+          "assunto_revisao": "Diferença entre divisão igualitária e divisão proporcional"
+        },
+        {
+          "label": "D",
+          "content_html": "126.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A soma das partes proporcionais é 4 + 7 + 9 = 20; assim, cada parte vale 360 / 20 = 18 sacos, e a obra Y (índice 7) recebe 7 × 18 = 126 sacos.",
+          "assunto_revisao": "Divisão em partes diretamente proporcionais"
+        },
+        {
+          "label": "E",
+          "content_html": "144.",
+          "is_correct": false,
+          "motivo_erro": "144 equivale a 8 × 18, ou erro ao multiplicar o índice errado pela constante; além disso, X recebe 72, Y recebe 126 e Z recebe 162 (72 + 126 + 162 = 360).",
+          "justificativa_correta": "A alternativa correta é a D (126): multiplicando o índice 7 da obra Y pelo fator k = 18, chega-se a 126.",
+          "assunto_revisao": "Conferência das parcelas na partilha proporcional"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q12",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q12)",
+      "support_text_html": "",
+      "statement_html": "<p>Em certa cidade, os taxis cobram R$ 4,80 de valor inicial (bandeirada) mais R$ 2,40 por quilômetro rodado. Nessa cidade, Hugo fez um percurso de táxi, sem paradas, e pagou R$ 36,00 pela corrida.</p><p>O número de quilômetros que Hugo percorreu foi</p>",
+      "general_comment_html": "<p>O valor da corrida é modelado pela função afim <strong>V(x) = 4,80 + 2,40x</strong>, em que <em>x</em> é o número de quilômetros percorridos. Como Hugo pagou R$ 36,00, temos: 4,80 + 2,40x = 36,00 ⇒ 2,40x = 36,00 − 4,80 = 31,20 ⇒ x = 31,20 / 2,40 = <strong>13 km</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Funções do 1º Grau",
+          "Equação Linear Simples"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "10,5.",
+          "is_correct": false,
+          "motivo_erro": "10,5 km resultaria em uma corrida de 4,80 + 2,40 × 10,5 = R$ 30,00, valor R$ 6,00 inferior ao pago por Hugo.",
+          "justificativa_correta": "A alternativa correta é a C (13): subtraindo a bandeirada (36,00 − 4,80 = 31,20) e dividindo por 2,40 obtém-se 13 km.",
+          "assunto_revisao": "Equação do 1º grau com números decimais"
+        },
+        {
+          "label": "B",
+          "content_html": "12.",
+          "is_correct": false,
+          "motivo_erro": "12 km custariam 4,80 + 2,40 × 12 = 4,80 + 28,80 = R$ 33,60 (faltando exatamente 1 km, ou R$ 2,40, para completar R$ 36,00).",
+          "justificativa_correta": "A alternativa correta é a C (13): 31,20 / 2,40 = 312 / 24 = 13 quilômetros.",
+          "assunto_revisao": "Divisão exata de números decimais"
+        },
+        {
+          "label": "C",
+          "content_html": "13.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Descontando a bandeirada fixa de R$ 4,80 do total de R$ 36,00, restam R$ 31,20 referentes à distância; dividindo R$ 31,20 por R$ 2,40/km obtêm-se 13 km.",
+          "assunto_revisao": "Função afim (taxa fixa + taxa variável)"
+        },
+        {
+          "label": "D",
+          "content_html": "14,5.",
+          "is_correct": false,
+          "motivo_erro": "14,5 km gerariam um custo de 4,80 + 2,40 × 14,5 = R$ 39,60, excedendo em R$ 3,60 o total pago pela corrida.",
+          "justificativa_correta": "A alternativa correta é a C (13): resolvendo 4,80 + 2,40x = 36,00, obtém-se x = 13.",
+          "assunto_revisao": "Resolução e conferência de equações lineares"
+        },
+        {
+          "label": "E",
+          "content_html": "15.",
+          "is_correct": false,
+          "motivo_erro": "15 km é exatamente o resultado de dividir 36,00 / 2,40 = 15, erro clássico de esquecer de descontar a bandeirada inicial de R$ 4,80 antes de dividir!",
+          "justificativa_correta": "A alternativa correta é a C (13): primeiro desconta-se a bandeirada (36,00 − 4,80 = 31,20) e só depois divide-se por 2,40, resultando em 13 km.",
+          "assunto_revisao": "Parcela fixa (coeficiente linear) na função do 1º grau"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q12",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q12)",
+      "support_text_html": "",
+      "statement_html": "<p>Flávio é engenheiro e seu salário é constituído de duas partes: 60% do valor bruto referem-se ao trabalho de escritório e 40%, pelas visitas às obras.</p><p>Flávio foi promovido; com isso, a parte do seu salário referente a visitas às obras teve aumento de 100%, mas a outra parte permaneceu igual.</p><p>Sobre o novo salário, a parte relativa ao trabalho de escritório representa, aproximadamente,</p>",
+      "general_comment_html": "<p>Adotando um salário bruto inicial conveniente de <strong>R$ 100</strong>: a parte de escritório vale <strong>R$ 60</strong> e a de visitas às obras vale <strong>R$ 40</strong>. Com o aumento de 100% (dobro) apenas na parcela de visitas, esta sobe para <strong>R$ 80</strong>, enquanto o escritório permanece em <strong>R$ 60</strong>. O novo salário bruto passa a 60 + 80 = <strong>R$ 140</strong>. Sobre o novo salário, o trabalho de escritório representa 60 / 140 = 3/7 ≈ 0,4286 = <strong>42,86%</strong>, ou seja, aproximadamente <strong>43%</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Porcentagem",
+          "Mudança de Base Percentual"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "37%.",
+          "is_correct": false,
+          "motivo_erro": "37% subestima a participação do escritório no novo total; 60/140 = 3/7 ≈ 42,86%, quase 6 pontos percentuais acima de 37%.",
+          "justificativa_correta": "A alternativa correta é a D (43%): com base inicial 100, a parte de escritório fica 60 e o novo total passa a 140, dando 60/140 ≈ 42,86% ≈ 43%.",
+          "assunto_revisao": "Porcentagem sobre nova base (recalculando o todo)"
+        },
+        {
+          "label": "B",
+          "content_html": "39%.",
+          "is_correct": false,
+          "motivo_erro": "39% não condiz com a fração 3/7 (≈ 42,86%); pode surgir de estimativa imprecisa ou de aplicar um aumento incorreto sobre o salário total.",
+          "justificativa_correta": "A alternativa correta é a D (43%): 60 / (60 + 80) = 60/140 = 3/7 ≈ 42,86%, arredondado para 43%.",
+          "assunto_revisao": "Conversão de frações em porcentagens aproximadas"
+        },
+        {
+          "label": "C",
+          "content_html": "41%.",
+          "is_correct": false,
+          "motivo_erro": "41% fica abaixo do valor exato 42,86%, decorrente de erro de divisão em 3 ÷ 7 ou de arredondamento incorreto para baixo.",
+          "justificativa_correta": "A alternativa correta é a D (43%): 3/7 = 0,42857..., que está muito mais próximo de 43% do que de 41%.",
+          "assunto_revisao": "Aproximação e arredondamento percentual"
+        },
+        {
+          "label": "D",
+          "content_html": "43%.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Supondo salário inicial 100 (60 escritório + 40 obras), dobrar a parte de obras eleva-a para 80 e o total para 140. Logo, o escritório representa 60/140 = 3/7 ≈ 42,86% ≈ 43%.",
+          "assunto_revisao": "Cálculo percentual com atribuição de valor-base 100"
+        },
+        {
+          "label": "E",
+          "content_html": "45%.",
+          "is_correct": false,
+          "motivo_erro": "45% superestima 60/140 (≈ 42,86%), pois 45% de 140 seria 63, e não 60.",
+          "justificativa_correta": "A alternativa correta é a D (43%): como 43% de 140 é 60,2 (muito próximo de 60), 43% é a melhor aproximação de 60/140.",
+          "assunto_revisao": "Verificação inversa de porcentagens"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q13",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q13)",
+      "support_text_html": "",
+      "statement_html": "<p>No ano de 2020, uma empresa que vende caixas de fósforos anunciou a redução do número de palitos de cada caixa de 240 palitos para 200 palitos e incluiu a informação de que a redução foi de 40 fósforos ou 20%.</p><p>A informação contida no rótulo da caixa de fósforos</p>",
+      "general_comment_html": "<p>A variação percentual de redução deve ser calculada sempre em relação ao <strong>valor inicial</strong> (240 palitos), e nunca ao valor final (200 palitos). A redução foi de 240 − 200 = <strong>40 palitos</strong>. Dividindo pela quantidade original: 40 / 240 = 1/6 ≈ 0,1667 = <strong>16,7%</strong>. O rótulo informou 20% porque dividiu erroneamente 40 pelo valor final (40 / 200 = 20%).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Porcentagem",
+          "Variação Percentual (Redução)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "está correta.",
+          "is_correct": false,
+          "motivo_erro": "A informação do rótulo está incorreta: 20% corresponde a 40/200 (calculado sobre o valor FINAL), quando a redução percentual deve incidir sobre o valor INICIAL (240).",
+          "justificativa_correta": "A alternativa correta é a D (~16,7%): a redução percentual real é (240 − 200) / 240 = 40/240 = 1/6 ≈ 16,7%.",
+          "assunto_revisao": "Base de cálculo da variação percentual (valor inicial vs. final)"
+        },
+        {
+          "label": "B",
+          "content_html": "está errada, porque a redução foi de 40%.",
+          "is_correct": false,
+          "motivo_erro": "Confunde a redução absoluta (40 palitos) diretamente com 40%, ignorando que o total inicial era 240 palitos e não 100.",
+          "justificativa_correta": "A alternativa correta é a D (~16,7%): 40 palitos representam 40/240 = 1/6 ≈ 16,7% da caixa original.",
+          "assunto_revisao": "Diferença entre variação absoluta e variação percentual"
+        },
+        {
+          "label": "C",
+          "content_html": "está errada, porque a redução foi de, aproximadamente, 22,5%.",
+          "is_correct": false,
+          "motivo_erro": "22,5% não corresponde nem a 40/240 (16,7%) nem a 40/200 (20%), constituindo um valor arbitrário incorreto para a redução.",
+          "justificativa_correta": "A alternativa correta é a D (~16,7%): dividindo a redução (40) pelo valor original (240), encontra-se 1/6 ≈ 16,7%.",
+          "assunto_revisao": "Cálculo de desconto e redução percentual"
+        },
+        {
+          "label": "D",
+          "content_html": "está errada, porque a redução foi de, aproximadamente, 16,7%.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A redução de 240 para 200 palitos é de 40 palitos; sobre a quantidade inicial de 240, isso corresponde a 40/240 = 1/6 ≈ 16,67%, aproximadamente 16,7%.",
+          "assunto_revisao": "Fórmula da variação percentual: (Final − Inicial) / Inicial"
+        },
+        {
+          "label": "E",
+          "content_html": "está errada, porque a redução foi de, aproximadamente, 83,3%.",
+          "is_correct": false,
+          "motivo_erro": "83,3% (= 200/240 = 5/6) é a porcentagem que PERMANECEU na caixa após a redução, e não o percentual que foi reduzido (seu complemento para 100%).",
+          "justificativa_correta": "A alternativa correta é a D (~16,7%): se permaneceram 83,3% dos palitos, a redução foi de 100% − 83,3% = 16,7%.",
+          "assunto_revisao": "Complemento percentual (parcela restante vs. parcela reduzida)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q13",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q13)",
+      "support_text_html": "",
+      "statement_html": "<p>Considere verdadeira a afirmação:</p><p>“Todos os corredores são magros”.</p><p>Observe, a seguir, três conclusões da afirmação dada:</p><p>1. Se João é magro então é corredor.</p><p>2. Se João não é corredor, então não é magro.</p><p>3. Se João não é magro então não é corredor.</p><p>Denotando por V uma conclusão verdadeira e por F uma conclusão falsa, para as três conclusões dadas, temos, respectivamente,</p>",
+      "general_comment_html": "<p>A afirmação categórica “Todos os corredores são magros” equivale à condicional <strong>Corredor → Magro (C → M)</strong>. Avaliando as conclusões:</p><ul><li><strong>1.</strong> M → C (“Se é magro, é corredor”): é a <em>recíproca</em>, que não é equivalente (<strong>F</strong>);</li><li><strong>2.</strong> ¬C → ¬M (“Se não é corredor, não é magro”): é a <em>inversa</em>, também não equivalente (<strong>F</strong>);</li><li><strong>3.</strong> ¬M → ¬C (“Se não é magro, não é corredor”): é a <em>contrapositiva</em>, logicamente equivalente à original (<strong>V</strong>).</li></ul><p>Logo, a sequência correta é <strong>F, F, V</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Lógica Proposicional",
+          "Equivalência Condicional (Contrapositiva)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "V, V, V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente a recíproca (1) e a inversa (2) como verdadeiras; ser magro é condição necessária para ser corredor, não suficiente.",
+          "justificativa_correta": "A alternativa correta é a C (F, F, V): apenas a contrapositiva (item 3) é logicamente equivalente a 'Todos os corredores são magros'.",
+          "assunto_revisao": "Recíproca, inversa e contrapositiva de uma condicional"
+        },
+        {
+          "label": "B",
+          "content_html": "F, V, V.",
+          "is_correct": false,
+          "motivo_erro": "Considera verdadeira a conclusão 2 ('Se não é corredor, então não é magro'), incorrendo na falácia da negação do antecedente: João pode ser magro sem ser corredor.",
+          "justificativa_correta": "A alternativa correta é a C (F, F, V): tanto 1 quanto 2 são falsas, restando apenas a contrapositiva 3 como verdadeira.",
+          "assunto_revisao": "Falácia da negação do antecedente (¬C → ¬M)"
+        },
+        {
+          "label": "C",
+          "content_html": "F, F, V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! De C → M ('Todos os corredores são magros'), nem a recíproca (M → C, item 1) nem a inversa (¬C → ¬M, item 2) são válidas; somente a contrapositiva (¬M → ¬C, item 3) é garantidamente verdadeira. Logo: F, F, V.",
+          "assunto_revisao": "Equivalência lógica da contrapositiva (P → Q ≡ ¬Q → ¬P)"
+        },
+        {
+          "label": "D",
+          "content_html": "V, V, F.",
+          "is_correct": false,
+          "motivo_erro": "Inverte completamente os valores lógicos corretos, validando as duas falácias (1 e 2) e rejeitando justamente a contrapositiva válida (3).",
+          "justificativa_correta": "A alternativa correta é a C (F, F, V): se todo corredor é magro, quem não é magro certamente não pode ser corredor (item 3 verdadeiro).",
+          "assunto_revisao": "Diagrama de inclusão ('Todo A é B') e deduções válidas"
+        },
+        {
+          "label": "E",
+          "content_html": "V, F, F.",
+          "is_correct": false,
+          "motivo_erro": "Valida a falácia da afirmação do consequente no item 1 e rejeita a contrapositiva válida no item 3.",
+          "justificativa_correta": "A alternativa correta é a C (F, F, V): apenas a terceira conclusão (¬M → ¬C) decorre necessariamente da premissa.",
+          "assunto_revisao": "Condição suficiente versus condição necessária"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q13",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q13)",
+      "support_text_html": "",
+      "statement_html": "<p>Três amigos, A, B e C, trabalham juntos. Certo dia, os três almoçaram no refeitório da empresa. Sabe-se que:</p><ul><li>A chegou no refeitório às 12h05min e permaneceu por 44 min.</li><li>B chegou no refeitório às 12h13min e permaneceu por 47 min.</li><li>C chegou no refeitório às 12h09min e permaneceu por 38 min.</li></ul><p>O tempo em que os três amigos estiveram juntos no refeitório foi de</p>",
+      "general_comment_html": "<p>Determinamos o intervalo de permanência de cada amigo no refeitório:</p><ul><li><strong>A:</strong> 12h05min + 44 min = <strong>12h05min às 12h49min</strong>;</li><li><strong>B:</strong> 12h13min + 47 min = <strong>12h13min às 13h00min</strong>;</li><li><strong>C:</strong> 12h09min + 38 min = <strong>12h09min às 12h47min</strong>.</li></ul><p>Os três estiveram juntos desde a última chegada (<strong>12h13min</strong>, de B) até a primeira saída (<strong>12h47min</strong>, de C). A duração desse encontro simultâneo foi 47 − 13 = <strong>34 min</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Conjuntos e Intervalos",
+          "Interseção de Intervalos de Tempo"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "34 min.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O intervalo comum aos três começa na última chegada (B, às 12h13min) e termina na primeira saída (C, às 12h47min), resultando em 12h47min − 12h13min = 34 minutos.",
+          "assunto_revisao": "Interseção de intervalos temporais [máx(inícios), mín(fins)]"
+        },
+        {
+          "label": "B",
+          "content_html": "36 min.",
+          "is_correct": false,
+          "motivo_erro": "36 min corresponde ao tempo em que apenas A e B estiveram juntos (12h13min às 12h49min = 36 min), esquecendo que C saiu dois minutos antes, às 12h47min.",
+          "justificativa_correta": "A alternativa correta é a A (34 min): a saída mais cedo é a de C às 12h47min, encerrando o período simultâneo dos três em 47 − 13 = 34 min.",
+          "assunto_revisao": "Cálculo da interseção de três intervalos simultâneos"
+        },
+        {
+          "label": "C",
+          "content_html": "38 min.",
+          "is_correct": false,
+          "motivo_erro": "38 min é o tempo total de permanência de C (12h09min às 12h47min), mas entre 12h09min e 12h13min o amigo B ainda não havia chegado ao refeitório.",
+          "justificativa_correta": "A alternativa correta é a A (34 min): é preciso descontar os 4 minutos iniciais de C antes da chegada de B às 12h13min (38 − 4 = 34 min).",
+          "assunto_revisao": "Limite inferior da interseção (última chegada)"
+        },
+        {
+          "label": "D",
+          "content_html": "40 min.",
+          "is_correct": false,
+          "motivo_erro": "40 min excede até a permanência total de C (38 min), o que é impossível pois o tempo em que os três estão juntos nunca pode superar o menor tempo individual.",
+          "justificativa_correta": "A alternativa correta é a A (34 min): o período comum vai de 12h13min a 12h47min, durando exatamente 34 minutos.",
+          "assunto_revisao": "Propriedades da interseção de intervalos (cota superior)"
+        },
+        {
+          "label": "E",
+          "content_html": "42 min.",
+          "is_correct": false,
+          "motivo_erro": "42 min também supera a permanência inteira de C (38 min), sendo impossível para um encontro simultâneo que inclui C.",
+          "justificativa_correta": "A alternativa correta é a A (34 min): tomando o máximo dos inícios (12h13min) e o mínimo dos fins (12h47min), obtém-se 34 min.",
+          "assunto_revisao": "Operações com horários e intervalos de tempo"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q13",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q13)",
+      "support_text_html": "",
+      "statement_html": "<p>Milton, Nei e Otávio são técnicos e trabalham no interior do estado da Paraíba. Neste ano de 2022, os três fizeram cursos de aperfeiçoamento no Centro de Treinamento (CT) em João Pessoa. Considere as informações:</p><ul><li>Milton chegou no CT em 27 de abril e permaneceu lá por 40 dias.</li><li>Nei chegou no CT em 03 de maio e permaneceu lá por 37 dias.</li><li>Otávio chegou no CT em 25 de abril e permaneceu lá por 36 dias.</li></ul><p>Nas informações acima, o dia de chegada e o dia da partida são considerados como dias de permanência no CT.</p><p>O número de dias que Milton, Nei e Otávio estiveram juntos no CT foi</p>",
+      "general_comment_html": "<p>Como abril tem <strong>30 dias</strong> e maio tem <strong>31 dias</strong>, e ambos os extremos (chegada e partida) contam como dias de permanência:</p><ul><li><strong>Milton:</strong> 27/abr por 40 dias → 4 dias em abril (27 a 30) + 31 em maio + 5 em junho = <strong>27/abr a 05/jun</strong>;</li><li><strong>Nei:</strong> 03/mai por 37 dias → 29 dias em maio (3 a 31) + 8 em junho = <strong>03/mai a 08/jun</strong>;</li><li><strong>Otávio:</strong> 25/abr por 36 dias → 6 dias em abril (25 a 30) + 30 em maio = <strong>25/abr a 30/mai</strong>.</li></ul><p>A interseção vai da última chegada (<strong>03/mai</strong>) até a primeira partida (<strong>30/mai</strong>). Contando ambos os extremos: 30 − 3 + 1 = <strong>28 dias</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Calendário e Contagem de Dias",
+          "Interseção de Intervalos Discretos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "27.",
+          "is_correct": false,
+          "motivo_erro": "27 dias é exatamente o resultado de fazer 30 − 3 = 27, erro clássico de contagem inclusiva ('erro da cerca'), esquecendo de somar +1 pois os dias de chegada e partida estão incluídos!",
+          "justificativa_correta": "A alternativa correta é a B (28): de 03 de maio a 30 de maio, incluindo ambos os extremos, há 30 − 3 + 1 = 28 dias.",
+          "assunto_revisao": "Contagem inclusiva de intervalos discretos (b − a + 1)"
+        },
+        {
+          "label": "B",
+          "content_html": "28.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Otávio fica de 25/abr (6 dias em abril) até 30/mai (30 dias em maio = 36 dias), sendo o primeiro a partir; Nei chega em 03/mai, sendo o último a chegar. De 03/mai a 30/mai inclusive há 30 − 3 + 1 = 28 dias.",
+          "assunto_revisao": "Interseção de intervalos em calendário (número de dias de cada mês)"
+        },
+        {
+          "label": "C",
+          "content_html": "29.",
+          "is_correct": false,
+          "motivo_erro": "29 dias ocorre quando se erra o dia de saída de Otávio para 31/mai (considerando erroneamente que abril tem 31 dias ou que 25 a 30 de abril são 5 dias em vez de 6).",
+          "justificativa_correta": "A alternativa correta é a B (28): de 25 a 30 de abril há 6 dias (não 5), logo os 36 dias de Otávio terminam em 30 de maio, gerando 28 dias em comum com Nei.",
+          "assunto_revisao": "Quantidade exata de dias dos meses (abril = 30 dias)"
+        },
+        {
+          "label": "D",
+          "content_html": "30.",
+          "is_correct": false,
+          "motivo_erro": "30 dias resulta de somar indevidamente um dia extra ou confundir a data de partida de Otávio (dia 30 de maio) com a duração do período conjunto.",
+          "justificativa_correta": "A alternativa correta é a B (28): como Nei só chega em 03 de maio, os dias 1 e 2 de maio ficam de fora, restando 30 − 2 = 28 dias.",
+          "assunto_revisao": "Delimitação exata de início e fim em problemas de calendário"
+        },
+        {
+          "label": "E",
+          "content_html": "31.",
+          "is_correct": false,
+          "motivo_erro": "31 dias equivale ao mês inteiro de maio, desconsiderando que Nei chega apenas no dia 03 e Otávio parte no dia 30.",
+          "justificativa_correta": "A alternativa correta é a B (28): a interseção real abrange apenas de 03/mai a 30/mai, somando 28 dias.",
+          "assunto_revisao": "Interseção de datas com inclusão de extremos"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q14",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>N é o menor número que é múltiplo de 5 e de 7, e é maior que 800.</p><p>A soma dos algarismos de N é</p>",
+      "general_comment_html": "<p>Um número múltiplo simultaneamente de 5 e de 7 é múltiplo de MMC(5, 7) = <strong>35</strong>. Dividindo 800 por 35, obtém-se 800 = 22 × 35 + 30 (logo 22 × 35 = 770 &lt; 800). O próximo múltiplo — isto é, o menor múltiplo de 35 maior que 800 — é 23 × 35 = <strong>805</strong> (ou 770 + 35 = 805). A soma dos algarismos de N = 805 é 8 + 0 + 5 = <strong>13</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Aritmética",
+          "Mínimo Múltiplo Comum (MMC) e Divisibilidade"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "11.",
+          "is_correct": false,
+          "motivo_erro": "11 corresponde a uma soma de algarismos incompatível com 805 (por exemplo, se o candidato errasse N para 830 ou 812, que não são múltiplos de 35).",
+          "justificativa_correta": "A alternativa correta é a C (13): o menor múltiplo de 35 maior que 800 é 805 (23 × 35), cuja soma dos algarismos é 8 + 0 + 5 = 13.",
+          "assunto_revisao": "Cálculo de múltiplos de MMC(a, b) acima de um limite"
+        },
+        {
+          "label": "B",
+          "content_html": "12.",
+          "is_correct": false,
+          "motivo_erro": "12 seria a soma dos algarismos de 840 (8 + 4 + 0 = 12), que é o SEGUNDO múltiplo de 35 maior que 800 (24 × 35), e não o menor (805)!",
+          "justificativa_correta": "A alternativa correta é a C (13): 805 já é múltiplo de 5 e de 7 (805 = 35 × 23) e é menor que 840, tendo soma de dígitos 8 + 0 + 5 = 13.",
+          "assunto_revisao": "Critérios de divisibilidade por 5 e 7 e busca do menor múltiplo"
+        },
+        {
+          "label": "C",
+          "content_html": "13.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Ser múltiplo de 5 e 7 equivale a ser múltiplo de 35. Como 35 × 22 = 770 e 35 × 23 = 805, temos N = 805, e a soma de seus algarismos é 8 + 0 + 5 = 13.",
+          "assunto_revisao": "Mínimo Múltiplo Comum (MMC) e divisão euclidiana"
+        },
+        {
+          "label": "D",
+          "content_html": "14.",
+          "is_correct": false,
+          "motivo_erro": "14 seria a soma dos algarismos de 770 (7 + 7 + 0 = 14), que é o maior múltiplo de 35 MENOR que 800, violando a condição 'maior que 800'.",
+          "justificativa_correta": "A alternativa correta é a C (13): 770 é menor que 800; somando 35 chega-se a N = 805, cujos algarismos somam 13.",
+          "assunto_revisao": "Atenção às desigualdades ('maior que' vs. 'menor que') em aritmética"
+        },
+        {
+          "label": "E",
+          "content_html": "15.",
+          "is_correct": false,
+          "motivo_erro": "15 não corresponde à soma dos algarismos de 805 (8 + 0 + 5 = 13) nem dos múltiplos próximos de 35 (770 soma 14; 840 soma 12; 875 soma 20), resultando de erro na busca do múltiplo ou na soma dos dígitos.",
+          "justificativa_correta": "A alternativa correta é a C (13): pela divisão euclidiana 800 = 35 × 22 + 30, faltam 5 unidades para o próximo múltiplo, dando N = 805 e soma 8 + 0 + 5 = 13.",
+          "assunto_revisao": "Resto da divisão euclidiana para localizar o próximo múltiplo"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q14",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>Um terreno de 1280 m² foi dividido em 3 partes, proporcionais aos números: 2, 5/2 e 7/2.</p><p>A área da maior parte, em m², é</p>",
+      "general_comment_html": "<p>Para facilitar a divisão proporcional a <strong>2, 5/2 e 7/2</strong>, multiplicamos os três índices por 2, obtendo pesos inteiros equivalentes: <strong>4, 5 e 7</strong> (a proporção não se altera). A soma das partes é 4 + 5 + 7 = <strong>16</strong>. Logo, cada parte equivale a 1280 / 16 = <strong>80 m²</strong>. A maior parte corresponde ao índice 7, medindo 7 × 80 = <strong>560 m²</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Razão e Proporção",
+          "Divisão Proporcional com Frações"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "400.",
+          "is_correct": false,
+          "motivo_erro": "400 m² corresponde à parte INTERMEDIÁRIA (5 × 80 = 400 m²), e não à maior parte solicitada no enunciado.",
+          "justificativa_correta": "A alternativa correta é a E (560): os pesos equivalentes são 4, 5 e 7 (soma 16, k = 80), logo a maior parte é 7 × 80 = 560 m².",
+          "assunto_revisao": "Identificação da maior parcela na divisão proporcional"
+        },
+        {
+          "label": "B",
+          "content_html": "440.",
+          "is_correct": false,
+          "motivo_erro": "440 m² não corresponde a nenhuma das três parcelas reais (320 m², 400 m² e 560 m²), resultando de erro na soma das frações 2 + 5/2 + 7/2 = 8.",
+          "justificativa_correta": "A alternativa correta é a E (560): como 2 + 2,5 + 3,5 = 8, temos k = 1280/8 = 160, e a maior parte é 3,5 × 160 = 560 m².",
+          "assunto_revisao": "Soma de frações e divisão diretamente proporcional"
+        },
+        {
+          "label": "C",
+          "content_html": "480.",
+          "is_correct": false,
+          "motivo_erro": "480 m² equivale a 6 × 80 (ou 3 × 160), erro ao confundir o maior índice 7/2 (= 3,5) com 3.",
+          "justificativa_correta": "A alternativa correta é a E (560): multiplicando 3,5 (ou 7/2) por 160, obtém-se exatamente 560 m².",
+          "assunto_revisao": "Multiplicação de inteiros por frações em partilhas proporcionais"
+        },
+        {
+          "label": "D",
+          "content_html": "520.",
+          "is_correct": false,
+          "motivo_erro": "520 m² resulta de erro aritmético na multiplicação 7 × 80 ou na divisão 1280 / 16 = 80.",
+          "justificativa_correta": "A alternativa correta é a E (560): as três partes são 320 m², 400 m² e 560 m² (soma 1280 m²), sendo 560 m² a maior.",
+          "assunto_revisao": "Conferência da soma das partes em divisão proporcional"
+        },
+        {
+          "label": "E",
+          "content_html": "560.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Multiplicando os pesos (2, 5/2, 7/2) por 2 obtêm-se (4, 5, 7), cuja soma é 16. Como 1280 / 16 = 80 m² por unidade, a maior parte mede 7 × 80 = 560 m².",
+          "assunto_revisao": "Simplificação de índices fracionários em divisão proporcional"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q14",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>Carlos e Alberto estão em uma fila. Carlos está na frente de Alberto, mas há 3 pessoas entre eles. Há 7 pessoas depois de Alberto e a pessoa que está imediatamente à frente de Alberto ocupa o centro da fila.</p><p>O número de pessoas que estão à frente de Carlos é</p>",
+      "general_comment_html": "<p>Representando a fila da frente para trás: <code>[x pessoas] — Carlos — P1 — P2 — P3 — Alberto — [7 pessoas]</code>. A pessoa imediatamente à frente de Alberto é <strong>P3</strong>, que ocupa o <strong>centro exato</strong> da fila. Atrás de P3 há Alberto + 7 pessoas = <strong>8 pessoas</strong>. Por simetria do centro, há exatamente <strong>8 pessoas</strong> à frente de P3. Como essas 8 pessoas incluem P2, P1, Carlos e as <em>x</em> pessoas à frente de Carlos, temos x + 1 + 2 = 8 ⇒ <strong>x = 5 pessoas</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Raciocínio Lógico",
+          "Posição em Fila e Simetria"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "4.",
+          "is_correct": false,
+          "motivo_erro": "4 pessoas resulta de descontar todas as 3 pessoas entre Carlos e Alberto (mais Carlos) das 8 posições à frente de P3, esquecendo que P3 É uma dessas 3 pessoas e já não está à frente de si mesma.",
+          "justificativa_correta": "A alternativa correta é a B (5): à frente da pessoa central (P3) há 8 pessoas, das quais apenas 3 são P2, P1 e Carlos; logo há 8 − 3 = 5 pessoas à frente de Carlos.",
+          "assunto_revisao": "Contagem cuidadosa de elementos intermediários em filas"
+        },
+        {
+          "label": "B",
+          "content_html": "5.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Atrás da pessoa central (imediatamente à frente de Alberto) existem Alberto + 7 = 8 pessoas; logo há 8 pessoas à sua frente (as 2 outras intermediárias, Carlos e mais 5 pessoas à frente de Carlos).",
+          "assunto_revisao": "Problemas de posicionamento linear e elemento central"
+        },
+        {
+          "label": "C",
+          "content_html": "6.",
+          "is_correct": false,
+          "motivo_erro": "6 é a posição ordinal de Carlos na fila (6º lugar), e não o número de pessoas que estão À FRENTE dele (que são as posições 1ª a 5ª = 5 pessoas)!",
+          "justificativa_correta": "A alternativa correta é a B (5): Carlos ocupa a 6ª posição de uma fila de 17 pessoas, havendo portanto exatamente 5 pessoas à sua frente.",
+          "assunto_revisao": "Diferença entre posição ordinal (k-ésimo) e quantidade à frente (k − 1)"
+        },
+        {
+          "label": "D",
+          "content_html": "7.",
+          "is_correct": false,
+          "motivo_erro": "7 ocorre quando se considera incorretamente que há 7 pessoas atrás de Alberto e que Carlos está apenas 1 posição à frente, ignorando as pessoas intermediárias ou contando o próprio Alberto errado.",
+          "justificativa_correta": "A alternativa correta é a B (5): a fila tem 8 + 1 + 8 = 17 pessoas, Alberto é o 10º, Carlos é o 6º e existem 5 pessoas à frente de Carlos.",
+          "assunto_revisao": "Diagramação esquemática de problemas de fila"
+        },
+        {
+          "label": "E",
+          "content_html": "8.",
+          "is_correct": false,
+          "motivo_erro": "8 é o total de pessoas à frente do centro da fila (P3), esquecendo de subtrair Carlos e as outras duas pessoas que estão entre Carlos e P3.",
+          "justificativa_correta": "A alternativa correta é a B (5): das 8 pessoas à frente do centro P3, subtraem-se P2, P1 e Carlos, restando 5 pessoas à frente de Carlos.",
+          "assunto_revisao": "Subtração de elementos já contabilizados em esquemas lineares"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q14",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q14)",
+      "support_text_html": "",
+      "statement_html": "<p>Miguel, Artur e Heitor possuem idades diferentes e nasceram em cidades diferentes; um nasceu em Patos, outro em Cabedelo e outro em Santa Rita. As três afirmações seguintes sobre eles são verdadeiras:</p><ul><li>Miguel é mais velho que o cabedelense.</li><li>Artur nasceu em Patos.</li><li>Heitor não é o mais novo.</li></ul><p>É correto concluir que</p>",
+      "general_comment_html": "<p>Usando tabela de associação entre nomes e cidades: (1) Artur nasceu em <strong>Patos</strong>; (2) Miguel é mais velho que o cabedelense ⇒ Miguel <em>não</em> nasceu em Cabedelo; como Patos já é de Artur, Miguel nasceu em <strong>Santa Rita</strong> e Heitor nasceu em <strong>Cabedelo</strong>. Quanto às idades: Miguel &gt; Heitor (cabedelense), e como (3) Heitor <em>não</em> é o mais novo, Artur deve ser o mais novo. Ordem decrescente de idade: <strong>Miguel (Santa Rita) &gt; Heitor (Cabedelo) &gt; Artur (Patos)</strong>. Logo, o santa-ritense (Miguel) é o mais velho.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Lógica de Argumentação",
+          "Associação Lógica e Ordenação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Miguel é mais novo que Artur.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: como Miguel > Heitor e Heitor não é o mais novo, Artur é o mais novo e Miguel é o mais velho dos três (portanto Miguel é mais velho que Artur).",
+          "justificativa_correta": "A alternativa correta é a C ('o santa-ritense é o mais velho'): Miguel nasceu em Santa Rita e ocupa o topo da ordem de idades (Miguel > Heitor > Artur).",
+          "assunto_revisao": "Problemas de associação lógica com tabela de dupla entrada"
+        },
+        {
+          "label": "B",
+          "content_html": "Heitor nasceu em Santa Rita.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: Artur é de Patos e Miguel não pode ser de Cabedelo (pois é mais velho que o cabedelense); logo Miguel é de Santa Rita e Heitor nasceu em Cabedelo.",
+          "justificativa_correta": "A alternativa correta é a C ('o santa-ritense é o mais velho'): quem nasceu em Santa Rita é Miguel, que é o mais velho dos três.",
+          "assunto_revisao": "Eliminação de possibilidades em matrizes lógicas"
+        },
+        {
+          "label": "C",
+          "content_html": "o santa-ritense é o mais velho.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Artur é de Patos; como Miguel não é o cabedelense, Miguel é santa-ritense e Heitor é cabedelense. Sendo Miguel > Heitor e Heitor não sendo o mais novo, conclui-se Miguel > Heitor > Artur — o santa-ritense é o mais velho.",
+          "assunto_revisao": "Associação lógica combinada com ordenação de idades"
+        },
+        {
+          "label": "D",
+          "content_html": "o cabedelense é mais velho que Miguel.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: contraria frontalmente a primeira premissa do enunciado, que afirma literalmente que Miguel é mais velho que o cabedelense.",
+          "justificativa_correta": "A alternativa correta é a C ('o santa-ritense é o mais velho'): Miguel (Santa Rita) é mais velho que Heitor (Cabedelo) e que Artur (Patos).",
+          "assunto_revisao": "Verificação direta contra as premissas do enunciado"
+        },
+        {
+          "label": "E",
+          "content_html": "Artur é mais velho que o patoense.",
+          "is_correct": false,
+          "motivo_erro": "Falsa/absurda: a segunda premissa estabelece que Artur nasceu em Patos, ou seja, Artur É o próprio patoense, não podendo ser mais velho que si mesmo.",
+          "justificativa_correta": "A alternativa correta é a C ('o santa-ritense é o mais velho'): Artur é o patoense (e o mais novo), enquanto Miguel é o santa-ritense (e o mais velho).",
+          "assunto_revisao": "Atenção aos gentílicos e identidades em raciocínio lógico"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q15",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q15)",
+      "support_text_html": "",
+      "statement_html": "<p>Alberto deverá fazer um tratamento contínuo de fisioterapia durante longo tempo. Para isso, deverá fixar 2 dias na semana (de 7 dias) para realizar as atividades do tratamento, mas esses dias não podem ser seguidos.</p><p>O número de maneiras diferentes em que esses 2 dias podem ser fixados é igual a</p>",
+      "general_comment_html": "<p>Como o tratamento é <strong>contínuo durante longo tempo</strong>, os 7 dias da semana formam um <strong>ciclo</strong>: sábado e domingo são consecutivos, assim como domingo e segunda-feira (da semana seguinte). O total de maneiras de escolher 2 dias quaisquer entre 7 é C(7, 2) = (7 × 6) / 2 = <strong>21</strong>. Em um ciclo de 7 dias, existem exatamente <strong>7 pares de dias consecutivos</strong> (Dom-Seg, Seg-Ter, Ter-Qua, Qua-Qui, Qui-Sex, Sex-Sáb e Sáb-Dom). Subtraindo os pares proibidos: 21 − 7 = <strong>14 maneiras</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Matemática e Raciocínio Lógico"
+        ],
+        "assunto": [
+          "Análise Combinatória",
+          "Combinação Simples com Restrição Cíclica"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "12.",
+          "is_correct": false,
+          "motivo_erro": "12 subestima as escolhas válidas, como se houvesse 9 pares proibidos ou se descontassem indevidamente dias adicionais além dos 7 pares consecutivos no ciclo semanal.",
+          "justificativa_correta": "A alternativa correta é a B (14): de C(7,2) = 21 pares totais, subtraem-se exatamente os 7 pares adjacentes da semana cíclica, restando 14.",
+          "assunto_revisao": "Contagem complementar (Total − Proibidos) em combinatória"
+        },
+        {
+          "label": "B",
+          "content_html": "14.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Há C(7,2) = 21 pares de dias na semana. Como o tratamento é contínuo (cíclico), todos os 7 pares adjacentes — incluindo sábado e domingo ou domingo e segunda — são seguidos. Logo, 21 − 7 = 14 escolhas.",
+          "assunto_revisao": "Combinações sem elementos adjacentes em disposição circular"
+        },
+        {
+          "label": "C",
+          "content_html": "15.",
+          "is_correct": false,
+          "motivo_erro": "15 (= 21 − 6) é a armadilha clássica de tratar a semana como uma linha aberta (apenas 6 pares consecutivos), esquecendo que em um tratamento contínuo o último dia de uma semana é seguido imediatamente pelo primeiro da próxima!",
+          "justificativa_correta": "A alternativa correta é a B (14): pela continuidade semanal, o 7º dia e o 1º dia também são consecutivos, totalizando 7 pares proibidos e 21 − 7 = 14 válidos.",
+          "assunto_revisao": "Disposição linear (n − 1 adjacências) vs. circular (n adjacências)"
+        },
+        {
+          "label": "D",
+          "content_html": "18.",
+          "is_correct": false,
+          "motivo_erro": "18 resultaria de subtrair apenas 3 pares proibidos de 21, ignorando a maioria dos pares de dias consecutivos da semana.",
+          "justificativa_correta": "A alternativa correta é a B (14): cada um dos 7 dias tem um sucessor imediato, formando 7 pares consecutivos a excluir de C(7,2) = 21.",
+          "assunto_revisao": "Cálculo de combinações C(n,2) com restrições de adjacência"
+        },
+        {
+          "label": "E",
+          "content_html": "20.",
+          "is_correct": false,
+          "motivo_erro": "20 é apenas C(7,2) − 1 (ou 5 × 4), número muito próximo do total irrestrito de 21 pares e incompatível com a exclusão dos 7 pares de dias seguidos.",
+          "justificativa_correta": "A alternativa correta é a B (14): existem exatamente 14 pares de dias não consecutivos em uma semana cíclica de 7 dias.",
+          "assunto_revisao": "Princípio da contagem complementar em geometria combinatória (diagonais de um heptágono)"
+        }
+      ]
+    }
+  ]
+}

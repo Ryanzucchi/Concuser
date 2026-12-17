@@ -1,0 +1,1994 @@
+{
+  "discipline": "DevOps e DevSecOps",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_tec_adm-q51",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – Administrativa (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>A Gestão por Processos é uma abordagem que visa otimizar a eficiência organizacional ao focar na análise, na melhoria e na integração contínua dos fluxos de trabalho.</p><p>Assinale a opção que apresenta, corretamente, a ferramenta de Gestão por Processos que permite estruturar hierarquicamente as causas de determinado problema ou oportunidade de melhoria.</p>",
+      "general_comment_html": "<p>Na <strong>Gestão por Processos</strong> e na cultura de melhoria contínua aplicada a DevOps, o <strong>Diagrama de Ishikawa</strong> (também chamado de Diagrama de Causa e Efeito ou Espinha de Peixe) organiza hierarquicamente as possíveis causas de um problema ou oportunidade de melhoria em categorias (como os 6Ms: Método, Máquina, Medida, Meio Ambiente, Mão de Obra e Material), facilitando a análise de causa raiz.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Melhoria Contínua e Processos",
+          "Ferramentas da Qualidade (Diagrama de Ishikawa)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Diagrama de Ishikawa.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Diagrama de Ishikawa (causa e efeito ou espinha de peixe) estrutura hierarquicamente as causas primárias e secundárias de um problema ou oportunidade de melhoria em processos.",
+          "assunto_revisao": "Diagrama de Ishikawa (Causa e Efeito)"
+        },
+        {
+          "label": "B",
+          "content_html": "Gráfico de Tendência.",
+          "is_correct": false,
+          "motivo_erro": "O Gráfico de Tendência (run chart) acompanha a variação de um indicador ao longo do tempo, mas não estrutura hierarquicamente as causas de um problema.",
+          "justificativa_correta": "A alternativa correta é a A: o Diagrama de Ishikawa é a ferramenta específica para estruturar hierarquicamente causas e subcausas ligadas a um efeito ou problema.",
+          "assunto_revisao": "Ferramentas da Qualidade: Gráfico de Tendência vs Diagrama de Ishikawa"
+        },
+        {
+          "label": "C",
+          "content_html": "Histograma.",
+          "is_correct": false,
+          "motivo_erro": "O Histograma exibe a distribuição de frequência de dados quantitativos em intervalos (classes), não servindo para mapear hierarquias de causa e efeito.",
+          "justificativa_correta": "A alternativa correta é a A: cabe ao Diagrama de Ishikawa organizar de forma hierárquica as causas raiz de um problema ou melhoria de processo.",
+          "assunto_revisao": "Ferramentas da Qualidade: Histograma vs Ishikawa"
+        },
+        {
+          "label": "D",
+          "content_html": "Gráfico de Dispersão.",
+          "is_correct": false,
+          "motivo_erro": "O Gráfico de Dispersão avalia a correlação estatística entre duas variáveis numéricas, não construindo uma estrutura hierárquica de causas.",
+          "justificativa_correta": "A alternativa correta é a A: o Diagrama de Ishikawa agrupa e hierarquiza causas em ramos para análise de problemas em gestão por processos.",
+          "assunto_revisao": "Ferramentas da Qualidade: Gráfico de Dispersão vs Ishikawa"
+        },
+        {
+          "label": "E",
+          "content_html": "Diagrama de Pareto.",
+          "is_correct": false,
+          "motivo_erro": "O Diagrama de Pareto prioriza problemas ou causas segundo a frequência/impacto acumulado (regra 80/20), mas não estrutura hierarquicamente as relações de causa e efeito.",
+          "justificativa_correta": "A alternativa correta é a A: enquanto Pareto prioriza ocorrências, o Diagrama de Ishikawa estrutura hierarquicamente as causas de um problema.",
+          "assunto_revisao": "Ferramentas da Qualidade: Diagrama de Pareto vs Ishikawa"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q37",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q37)",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre os comandos da ferramenta de controle de versões Git, é correto afirmar que</p>",
+      "general_comment_html": "<p>No fluxo de trabalho do <strong>Git</strong>, há três áreas locais principais: <em>working directory</em> (diretório de trabalho), <em>staging area / index</em> (preparada via <code>git add</code>) e <em>local repository</em> (atualizado via <code>git commit</code>). O comando <code>git push</code> envia ao repositório remoto apenas os objetos já consolidados em commits no repositório local.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Controle de Versão com Git",
+          "Comandos Fundamentais do Git"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "o comando git add altera simultaneamente os repositórios local e remoto.",
+          "is_correct": false,
+          "motivo_erro": "O comando git add atua estritamente no ambiente local, movendo alterações do diretório de trabalho para a área de preparação (staging area), sem alterar o repositório remoto.",
+          "justificativa_correta": "A alternativa correta é a D: o git push só envia ao repositório remoto alterações que já foram registradas em commits no repositório local.",
+          "assunto_revisao": "Áreas do Git (working tree, staging area e commit)"
+        },
+        {
+          "label": "B",
+          "content_html": "o comando git commit envia para o repositório remoto as alterações no espaço de trabalho local.",
+          "is_correct": false,
+          "motivo_erro": "O comando git commit registra o snapshot apenas no repositório local, não transmitindo nada para o repositório remoto (essa sincronização requer git push).",
+          "justificativa_correta": "A alternativa correta é a D: somente após o commit local é que o git push consegue fazer o upload das alterações para o repositório remoto.",
+          "assunto_revisao": "Diferença entre git commit e git push"
+        },
+        {
+          "label": "C",
+          "content_html": "o comando git status faz o download do repositório remoto para o espaço de trabalho local.",
+          "is_correct": false,
+          "motivo_erro": "O comando git status apenas exibe o estado atual dos arquivos no diretório de trabalho e na staging area; ele não realiza download do repositório remoto.",
+          "justificativa_correta": "A alternativa correta é a D: o git push transfere para o remoto exclusivamente alterações já consolidadas em um ou mais commits.",
+          "assunto_revisao": "Comandos git status, git fetch e git pull"
+        },
+        {
+          "label": "D",
+          "content_html": "o comando git push somente faz o upload das alterações que já estão em um commit.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O comando git push publica no repositório remoto somente os commits existentes no histórico local; modificações apenas no working directory ou na staging area não são enviadas.",
+          "assunto_revisao": "Funcionamento do comando git push"
+        },
+        {
+          "label": "E",
+          "content_html": "o comando git pull resolve automaticamente qualquer conflito entre os códigos dos repositórios local e remoto.",
+          "is_correct": false,
+          "motivo_erro": "O comando git pull (fetch + merge/rebase) pode gerar conflitos quando há edições concorrentes nas mesmas linhas, exigindo resolução manual pelo desenvolvedor.",
+          "justificativa_correta": "A alternativa correta é a D: o git push envia ao remoto exclusivamente as alterações que já estão gravadas em um commit local.",
+          "assunto_revisao": "git pull e resolução de conflitos de merge"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q45",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q45)",
+      "support_text_html": "",
+      "statement_html": "<p>O Git é um sistema de controle de versões distribuído comumente utilizado no desenvolvimento de software.</p><p>O comando do Git que pode ser utilizado para baixar o código-fonte existente de um repositório remoto é</p>",
+      "general_comment_html": "<p>No <strong>Git</strong>, o comando <code>git clone &lt;url&gt;</code> cria uma cópia local completa de um repositório remoto existente, baixando todo o código-fonte, histórico de commits, branches e configurando automaticamente o remoto padrão <code>origin</code>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Controle de Versão com Git",
+          "Clonagem de Repositórios"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "add.",
+          "is_correct": false,
+          "motivo_erro": "O comando git add adiciona arquivos modificados ou novos do diretório de trabalho local à área de staging, não baixando um repositório remoto.",
+          "justificativa_correta": "A alternativa correta é a C: git clone baixa o código-fonte e o histórico de um repositório remoto existente para a máquina local.",
+          "assunto_revisao": "Comandos básicos do Git: git add vs git clone"
+        },
+        {
+          "label": "B",
+          "content_html": "checkout.",
+          "is_correct": false,
+          "motivo_erro": "O comando git checkout alterna entre branches ou restaura arquivos da árvore de trabalho em um repositório já existente, não clonando um repositório remoto.",
+          "justificativa_correta": "A alternativa correta é a C: para obter localmente o código-fonte de um repositório remoto existente utiliza-se o comando git clone.",
+          "assunto_revisao": "Comandos básicos do Git: git checkout vs git clone"
+        },
+        {
+          "label": "C",
+          "content_html": "clone.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O comando git clone copia um repositório remoto existente para o ambiente local, baixando o código-fonte, os branches e todo o histórico de versões.",
+          "assunto_revisao": "Clonagem de repositórios com git clone"
+        },
+        {
+          "label": "D",
+          "content_html": "remote.",
+          "is_correct": false,
+          "motivo_erro": "O comando git remote gerencia (lista, adiciona, renomeia ou remove) as referências de URLs remotas configuradas no repositório, sem baixar o código-fonte.",
+          "justificativa_correta": "A alternativa correta é a C: git clone é o comando usado para baixar pela primeira vez o código-fonte de um repositório remoto.",
+          "assunto_revisao": "Gerenciamento de remotos com git remote"
+        },
+        {
+          "label": "E",
+          "content_html": "status.",
+          "is_correct": false,
+          "motivo_erro": "O comando git status apenas inspeciona e exibe o estado dos arquivos no repositório local (modificados, staged ou não rastreados), sem interagir com o remoto.",
+          "justificativa_correta": "A alternativa correta é a C: o comando git clone cria a cópia local completa do código-fonte hospedado em um repositório remoto.",
+          "assunto_revisao": "Inspeção de estado com git status"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q57",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q57)",
+      "support_text_html": "",
+      "statement_html": "<p>Considerando o DevOps e suas boas práticas, analise os itens a seguir:</p><p>I. Testes integrados são uma parte importante do processo DevOps. Esses testes devem levar em consideração as práticas de Test-Driven Development e Behavior-Driven Development, dessa forma a execução automática desses testes pode ser integrada ao pipeline de CI. No entanto, é importante integrar outros tipos de testes, como testes funcionais ou testes de integração, que permitem que o aplicativo seja testado funcionalmente do início ao fim com os outros componentes do seu ecossistema.</p><p>II. Recomenda-se automatizar apenas as tarefas críticas que envolvam poucas atualizações na implementação e nos testes dos aplicativos nas infraestruturas. Essas tarefas devem ser automatizadas em scripts que podem ser facilmente integradas e executadas em pipelines de CI/CD.</p><p>III. A construção de pipelines de CI/CD envolvem a escolha de ferramentas de DevOps adequadas pelas equipes considerando a natureza da empresa. E necessário levar em conta aspectos financeiros, avaliar entre ferramentas de código aberto e gratuitas e as proprietárias, que são mais ricas em recursos e suporte, mas exigem um investimento significativo.</p><p>Está correto apenas o que se afirma em</p>",
+      "general_comment_html": "<p>Nas boas práticas de <strong>DevOps</strong>, a automação abrangente de testes (TDD, BDD, testes unitários, funcionais e de integração) no pipeline de <strong>CI</strong> garante feedback rápido e confiável (item I). Além disso, a escolha da pilha de ferramentas de CI/CD deve considerar o perfil organizacional e o custo-benefício entre soluções open source e proprietárias (item III). Já o item II contraria o princípio DevOps ao sugerir automatizar apenas tarefas com poucas atualizações — na prática, tarefas repetitivas e frequentemente executadas são as maiores candidatas à automação.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Cultura e Boas Práticas DevOps",
+          "Pipelines CI/CD e Testes Automatizados"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I e III.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Os itens I e III descrevem boas práticas reais de DevOps (integração de testes TDD/BDD, funcionais e de integração no CI, e seleção criteriosa de ferramentas CI/CD conforme contexto e custos), enquanto o item II erra ao restringir a automação a tarefas pouco atualizadas.",
+          "assunto_revisao": "Boas práticas de automação, testes contínuos e ferramentas CI/CD"
+        },
+        {
+          "label": "B",
+          "content_html": "I.",
+          "is_correct": false,
+          "motivo_erro": "Embora o item I esteja correto, esta alternativa deixa de fora o item III, que também é verdadeiro ao tratar da seleção de ferramentas open source ou proprietárias para CI/CD.",
+          "justificativa_correta": "A alternativa correta é a A: tanto o item I quanto o item III estão corretos em relação às boas práticas de DevOps e construção de pipelines CI/CD.",
+          "assunto_revisao": "Seleção de ferramentas open source vs proprietárias em DevOps"
+        },
+        {
+          "label": "C",
+          "content_html": "I e II.",
+          "is_correct": false,
+          "motivo_erro": "O item II está incorreto: em DevOps deve-se automatizar amplamente tarefas repetitivas e frequentes de build, teste e implantação, e não apenas tarefas com poucas atualizações.",
+          "justificativa_correta": "A alternativa correta é a A: apenas os itens I e III estão corretos, pois o item II restringe indevidamente o escopo da automação em pipelines.",
+          "assunto_revisao": "Princípio da automação contínua em DevOps"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III.",
+          "is_correct": false,
+          "motivo_erro": "Inclui o item II (incorreto ao limitar a automação a tarefas de baixa frequência) e omite o item I (correto quanto à integração de testes automatizados no CI).",
+          "justificativa_correta": "A alternativa correta é a A: os itens corretos são I e III, destacando testes integrados no CI e avaliação técnica/financeira das ferramentas de pipeline.",
+          "assunto_revisao": "Testes automatizados (TDD/BDD) e automação em CI/CD"
+        },
+        {
+          "label": "E",
+          "content_html": "II.",
+          "is_correct": false,
+          "motivo_erro": "O item II é justamente o único incorreto, pois recomenda limitar a automação apenas a tarefas críticas com poucas atualizações, contrariando a filosofia DevOps.",
+          "justificativa_correta": "A alternativa correta é a A: o item II é falso, enquanto os itens I e III representam boas práticas consolidadas de DevOps.",
+          "assunto_revisao": "Pilares do DevOps (CALMS — Automação)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q57",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q57)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação ao Ansible da Red Hat, analise os itens a seguir.</p><p>I. É uma ferramenta de automação que permite configurar sistemas, implantar softwares e orquestrar tarefas avançadas de TI, tais como implantações contínuas ou atualizações contínuas com tempo de inatividade zero.</p><p>II. Ele é centralizado e pode se conectar facilmente com Kerberos, LDAP e outros sistemas de gerenciamento de autenticação descentralizada.</p><p>III. Sua exposição à segurança é bastante reduzida pois usa a ferramenta OpenSSH para efetuar login remoto com o protocolo SSH.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>Red Hat Ansible</strong> é uma ferramenta de automação e gerenciamento de configuração <em>agentless</em> e <strong>descentralizada</strong>: não exige agentes nos nós gerenciados nem um servidor central obrigatório, conectando-se via <strong>OpenSSH</strong> (Linux/Unix) ou WinRM (Windows), o que reduz a superfície de ataque (item III). Permite configurar sistemas, implantar software e orquestrar atualizações contínuas com <em>zero downtime</em> (item I). O item II é incorreto porque o Ansible é <strong>descentralizado</strong> e integra-se com sistemas de autenticação centralizados (como Kerberos e LDAP), invertendo os termos da documentação oficial da Red Hat.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Infraestrutura como Código (IaC)",
+          "Red Hat Ansible"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: embora o item I esteja correto, o item III também é verdadeiro porque o Ansible usa OpenSSH (protocolo SSH) sem agentes persistentes, reduzindo a exposição à segurança.",
+          "justificativa_correta": "A alternativa correta é a E: tanto o item I (automação, implantação e zero downtime) quanto o item III (segurança via OpenSSH) estão corretos.",
+          "assunto_revisao": "Arquitetura agentless e segurança do Ansible via OpenSSH"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item II inverte a arquitetura do Ansible: ele é descentralizado (não centralizado) e integra-se a serviços de autenticação centralizada como Kerberos e LDAP.",
+          "justificativa_correta": "A alternativa correta é a E: apenas os itens I e III estão corretos, pois o item II descreve incorretamente o Ansible como centralizado.",
+          "assunto_revisao": "Características arquiteturais do Red Hat Ansible"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: além do item III, o item I também está correto ao descrever o papel do Ansible na configuração de sistemas, implantação de software e atualizações com tempo de inatividade zero.",
+          "justificativa_correta": "A alternativa correta é a E: os itens I e III estão ambos corretos sobre as capacidades e segurança do Red Hat Ansible.",
+          "assunto_revisao": "Orquestração e rolling updates com Ansible"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Considera incorretamente o item II como verdadeiro e exclui o item III; na verdade, o Ansible é descentralizado e utiliza OpenSSH para acesso remoto seguro.",
+          "justificativa_correta": "A alternativa correta é a E: os itens verdadeiros são I e III, ficando descartado o item II por inverter descentralizado/centralizado.",
+          "assunto_revisao": "Ansible: arquitetura descentralizada e integração SSH"
+        },
+        {
+          "label": "E",
+          "content_html": "I e III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O item I reproduz a definição oficial do Ansible (automação, configuração, deploy e rolling updates com zero downtime) e o item III confirma a menor superfície de ataque pelo uso de OpenSSH; já o item II falha ao chamá-lo de centralizado.",
+          "assunto_revisao": "Red Hat Ansible: arquitetura, automação e segurança"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q59",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q59)",
+      "support_text_html": "",
+      "statement_html": "<p>O Swagger é uma plataforma que possui diversas ferramentas, entre as quais o SwaggerHub. Em relação ao SwaggerHub, analise os itens a seguir:</p><p>I. Permite que os desenvolvedores definam suas APIs no formato OpenAPI ou AsyncAPI.</p><p>II. É uma plataforma colaborativa capaz de hospedar todas as definições de APIs em um único local.</p><p>III. Para o AsyncAPI, gera códigos de servidor e cliente e envia-os por push para as plataformas GitHub, GitLab, Bitbucket ou Azure DevOps Services.</p><p>Está correto apenas o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>SwaggerHub</strong> (SmartBear) é uma plataforma colaborativa de design e documentação de APIs que centraliza definições nos padrões <strong>OpenAPI</strong> (APIs REST) e <strong>AsyncAPI</strong> (APIs orientadas a eventos), confirmando os itens I e II. O item III está incorreto porque recursos como geração automática de código de servidor/cliente (<em>codegen</em>) e sincronização direta com GitHub, GitLab, Bitbucket e Azure DevOps são voltados às definições <strong>OpenAPI</strong>, não dispondo do mesmo conjunto completo para AsyncAPI no SwaggerHub.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Documentação e Design de APIs",
+          "SwaggerHub, OpenAPI e AsyncAPI"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: além de suportar definições OpenAPI e AsyncAPI (item I), o SwaggerHub também atua como plataforma colaborativa centralizada para hospedar definições de APIs (item II).",
+          "justificativa_correta": "A alternativa correta é a B: os itens I e II são verdadeiros sobre o suporte a especificações e o papel colaborativo do SwaggerHub.",
+          "assunto_revisao": "SwaggerHub como plataforma colaborativa de APIs"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O SwaggerHub suporta definições nos formatos OpenAPI e AsyncAPI (item I) e funciona como plataforma colaborativa centralizada para hospedá-las (item II). O item III erra ao atribuir ao AsyncAPI a geração de código servidor/cliente com push integrado, recurso de OpenAPI no SwaggerHub.",
+          "assunto_revisao": "SwaggerHub: recursos suportados para OpenAPI vs AsyncAPI"
+        },
+        {
+          "label": "C",
+          "content_html": "II e III.",
+          "is_correct": false,
+          "motivo_erro": "Inclui o item III, que está errado ao afirmar que o SwaggerHub gera código servidor/cliente com push para repositórios Git a partir de AsyncAPI, além de omitir o item I.",
+          "justificativa_correta": "A alternativa correta é a B: apenas os itens I e II estão corretos na descrição das funcionalidades do SwaggerHub.",
+          "assunto_revisao": "Limitações de codegen no SwaggerHub para AsyncAPI"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III.",
+          "is_correct": false,
+          "motivo_erro": "Omite o item II (verdadeiro quanto à colaboração centralizada) e marca erroneamente o item III como correto para AsyncAPI.",
+          "justificativa_correta": "A alternativa correta é a B: somente I e II são verdadeiros; o item III atribui indevidamente ao AsyncAPI integrações de geração de código típicas de OpenAPI.",
+          "assunto_revisao": "Especificações OpenAPI e AsyncAPI no ecossistema Swagger"
+        },
+        {
+          "label": "E",
+          "content_html": "III.",
+          "is_correct": false,
+          "motivo_erro": "O item III é justamente o único item incorreto da questão, pois confunde os recursos de codegen e integrações Git do OpenAPI no SwaggerHub com o suporte a AsyncAPI.",
+          "justificativa_correta": "A alternativa correta é a B: os itens I e II descrevem corretamente o SwaggerHub, enquanto o item III é falso.",
+          "assunto_revisao": "Ecossistema Swagger e SwaggerHub"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q67",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q67)",
+      "support_text_html": "",
+      "statement_html": "<p>Na ferramenta de versionamento Git, um branch de nome feature_n é criado ao executar o comando</p>",
+      "general_comment_html": "<p>No <strong>Git</strong>, o comando <code>git checkout -b &lt;nome_branch&gt;</code> cria um novo branch a partir do commit atual (<code>HEAD</code>) e imediatamente muda o diretório de trabalho para ele (equivalente moderno: <code>git switch -c &lt;nome_branch&gt;</code>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Controle de Versão com Git",
+          "Branches e Ramificação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "git commit -m feature_n",
+          "is_correct": false,
+          "motivo_erro": "git commit -m feature_n cria um novo commit no branch atual usando 'feature_n' como mensagem do commit, não criando um novo branch.",
+          "justificativa_correta": "A alternativa correta é a B: git checkout -b feature_n cria o branch feature_n e já realiza a troca para ele.",
+          "assunto_revisao": "Comandos git commit vs criação de branches no Git"
+        },
+        {
+          "label": "B",
+          "content_html": "git checkout -b feature_n",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A opção -b no comando git checkout cria o novo branch chamado feature_n e posiciona o ponteiro HEAD nesse branch recém-criado.",
+          "assunto_revisao": "Criação de branches com git checkout -b e git switch -c"
+        },
+        {
+          "label": "C",
+          "content_html": "git remote -v feature_n",
+          "is_correct": false,
+          "motivo_erro": "git remote -v apenas lista os repositórios remotos configurados e suas URLs; ele não cria branches nem aceita um nome de branch como argumento para criação.",
+          "justificativa_correta": "A alternativa correta é a B: git checkout -b feature_n é o comando adequado para criar e ativar o novo branch feature_n.",
+          "assunto_revisao": "Diferença entre git remote e git branch/checkout"
+        },
+        {
+          "label": "D",
+          "content_html": "git push origin feature_n",
+          "is_correct": false,
+          "motivo_erro": "git push origin feature_n envia um branch já existente localmente para o repositório remoto origin, não criando o branch localmente caso ele ainda não exista.",
+          "justificativa_correta": "A alternativa correta é a B: antes de fazer push, o branch local é criado com git checkout -b feature_n (ou git branch feature_n).",
+          "assunto_revisao": "Publicação de branch com git push vs criação com git checkout -b"
+        },
+        {
+          "label": "E",
+          "content_html": "git tag 1.1.0 feature_n",
+          "is_correct": false,
+          "motivo_erro": "git tag cria uma marcação (tag) estática em um commit específico, normalmente para releases de versão, e não um branch de desenvolvimento.",
+          "justificativa_correta": "A alternativa correta é a B: git checkout -b feature_n cria um novo branch móvel, diferente de git tag que marca um ponto fixo no histórico.",
+          "assunto_revisao": "Diferença entre branches e tags no Git"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q77",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q77)",
+      "support_text_html": "",
+      "statement_html": "<p>O comando que pode ser executado na ferramenta de versionamento Git para exibir a lista dos arquivos alterados no diretório de trabalho local é</p>",
+      "general_comment_html": "<p>No <strong>Git</strong>, o comando <code>git status</code> mostra o estado do diretório de trabalho (<em>working tree</em>) e da área de preparação (<em>staging area</em>), listando arquivos modificados, prontos para commit e não rastreados (<em>untracked</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Controle de Versão com Git",
+          "Inspeção do Diretório de Trabalho"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "git fetch",
+          "is_correct": false,
+          "motivo_erro": "git fetch baixa objetos e referências novas do repositório remoto sem alterar o diretório de trabalho local, não listando arquivos alterados localmente.",
+          "justificativa_correta": "A alternativa correta é a C: git status exibe exatamente a lista de arquivos alterados, preparados (staged) e não rastreados no diretório de trabalho local.",
+          "assunto_revisao": "Comandos git fetch vs git status"
+        },
+        {
+          "label": "B",
+          "content_html": "git gc",
+          "is_correct": false,
+          "motivo_erro": "git gc (garbage collect) executa limpeza e otimização interna do banco de objetos do repositório Git, sem listar arquivos modificados no diretório de trabalho.",
+          "justificativa_correta": "A alternativa correta é a C: git status é o comando destinado a inspecionar alterações no diretório de trabalho local.",
+          "assunto_revisao": "Manutenção do Git (git gc) vs inspeção (git status)"
+        },
+        {
+          "label": "C",
+          "content_html": "git status",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O comando git status exibe o branch atual e relaciona os arquivos alterados no diretório de trabalho local, separando os que estão na staging area, modificados e não rastreados.",
+          "assunto_revisao": "Inspeção de estado com git status"
+        },
+        {
+          "label": "D",
+          "content_html": "git prune",
+          "is_correct": false,
+          "motivo_erro": "git prune remove objetos inalcançáveis (órfãos) do banco de dados interno do Git, não tendo relação com a listagem de arquivos modificados localmente.",
+          "justificativa_correta": "A alternativa correta é a C: git status lista os arquivos alterados no diretório de trabalho e seu status perante o índice (staging).",
+          "assunto_revisao": "Comandos de manutenção git prune vs git status"
+        },
+        {
+          "label": "E",
+          "content_html": "git remote",
+          "is_correct": false,
+          "motivo_erro": "git remote exibe ou configura os nomes e endereços dos repositórios remotos vinculados ao projeto, não mostrando arquivos modificados localmente.",
+          "justificativa_correta": "A alternativa correta é a C: para visualizar a lista dos arquivos alterados no diretório de trabalho local utiliza-se git status.",
+          "assunto_revisao": "Comandos git remote vs git status"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q31",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q31)",
+      "support_text_html": "",
+      "statement_html": "<p>O analista Mateus configurou um pipeline CI/CD para o projeto TJApp no GitLab. O repositório de TJApp denomina-se TJAppRepo. Mateus precisou controlar o comportamento do pipeline de TJApp condicionando o início de sua execução aos eventos de push de tags para o TJAppRepo.</p><p>Para aplicar essa condição ao pipeline de TJApp, Mateus precisou modificar o arquivo .gitlab-ci.yml na raiz de TJAppRepo, adicionando uma regra na seção:</p>",
+      "general_comment_html": "<p>No <strong>GitLab CI/CD</strong>, a palavra-chave global <code>workflow</code> (com <code>workflow:rules</code>) no arquivo <code>.gitlab-ci.yml</code> controla quando um <strong>pipeline inteiro</strong> deve ou não ser criado — por exemplo, condicionando a execução apenas a eventos de push de tags (<code>if: $CI_COMMIT_TAG</code>). Diferentemente de <code>rules</code> em um job isolado, <code>workflow</code> governa o pipeline como um todo.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "CI/CD com GitLab",
+          "Arquivo .gitlab-ci.yml e Seção workflow"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "default;",
+          "is_correct": false,
+          "motivo_erro": "A seção default define valores padrão globais herdados pelos jobs (como image, retry, before_script e tags de runner), mas não condiciona o disparo do pipeline inteiro.",
+          "justificativa_correta": "A alternativa correta é a E: a seção workflow (via workflow:rules) define as condições sob as quais o pipeline completo do GitLab será iniciado.",
+          "assunto_revisao": "Palavras-chave globais do .gitlab-ci.yml (default vs workflow)"
+        },
+        {
+          "label": "B",
+          "content_html": "include;",
+          "is_correct": false,
+          "motivo_erro": "A seção include importa arquivos YAML externos, locais ou templates para compor a configuração de CI/CD, não controlando regras de criação do pipeline.",
+          "justificativa_correta": "A alternativa correta é a E: para condicionar o início do pipeline a eventos como push de tags, utiliza-se workflow:rules no .gitlab-ci.yml.",
+          "assunto_revisao": "Composição de pipelines com include vs controle com workflow"
+        },
+        {
+          "label": "C",
+          "content_html": "stages;",
+          "is_correct": false,
+          "motivo_erro": "A seção stages declara apenas a lista ordenada dos estágios de execução dos jobs (como build, test e deploy), sem definir condições de disparo do pipeline.",
+          "justificativa_correta": "A alternativa correta é a E: a seção workflow permite aplicar regras globais para decidir se o pipeline será criado em eventos como push de tags.",
+          "assunto_revisao": "Estrutura do .gitlab-ci.yml: stages e workflow"
+        },
+        {
+          "label": "D",
+          "content_html": "variables;",
+          "is_correct": false,
+          "motivo_erro": "A seção variables declara variáveis de ambiente globais disponíveis para os jobs do pipeline, não contendo regras de acionamento do pipeline.",
+          "justificativa_correta": "A alternativa correta é a E: o controle condicional de criação do pipeline no GitLab CI/CD é configurado na seção workflow.",
+          "assunto_revisao": "Variáveis de CI/CD vs regras de workflow no GitLab"
+        },
+        {
+          "label": "E",
+          "content_html": "workflow.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No .gitlab-ci.yml, a seção workflow (por meio de workflow:rules) controla o comportamento do pipeline inteiro, permitindo restringir sua execução a eventos específicos como o push de tags ($CI_COMMIT_TAG).",
+          "assunto_revisao": "GitLab CI/CD: workflow:rules no .gitlab-ci.yml"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q31",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q31)",
+      "support_text_html": "",
+      "statement_html": "<p>No contexto do Oracle, considere o comando a seguir e analise as afirmativas a respeito das consequências desse mesmo comando.</p><pre><code>create global temporary table temp\n( a int not null primary key,\nb varchar(20) not null );</code></pre><p>I. Dados inseridos numa sessão (em inglês, session) são removidos no fim da sessão.</p><p>II. Dados inseridos numa sessão podem ser acessados somente pela própria sessão.</p><p>III. Ao término de uma transação por meio de um comando commit, os dados são automaticamente removidos da tabela.</p><p>Está correto somente o que se afirma em:</p>",
+      "general_comment_html": "<p>No <strong>Oracle Database</strong>, uma <strong>Global Temporary Table</strong> (<code>CREATE GLOBAL TEMPORARY TABLE</code>) tem sua estrutura (metadados) persistente e compartilhada, mas seus dados são estritamente privados à sessão que os inseriu (item II) e são automaticamente descartados quando a sessão termina (item I). Em relação ao item III, a persistência ou remoção no <code>COMMIT</code> depende da cláusula <code>ON COMMIT</code> (<code>ON COMMIT DELETE ROWS</code> versus <code>ON COMMIT PRESERVE ROWS</code>); no gabarito oficial da FGV, apenas os itens I e II foram considerados corretos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Banco de Dados em Ambientes de Infraestrutura",
+          "Oracle Global Temporary Tables"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I;",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: além de os dados serem removidos ao encerramento da sessão (item I), eles também são isolados e visíveis apenas à própria sessão que os inseriu (item II).",
+          "justificativa_correta": "A alternativa correta é a C: segundo o gabarito oficial, tanto o item I (limpeza ao fim da sessão) quanto o item II (isolamento por sessão) estão corretos.",
+          "assunto_revisao": "Isolamento de sessão em Oracle Global Temporary Tables"
+        },
+        {
+          "label": "B",
+          "content_html": "II;",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: embora o isolamento por sessão (item II) seja verdadeiro, os dados temporários também não sobrevivem ao encerramento da sessão (item I).",
+          "justificativa_correta": "A alternativa correta é a C: ambos os itens I e II refletem propriedades fundamentais das Global Temporary Tables no Oracle.",
+          "assunto_revisao": "Ciclo de vida de dados em Global Temporary Tables (Oracle)"
+        },
+        {
+          "label": "C",
+          "content_html": "I e II;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Em uma Global Temporary Table do Oracle, os dados inseridos ficam isolados e acessíveis apenas pela própria sessão (item II) e são removidos no fim da sessão (item I). Seguindo o gabarito oficial da banca, o item III foi descartado, restando I e II.",
+          "assunto_revisao": "Oracle Global Temporary Table: escopo de sessão e cláusula ON COMMIT"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III;",
+          "is_correct": false,
+          "motivo_erro": "Omite o item II (isolamento por sessão, característica essencial de tabelas temporárias) e marca o item III, que não compõe o gabarito oficial da questão.",
+          "justificativa_correta": "A alternativa correta é a C: os itens aceitos como corretos são I e II, destacando a remoção ao fim da sessão e o isolamento exclusivo por sessão.",
+          "assunto_revisao": "Oracle Global Temporary Tables: propriedades de sessão e transação"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III.",
+          "is_correct": false,
+          "motivo_erro": "Omite o item I (os dados são removidos ao fim da sessão) e inclui o item III, divergindo do gabarito oficial da FGV.",
+          "justificativa_correta": "A alternativa correta é a C: apenas os itens I e II estão corretos no gabarito oficial sobre o comportamento de Global Temporary Tables no Oracle.",
+          "assunto_revisao": "Oracle Global Temporary Tables (ON COMMIT DELETE vs PRESERVE ROWS)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q33",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q33)",
+      "support_text_html": "",
+      "statement_html": "<p>A equipe de analista de sistemas Alfa aplica o DevSecOps ativamente em seu processo de desenvolvimento de software. Todos os membros da equipe Alfa são incentivados a se preocuparem com a segurança do software de forma proativa desde o início do processo de desenvolvimento, aplicando diretamente a prática DevSecOps:</p>",
+      "general_comment_html": "<p>No <strong>DevSecOps</strong>, a prática <strong>Shift Left</strong> (deslocar à esquerda) consiste em antecipar controles, testes e preocupações de segurança para as fases mais iniciais do ciclo de vida de desenvolvimento de software (planejamento, design e codificação), em vez de relegá-los apenas às etapas finais de homologação ou produção — reduzindo drasticamente o custo e o risco de correção de vulnerabilidades.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "DevSecOps",
+          "Segurança Shift Left"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "shift left;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Shift Left é a prática central do DevSecOps que traz a segurança de forma proativa para a esquerda da linha do tempo do desenvolvimento, integrando-a desde o início do projeto.",
+          "assunto_revisao": "Prática Shift Left em DevSecOps"
+        },
+        {
+          "label": "B",
+          "content_html": "rastreabilidade;",
+          "is_correct": false,
+          "motivo_erro": "Rastreabilidade refere-se à capacidade de acompanhar a origem e o histórico de requisitos, alterações e artefatos no ciclo de vida, não especificamente à antecipação proativa da segurança.",
+          "justificativa_correta": "A alternativa correta é a A: incorporar a segurança de modo proativo desde o início do desenvolvimento define a prática Shift Left.",
+          "assunto_revisao": "Princípios de DevSecOps: Shift Left vs Rastreabilidade"
+        },
+        {
+          "label": "C",
+          "content_html": "auditabilidade;",
+          "is_correct": false,
+          "motivo_erro": "Auditabilidade diz respeito à possibilidade de inspecionar registros, logs e evidências de conformidade, sem expressar o conceito de antecipar segurança ao início do SDLC.",
+          "justificativa_correta": "A alternativa correta é a A: o conceito de mover atividades de segurança para as etapas iniciais do ciclo de desenvolvimento é chamado de Shift Left.",
+          "assunto_revisao": "DevSecOps: Shift Left vs Auditabilidade"
+        },
+        {
+          "label": "D",
+          "content_html": "visibilidade;",
+          "is_correct": false,
+          "motivo_erro": "Visibilidade trata da transparência de métricas, telemetria e status de pipelines e sistemas, não da prática específica de antecipar a segurança no desenvolvimento.",
+          "justificativa_correta": "A alternativa correta é a A: Shift Left é o termo consagrado em DevSecOps para aplicar segurança proativamente desde as fases iniciais do software.",
+          "assunto_revisao": "DevSecOps: Shift Left vs Observabilidade/Visibilidade"
+        },
+        {
+          "label": "E",
+          "content_html": "bug bounty.",
+          "is_correct": false,
+          "motivo_erro": "Bug bounty é um programa de recompensa para pesquisadores externos que reportam vulnerabilidades em sistemas já expostos, atuando de forma reativa após o desenvolvimento.",
+          "justificativa_correta": "A alternativa correta é a A: ao contrário do bug bounty (reativo/tardio), o Shift Left atua proativamente na segurança desde o início do ciclo de desenvolvimento.",
+          "assunto_revisao": "Shift Left Security vs Programas de Bug Bounty"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q47",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q47)",
+      "support_text_html": "",
+      "statement_html": "<p>No contexto do Oracle, analise o comando a seguir e as afirmativas a respeito das consequências desse mesmo comando.</p><pre><code>create global temporary table temp\n( a int not null primary key,\nb varchar(20) not null );</code></pre><p>I. Dados introduzidos numa sessão (em inglês, session) são removidos no fim da sessão.</p><p>II. Dados inseridos numa sessão podem ser acessados somente pela própria sessão.</p><p>III. Ao término de uma transação por meio de um comando commit, os dados são automaticamente removidos da tabela.</p><p>Está correto somente o que se afirma em:</p>",
+      "general_comment_html": "<p>No <strong>Oracle</strong>, tabelas criadas com <code>CREATE GLOBAL TEMPORARY TABLE</code> armazenam dados de forma privada para cada sessão (item II) e descartam esses registros ao término da sessão (item I). Quanto ao comportamento no <code>COMMIT</code> (item III), ele é controlável via cláusula <code>ON COMMIT PRESERVE ROWS</code> ou <code>ON COMMIT DELETE ROWS</code>, tendo a banca FGV consolidado como gabarito oficial exclusivamente os itens I e II.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Banco de Dados em Ambientes de Infraestrutura",
+          "Oracle Global Temporary Tables"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I;",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: omite o item II, que afirma corretamente que os dados inseridos em uma Global Temporary Table são acessíveis exclusivamente pela própria sessão.",
+          "justificativa_correta": "A alternativa correta é a C: tanto o item I (remoção ao fim da sessão) quanto o item II (acesso restrito à sessão) estão corretos no gabarito oficial.",
+          "assunto_revisao": "Oracle Global Temporary Tables: isolamento de dados por sessão"
+        },
+        {
+          "label": "B",
+          "content_html": "II;",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: deixa de contemplar o item I, uma vez que os dados inseridos na tabela temporária são removidos quando a sessão é encerrada.",
+          "justificativa_correta": "A alternativa correta é a C: os itens I e II descrevem corretamente a retenção limitada à sessão e a privacidade dos dados por sessão.",
+          "assunto_revisao": "Oracle Global Temporary Tables: término da sessão"
+        },
+        {
+          "label": "C",
+          "content_html": "I e II;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nas Global Temporary Tables do Oracle, os dados introduzidos são exclusivos da sessão que os inseriu (item II) e são removidos ao encerramento da sessão (item I), conformando exatamente o gabarito oficial da FGV.",
+          "assunto_revisao": "Oracle Global Temporary Tables: sessão vs transação"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III;",
+          "is_correct": false,
+          "motivo_erro": "Exclui o item II (isolamento por sessão, sempre válido em GTTs) e inclui o item III, que não faz parte do gabarito oficial da prova.",
+          "justificativa_correta": "A alternativa correta é a C: os itens corretos são I e II, caracterizando o isolamento por sessão e a remoção ao término da sessão.",
+          "assunto_revisao": "Oracle Global Temporary Tables: cláusula ON COMMIT"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III.",
+          "is_correct": false,
+          "motivo_erro": "Desconsidera o item I (descarte ao fim da sessão) e seleciona o item III, contrariando o gabarito oficial da banca.",
+          "justificativa_correta": "A alternativa correta é a C: apenas os itens I e II foram considerados corretos para a criação de Global Temporary Table no Oracle.",
+          "assunto_revisao": "Comportamento de tabelas temporárias globais no Oracle"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_arquitetura-q55",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q55)",
+      "support_text_html": "",
+      "statement_html": "<p>Um analista de infraestruturas do DATAPREV está avaliando as ferramentas de Infraestrutura como Código (IaC) disponíveis no mercado para compor o seu plano de automação e implantação multinuvem.</p><p>O arquiteto responsável elaborou um parecer técnico comparando o HashiCorp Terraform e o Red Hat Ansible.</p><p>Considerando as características arquiteturais e as formas de operação dessas ferramentas, assinale a opção que apresenta um ponto de diferenciação correto entre elas.</p>",
+      "general_comment_html": "<p><strong>Terraform</strong> e <strong>Ansible</strong> são ferramentas complementares no ecossistema de <strong>Infraestrutura como Código (IaC)</strong>: o <strong>Terraform</strong> é focado primordialmente no <strong>provisionamento declarativo</strong> de recursos de infraestrutura (em HCL) e mantém um arquivo de estado (<em>terraform.tfstate</em>) para rastrear o ciclo de vida dos recursos; já o <strong>Ansible</strong> é tradicionalmente focado em <strong>gerenciamento de configuração e automação</strong>, operando de modo <em>agentless</em> (via SSH/WinRM) por meio de <em>playbooks</em> em YAML compostos por <em>plays</em> e <em>tasks</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Infraestrutura como Código (IaC)",
+          "HashiCorp Terraform vs Red Hat Ansible"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O Ansible necessita de um servidor mestre dedicado ativo para coordenar a distribuição das configurações nos servidores clientes, ao passo que o Terraform é estritamente masterless por operar apenas com chamadas de API do provedor de nuvem.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: o Ansible NÃO exige servidor mestre dedicado ativo (é descentralizado/masterless e agentless, rodando a partir de um nó de controle comum via SSH/WinRM).",
+          "justificativa_correta": "A alternativa correta é a C: o Terraform foca em provisionamento declarativo de infraestrutura, enquanto o Ansible foca em gerenciamento de configuração usando playbooks YAML.",
+          "assunto_revisao": "Arquitetura masterless/agentless do Ansible vs Terraform"
+        },
+        {
+          "label": "B",
+          "content_html": "O Terraform adota uma arquitetura baseada em agentes que devem ser pré-instalados em todas as instâncias EC2 do usuário, enquanto o Ansible é um framework agentless que se conecta via protocolo SSH ou WinRM.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: o Terraform NÃO utiliza agentes pré-instalados nas instâncias EC2; ele interage diretamente com as APIs dos provedores (providers) de nuvem e serviços.",
+          "justificativa_correta": "A alternativa correta é a C: ambos são agentless, diferenciando-se pelo foco principal (provisionamento declarativo no Terraform vs configuração com playbooks YAML no Ansible).",
+          "assunto_revisao": "Funcionamento do Terraform via Providers e APIs"
+        },
+        {
+          "label": "C",
+          "content_html": "O Terraform é uma ferramenta focada primordialmente em provisionamento de infraestrutura que utiliza uma linguagem declarativa, enquanto o Ansible é tradicionalmente focado gerenciamento de configuração e automação e utiliza playbooks escritos em YAML para organizar plays e tasks.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Terraform é voltado principalmente ao provisionamento de infraestrutura com linguagem declarativa (HCL), ao passo que o Ansible é voltado ao gerenciamento de configuração e automação, estruturando plays e tasks em playbooks YAML.",
+          "assunto_revisao": "Comparativo Terraform vs Ansible em Infraestrutura como Código"
+        },
+        {
+          "label": "D",
+          "content_html": "O Ansible utiliza um arquivo de estado global compartilhado e centralizado para gerenciar a dependência dos recursos de hardware criados, ao passo que o Terraform dispensa qualquer tipo de gerenciamento de estado por ser uma ferramenta declarativa masterless.",
+          "is_correct": false,
+          "motivo_erro": "Inverte as características das duas ferramentas: é o Terraform quem mantém um arquivo de estado (tfstate) para gerenciar o grafo de dependências, enquanto o Ansible é stateless.",
+          "justificativa_correta": "A alternativa correta é a C: diferencia corretamente o foco de provisionamento declarativo do Terraform e o gerenciamento de configuração com playbooks YAML do Ansible.",
+          "assunto_revisao": "Gerenciamento de estado (tfstate) no Terraform vs Ansible"
+        },
+        {
+          "label": "E",
+          "content_html": "O Ansible é a ferramenta ideal recomendada para automação de provisionamento em ambientes multicloud complexos devido à sua capacidade de persistir as dependências físicas dos recursos na API nativa do Cloud Formation.",
+          "is_correct": false,
+          "motivo_erro": "Falsa: o AWS CloudFormation é proprietário da AWS (não multicloud), e quem se destaca no provisionamento multicloud com controle de estado de dependências é o Terraform, não o Ansible.",
+          "justificativa_correta": "A alternativa correta é a C: o Terraform é a ferramenta voltada ao provisionamento declarativo multicloud, enquanto o Ansible atua primariamente na configuração via playbooks YAML.",
+          "assunto_revisao": "Terraform multicloud vs CloudFormation e papel do Ansible"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_gestao_tic-q60",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Gestão de Serviços de TIC (Q60)",
+      "support_text_html": "",
+      "statement_html": "<p>Considere um órgão em que o Apache HTTP Server é usado para disponibilizar um portal corporativo.</p><p>Parte do conteúdo do portal é composto por páginas e arquivos estáticos armazenados localmente, enquanto as requisições destinadas a uma interface de programação de aplicações (API) devem ser encaminhadas para uma aplicação executada em outro servidor.</p><p>Para atender a essa arquitetura, foi usado o seguinte trecho de configuração do Apache:</p><pre><code>&lt;VirtualHost *:80&gt;\nServerName portal.interno.gov.br\nDocumentRoot \"/var/www/portal\"\nProxyPass \"/api/\" \"http://10.20.0.15:8080/\"\nProxyPassReverse \"/api/\" \"http://10.20.0.15:8080/\"\n&lt;/VirtualHost&gt;</code></pre><p>A respeito dessa configuração, analise as afirmativas a seguir.</p><p>I. Uma requisição para http://portal.interno.gov.br/index.html poderá ser atendida a partir do arquivo /var/www/portal/index.html, considerando que o arquivo exista e que as permissões de acesso estejam adequadamente configuradas.</p><p>II. Uma requisição para http://portal.interno.gov.br/api/usuarios poderá ser encaminhada pelo Apache ao servidor 10.20.0.15, na porta 8080, caracterizando o uso do Apache como proxy reverso, desde que os módulos necessários estejam habilitados.</p><p>III. A expressão &lt;VirtualHost *:80&gt; determina que a seleção do site hospedado seja realizada exclusivamente pelo endereço IP e pela porta de destino, tornando a diretiva ServerName desnecessária para distinguir sites hospedados no mesmo endereço e porta.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>Na configuração de <strong>VirtualHost baseado em nome</strong> no <strong>Apache HTTP Server</strong>, <code>DocumentRoot</code> define o diretório raiz para servir arquivos estáticos locais (item I), enquanto <code>ProxyPass</code> e <code>ProxyPassReverse</code> (com os módulos <code>mod_proxy</code> e <code>mod_proxy_http</code> habilitados) fazem o Apache atuar como <strong>proxy reverso</strong> para o backend da API (item II). Já <code>&lt;VirtualHost *:80&gt;</code> usa curinga de IP (<code>*</code>), tornando a diretiva <code>ServerName</code> <strong>indispensável</strong> para diferenciar múltiplos sites no mesmo IP e porta por meio do cabeçalho HTTP <code>Host</code> — tornando o item III incorreto.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Gestão de Serviços de TIC",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Servidores Web e Proxy Reverso",
+          "Apache HTTP Server (VirtualHost e mod_proxy)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incompleta: além do atendimento de arquivos estáticos pelo DocumentRoot (item I), o item II também está correto porque ProxyPass e ProxyPassReverse configuram o Apache como proxy reverso.",
+          "justificativa_correta": "A alternativa correta é a B: os itens I e II estão corretos, descrevendo conteúdo estático no DocumentRoot e proxy reverso para a API.",
+          "assunto_revisao": "Proxy reverso no Apache com ProxyPass e ProxyPassReverse"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O item I está certo (DocumentRoot mapeia /index.html para /var/www/portal/index.html) e o item II está certo (ProxyPass /api/ encaminha requisições ao backend 10.20.0.15:8080 como proxy reverso). O item III erra porque ServerName é essencial no VirtualHost baseado em nome (*:80).",
+          "assunto_revisao": "Apache HTTP Server: VirtualHost baseado em nome e Proxy Reverso"
+        },
+        {
+          "label": "C",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Omite o item I (verdadeiro) e inclui o item III (falso, pois com *:80 o Apache depende do cabeçalho Host comparado ao ServerName para distinguir múltiplos sites na mesma porta).",
+          "justificativa_correta": "A alternativa correta é a B: apenas os itens I e II estão corretos, sendo indispensável a diretiva ServerName em hospedagem virtual baseada em nome.",
+          "assunto_revisao": "VirtualHost baseado em nome (Name-based Virtual Host) no Apache"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Omite o item II (correto quanto ao uso de proxy reverso) e aceita o item III, que erra ao afirmar que ServerName seria desnecessário com <VirtualHost *:80>.",
+          "justificativa_correta": "A alternativa correta é a B: os itens I e II estão corretos, enquanto o item III contraria o funcionamento do VirtualHost baseado em nome.",
+          "assunto_revisao": "Diretivas DocumentRoot, ProxyPass e ServerName no Apache"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "O item III está incorreto: <VirtualHost *:80> escuta em todos os IPs na porta 80 e utiliza precisamente a diretiva ServerName para diferenciar sites compartilhando IP e porta.",
+          "justificativa_correta": "A alternativa correta é a B: somente os itens I e II estão corretos na análise da configuração apresentada do Apache HTTP Server.",
+          "assunto_revisao": "Configuração de VirtualHost e mod_proxy no Apache"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_seguranca-q66",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Segurança Cibernética (Q66)",
+      "support_text_html": "",
+      "statement_html": "<p>Um analista de infraestruturas do DATAPREV está avaliando as ferramentas de Infraestrutura como Código (IaC), disponíveis no mercado para compor o seu plano de automação e implantação multinuvem.</p><p>O arquiteto responsável elaborou um parecer técnico comparando o HashiCorp Terraform e o Red Hat Ansible.</p><p>Considerando as características arquiteturais e as formas de operação dessas ferramentas, assinale a opção que apresenta um ponto de diferenciação correto entre elas.</p>",
+      "general_comment_html": "<p>Em arquiteturas <strong>IaC</strong> modernas, <strong>HashiCorp Terraform</strong> e <strong>Red Hat Ansible</strong> desempenham papéis distintos e complementares: o Terraform prioriza o <strong>provisionamento declarativo</strong> de recursos de infraestrutura (com controle de estado via <em>tfstate</em> e chamadas diretas às APIs de nuvem), enquanto o Ansible prioriza o <strong>gerenciamento de configuração e automação</strong> sem agentes (SSH/WinRM), utilizando <em>playbooks</em> em YAML organizados em <em>plays</em> e <em>tasks</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Infraestrutura como Código (IaC)",
+          "Terraform vs Ansible em Ambientes Multicloud"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O Ansible necessita de um servidor mestre dedicado ativo para coordenar a distribuição das configurações nos servidores clientes, ao passo que o Terraform é estritamente masterless por operar apenas com chamadas de API do provedor de nuvem.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta: o Ansible possui arquitetura descentralizada e não depende de servidor mestre dedicado ativo para distribuir configurações aos nós gerenciados.",
+          "justificativa_correta": "A alternativa correta é a C: distingue com precisão o provisionamento declarativo do Terraform do gerenciamento de configuração baseado em playbooks YAML do Ansible.",
+          "assunto_revisao": "Arquitetura do Ansible vs Terraform"
+        },
+        {
+          "label": "B",
+          "content_html": "O Terraform adota uma arquitetura baseada em agentes que devem ser pré-instalados em todas as instâncias EC2 do usuário, enquanto o Ansible é um framework agentless que se conecta via protocolo SSH ou WinRM.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta: o Terraform não instala agentes nas máquinas EC2; ele provisiona infraestrutura consumindo diretamente as APIs dos provedores configurados.",
+          "justificativa_correta": "A alternativa correta é a C: tanto Terraform quanto Ansible dispensam agentes nos hosts, diferindo principalmente no foco (provisionamento declarativo vs configuração em YAML).",
+          "assunto_revisao": "Terraform agentless e comunicação via APIs de provedores"
+        },
+        {
+          "label": "C",
+          "content_html": "O Terraform é uma ferramenta focada primordialmente em provisionamento de infraestrutura que utiliza uma linguagem declarativa, enquanto o Ansible é tradicionalmente focado gerenciamento de configuração e automação e utiliza playbooks escritos em YAML para organizar plays e tasks.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Terraform é voltado ao provisionamento declarativo de infraestrutura (HCL), enquanto o Ansible é voltado ao gerenciamento de configuração e automação por meio de playbooks escritos em YAML com plays e tasks.",
+          "assunto_revisao": "Diferenciação entre Terraform (provisionamento) e Ansible (configuração)"
+        },
+        {
+          "label": "D",
+          "content_html": "O Ansible utiliza um arquivo de estado global compartilhado e centralizado para gerenciar a dependência dos recursos de hardware criados, ao passo que o Terraform dispensa qualquer tipo de gerenciamento de estado por ser uma ferramenta declarativa masterless.",
+          "is_correct": false,
+          "motivo_erro": "Inverte completamente os papéis: o Terraform depende de arquivo de estado (tfstate) para rastrear recursos e dependências, enquanto o Ansible não utiliza arquivo de estado global.",
+          "justificativa_correta": "A alternativa correta é a C: descreve corretamente o provisionamento declarativo no Terraform e o gerenciamento de configuração com playbooks YAML no Ansible.",
+          "assunto_revisao": "Controle de estado (stateful vs stateless) em IaC"
+        },
+        {
+          "label": "E",
+          "content_html": "O Ansible é a ferramenta ideal recomendada para automação de provisionamento em ambientes multicloud complexos devido à sua capacidade de persistir as dependências físicas dos recursos na API nativa do CloudFormation.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta: CloudFormation é serviço exclusivo da AWS (não uma camada de persistência multicloud do Ansible), e o Terraform é quem lidera o provisionamento multicloud.",
+          "justificativa_correta": "A alternativa correta é a C: o Terraform é a ferramenta de provisionamento declarativo, enquanto o Ansible realiza gerenciamento de configuração com playbooks YAML.",
+          "assunto_revisao": "Ferramentas IaC multicloud (Terraform) vs nativas (CloudFormation)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2026_seguranca-q67",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — DATAPREV — Analista de TI – Segurança Cibernética (Q67)",
+      "support_text_html": "",
+      "statement_html": "<p>A gestão ágil de projetos constitui uma abordagem orientada à entrega contínua de valor e à adaptação às mudanças ao longo do projeto.</p><p>Com base nesse assunto, analise as afirmativas a seguir.</p><p>I. O Scrum é um framework ágil aplicável a ambientes complexos e sujeitos a mudanças, utilizando responsabilidades e eventos definidos para promover a entrega iterativa e incremental de valor.</p><p>II. A abordagem ágil foi incorporada de forma abrangente ao Guia PMBOK em sua 5ª edição, que passou a estabelecer práticas específicas de métodos ágeis para o gerenciamento de projetos sujeitos a incertezas e mudanças.</p><p>III. Embora aplicáveis a diferentes áreas, as abordagens ágeis são menos indicadas para projetos de desenvolvimento de software sujeitos a mudanças frequentes, pois pressupõem maior estabilidade dos requisitos ao longo do projeto.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>Scrum</strong> é um framework ágil concebido para ambientes complexos e sujeitos a mudanças frequentes, estruturado em responsabilidades (Product Owner, Scrum Master e Developers), eventos e artefatos para entregar valor de forma iterativa e incremental (item I correto). O item II erra porque a incorporação abrangente das práticas ágeis ao Guia PMBOK ocorreu na <strong>6ª edição</strong> (lançada junto ao <em>Agile Practice Guide</em>), e não na 5ª edição. O item III inverte o conceito: métodos ágeis são justamente <strong>mais indicados</strong> para desenvolvimento de software com requisitos voláteis.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Segurança Cibernética",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Metodologias Ágeis e DevOps",
+          "Scrum e Evolução Ágil no PMBOK"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas o item I está certo ao definir o Scrum como framework ágil iterativo e incremental para ambientes complexos. O item II erra a edição do PMBOK (foi a 6ª, não a 5ª) e o item III inverte a aplicabilidade do ágil a requisitos mutáveis.",
+          "assunto_revisao": "Framework Scrum, PMBOK 6ª edição e aplicabilidade de métodos ágeis"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item II é falso: foi a 6ª edição do Guia PMBOK (com o Guia Prático Ágil) que incorporou de forma abrangente abordagens ágeis e adaptativas, e não a 5ª edição.",
+          "justificativa_correta": "A alternativa correta é a A: somente o item I está correto, pois o item II atribui erroneamente à 5ª edição do PMBOK a incorporação abrangente do agilismo.",
+          "assunto_revisao": "Evolução do Guia PMBOK (5ª, 6ª e 7ª edições) e agilidade"
+        },
+        {
+          "label": "C",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item III é falso: abordagens ágeis nasceram justamente para projetos de software com requisitos sujeitos a mudanças frequentes, não pressupondo estabilidade rígida.",
+          "justificativa_correta": "A alternativa correta é a A: apenas o item I é verdadeiro, já que o item III descreve o oposto da proposta central dos métodos ágeis.",
+          "assunto_revisao": "Manifesto Ágil e ciclos de vida adaptativos vs preditivos"
+        },
+        {
+          "label": "D",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Seleciona justamente os dois itens incorretos (II e III) e descarta o item I, que apresenta a definição exata do framework Scrum.",
+          "justificativa_correta": "A alternativa correta é a A: apenas o item I está correto; tanto o item II (PMBOK 5ª ed.) quanto o item III (inadequação a mudanças frequentes) são falsos.",
+          "assunto_revisao": "Fundamentos do Scrum e Gestão Ágil de Projetos"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "Os itens II e III são incorretos (PMBOK 6ª edição incorporou o ágil e o agilismo é ideal para requisitos voláteis), impossibilitando que todas as afirmativas sejam verdadeiras.",
+          "justificativa_correta": "A alternativa correta é a A: somente o item I está correto ao caracterizar o Scrum para entrega iterativa e incremental de valor.",
+          "assunto_revisao": "Scrum e integração entre agilidade e gerenciamento de projetos"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_prog-q41",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista Programador (Q41)",
+      "support_text_html": "",
+      "statement_html": "<p>Com o avanço da abordagem DevOps nas organizações e com o aumento da colaboração entre administradores de sistema e desenvolvedores, diversas ferramentas têm evoluído para tentar padronizar o gerenciamento automatizado de infraestrutura e suas configurações.</p><p>Selecione a alternativa que indica ferramentas usadas exclusivamente no gerenciamento de configurações.</p>",
+      "general_comment_html": "<p>Ferramentas de <strong>gerenciamento de configuração</strong> automatizam a instalação, padronização e manutenção do estado de servidores e sistemas operacionais. Entre elas estão <strong>Puppet</strong>, <strong>Chef</strong>, <strong>Ansible</strong>, <strong>SaltStack</strong> e <strong>Pallet (PalletOps)</strong> (framework em Clojure voltado ao provisionamento e gerenciamento de configuração em nuvem/servidores). A questão da FGV testa a identificação precisa de distratores que misturam ferramentas de monitoramento (Nagios), CI/CD (Bamboo) ou nomes inventados/grafados incorretamente (go2, pepper, chief, confops).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista Programador",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Infraestrutura como Código (IaC)",
+          "Ferramentas de Gerenciamento de Configuração"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Ansible e go2.",
+          "is_correct": false,
+          "motivo_erro": "Embora o Ansible seja uma ferramenta consagrada de gerenciamento de configuração, 'go2' não é uma ferramenta de gerenciamento de configuração (distrator que remete a GoCD, de CI/CD).",
+          "justificativa_correta": "A alternativa correta é a D: Puppet e Pallet são ambas ferramentas voltadas ao gerenciamento de configuração de infraestrutura.",
+          "assunto_revisao": "Ferramentas de gerenciamento de configuração (Puppet, Chef, Ansible, Salt, Pallet)"
+        },
+        {
+          "label": "B",
+          "content_html": "Salt e pepper.",
+          "is_correct": false,
+          "motivo_erro": "Salt (SaltStack) é ferramenta de gerenciamento de configuração, mas 'pepper' não é uma ferramenta independente de gerenciamento de configuração (é apenas distrator/CLI auxiliar).",
+          "justificativa_correta": "A alternativa correta é a D: apenas o par Puppet e Pallet reúne duas ferramentas efetivas de gerenciamento de configuração.",
+          "assunto_revisao": "SaltStack e ferramentas de gerenciamento de configuração"
+        },
+        {
+          "label": "C",
+          "content_html": "Nagios e chief.",
+          "is_correct": false,
+          "motivo_erro": "Nagios é uma ferramenta de monitoramento de infraestrutura (não de gerenciamento de configuração), e 'chief' está grafado incorretamente como distrator para Chef.",
+          "justificativa_correta": "A alternativa correta é a D: Puppet e Pallet são ferramentas de gerenciamento de configuração, diferentemente do Nagios (monitoramento).",
+          "assunto_revisao": "Classificação de ferramentas DevOps: Monitoramento vs Gerenciamento de Configuração"
+        },
+        {
+          "label": "D",
+          "content_html": "Puppet e pallet.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Tanto o Puppet (ferramenta clássica declarativa de gerenciamento de configuração) quanto o Pallet (PalletOps, voltado à automação e gerenciamento de configuração de servidores) pertencem à categoria de gerenciamento de configurações.",
+          "assunto_revisao": "Gerenciamento de configuração em DevOps: Puppet e Pallet"
+        },
+        {
+          "label": "E",
+          "content_html": "Confops e bamboo.",
+          "is_correct": false,
+          "motivo_erro": "Bamboo (Atlassian) é um servidor de integração e entrega contínua (CI/CD), não de gerenciamento de configuração, e 'Confops' não é uma ferramenta padrão dessa categoria.",
+          "justificativa_correta": "A alternativa correta é a D: Puppet e Pallet atuam no gerenciamento de configurações, enquanto Bamboo pertence à camada de CI/CD.",
+          "assunto_revisao": "Classificação de ferramentas DevOps: CI/CD (Bamboo) vs Configuração (Puppet)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_prog-q42",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista Programador (Q42)",
+      "support_text_html": "",
+      "statement_html": "<p>Um workflow no github é um processo automatizado e configurável capaz de executar jobs.</p><p>Com relação aos componentes básicos presentes nos workflows, analise os itens a seguir.</p><p>I. Event é uma atividade específica em um repositório que aciona a execução do workflow. Por exemplo, uma atividade pode se originar do GitHub quando um usuário cria uma solicitação de pull ou envia um commit para um repositório.</p><p>II. Job é um conjunto de tarefas que são executadas em um workflow por um ou mais hosts. Cada tarefa é uma ação ou shell script a ser executado na ordem em que foram definidos, sendo dependentes umas das outras.</p><p>III. Host é um servidor que executa os workflows quando são acionados pelos usuários. Cada host pode executar vários jobs de modo concorrente. O GitHub fornece hosts no Ubuntu Linux, Windows e MacOS.</p><p>Está correto, o que se afirma em</p>",
+      "general_comment_html": "<p>No <strong>GitHub Actions</strong>, os componentes fundamentais de um <em>workflow</em> são: <strong>Events</strong> (atividades como push, pull request ou agendamento que disparam o workflow — item I correto), <strong>Jobs</strong> (conjuntos de <em>steps</em> executados no <strong>mesmo runner</strong>, e não espalhados por múltiplos hosts, sendo independentes/paralelos por padrão a menos que se use <code>needs</code> — item II incorreto) e <strong>Runners</strong> (não chamados de 'Hosts', sendo que cada runner executa <strong>um job por vez</strong>, e não vários jobs concorrentemente — item III incorreto).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista Programador",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "CI/CD com GitHub Actions",
+          "Componentes de Workflows (Events, Jobs e Runners)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Apenas o item I descreve corretamente um componente do GitHub Actions (Event). O item II erra ao dizer que um job executa em 'um ou mais hosts' (executa no mesmo runner) e o item III erra tanto na nomenclatura (o termo é Runner) quanto na concorrência (cada runner executa um job por vez).",
+          "assunto_revisao": "Arquitetura do GitHub Actions: Events, Jobs, Steps e Runners"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item II é falso porque no GitHub Actions todos os steps de um mesmo job executam no mesmo runner (não em um ou mais hosts), compartilhando o sistema de arquivos daquela máquina.",
+          "justificativa_correta": "A alternativa correta é a A: somente o item I está correto ao definir Event como o gatilho que aciona a execução de um workflow no GitHub.",
+          "assunto_revisao": "GitHub Actions: relação entre Job, Steps e Runner"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "O item III é falso: no GitHub Actions o servidor executor chama-se Runner (não Host) e cada runner executa apenas um único job por vez, não múltiplos jobs concorrentes.",
+          "justificativa_correta": "A alternativa correta é a A: apenas o item I está correto; o item III troca Runner por Host e afirma incorretamente execução concorrente de vários jobs no mesmo runner.",
+          "assunto_revisao": "GitHub Actions: funcionamento e limites dos Runners"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui erroneamente o item II: um job não é distribuído por vários hosts; seus steps rodam sequencialmente dentro do mesmo runner.",
+          "justificativa_correta": "A alternativa correta é a A: apenas o item I está correto, pois o item II descreve incorretamente a execução de um job em múltiplos hosts.",
+          "assunto_revisao": "Execução de Jobs e Steps no GitHub Actions"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Marca como corretos justamente os dois itens errados (II e III) e exclui o único item verdadeiro da questão (item I, sobre Event).",
+          "justificativa_correta": "A alternativa correta é a A: somente o item I corresponde fielmente à documentação oficial dos componentes de workflows no GitHub Actions.",
+          "assunto_revisao": "Componentes oficiais do GitHub Actions (Event, Job, Step, Action, Runner)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpero_2025_ana_sistemas-q48",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — DPE-RO — Analista de Sistemas (Q48)",
+      "support_text_html": "",
+      "statement_html": "<p>Git é um sistema de controle de versões distribuído que possui vários comandos.</p><p>O comando que copia os commits mais recentes do repositório local para um repositório remoto é o</p>",
+      "general_comment_html": "<p>Na sincronização entre repositório local e remoto no <strong>Git</strong>, <code>git push</code> envia (copia) os commits locais mais recentes para o repositório remoto; <code>git fetch</code> apenas baixa atualizações do remoto sem mesclá-las; <code>git pull</code> baixa e integra automaticamente; e <code>git merge</code> une históricos de branches localmente.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-RO"
+        ],
+        "cargo": [
+          "Analista de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Controle de Versão com Git",
+          "Sincronização com Repositórios Remotos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "pull.",
+          "is_correct": false,
+          "motivo_erro": "git pull faz o sentido inverso: baixa commits do repositório remoto e os integra ao branch local atual, não enviando commits locais para o remoto.",
+          "justificativa_correta": "A alternativa correta é a B: git push é o comando que copia os commits do repositório local para o repositório remoto.",
+          "assunto_revisao": "Diferença entre git pull e git push"
+        },
+        {
+          "label": "B",
+          "content_html": "push.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O comando git push transfere os commits mais recentes registrados no repositório local para o repositório remoto especificado (como origin).",
+          "assunto_revisao": "Envio de commits com git push"
+        },
+        {
+          "label": "C",
+          "content_html": "fetch.",
+          "is_correct": false,
+          "motivo_erro": "git fetch apenas baixa referências e commits do repositório remoto para o banco local sem aplicar merge e sem enviar dados locais ao remoto.",
+          "justificativa_correta": "A alternativa correta é a B: para enviar commits do repositório local ao remoto utiliza-se o comando git push.",
+          "assunto_revisao": "Sincronização Git: git fetch vs git push"
+        },
+        {
+          "label": "D",
+          "content_html": "save.",
+          "is_correct": false,
+          "motivo_erro": "Não existe comando nativo 'git save' no Git; o registro local é feito com git commit e o envio ao remoto com git push.",
+          "justificativa_correta": "A alternativa correta é a B: o comando oficial do Git para copiar commits locais para o repositório remoto é git push.",
+          "assunto_revisao": "Comandos válidos do Git (commit, push, pull, fetch)"
+        },
+        {
+          "label": "E",
+          "content_html": "merge.",
+          "is_correct": false,
+          "motivo_erro": "git merge integra alterações de um branch em outro no repositório local, não realizando upload de commits para um repositório remoto.",
+          "justificativa_correta": "A alternativa correta é a B: enquanto git merge combina branches localmente, git push envia os commits locais ao repositório remoto.",
+          "assunto_revisao": "Operações locais (git merge) vs remotas (git push)"
+        }
+      ]
+    },
+    {
+      "external_key": "tcepe_2025_ana_ti-q66",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TCE-PE — Analista de Controle Externo – TI (Q66)",
+      "support_text_html": "",
+      "statement_html": "<p>Leia a descrição a seguir.</p><p>“É uma cópia de um repositório existente para o seu próprio namespace ou conta, permitindo realizar alterações e experimentar o projeto livremente, pois a cópia é totalmente sua e você tem permissão para fazer push para ela”.</p><p>O elemento do sistema de controle de versão git correspondente à descrição citada é:</p>",
+      "general_comment_html": "<p>Em plataformas baseadas em Git (como GitHub, GitLab e Bitbucket), um <strong>Fork</strong> cria uma cópia independente de um repositório existente no namespace ou conta pessoal do usuário, permitindo modificar código, fazer <em>push</em> livremente e, se desejado, propor contribuições de volta ao repositório original por meio de <em>Pull Requests</em> ou <em>Merge Requests</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-PE"
+        ],
+        "cargo": [
+          "Analista de Controle Externo – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Controle de Versão com Git",
+          "Fork e Colaboração em Plataformas Git"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Tag.",
+          "is_correct": false,
+          "motivo_erro": "Tag é uma referência fixa que marca um ponto específico no histórico de commits (como uma versão v1.0.0), não uma cópia completa do repositório em outra conta.",
+          "justificativa_correta": "A alternativa correta é a C: o Fork cria uma cópia própria do repositório no namespace ou conta do usuário, dando permissão total de push nessa cópia.",
+          "assunto_revisao": "Conceitos de Git: Fork vs Tag"
+        },
+        {
+          "label": "B",
+          "content_html": "Branch.",
+          "is_correct": false,
+          "motivo_erro": "Branch é uma linha independente de desenvolvimento dentro do mesmo repositório, não uma cópia do repositório inteiro transferida para a sua própria conta/namespace.",
+          "justificativa_correta": "A alternativa correta é a C: copiar um repositório para a própria conta/namespace para experimentar livremente define o conceito de Fork.",
+          "assunto_revisao": "Diferença entre Branch e Fork em fluxos Git"
+        },
+        {
+          "label": "C",
+          "content_html": "Fork.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Um Fork é exatamente a cópia de um repositório existente para o namespace ou conta do usuário em uma plataforma Git, permitindo edições livres e push sem afetar o repositório original.",
+          "assunto_revisao": "Fluxo de colaboração com Fork e Pull/Merge Request"
+        },
+        {
+          "label": "D",
+          "content_html": "Commit.",
+          "is_correct": false,
+          "motivo_erro": "Commit é o registro pontual (snapshot) de um conjunto de alterações no histórico de um repositório, não uma cópia de repositório para outro namespace.",
+          "justificativa_correta": "A alternativa correta é a C: Fork representa a cópia de um repositório inteiro para a conta do próprio usuário.",
+          "assunto_revisao": "Conceitos básicos de versionamento: Commit vs Fork"
+        },
+        {
+          "label": "E",
+          "content_html": "GitLab.",
+          "is_correct": false,
+          "motivo_erro": "GitLab é uma plataforma DevSecOps completa que hospeda repositórios Git e pipelines CI/CD, não o elemento conceitual correspondente à cópia de um repositório para sua conta.",
+          "justificativa_correta": "A alternativa correta é a C: dentro de plataformas como GitLab ou GitHub, o recurso que copia um repositório para o seu namespace é denominado Fork.",
+          "assunto_revisao": "Plataformas Git (GitLab/GitHub) e operação de Fork"
+        }
+      ]
+    },
+    {
+      "external_key": "tcepe_2025_ana_ti-q67",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TCE-PE — Analista de Controle Externo – TI (Q67)",
+      "support_text_html": "",
+      "statement_html": "<p>DevOps integra desenvolvimento e operações, promovendo a automação e a colaboração contínua para acelerar a entrega de software e melhorar sua qualidade. Essa cultura visa otimizar todo o ciclo de vida do desenvolvimento, desde o planejamento até a produção e monitoramento, garantindo maior agilidade e confiabilidade.</p><p>Considerando esse cenário, assinale a opção que apresenta ferramentas mais direcionadas para a etapa de build.</p>",
+      "general_comment_html": "<p>No ciclo de vida <strong>DevOps</strong> (Plan → Code → <strong>Build</strong> → Test → Release → Deploy → Operate → Monitor), a etapa de <strong>Build</strong> envolve compilação, empacotamento, resolução de dependências e geração de artefatos executáveis. <strong>Gradle</strong>, <strong>Maven</strong> (ecossistema Java/JVM) e <strong>Make</strong> (C/C++ e automação genérica de compilação) são ferramentas clássicas dessa etapa.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-PE"
+        ],
+        "cargo": [
+          "Analista de Controle Externo – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Toolchain DevOps",
+          "Ferramentas da Etapa de Build"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Gradle, Maven e Make.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Gradle, Maven e Make são ferramentas de automação de build dedicadas a compilar código-fonte, gerenciar dependências e empacotar artefatos na etapa de Build do pipeline DevOps.",
+          "assunto_revisao": "Toolchain DevOps: ferramentas de Build (Gradle, Maven, Make)"
+        },
+        {
+          "label": "B",
+          "content_html": "Grafana, Trello e Vagrant.",
+          "is_correct": false,
+          "motivo_erro": "Grafana atua em monitoramento/observabilidade, Trello em planejamento (gestão visual) e Vagrant em provisionamento de ambientes virtualizados — nenhuma é ferramenta de build.",
+          "justificativa_correta": "A alternativa correta é a A: Gradle, Maven e Make são especificamente voltadas à etapa de compilação e empacotamento (build).",
+          "assunto_revisao": "Mapeamento de ferramentas nas fases do ciclo DevOps"
+        },
+        {
+          "label": "C",
+          "content_html": "Eclipse, NetBeans e git.",
+          "is_correct": false,
+          "motivo_erro": "Eclipse e NetBeans são IDEs de codificação e Git é sistema de controle de versão, correspondendo primordialmente à etapa de Code, e não especificamente a ferramentas de build.",
+          "justificativa_correta": "A alternativa correta é a A: Gradle, Maven e Make são ferramentas direcionadas à automação da etapa de build em pipelines DevOps.",
+          "assunto_revisao": "Etapas Code vs Build no ciclo de vida DevOps"
+        },
+        {
+          "label": "D",
+          "content_html": "Nagios, kubernetes e Selenium.",
+          "is_correct": false,
+          "motivo_erro": "Nagios é monitoramento, Kubernetes é orquestração de contêineres (deploy/operate) e Selenium é automação de testes funcionais (test) — nenhuma pertence à etapa de build.",
+          "justificativa_correta": "A alternativa correta é a A: o trio Gradle, Maven e Make compõe ferramentas clássicas de automação de build.",
+          "assunto_revisao": "Classificação de ferramentas DevOps (Monitor, Deploy, Test vs Build)"
+        },
+        {
+          "label": "E",
+          "content_html": "Jira, Puppet e VS Code.",
+          "is_correct": false,
+          "motivo_erro": "Jira pertence à etapa de planejamento (Plan), Puppet ao gerenciamento de configuração (Deploy/Operate) e VS Code à codificação (Code), não sendo ferramentas de build.",
+          "justificativa_correta": "A alternativa correta é a A: apenas Gradle, Maven e Make são ferramentas dedicadas diretamente à etapa de build.",
+          "assunto_revisao": "Fases do ciclo DevOps e suas respectivas ferramentas"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q72",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q72)",
+      "support_text_html": "",
+      "statement_html": "<p>O analista Carlos gerencia o GitLab do MPU. Carlos adicionou o job microservico_A ao pipeline do projeto A, inserindo no arquivo .gitlab-ci.yml do projeto o seguinte conteúdo:</p><pre><code>microservico_A:\n  trigger:\n    include:\n      - remote: 'https://gitlab.mpu/grupoA/projetoC/-/raw/main/.gitlab-ci.yml'\n      - project: 'grupoA/projetoB’\n        ref: 'main'\n        file: 'microservico_b.yml'</code></pre><p>Considere que os arquivos referenciados são válidos e acessíveis. Com essa configuração, ao ser executado, o job microservico_A irá disparar, ao todo:</p>",
+      "general_comment_html": "<p>No <strong>GitLab CI/CD</strong>, a palavra-chave <code>trigger</code> permite acionar dois tipos de pipelines downstream: <strong>multi-project pipeline</strong> (usando <code>trigger:project</code> diretamente) e <strong>parent-child pipeline</strong> (usando <code>trigger:include</code>). Quando <code>trigger:include</code> recebe uma lista com múltiplos arquivos (como <code>remote:</code> e <code>project:/file:</code>), o GitLab mescla todos esses arquivos de configuração em <strong>um único pipeline filho (parent-child)</strong> executado no mesmo projeto pai — podendo incluir até três arquivos na mesma lista.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "CI/CD com GitLab",
+          "Pipelines Parent-Child vs Multi-Project"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "um novo pipeline do tipo parent-child;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No GitLab CI/CD, o uso de trigger:include sempre gera UM único pipeline do tipo parent-child, combinando todos os arquivos listados (remote e project/file) na definição desse único child pipeline.",
+          "assunto_revisao": "GitLab CI/CD: trigger:include (parent-child) vs trigger:project (multi-project)"
+        },
+        {
+          "label": "B",
+          "content_html": "um novo pipeline do tipo multi-project;",
+          "is_correct": false,
+          "motivo_erro": "Um pipeline multi-project exige a sintaxe trigger:project diretamente sob trigger (sem include); o uso de trigger:include com project/file apenas busca um YAML externo para montar um child pipeline.",
+          "justificativa_correta": "A alternativa correta é a A: trigger:include dispara um único pipeline do tipo parent-child mesclando todas as inclusões definidas.",
+          "assunto_revisao": "Diferença de sintaxe entre parent-child e multi-project no GitLab CI"
+        },
+        {
+          "label": "C",
+          "content_html": "dois novos pipelines do tipo parent-child;",
+          "is_correct": false,
+          "motivo_erro": "Cada job com trigger:include dispara apenas um child pipeline, mesmo quando a lista include contém dois ou três arquivos YAML, pois eles são combinados em uma única configuração.",
+          "justificativa_correta": "A alternativa correta é a A: os dois itens em trigger:include são mesclados para acionar apenas um novo pipeline do tipo parent-child.",
+          "assunto_revisao": "Mesclagem de arquivos em trigger:include no GitLab CI"
+        },
+        {
+          "label": "D",
+          "content_html": "dois novos pipelines do tipo multi-project;",
+          "is_correct": false,
+          "motivo_erro": "Erra em dois aspectos: não são disparados dois pipelines e nem são do tipo multi-project, já que trigger:include cria um único parent-child pipeline.",
+          "justificativa_correta": "A alternativa correta é a A: o job microservico_A aciona exatamente um novo pipeline do tipo parent-child.",
+          "assunto_revisao": "Downstream pipelines no GitLab CI/CD"
+        },
+        {
+          "label": "E",
+          "content_html": "dois novos pipelines dos tipos parent-child e multi-project, respectivamente.",
+          "is_correct": false,
+          "motivo_erro": "O item '- project:' aninhado dentro de trigger:include não dispara um pipeline multi-project; ele apenas referencia um arquivo YAML de outro projeto para compor o único child pipeline.",
+          "justificativa_correta": "A alternativa correta é a A: todo bloco trigger:include mescla suas fontes em um único pipeline downstream do tipo parent-child.",
+          "assunto_revisao": "Sintaxe de include:project dentro de trigger:include no GitLab"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q55",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q55)",
+      "support_text_html": "",
+      "statement_html": "<p>Em uma empresa, está se iniciando a prática de IaC (Infraestrutura como Código em português). No caso dessa empresa, está sendo utilizada, para esse IaC, uma abordagem imperativa.</p><p>Isso significa que</p>",
+      "general_comment_html": "<p>Em <strong>Infraestrutura como Código (IaC)</strong>, há duas abordagens clássicas: na <strong>abordagem imperativa</strong> (procedural), o engenheiro especifica <em>como</em> chegar à configuração desejada, listando os comandos exatos e a ordem fixa em que devem ser executados; na <strong>abordagem declarativa</strong> (funcional), define-se apenas <em>o que</em> se deseja (o estado final desejado), deixando a ferramenta calcular os passos necessários para convergir o ambiente.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Infraestrutura como Código (IaC)",
+          "Abordagem Imperativa vs Declarativa"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "definem-se os estados desejados do sistema, com uma lista dos recursos necessários e todas propriedades que eles devem assumir.",
+          "is_correct": false,
+          "motivo_erro": "Definir o estado desejado do sistema com os recursos e propriedades esperadas caracteriza a abordagem declarativa (como no Terraform), e não a abordagem imperativa.",
+          "justificativa_correta": "A alternativa correta é a B: na abordagem imperativa especificam-se os comandos exatos e a sequência fixa de execução para alcançar a configuração.",
+          "assunto_revisao": "IaC: abordagem declarativa vs abordagem imperativa"
+        },
+        {
+          "label": "B",
+          "content_html": "definem-se os comandos específicos e necessários para atingir a configuração desejada, executando esses comandos em uma ordem fixa e própria.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na IaC imperativa (procedural), o código descreve passo a passo os comandos específicos e a ordem fixa em que precisam ser executados para atingir a infraestrutura desejada.",
+          "assunto_revisao": "Abordagem imperativa (procedural) em Infraestrutura como Código"
+        },
+        {
+          "label": "C",
+          "content_html": "quando forem executadas alterações no estado desejado do sistema, uma ferramenta vai identificá-las, assumi-las e aplicá- las.",
+          "is_correct": false,
+          "motivo_erro": "Identificar automaticamente desvios em relação ao estado desejado e aplicar as alterações necessárias é comportamento típico da abordagem declarativa, não da imperativa.",
+          "justificativa_correta": "A alternativa correta é a B: na abordagem imperativa cabe ao autor declarar os comandos e sua ordem explícita, sem inferência automática de estado desejado.",
+          "assunto_revisao": "Reconciliação de estado em IaC declarativa vs imperativa"
+        },
+        {
+          "label": "D",
+          "content_html": "vai ser mantida uma lista do estado atual dos objetos do sistema, de modo a simplificar a gerência e controle das ações de desativação da infraestrutura.",
+          "is_correct": false,
+          "motivo_erro": "Manter o inventário do estado atual dos objetos para gerenciar ciclo de vida e destruição é característica de ferramentas declarativas com state file (ex.: Terraform), não definição de IaC imperativa.",
+          "justificativa_correta": "A alternativa correta é a B: a essência da abordagem imperativa está em definir comandos específicos executados em ordem fixa para alcançar a configuração.",
+          "assunto_revisao": "State management em ferramentas declarativas vs scripts imperativos"
+        },
+        {
+          "label": "E",
+          "content_html": "o conjunto total de comandos IaC de uma ferramenta será inserido no sistema e essa ferramenta irá escolher dinamicamente quais serão executados para configurar o sistema.",
+          "is_correct": false,
+          "motivo_erro": "Na abordagem imperativa a ferramenta não escolhe dinamicamente quais comandos rodar; ela executa fielmente a sequência explícita definida pelo administrador.",
+          "justificativa_correta": "A alternativa correta é a B: a abordagem imperativa exige a definição explícita dos comandos necessários e de sua ordem fixa de execução.",
+          "assunto_revisao": "Paradigmas de IaC (Imperativo vs Declarativo)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_dev-q55",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Desenvolvimento de Software (Q55)",
+      "support_text_html": "",
+      "statement_html": "<p>No contexto de DevOps, o conceito que descreve única e corretamente a prática de fornecer rapidamente uma nova versão de software ao ambiente de produção com o mínimo de interrupções para os usuários é chamado</p>",
+      "general_comment_html": "<p>No contexto <strong>DevOps</strong>, a <strong>Entrega Contínua (CD — Continuous Delivery)</strong> estende a Integração Contínua garantindo que novas versões do software sejam empacotadas, validadas e fornecidas rapidamente ao ambiente de produção (ou prontas para liberação com um clique) com risco reduzido e o mínimo de interrupções para os usuários finais.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Desenvolvimento de Software",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Pipelines CI/CD",
+          "Entrega Contínua (Continuous Delivery)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Integração Contínua (CI).",
+          "is_correct": false,
+          "motivo_erro": "A Integração Contínua (CI) foca na mesclagem frequente de código em repositório compartilhado, com builds e testes automatizados, não na liberação rápida em produção.",
+          "justificativa_correta": "A alternativa correta é a B: a Entrega Contínua (CD) é a prática voltada a fornecer rapidamente novas versões ao ambiente de produção com mínimo impacto aos usuários.",
+          "assunto_revisao": "Diferença entre Integração Contínua (CI) e Entrega Contínua (CD)"
+        },
+        {
+          "label": "B",
+          "content_html": "Entrega Contínua (CD).",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Entrega Contínua (CD) automatiza a preparação e liberação de releases para fornecer novas versões do software ao ambiente de produção com agilidade, segurança e mínimo tempo de indisponibilidade para os usuários.",
+          "assunto_revisao": "Entrega Contínua (CD) e Implantação Contínua em DevOps"
+        },
+        {
+          "label": "C",
+          "content_html": "Gerenciamento de Configuração.",
+          "is_correct": false,
+          "motivo_erro": "O Gerenciamento de Configuração cuida da padronização, controle e manutenção das configurações de sistemas e infraestrutura, não definindo a prática de entrega de releases.",
+          "justificativa_correta": "A alternativa correta é a B: o fornecimento ágil de novas versões em produção com mínimas interrupções caracteriza a Entrega Contínua (CD).",
+          "assunto_revisao": "Entrega Contínua vs Gerenciamento de Configuração"
+        },
+        {
+          "label": "D",
+          "content_html": "Monitoramento Contínuo.",
+          "is_correct": false,
+          "motivo_erro": "O Monitoramento Contínuo coleta métricas, logs e alertas para observar a saúde das aplicações em execução, mas não realiza a entrega de novas versões em produção.",
+          "justificativa_correta": "A alternativa correta é a B: fornecer rapidamente novas versões em produção com o mínimo de interrupções é a definição de Entrega Contínua (CD).",
+          "assunto_revisao": "Fases do DevOps: Entrega Contínua vs Monitoramento Contínuo"
+        },
+        {
+          "label": "E",
+          "content_html": "Controle de Versão.",
+          "is_correct": false,
+          "motivo_erro": "O Controle de Versão rastreia e gerencia alterações no código-fonte (ex.: Git), mas por si só não realiza o fornecimento contínuo de versões ao ambiente produtivo.",
+          "justificativa_correta": "A alternativa correta é a B: a prática DevOps que leva rapidamente novas versões ao ambiente de produção com mínimas interrupções é a Entrega Contínua (CD).",
+          "assunto_revisao": "Papel do Controle de Versão vs Entrega Contínua (CD)"
+        }
+      ]
+    },
+    {
+      "external_key": "dataprev_2024_arquitetura-q65",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DATAPREV — Analista de TI – Arquitetura e Sustentação (Q65)",
+      "support_text_html": "",
+      "statement_html": "<p>Um empreendimento de sistemas de informação vai trabalhar com metodologias que sejam compatíveis com práticas e cultura DevOps, visando aumentar a sua capacidade de distribuir aplicativos e serviços de forma mais rápida. Para isso, ela vai aplicar as fases do ciclo de vida DevOps, sendo que vai se focar mais na fase que exige que os desenvolvedores incorporem o seu código em um repositório compartilhado, com check-in e compilação diários, permitindo detectar problemas de forma imediata, garantindo que o código principal seja sempre viável e pronto para a produção.</p><p>Nesse caso, essa fase é identificada como sendo a de</p>",
+      "general_comment_html": "<p>A <strong>Integração Contínua (CI — Continuous Integration)</strong> é a prática DevOps em que desenvolvedores integram (fazem <em>check-in/merge</em>) seu código frequentemente — ao menos diariamente — em um repositório compartilhado, disparando automaticamente compilações (<em>builds</em>) e baterias de testes para detectar falhas imediatamente e manter a linha principal sempre íntegra.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DATAPREV"
+        ],
+        "cargo": [
+          "Analista de TI – Arquitetura e Sustentação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Pipelines CI/CD",
+          "Integração Contínua (CI)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "feedback contínuo.",
+          "is_correct": false,
+          "motivo_erro": "Feedback contínuo refere-se à coleta constante de retornos de usuários, métricas de uso e resultados operacionais para orientar melhorias, não ao check-in e compilação diários.",
+          "justificativa_correta": "A alternativa correta é a B: incorporar código com check-in e compilação diários em um repositório compartilhado define exatamente a Integração Contínua (CI).",
+          "assunto_revisao": "Ciclo DevOps: Integração Contínua vs Feedback Contínuo"
+        },
+        {
+          "label": "B",
+          "content_html": "integração contínua.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Integração Contínua (CI) exige que os desenvolvedores integrem seu código frequentemente em um repositório compartilhado com builds e validações automáticas, detectando erros rapidamente e mantendo a branch principal saudável.",
+          "assunto_revisao": "Integração Contínua (CI) no ciclo de vida DevOps"
+        },
+        {
+          "label": "C",
+          "content_html": "introdução contínua.",
+          "is_correct": false,
+          "motivo_erro": "'Introdução contínua' não constitui uma fase ou prática reconhecida do ciclo de vida DevOps, servindo apenas como distrator léxico para Integração Contínua.",
+          "justificativa_correta": "A alternativa correta é a B: o termo técnico consagrado para check-in e compilação frequentes em repositório compartilhado é Integração Contínua.",
+          "assunto_revisao": "Práticas contínuas do DevOps (CI, CD, CT, CM)"
+        },
+        {
+          "label": "D",
+          "content_html": "monitoramento contínuo.",
+          "is_correct": false,
+          "motivo_erro": "Monitoramento contínuo acompanha disponibilidade, desempenho e segurança de aplicações já implantadas, não tratando do check-in e compilação de código no repositório.",
+          "justificativa_correta": "A alternativa correta é a B: a detecção imediata de problemas via check-in e build diários no repositório compartilhado caracteriza a Integração Contínua.",
+          "assunto_revisao": "Integração Contínua vs Monitoramento Contínuo"
+        },
+        {
+          "label": "E",
+          "content_html": "operações contínuas.",
+          "is_correct": false,
+          "motivo_erro": "Operações contínuas dizem respeito à sustentação ininterrupta dos serviços em produção (alta disponibilidade e resiliência), não à compilação frequente de código de desenvolvedores.",
+          "justificativa_correta": "A alternativa correta é a B: a fase descrita no enunciado corresponde à Integração Contínua (CI), pilar inicial da automação de pipelines.",
+          "assunto_revisao": "Fases do ciclo de vida DevOps"
+        }
+      ]
+    },
+    {
+      "external_key": "cgu_2022_affc_ti-q49",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — CGU — Auditor Federal – Tecnologia da Informação (Q49)",
+      "support_text_html": "",
+      "statement_html": "<p>Sistemas de Controle de Versão (SCV), tais como o Mercurial, o GIT e o SVN, são ferramentas indispensáveis para apoiar as melhores práticas de desenvolvimento de sistemas. Os SCVs atualmente disponíveis possuem grande flexibilidade para se adaptar ao fluxo de trabalho de um time e suas práticas de desenvolvimento. No GIT, essa customização do fluxo de trabalho para um time ou projeto é comum, e muitos desses fluxos de trabalho utilizam uma abordagem conhecida como ramificação de recurso (Feature Branch).</p><p>Uma possível limitação dessa abordagem seria o(a):</p>",
+      "general_comment_html": "<p>No fluxo de trabalho baseado em <strong>Feature Branches</strong> (ramificações por funcionalidade), cada recurso é desenvolvido isoladamente em um branch dedicado até ser concluído e mesclado à linha principal. Sua principal limitação conhecida (amplamente destacada por Martin Fowler e na literatura de CI/CD) é o <strong>impacto na Integração Contínua</strong>: branches de longa duração acumulam divergências e aumentam drasticamente o risco de conflitos complexos (<em>merge hell</em>) na hora da integração, diferentemente do <em>Trunk-Based Development</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "CGU"
+        ],
+        "cargo": [
+          "Auditor Federal – Tecnologia da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Estratégias de Ramificação (Branching)",
+          "Feature Branch vs Integração Contínua"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "diminuição da velocidade de desenvolvimento. A necessidade de utilização de rebase quando uma funcionalidade é finalizada aumenta a complexidade do desenvolvimento;",
+          "is_correct": false,
+          "motivo_erro": "O fluxo Feature Branch não impõe obrigatoriamente o uso de git rebase ao finalizar uma funcionalidade (pode-se usar merge commit ou squash merge).",
+          "justificativa_correta": "A alternativa correta é a C: a limitação central de Feature Branches longos é prejudicar a Integração Contínua, ampliando conflitos e riscos de integração.",
+          "assunto_revisao": "Feature Branch: estratégias de merge vs rebase e riscos na CI"
+        },
+        {
+          "label": "B",
+          "content_html": "indisponibilidade de dados de auditoria. Existe perda parcial do histórico do repositório quando é realizado o merge de um ramo (Branch);",
+          "is_correct": false,
+          "motivo_erro": "Um merge convencional no Git preserva todo o histórico de commits e metadados de autoria para auditoria, não havendo perda parcial do histórico pelo simples fato de fazer merge.",
+          "justificativa_correta": "A alternativa correta é a C: o verdadeiro problema do Feature Branch ocorre quando os ciclos são longos, atrasando a integração contínua e elevando conflitos de merge.",
+          "assunto_revisao": "Preservação de histórico e auditoria no Git"
+        },
+        {
+          "label": "C",
+          "content_html": "impacto na integração contínua. Se o ciclo de entrega de funcionalidade de um time é longo, aumentam os riscos e desafios dos merges e integrações;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Quando os Feature Branches têm vida longa, o código permanece isolado por muito tempo sem integrar à linha principal, enfraquecendo a Integração Contínua e elevando os riscos de conflitos e quebras durante os merges.",
+          "assunto_revisao": "Feature Branch vs Trunk-Based Development e Integração Contínua"
+        },
+        {
+          "label": "D",
+          "content_html": "menor qualidade funcional. O novo fluxo de trabalho dificulta a elaboração de testes de aceitação em função da separação de funcionalidades em diferentes ramos (Branches);",
+          "is_correct": false,
+          "motivo_erro": "A separação em branches de recurso, na verdade, facilita testar isoladamente cada funcionalidade antes da integração, não dificultando a elaboração de testes de aceitação.",
+          "justificativa_correta": "A alternativa correta é a C: a limitação clássica do Feature Branch é o impacto negativo na Integração Contínua quando os branches demoram a ser mesclados.",
+          "assunto_revisao": "Vantagens e desvantagens do fluxo Feature Branch"
+        },
+        {
+          "label": "E",
+          "content_html": "menor qualidade do código. O novo fluxo de trabalho dificulta a execução de revisão de código (Code Review) pela imposição de pull requests e merge reviews.",
+          "is_correct": false,
+          "motivo_erro": "Pull Requests e Merge Reviews são justamente práticas que fortalecem o Code Review e elevam — e não reduzem — a qualidade do código no fluxo Feature Branch.",
+          "justificativa_correta": "A alternativa correta é a C: Feature Branch favorece Code Review, mas pode comprometer a Integração Contínua se os ciclos de entrega forem longos.",
+          "assunto_revisao": "Code Review com Pull Requests no fluxo Feature Branch"
+        }
+      ]
+    },
+    {
+      "external_key": "cgu_2022_affc_ti-q52",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — CGU — Auditor Federal – Tecnologia da Informação (Q52)",
+      "support_text_html": "",
+      "statement_html": "<p>Considere o desenvolvimento de uma aplicação de tratamento de dados sensíveis. O time tem experiência com desenvolvimento seguro e elabora uma lista de verificação com foco em segurança para ser utilizada na revisão de código manual que ocorre antes de um commit. Essa lista de verificação trata exclusivamente da aplicação de boas práticas de validação dos dados de entrada das unidades do sistema.</p><p>Deveria fazer parte dessa lista verificar se:</p>",
+      "general_comment_html": "<p>Segundo o guia <strong>OWASP Secure Coding Practices — Quick Reference Guide</strong> (seção <em>Input Validation</em>), toda validação de entrada deve ocorrer no lado do servidor <strong>antes</strong> do processamento, rejeitar quaisquer falhas de validação (não apenas de autenticação/autorização) e garantir que <strong>todos os dados sejam validados após redirecionamentos</strong> (evitando que parâmetros alterados ou canonicalizados em um redirect burlem controles de entrada).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "CGU"
+        ],
+        "cargo": [
+          "Auditor Federal – Tecnologia da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "DevSecOps e Desenvolvimento Seguro",
+          "Validação de Dados de Entrada (OWASP)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "todo acesso ao banco utiliza credenciais seguras;",
+          "is_correct": false,
+          "motivo_erro": "O enunciado restringe a lista de verificação EXCLUSIVAMENTE à validação de dados de entrada; o uso de credenciais seguras de banco pertence à seção de gerenciamento de credenciais/banco de dados.",
+          "justificativa_correta": "A alternativa correta é a B: validar todos os dados após redirecionamentos é um item direto das boas práticas de validação de entrada (OWASP Secure Coding Practices).",
+          "assunto_revisao": "OWASP Secure Coding Practices: escopo de Input Validation"
+        },
+        {
+          "label": "B",
+          "content_html": "todos os dados são validados após redirecionamentos;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Validar todos os dados após redirecionamentos integra explicitamente o checklist de Input Validation do OWASP, evitando que dados manipulados durante um redirecionamento contornem as regras de validação da aplicação.",
+          "assunto_revisao": "OWASP Input Validation: validação após redirecionamentos"
+        },
+        {
+          "label": "C",
+          "content_html": "todos os dados provenientes de usuários são validados após o processamento;",
+          "is_correct": false,
+          "motivo_erro": "Validar dados APÓS o processamento é um erro grave de segurança: a validação de entrada deve ocorrer ANTES que os dados sejam processados para impedir injeções e corrupção.",
+          "justificativa_correta": "A alternativa correta é a B: os dados precisam ser validados antes do processamento e também revalidados após redirecionamentos.",
+          "assunto_revisao": "Momento correto da validação de entradas em desenvolvimento seguro"
+        },
+        {
+          "label": "D",
+          "content_html": "toda operação de registro (logging) é realizada por aplicações de terceiros (Third Party Applications);",
+          "is_correct": false,
+          "motivo_erro": "Logging não pertence à validação de entrada e tampouco existe boa prática exigindo que todo registro seja terceirizado a aplicações de terceiros.",
+          "justificativa_correta": "A alternativa correta é a B: o checklist trata exclusivamente de validação de entradas, onde consta verificar se todos os dados são validados após redirecionamentos.",
+          "assunto_revisao": "Boas práticas OWASP: Input Validation vs Logging"
+        },
+        {
+          "label": "E",
+          "content_html": "apenas falhas de validação de autenticação e autorização causam rejeição completa dos dados de entrada.",
+          "is_correct": false,
+          "motivo_erro": "Pelo princípio do OWASP, QUALQUER falha de validação de entrada deve resultar na rejeição completa dos dados (fail securely), e não apenas falhas de autenticação e autorização.",
+          "justificativa_correta": "A alternativa correta é a B: além de rejeitar qualquer entrada inválida, o checklist de validação de entrada inclui validar todos os dados após redirecionamentos.",
+          "assunto_revisao": "Rejeição de entradas inválidas e defesa em profundidade (OWASP)"
+        }
+      ]
+    },
+    {
+      "external_key": "cgu_2022_affc_ti-q72",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — CGU — Auditor Federal – Tecnologia da Informação (Q72)",
+      "support_text_html": "",
+      "statement_html": "<p>A equipe de redes de um órgão público está trabalhando para auxiliar no cumprimento das metas da equipe de desenvolvimento de sistemas do mesmo órgão e vislumbrou a possibilidade de utilização de DevOps. Para tal, a equipe de redes indicou a contratação de uma API em uma nuvem. A API indicada permite que os desenvolvedores e os administradores dos sistemas interajam com a infraestrutura de modo programático e em escala, evitando a instalação e a configuração dos recursos manualmente todas as vezes que precisam recriar um ambiente de desenvolvimento.</p><p>Para essa atividade, a equipe de desenvolvimento utilizou a prática DevOps de:</p>",
+      "general_comment_html": "<p>A prática DevOps de <strong>Infraestrutura como Código (IaC)</strong> consiste em provisionar, configurar e gerenciar recursos de computação, rede e armazenamento por meio de código, templates ou chamadas programáticas a APIs de nuvem, substituindo procedimentos manuais repetitivos e garantindo reprodutibilidade, versionamento e escala.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "CGU"
+        ],
+        "cargo": [
+          "Auditor Federal – Tecnologia da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "DevOps e DevSecOps"
+        ],
+        "assunto": [
+          "Infraestrutura como Código (IaC)",
+          "Provisionamento Programático em Nuvem"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "comunicação e colaboração;",
+          "is_correct": false,
+          "motivo_erro": "Comunicação e colaboração é um pilar cultural do DevOps entre equipes, mas não designa a prática técnica de interagir programaticamente com a infraestrutura via API.",
+          "justificativa_correta": "A alternativa correta é a E: interagir com a infraestrutura de modo programático e em escala para eliminar configurações manuais é a definição de Infraestrutura como Código (IaC).",
+          "assunto_revisao": "Cultura DevOps vs prática técnica de Infraestrutura como Código"
+        },
+        {
+          "label": "B",
+          "content_html": "integração contínua;",
+          "is_correct": false,
+          "motivo_erro": "Integração contínua refere-se à incorporação frequente de código em repositório central com builds e testes automatizados, não ao provisionamento programático de infraestrutura.",
+          "justificativa_correta": "A alternativa correta é a E: automatizar a criação e configuração de ambientes via API em nuvem corresponde à Infraestrutura como Código (IaC).",
+          "assunto_revisao": "Diferença entre Integração Contínua e Infraestrutura como Código"
+        },
+        {
+          "label": "C",
+          "content_html": "entrega contínua;",
+          "is_correct": false,
+          "motivo_erro": "Entrega contínua trata do pipeline automatizado para preparar e liberar novas versões de software em produção, e não especificamente da interação programática com a infraestrutura.",
+          "justificativa_correta": "A alternativa correta é a E: o provisionamento programático e repetível de ambientes por meio de APIs de nuvem caracteriza a Infraestrutura como Código.",
+          "assunto_revisao": "Entrega Contínua vs Infraestrutura como Código (IaC)"
+        },
+        {
+          "label": "D",
+          "content_html": "microsserviços;",
+          "is_correct": false,
+          "motivo_erro": "Microsserviços é um estilo arquitetural que decompõe uma aplicação em serviços pequenos e independentes, não a prática de provisionar infraestrutura programaticamente.",
+          "justificativa_correta": "A alternativa correta é a E: gerenciar e recriar ambientes de forma programática via API evitando instalação manual é a prática de Infraestrutura como Código.",
+          "assunto_revisao": "Arquitetura de Microsserviços vs Infraestrutura como Código"
+        },
+        {
+          "label": "E",
+          "content_html": "infraestrutura como código.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Infraestrutura como Código (IaC) permite que desenvolvedores e administradores provisionem e gerenciem recursos de forma programática (via código e APIs de nuvem) e em escala, eliminando a configuração manual repetitiva de ambientes.",
+          "assunto_revisao": "Infraestrutura como Código (IaC) em ambientes de nuvem"
+        }
+      ]
+    }
+  ]
+}

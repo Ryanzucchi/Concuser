@@ -1,0 +1,179 @@
+{
+  "edital": {
+    "code": "trt23_2026_cargo09_tec_ti",
+    "orgao": "Tribunal Regional do Trabalho da 23ª Região (TRT-23 / MT)",
+    "banca": "FCC",
+    "cargo": "Técnico Judiciário – Área Apoio Especializado – Especialidade Tecnologia da Informação",
+    "codigo_cargo": "09",
+    "data_edital": "2026-12-15",
+    "data_prova_prevista": "2027-05-16",
+    "local_prova": "Cuiabá/MT (Período da Manhã)",
+    "duracao_prova": "4h30min",
+    "alternativas_por_questao": 5
+  },
+  "estrutura_provas": [
+    {
+      "bloco": "Conhecimentos Básicos",
+      "questoes": 20,
+      "peso": 1,
+      "disciplinas": [
+        {
+          "nome": "Língua Portuguesa",
+          "topicos": [
+            "Redação Oficial",
+            "Ortografia e acentuação",
+            "Crase",
+            "Compreensão e interpretação de textos",
+            "Denotação, conotação e figuras de linguagem",
+            "Morfossintaxe e formação de palavras",
+            "Pontuação e pronomes",
+            "Concordância nominal e verbal",
+            "Regência nominal e verbal",
+            "Vozes verbais e correlação de tempos",
+            "Coordenação, subordinação e conectivos",
+            "Reescrita e equivalência de estruturas"
+          ]
+        },
+        {
+          "nome": "Matemática e Raciocínio Lógico",
+          "topicos": [
+            "Estrutura lógica de relações arbitrárias",
+            "Raciocínio verbal, matemático e sequencial",
+            "Operações com inteiros, racionais e frações",
+            "Razões, proporções, regra de três e porcentagem",
+            "Estatística: média, mediana, moda",
+            "Dispersão: desvio médio, amplitude, variância e desvio padrão",
+            "Leitura e interpretação de gráficos e tabelas"
+          ]
+        },
+        {
+          "nome": "Noções de Legislação",
+          "topicos": [
+            "Resolução CNJ nº 400/2021 (Sustentabilidade no Poder Judiciário)",
+            "Resolução CSJT nº 460/2026 (Sustentabilidade na Justiça do Trabalho)",
+            "Estatuto de Conduta Ética do TRT-23 (RA nº 299/2017)",
+            "Resolução CNJ nº 351/2020 e RA nº 630/2024 (Assédio e Discriminação)",
+            "Resolução CSJT nº 360/2023 e nº 368/2023 (Violência, Assédio e Equidade)",
+            "Resolução CNJ nº 492/2023 (Perspectiva de Gênero)",
+            "Regimento Interno do TRT-23 (atualizado até RA nº 972/2026)"
+          ]
+        },
+        {
+          "nome": "Noções de Direitos Humanos",
+          "topicos": [
+            "Tratados internacionais de Direitos Humanos na CF/88 e controle de convencionalidade",
+            "Declaração Universal dos Direitos Humanos",
+            "PIDCP e PIDESC",
+            "Convenção contra Discriminação Racial",
+            "Convenção sobre Eliminação da Discriminação contra a Mulher (CEDAW)"
+          ]
+        },
+        {
+          "nome": "Noções dos Direitos das Pessoas com Deficiência",
+          "topicos": [
+            "Convenção Internacional (Decreto nº 6.949/2009)",
+            "Lei Brasileira de Inclusão — LBI (Lei nº 13.146/2015)",
+            "Acessibilidade (Lei nº 10.098/2000 e Decreto nº 5.296/2004)",
+            "Prioridade de atendimento (Lei nº 10.048/2000)",
+            "Resolução CNJ nº 401/2021 e Resolução CSJT nº 386/2024"
+          ]
+        },
+        {
+          "nome": "Noções de Gestão de Pessoas",
+          "topicos": [
+            "Comportamento organizacional (motivação, liderança, comunicação, equipe)",
+            "Gestão por competências",
+            "Gestão de desempenho",
+            "Capacitação e desenvolvimento",
+            "Qualidade de vida no trabalho",
+            "Gestão de conflitos",
+            "Cultura e clima organizacional"
+          ]
+        }
+      ]
+    },
+    {
+      "bloco": "Conhecimentos Específicos",
+      "questoes": 40,
+      "peso": 3,
+      "disciplinas": [
+        {
+          "nome": "DevOps e DevSecOps",
+          "topicos": [
+            "Gestão de configuração, Git, GitLab e Gitflow",
+            "CI/CD e pipelines",
+            "Proxy reverso, SSL offloading e balanceamento de carga"
+          ]
+        },
+        {
+          "nome": "Arquitetura PDPJ-Br e Desenvolvimento",
+          "topicos": [
+            "Java, microsserviços, API RESTful, JSON e OpenAPI/Swagger",
+            "Jakarta EE 8/11, Spring, Spring Boot, Spring Cloud, Eureka, Zuul e MapStruct",
+            "JPA 2.0 / Jakarta Persistence 3.2, Hibernate 5+/7.x, Hibernate Envers e Flyway",
+            "PostgreSQL e H2 Database",
+            "SSO, Keycloak, OAuth 2.0 (RFC 6749 e RFC 9700) e JWT",
+            "RabbitMQ, Webhooks e APIs reversas",
+            "Docker, Kubernetes e Rancher",
+            "JBoss/WildFly e stack ELK (Elasticsearch, Logstash, Kibana)"
+          ]
+        },
+        {
+          "nome": "Infraestrutura de TI e Redes",
+          "topicos": [
+            "Modelo OSI e Arquitetura TCP/IP",
+            "IPv4, IPv6 e CIDR",
+            "Equipamentos de rede (switches, roteadores, gateways) e cabeamento estruturado",
+            "IEEE 802.11, Wi-Fi 6 / 6E (802.11ax), WPA/WPA2/WPA3",
+            "VLAN (IEEE 802.1Q) e fibras ópticas monomodo/multimodo",
+            "AAA, NAT e IPsec"
+          ]
+        },
+        {
+          "nome": "Nuvem Computacional",
+          "topicos": [
+            "Nuvem pública e privada",
+            "Modelos IaaS, PaaS e SaaS",
+            "Contêineres (Docker, Kubernetes) e Serverless"
+          ]
+        },
+        {
+          "nome": "Backup, Recuperação e Continuidade",
+          "topicos": [
+            "Backup completo, incremental e diferencial",
+            "Deduplicação, compressão e políticas de retenção",
+            "Estratégia 3-2-1 e backup imutável contra ransomware",
+            "Alta disponibilidade, tolerância a falhas, RTO e RPO"
+          ]
+        },
+        {
+          "nome": "Segurança da Informação",
+          "topicos": [
+            "ABNT NBR ISO/IEC 27001:2022 e 27002:2022",
+            "LGPD (Lei nº 13.709/2018)",
+            "IDS, IPS, Firewall, WAF, UTM, SIEM, DMZ, Proxy e NAC",
+            "Criptografia simétrica/assimétrica, hashes, assinatura e certificado digital",
+            "RBAC, MFA, VPN-SSL, TLS 1.2/1.3 e CIS Controls v8.1",
+            "Vulnerabilidades web, ataques e malwares"
+          ]
+        },
+        {
+          "nome": "Normativos da PDPJ-Br",
+          "topicos": [
+            "MoReq-Jus 2ª edição e Resolução CNJ nº 522/2023",
+            "Resolução CNJ nº 574/2024 e nº 443/2022",
+            "Resolução CNJ nº 396/2021 e Portaria CNJ nº 162/2021 (ENSEC-PJ)",
+            "Portarias CNJ nº 253/2020, nº 284/2021 e nº 131/2021",
+            "Resolução Administrativa TRT-23 nº 886/2025 (PGTI)"
+          ]
+        },
+        {
+          "nome": "Inglês Técnico",
+          "topicos": [
+            "Compreensão de documentação técnica, arquiteturas e normas de TI em inglês"
+          ]
+        }
+      ]
+    }
+  ]
+}

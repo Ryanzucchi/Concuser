@@ -1,0 +1,1923 @@
+{
+  "discipline": "Arquitetura PDPJ-Br e Desenvolvimento",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_ana_ti-q32",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q32)",
+      "support_text_html": "",
+      "statement_html": "<p>Paula e Maria estão avaliando as potencialidades dos usos de JSON e XML no desenvolvimento de aplicações Web para uma grande companhia estatal. As analistas sabem que JSON e XML são duas escolhas muito comuns quando se trata de formatos de dados na Web.</p><p>A esse respeito, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p><strong>JSON</strong> (<em>JavaScript Object Notation</em>) e <strong>XML</strong> (<em>eXtensible Markup Language</em>) são formatos textuais de intercâmbio de dados legíveis por humanos e com amplo suporte a Unicode (UTF-8). O JSON destaca-se pela sintaxe enxuta, menor volume de bytes e parsing mais simples e rápido em APIs RESTful (como os microsserviços da PDPJ-Br), enquanto o XML é mais verboso e detalhado devido às tags de abertura e fechamento, atributos, namespaces e validação por XSD, mantendo-se relevante em integrações legadas e padrões como SOAP/MNI.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Integração Web e Formatos de Dados",
+          "JSON vs XML"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Com relação à legibilidade, Paula informa que ambos são legíveis por humanos, mas os documentos XML são mais detalhados.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Tanto JSON quanto XML são formatos baseados em texto legíveis por humanos, porém o XML tende a ser mais verboso e detalhado por exigir tags de abertura e fechamento, atributos e metadados estruturais.",
+          "assunto_revisao": "Comparativo entre JSON e XML: legibilidade e verbosidade"
+        },
+        {
+          "label": "B",
+          "content_html": "Com relação ao volume de dados, Maria informa que o JSON é maior e menos compacto que o XML devido aos elementos extra de marcação.",
+          "is_correct": false,
+          "motivo_erro": "A afirmativa inverte os formatos: é o XML que gera arquivos maiores e menos compactos por causa das tags repetitivas de abertura e fechamento; o JSON é mais enxuto e compacto.",
+          "justificativa_correta": "A alternativa correta é a A, pois ambos os formatos são legíveis por humanos, sendo os documentos XML mais detalhados e verbosos que os documentos JSON.",
+          "assunto_revisao": "Volume de dados e verbosidade em JSON vs XML"
+        },
+        {
+          "label": "C",
+          "content_html": "Com relação as análises, Paula informa que as análises dos documentos JSON são mais complexas que os XML.",
+          "is_correct": false,
+          "motivo_erro": "O parsing de JSON é geralmente mais simples e rápido do que o de XML, que exige analisadores mais pesados (DOM/SAX) para lidar com namespaces, atributos, comentários e esquemas.",
+          "justificativa_correta": "A alternativa correta é a A, pois reconhece corretamente que JSON e XML são legíveis por humanos, com maior grau de detalhamento sintático no XML.",
+          "assunto_revisao": "Parsing e desempenho de JSON vs XML"
+        },
+        {
+          "label": "D",
+          "content_html": "Com relação ao apoio à gestão de dados, Maria informa que ambos possuem limitado suporte ao idioma português e que o XML está em desuso.",
+          "is_correct": false,
+          "motivo_erro": "Ambos suportam plenamente Unicode (UTF-8), incluindo acentuação da língua portuguesa, e o XML não está em desuso (segue amplamente utilizado em SOAP, NF-e, Maven e no MNI do PJe).",
+          "justificativa_correta": "A alternativa correta é a A, pois trata corretamente da legibilidade humana de ambos os formatos e da maior verbosidade/detalhamento do XML.",
+          "assunto_revisao": "Codificação Unicode e vigência do XML em integrações corporativas"
+        },
+        {
+          "label": "E",
+          "content_html": "Com relação aos casos de uso, Paula informa que o JSON é geralmente preterido para aplicações web devido ao seu código binário ser maior o que XML.",
+          "is_correct": false,
+          "motivo_erro": "JSON não é um formato binário, mas sim textual (assim como o XML), e longe de ser preterido, é o formato predominante em APIs RESTful e aplicações Web modernas.",
+          "justificativa_correta": "A alternativa correta é a A, pois aponta com precisão a legibilidade humana de JSON e XML e o caráter mais detalhado dos documentos XML.",
+          "assunto_revisao": "Formatos textuais vs binários e uso de JSON em APIs Web"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q33",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q33)",
+      "support_text_html": "",
+      "statement_html": "<p>Analise o código JAVA exibido a seguir.</p><pre><code>public class EV {\n  public static void main(String[] args) {\n    mpR(265.7/3);\n  }\n  public static void mpR(double points) {\n    if (points &gt;= 265.7) {\n      System.out.println(\"A1\");\n    } else if (points &gt;= 132.4) {\n      System.out.println(\"A2\");\n    } else if (points &gt;= 62.1) {\n      System.out.println(\"A3\");\n    } else if (points &gt;= 30.9) {\n      System.out.println(\"A4\");\n    } else {\n      System.out.println(\"A5\");\n    }\n  }\n}</code></pre><p>Ao executar o código, o resultado impresso é</p>",
+      "general_comment_html": "<p>Em Java, a divisão <code>265.7 / 3</code> envolve um operando <code>double</code> (<code>265.7</code>) e um <code>int</code> (<code>3</code>), promovendo o resultado para <code>double</code>, igual a aproximadamente <strong>88,5667</strong>. Na cadeia <code>if / else if / else</code>, o primeiro teste verdadeiro é executado e os demais ramos são ignorados: como <code>88.5667 &gt;= 265.7</code> e <code>88.5667 &gt;= 132.4</code> são falsos, mas <code>88.5667 &gt;= 62.1</code> é verdadeiro, o programa imprime <strong>A3</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Programação Java",
+          "Estruturas Condicionais e Ponto Flutuante"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A1.",
+          "is_correct": false,
+          "motivo_erro": "Para imprimir A1, o parâmetro points precisaria ser maior ou igual a 265.7, mas o valor passado ao método é 265.7/3 (aproximadamente 88.57).",
+          "justificativa_correta": "A alternativa correta é a C: 265.7/3 resulta em aproximadamente 88.57, que falha nos testes >= 265.7 e >= 132.4, mas satisfaz points >= 62.1, imprimindo A3.",
+          "assunto_revisao": "Avaliação de expressões aritméticas e cadeia if/else if em Java"
+        },
+        {
+          "label": "B",
+          "content_html": "A2.",
+          "is_correct": false,
+          "motivo_erro": "Para imprimir A2, points precisaria ser maior ou igual a 132.4 (e menor que 265.7), o que não ocorre com 265.7/3 ≈ 88.57.",
+          "justificativa_correta": "A alternativa correta é a C: 88.57 é inferior a 132.4 e superior a 62.1, entrando no terceiro ramo condicional que imprime A3.",
+          "assunto_revisao": "Divisão em ponto flutuante (double) e fluxo if/else if em Java"
+        },
+        {
+          "label": "C",
+          "content_html": "A3.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A expressão 265.7/3 avalia para aproximadamente 88.5667; as duas primeiras condições (>= 265.7 e >= 132.4) são falsas e a terceira (points >= 62.1) é verdadeira, imprimindo A3 e encerrando a cadeia condicional.",
+          "assunto_revisao": "Estruturas condicionais encadeadas (if / else if / else) em Java"
+        },
+        {
+          "label": "D",
+          "content_html": "A4.",
+          "is_correct": false,
+          "motivo_erro": "Embora 88.57 também seja maior ou igual a 30.9, o ramo else if (points >= 30.9) não é avaliado porque o ramo anterior (points >= 62.1) já foi satisfeito.",
+          "justificativa_correta": "A alternativa correta é a C: na estrutura if/else if, apenas o primeiro ramo cuja condição é verdadeira é executado, resultando na impressão exclusiva de A3.",
+          "assunto_revisao": "Curto-circuito de ramos em if / else if no Java"
+        },
+        {
+          "label": "E",
+          "content_html": "A5.",
+          "is_correct": false,
+          "motivo_erro": "O bloco else (que imprime A5) só seria executado se points fosse estritamente menor que 30.9, o que é falso para 88.57.",
+          "justificativa_correta": "A alternativa correta é a C: como 265.7/3 ≈ 88.57 atende à condição points >= 62.1, o programa imprime A3.",
+          "assunto_revisao": "Bloco else e faixas condicionais em Java"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q34",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q34)",
+      "support_text_html": "",
+      "statement_html": "<p>O Swagger Editor é um editor de código aberto usado para projetar, definir e documentar APIs HTTP segundo a especificação OpenAPI.</p><p>A respeito dos pré-requisitos necessários para o editor ser executado localmente, avalie os itens a seguir.</p><p>I. Git em qualquer versão.<br>II. Node.js em versão 20.3.0. ou superior.<br>III. Npm em versão 9.6.7 ou superior.<br>IV. OAuth em versão 2.0 ou superior.</p><p>São pré-requisitos necessários para que o Swagger Editor seja executado localmente os indicados em</p>",
+      "general_comment_html": "<p>O <strong>Swagger Editor</strong> (especificação OpenAPI) é uma aplicação Web baseada no ecossistema JavaScript/Node.js. De acordo com a documentação oficial de execução local (build/dev) da ferramenta, os pré-requisitos locais são <strong>Git</strong> (qualquer versão para clonar o repositório), <strong>Node.js 20.3.0+</strong> e <strong>npm 9.6.7+</strong>. Já o <strong>OAuth 2.0</strong> é um protocolo de autorização que pode ser especificado dentro de contratos OpenAPI, mas não constitui pré-requisito de software para rodar o editor localmente.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "APIs RESTful e OpenAPI",
+          "Swagger Editor"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Está incompleta porque omite o item II (Node.js 20.3.0 ou superior), runtime indispensável para executar o Swagger Editor localmente.",
+          "justificativa_correta": "A alternativa correta é a C: a execução local do Swagger Editor exige Git (item I), Node.js >= 20.3.0 (item II) e npm >= 9.6.7 (item III), dispensando OAuth 2.0.",
+          "assunto_revisao": "Pré-requisitos de execução local do Swagger Editor (Node.js e npm)"
+        },
+        {
+          "label": "B",
+          "content_html": "II e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui indevidamente o item IV (OAuth 2.0 não é pré-requisito para executar o Swagger Editor) e omite os itens I (Git) e III (npm).",
+          "justificativa_correta": "A alternativa correta é a C: apenas os itens I (Git), II (Node.js 20.3.0+) e III (npm 9.6.7+) são pré-requisitos locais do Swagger Editor.",
+          "assunto_revisao": "Swagger Editor vs esquemas de segurança OpenAPI (OAuth 2.0)"
+        },
+        {
+          "label": "C",
+          "content_html": "I, II e III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Segundo a documentação oficial do Swagger Editor, os pré-requisitos para executá-lo localmente são Git (qualquer versão), Node.js (>= 20.3.0) e npm (>= 9.6.7); OAuth 2.0 não é exigido para rodar a ferramenta.",
+          "assunto_revisao": "OpenAPI e pré-requisitos locais do Swagger Editor"
+        },
+        {
+          "label": "D",
+          "content_html": "I, II e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui erroneamente o item IV (OAuth 2.0 não é dependência de execução local do editor) e exclui o item III (npm 9.6.7+), que é obrigatório para instalar dependências.",
+          "justificativa_correta": "A alternativa correta é a C: os pré-requisitos corretos são I (Git), II (Node.js) e III (npm), sem necessidade de OAuth 2.0.",
+          "assunto_revisao": "Dependências de build do Swagger Editor (Git, Node.js, npm)"
+        },
+        {
+          "label": "E",
+          "content_html": "II, III e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Deixa de fora o item I (Git) e inclui incorretamente o item IV (OAuth 2.0), que é um protocolo de autorização para APIs e não um pré-requisito local do Swagger Editor.",
+          "justificativa_correta": "A alternativa correta é a C: somente Git (I), Node.js >= 20.3.0 (II) e npm >= 9.6.7 (III) compõem os pré-requisitos de execução local.",
+          "assunto_revisao": "Swagger Editor e ecossistema OpenAPI"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q35",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q35)",
+      "support_text_html": "",
+      "statement_html": "<p>Hibernate 7.0 representa um marco significativo na evolução do Hibernate ORM com foco especial na sua nova especificação para repositórios.</p><p>O Hibernate Data Repositories é uma implementação baseado no</p>",
+      "general_comment_html": "<p>No ecossistema Java/Jakarta EE moderno, o <strong>Hibernate ORM 7.0</strong> passou a oferecer suporte à especificação <strong>Jakarta Data</strong> (introduzida no Jakarta EE 11) por meio do <strong>Hibernate Data Repositories</strong>, padronizando a definição de interfaces de repositório (como <code>@Repository</code>, <code>@Find</code>, <code>@Insert</code>, <code>@Update</code> e <code>@Delete</code>) com geração de código em tempo de compilação via <em>annotation processor</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Persistência Java / ORM",
+          "Hibernate 7.0 e Jakarta Data"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Java EE8.",
+          "is_correct": false,
+          "motivo_erro": "Java EE 8 é uma versão legada da plataforma anterior à transição para Jakarta EE e não possui especificação de repositórios de dados usada pelo Hibernate 7.0.",
+          "justificativa_correta": "A alternativa correta é a D: o Hibernate Data Repositories no Hibernate 7.0 implementa a especificação Jakarta Data.",
+          "assunto_revisao": "Evolução de Java EE para Jakarta EE e Jakarta Data"
+        },
+        {
+          "label": "B",
+          "content_html": "JBoss 3.0.",
+          "is_correct": false,
+          "motivo_erro": "JBoss 3.0 é uma versão antiga de servidor de aplicações Java, não uma especificação de repositórios de persistência.",
+          "justificativa_correta": "A alternativa correta é a D: o Hibernate Data Repositories é baseado na especificação Jakarta Data do ecossistema Jakarta EE.",
+          "assunto_revisao": "Hibernate 7.0 e especificação Jakarta Data"
+        },
+        {
+          "label": "C",
+          "content_html": "JQuery Data.",
+          "is_correct": false,
+          "motivo_erro": "jQuery é uma biblioteca JavaScript para manipulação de DOM no front-end e não tem relação alguma com ORM Java ou Hibernate 7.0.",
+          "justificativa_correta": "A alternativa correta é a D: o Hibernate 7.0 baseia o Hibernate Data Repositories na especificação oficial Jakarta Data.",
+          "assunto_revisao": "Ecossistema de persistência Java: Jakarta Persistence e Jakarta Data"
+        },
+        {
+          "label": "D",
+          "content_html": "Jakarta Data.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Hibernate Data Repositories do Hibernate 7.0 implementa a especificação Jakarta Data, que padroniza repositórios de acesso a dados no ecossistema Jakarta EE.",
+          "assunto_revisao": "Hibernate 7.0 e Jakarta Data Repositories"
+        },
+        {
+          "label": "E",
+          "content_html": "Jakarta API 2.0.",
+          "is_correct": false,
+          "motivo_erro": "Não existe especificação chamada 'Jakarta API 2.0' para repositórios de dados; o nome oficial da especificação implementada pelo Hibernate 7.0 é Jakarta Data.",
+          "justificativa_correta": "A alternativa correta é a D: a especificação padronizada pelo Eclipse/Jakarta EE para repositórios e implementada no Hibernate 7.0 é o Jakarta Data.",
+          "assunto_revisao": "Especificações Jakarta EE (Jakarta Data vs nomes fictícios)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q36",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q36)",
+      "support_text_html": "",
+      "statement_html": "<p>Um modelo de índice é uma maneira de informar ao Elasticsearch como configurar um índice quando ele for criado.</p><p>Os tipos de modelos de índice disponíveis no Elasticsearch são</p>",
+      "general_comment_html": "<p>No <strong>Elasticsearch</strong>, um <em>template</em> define configurações (<em>settings</em>), mapeamentos (<em>mappings</em>) e apelidos (<em>aliases</em>) aplicados automaticamente na criação de novos índices. A ferramenta disponibiliza dois tipos oficiais de modelos de índice: <strong>index templates</strong> (<code>index</code>, que efetivamente correspondem a padrões de nomes de índices e são aplicados na criação) e <strong>component templates</strong> (<code>component</code>, blocos reutilizáveis de configuração combinados dentro de um ou mais <em>index templates</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Busca e Indexação (Elastic Stack)",
+          "Elasticsearch — Modelos de Índice"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "file e directory.",
+          "is_correct": false,
+          "motivo_erro": "Os termos 'file' e 'directory' pertencem a sistemas de arquivos do sistema operacional, não aos tipos de modelos de índice do Elasticsearch.",
+          "justificativa_correta": "A alternativa correta é a B: no Elasticsearch existem dois tipos de modelos de índice, os modelos index (index templates) e component (component templates).",
+          "assunto_revisao": "Modelos de índice no Elasticsearch (index e component templates)"
+        },
+        {
+          "label": "B",
+          "content_html": "index e component.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Elasticsearch oferece dois tipos de templates: index templates (aplicados diretamente aos novos índices conforme padrões de nome) e component templates (blocos reutilizáveis que compõem os index templates).",
+          "assunto_revisao": "Elasticsearch: index templates e component templates"
+        },
+        {
+          "label": "C",
+          "content_html": "log, metric e profiler.",
+          "is_correct": false,
+          "motivo_erro": "Logs, métricas e perfis (profiler) são sinais de observabilidade ingeridos na Elastic Stack, e não os tipos de modelos de índice do Elasticsearch.",
+          "justificativa_correta": "A alternativa correta é a B: os tipos oficiais de modelos de índice do Elasticsearch são index e component.",
+          "assunto_revisao": "Diferença entre sinais de observabilidade e index templates no Elasticsearch"
+        },
+        {
+          "label": "D",
+          "content_html": "file, volume e dataset.",
+          "is_correct": false,
+          "motivo_erro": "'File', 'volume' e 'dataset' remetem a armazenamento em sistemas/contêineres ou ciência de dados, não correspondendo à taxonomia de templates do Elasticsearch.",
+          "justificativa_correta": "A alternativa correta é a B: o Elasticsearch estrutura seus modelos em index templates e component templates.",
+          "assunto_revisao": "Configuração e templates de índices no Elasticsearch"
+        },
+        {
+          "label": "E",
+          "content_html": "blob, hash e collection.",
+          "is_correct": false,
+          "motivo_erro": "'Blob', 'hash' e 'collection' referem-se a estruturas de dados ou outros bancos NoSQL (como MongoDB/Redis), não aos tipos de modelos de índice do Elasticsearch.",
+          "justificativa_correta": "A alternativa correta é a B: os dois tipos de modelos de índice disponíveis no Elasticsearch são index e component.",
+          "assunto_revisao": "Conceitos básicos de índices e templates no Elasticsearch"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q39",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q39)",
+      "support_text_html": "",
+      "statement_html": "<p>JUnit 5 é um framework de testes unitários para códigos Java. Ele possui uma arquitetura modular e três subprojetos principais.</p><p>O subprojeto que fornece uma engine para executar testes baseados em JUnit 3 e JUnit 4 se chama</p>",
+      "general_comment_html": "<p>A arquitetura do <strong>JUnit 5</strong> é composta por exatamente três subprojetos: <strong>JUnit 5 = JUnit Platform + JUnit Jupiter + JUnit Vintage</strong>. A <strong>Platform</strong> fornece a base e a API <code>TestEngine</code> para disparar testes na JVM; o <strong>Jupiter</strong> traz o novo modelo de programação e extensões do JUnit 5; e o <strong>Vintage</strong> fornece a <code>TestEngine</code> que garante compatibilidade retroativa para executar testes escritos em JUnit 3 e JUnit 4.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Testes Automatizados em Java",
+          "Arquitetura Modular do JUnit 5"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "builder.",
+          "is_correct": false,
+          "motivo_erro": "'Builder' não é um subprojeto do JUnit 5; trata-se de um termo genérico associado a padrão de projeto criacional ou ferramentas de build.",
+          "justificativa_correta": "A alternativa correta é a D: JUnit Vintage é o subprojeto responsável por fornecer a engine de execução para testes legados escritos em JUnit 3 e JUnit 4.",
+          "assunto_revisao": "Os três subprojetos do JUnit 5 (Platform, Jupiter e Vintage)"
+        },
+        {
+          "label": "B",
+          "content_html": "fashion.",
+          "is_correct": false,
+          "motivo_erro": "'Fashion' não existe na arquitetura do JUnit 5, sendo um distrator puramente lexical em contraposição ao termo 'vintage'.",
+          "justificativa_correta": "A alternativa correta é a D: o subprojeto do JUnit 5 que executa testes legados de JUnit 3 e JUnit 4 chama-se JUnit Vintage.",
+          "assunto_revisao": "Arquitetura modular do JUnit 5"
+        },
+        {
+          "label": "C",
+          "content_html": "jupiter.",
+          "is_correct": false,
+          "motivo_erro": "JUnit Jupiter é o subprojeto que define o novo modelo de programação e extensão do próprio JUnit 5, e não a engine para rodar testes legados de JUnit 3 e 4.",
+          "justificativa_correta": "A alternativa correta é a D: enquanto Jupiter executa testes novos do JUnit 5, o JUnit Vintage fornece a engine para executar testes baseados em JUnit 3 e JUnit 4.",
+          "assunto_revisao": "Diferença entre JUnit Jupiter e JUnit Vintage"
+        },
+        {
+          "label": "D",
+          "content_html": "vintage",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O JUnit Vintage é o subprojeto oficial do JUnit 5 que fornece uma TestEngine para executar testes legados baseados em JUnit 3 e JUnit 4 sobre a JUnit Platform.",
+          "assunto_revisao": "JUnit 5: JUnit Platform, JUnit Jupiter e JUnit Vintage"
+        },
+        {
+          "label": "E",
+          "content_html": "tester.",
+          "is_correct": false,
+          "motivo_erro": "'Tester' não corresponde a nenhum dos três subprojetos oficiais da arquitetura do JUnit 5 (Platform, Jupiter e Vintage).",
+          "justificativa_correta": "A alternativa correta é a D: o subprojeto responsável pela compatibilidade com testes JUnit 3 e JUnit 4 é o JUnit Vintage.",
+          "assunto_revisao": "Subprojetos e TestEngine do JUnit 5"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q45",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q45)",
+      "support_text_html": "",
+      "statement_html": "<p>Um banco de dados de uma loja de ferramentas será criado utilizando comandos de SQL (Structured Query Language), conforme a seguir.</p><pre><code>&lt;1&gt; CREATE TABLE ferramentas (id INTEGER PRIMARY KEY, nome TEXT, estoque INTEGER, valor FLOAT);\n&lt;2&gt; INSERT INTO ferramentas VALUES(1, 'Martelo', 40, 7.5);\n&lt;3&gt; INSERT INTO ferramentas VALUES(2, 'Chave de fenda', 100, 5.2);\n&lt;4&gt; INSERT INTO ferramentas VALUES(3, 'Tesoura', 230, 6.3);\n&lt;5&gt; INSERT INTO ferramentas VALUES(4, 'Furadeira', 145, 120.8);\n&lt;6&gt; INSERT INTO ferramentas VALUES(5, 'Lixa', 156, 3.7);\n&lt;7&gt; INSERT INTO ferramentas VALUES(6, 'Alicate', 581, 4.5);</code></pre><p>Após a execução dos comandos acima (linhas de &lt;1&gt; a &lt;7&gt;), nessa ordem, foram executados os comandos abaixo, nessa ordem:</p><pre><code>&lt;8&gt; SELECT * FROM ferramentas ORDER BY nome;\n&lt;9&gt; DELETE FROM ferramentas WHERE valor &gt; 100 ;\n&lt;10&gt; SELECT SUM(estoque) FROM ferramentas WHERE valor &gt; 5;</code></pre><p>O número retornado pelo comando na linha &lt;10&gt; é</p>",
+      "general_comment_html": "<p>Para resolver consultas SQL sequenciais, acompanha-se o estado da tabela passo a passo: as linhas &lt;2&gt; a &lt;7&gt; inserem 6 produtos; a linha &lt;8&gt; é um <code>SELECT</code> (somente leitura, não altera a tabela); a linha &lt;9&gt; (<code>DELETE ... WHERE valor &gt; 100</code>) remove apenas a <strong>Furadeira</strong> (valor 120.8, estoque 145). Por fim, a linha &lt;10&gt; soma o estoque dos itens restantes com <code>valor &gt; 5</code>: Martelo (40, valor 7.5), Chave de fenda (100, valor 5.2) e Tesoura (230, valor 6.3), totalizando <strong>40 + 100 + 230 = 370</strong> (Lixa e Alicate têm valor inferior a 5).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Relacional e SQL",
+          "DML (INSERT, DELETE) e Agregação (SUM)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "370.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Após o DELETE remover Furadeira (valor 120.8 > 100), os registros restantes com valor > 5 são Martelo (40), Chave de fenda (100) e Tesoura (230), cuja soma de estoque é 40 + 100 + 230 = 370.",
+          "assunto_revisao": "Execução sequencial de INSERT, DELETE e SELECT SUM com WHERE em SQL"
+        },
+        {
+          "label": "B",
+          "content_html": "581.",
+          "is_correct": false,
+          "motivo_erro": "581 corresponde apenas ao estoque do item Alicate, cujo valor é 4.5 (menor que 5), portanto nem sequer entra no filtro WHERE valor > 5.",
+          "justificativa_correta": "A alternativa correta é a A: somando apenas os registros não removidos com valor > 5 (Martelo 40 + Chave de fenda 100 + Tesoura 230), obtém-se 370.",
+          "assunto_revisao": "Filtragem de linhas com cláusula WHERE e função SUM em SQL"
+        },
+        {
+          "label": "C",
+          "content_html": "737.",
+          "is_correct": false,
+          "motivo_erro": "737 é a soma dos estoques de Lixa (156) e Alicate (581), que possuem valores 3.7 e 4.5 — ou seja, corresponde ao filtro invertido (valor <= 5).",
+          "justificativa_correta": "A alternativa correta é a A: a cláusula pede valor > 5 (Martelo 40 + Chave de fenda 100 + Tesoura 230 = 370), após a exclusão da Furadeira.",
+          "assunto_revisao": "Operadores relacionais na cláusula WHERE em SQL"
+        },
+        {
+          "label": "D",
+          "content_html": "1107.",
+          "is_correct": false,
+          "motivo_erro": "1107 é a soma do estoque de todos os 5 itens restantes após o DELETE (40 + 100 + 230 + 156 + 581), ignorando o filtro WHERE valor > 5 da linha <10>.",
+          "justificativa_correta": "A alternativa correta é a A: aplicando tanto o DELETE (valor > 100) quanto o filtro WHERE valor > 5, a soma correta é 40 + 100 + 230 = 370.",
+          "assunto_revisao": "Combinação de DELETE prévio com filtro WHERE em agregações SQL"
+        },
+        {
+          "label": "E",
+          "content_html": "1252.",
+          "is_correct": false,
+          "motivo_erro": "1252 é a soma total do estoque de todos os 6 itens inicialmente inseridos (incluindo Furadeira, Lixa e Alicate), desconsiderando tanto o DELETE quanto o WHERE.",
+          "justificativa_correta": "A alternativa correta é a A: o DELETE exclui a Furadeira (145) e o WHERE valor > 5 exclui Lixa (156) e Alicate (581), restando 40 + 100 + 230 = 370.",
+          "assunto_revisao": "Efeito persistente do comando DELETE antes de consultas SELECT"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q46",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q46)",
+      "support_text_html": "",
+      "statement_html": "<p>Durante a instalação de um SGBD, o administrador de dados decidiu aplicar princípios de normalização.</p><p>Assinale a opção que indica a finalidade de adotar tais princípios.</p>",
+      "general_comment_html": "<p>A <strong>normalização</strong> em bancos de dados relacionais (1FN, 2FN, 3FN, FNBC etc.) é o processo formal de decomposição de relações visando <strong>eliminar redundâncias desnecessárias</strong> e evitar <strong>anomalias de inserção, atualização e exclusão</strong>, preservando a integridade dos dados e facilitando a manutenção evolutiva do esquema.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Relacional",
+          "Normalização de Dados"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Automatizar a criação de índices em todas as colunas, aumentando a velocidade das consultas.",
+          "is_correct": false,
+          "motivo_erro": "Normalização trata do projeto lógico de tabelas e dependências funcionais; não cria índices automaticamente em todas as colunas (o que inclusive degradaria operações de escrita).",
+          "justificativa_correta": "A alternativa correta é a B: a finalidade precípua da normalização é reduzir redundâncias e anomalias, otimizando a integridade e a manutenção do banco.",
+          "assunto_revisao": "Objetivo da normalização vs indexação física em SGBDs"
+        },
+        {
+          "label": "B",
+          "content_html": "Reduzir redundâncias, otimizando a manutenção do banco de dados.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A normalização organiza tabelas e atributos conforme dependências funcionais para reduzir redundâncias, prevenir anomalias de inserção/alteração/exclusão e otimizar a manutenção do banco de dados.",
+          "assunto_revisao": "Normalização de bancos de dados relacionais (1FN, 2FN, 3FN)"
+        },
+        {
+          "label": "C",
+          "content_html": "Garantir alocação dinâmica de memória no servidor, acelerando o acesso aos dados.",
+          "is_correct": false,
+          "motivo_erro": "A alocação dinâmica de memória (buffer pool, cache) é responsabilidade da arquitetura física e de gerenciamento de memória do SGBD, não dos princípios de normalização lógica.",
+          "justificativa_correta": "A alternativa correta é a B: normalizar consiste em estruturar logicamente as tabelas para eliminar redundâncias e facilitar a manutenção íntegra dos dados.",
+          "assunto_revisao": "Modelagem lógica (normalização) vs arquitetura física do SGBD"
+        },
+        {
+          "label": "D",
+          "content_html": "Otimizar a estrutura, reduzindo a frequência de backups incrementais.",
+          "is_correct": false,
+          "motivo_erro": "A política e a frequência de backups incrementais dependem dos requisitos de RPO/RTO e governança de continuidade, não sendo o propósito da normalização de dados.",
+          "justificativa_correta": "A alternativa correta é a B: o propósito da normalização é reduzir redundâncias de dados e evitar anomalias, tornando a manutenção do banco mais consistente.",
+          "assunto_revisao": "Normalização relacional vs estratégias de backup e recuperação"
+        },
+        {
+          "label": "E",
+          "content_html": "Armazenar todas as chaves estrangeiras em uma única tabela, simplificando as relações entre as tabelas.",
+          "is_correct": false,
+          "motivo_erro": "A normalização não concentra todas as chaves estrangeiras em uma única tabela; ao contrário, distribui atributos em tabelas coesas ligadas por chaves estrangeiras nos respectivos relacionamentos.",
+          "justificativa_correta": "A alternativa correta é a B: normalizar visa decompor relações para reduzir redundâncias e anomalias, otimizando a manutenção do banco de dados.",
+          "assunto_revisao": "Chaves estrangeiras e decomposição em formas normais"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q46",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q46)",
+      "support_text_html": "",
+      "statement_html": "<p>O banco de dados H2 é uma ferramenta muito útil para desenvolvedores Java. Ele foi projetado para ser leve e pode ser incorporado diretamente em aplicativos Java.</p><p>Com relação aos modos de conexão do H2, analise as afirmativas a seguir.</p><p>I. No modo incorporado (embedded), um aplicativo abre um banco de dados dentro da mesma máquina virtual Java (JVM) usando JDBC. Este é o modo de conexão mais rápido e fácil. A desvantagem é que um banco de dados só pode ser aberto em uma máquina virtual por vez. Não há limite para o número de bancos de dados abertos simultaneamente ou para o número de conexões abertas.</p><p>II. O modo misto (mixed) é uma combinação dos modos incorporado e servidor. O primeiro aplicativo que se conecta ao banco usando o modo incorporado, mas também inicia um servidor para que outros aplicativos (executados em diferentes processos ou JVM) possam acessar simultaneamente os mesmos dados. As conexões locais são tão rápidas quanto se o banco fosse usado apenas no modo incorporado, mas as conexões remotas são um pouco mais lentas.</p><p>III. O modo em memória (in memory) é uma especialização do modo incorporado exclusivo para aplicações que usam o H2 em exclusivamente em memória. Todos os clientes que desejam se conectar (não importa se é uma conexão local ou remota) utilizam a mesmo URL do banco de dados. Além do desempenho a vantagem é o mecanismo de persistência de dados baseada em logs de transações.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>H2 Database</strong> (muito empregado em testes automatizados e prototipação em projetos Java/Spring Boot como os da PDPJ-Br) suporta três modos principais de conexão: <strong>embedded</strong> (incorporado na mesma JVM, mais rápido, mas exclusivo de uma JVM por vez), <strong>server</strong> (remoto via TCP/SSL) e <strong>mixed</strong> (primeiro processo abre em modo incorporado e inicia automaticamente um servidor para outros processos). Já o modo <strong>in-memory</strong> mantém os dados exclusivamente na RAM <strong>sem persistência em disco</strong> (perdendo os dados ao encerrar o banco/JVM) e não usa a mesma URL para acessos locais e remotos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados em Java",
+          "Modos de Conexão do Banco H2"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Está incompleta porque exclui a afirmativa II, que descreve corretamente o funcionamento híbrido e as características de desempenho do modo misto (mixed) do H2.",
+          "justificativa_correta": "A alternativa correta é a B: tanto a afirmativa I (modo incorporado) quanto a II (modo misto) estão corretas; apenas a III erra ao atribuir persistência em log ao modo in-memory.",
+          "assunto_revisao": "Modos de conexão do H2: embedded, server e mixed"
+        },
+        {
+          "label": "B",
+          "content_html": "I e II, apenas",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As afirmativas I e II reproduzem fielmente a documentação oficial do H2 sobre os modos embedded e mixed; a III é falsa porque o modo in-memory não oferece persistência em disco baseada em logs de transações e difere na URL para conexões remotas.",
+          "assunto_revisao": "Banco de dados H2: modos embedded, mixed e in-memory"
+        },
+        {
+          "label": "C",
+          "content_html": "II e III, apenas",
+          "is_correct": false,
+          "motivo_erro": "Omite a afirmativa I (correta) e valida incorretamente a III, já que bancos H2 em memória são voláteis e não persistem dados em disco via logs de transações.",
+          "justificativa_correta": "A alternativa correta é a B: somente as afirmativas I e II estão corretas quanto aos modos de operação do H2.",
+          "assunto_revisao": "Volatilidade do modo in-memory no banco de dados H2"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III, apenas",
+          "is_correct": false,
+          "motivo_erro": "Omite a afirmativa II (correta) e aceita como verdadeira a III, que erra ao afirmar que o modo in-memory possui persistência de dados por logs de transações e mesma URL para acesso local e remoto.",
+          "justificativa_correta": "A alternativa correta é a B: apenas as afirmativas I e II descrevem corretamente os modos de conexão do H2.",
+          "assunto_revisao": "H2 Database: modo mixed vs modo in-memory"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II e III.",
+          "is_correct": false,
+          "motivo_erro": "Considera correta a afirmativa III, mas o modo in-memory do H2 caracteriza-se justamente pela ausência de persistência em disco (os dados são perdidos ao fechar a JVM/banco).",
+          "justificativa_correta": "A alternativa correta é a B: apenas I e II estão corretas, sendo falsa a III por atribuir persistência ao modo exclusivamente em memória.",
+          "assunto_revisao": "Características e limitações do modo in-memory do H2"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q47",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q47)",
+      "support_text_html": "",
+      "statement_html": "<p>O Sistema Gerenciador de Bancos de Dados (SGBD) Oracle 21c oferece diversos tipos de índices. Índices são estruturas opcionais, associadas a uma tabela ou cluster de tabelas que podem acelerar o acesso aos dados.</p><p>Com relação aos índices desse SGBD, analise as afirmativas a seguir.</p><p>I. Índices podem ser exclusivos ou não exclusivos. Índices exclusivos garantem que nenhuma das duas linhas de uma tabela tenha valores duplicados na coluna ou mais colunas-chave. Já Índices não exclusivos permitem valores duplicados na coluna ou nas colunas indexadas.</p><p>II. Índices de árvores B são o tipo de índice padrão do Oracle. Esse tipo possui diversos subtipos, por exemplo, índices de chave inversa, índices descendentes e índices de junção de clusteres de tabelas.</p><p>III. Existem índices que não usam estruturas de árvore B, por exemplo, índices de junção de bitmap e bitmap, índices baseados em funções e índices de domínio de aplicação.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>No <strong>Oracle Database 21c</strong>, índices são estruturas opcionais que aceleram o acesso a tabelas ou clusters e podem ser <strong>exclusivos</strong> (<em>unique</em>, impedindo duplicatas na chave) ou <strong>não exclusivos</strong> (item I correto). O índice padrão é o de <strong>árvore B (B-tree)</strong>, cujos subtipos oficiais incluem tabelas organizadas por índice (IOT), chave inversa, descendentes e <em>B-tree cluster indexes</em> — e <strong>não</strong> 'índices de junção de clusteres de tabelas' (erro do item II, que mistura <em>cluster index</em> com <em>join index</em>). Fora da estrutura B-tree tradicional, o Oracle oferece índices de <em>bitmap</em>, <em>bitmap join</em>, baseados em funções e de domínio de aplicação (item III correto conforme o gabarito oficial).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Relacional (Oracle 21c)",
+          "Tipos de Índices"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Está incompleta porque deixa de incluir a afirmativa III, considerada correta pela banca ao listar tipos especiais/não B-tree como bitmap, bitmap join e índices de domínio de aplicação.",
+          "justificativa_correta": "A alternativa correta é a E: estão corretas as afirmativas I e III, estando incorreta a II por citar 'índices de junção de clusteres de tabelas' como subtipo de B-tree.",
+          "assunto_revisao": "Classificação de índices no Oracle 21c"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Aponta apenas a afirmativa II, que é justamente a incorreta ao misturar índice de cluster com índice de junção ('índices de junção de clusteres de tabelas'), além de omitir I e III.",
+          "justificativa_correta": "A alternativa correta é a E: as afirmativas corretas são I (índices exclusivos e não exclusivos) e III (bitmap, bitmap join, baseados em função e domínio de aplicação).",
+          "assunto_revisao": "Subtipos de índices B-tree no Oracle Database"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Está incompleta por excluir a afirmativa I, que define com exatidão a diferença entre índices exclusivos (sem duplicatas) e não exclusivos (permitem duplicatas).",
+          "justificativa_correta": "A alternativa correta é a E: tanto a afirmativa I quanto a III estão corretas segundo a documentação e o gabarito oficial da prova.",
+          "assunto_revisao": "Índices exclusivos vs não exclusivos no Oracle 21c"
+        },
+        {
+          "label": "D",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui a afirmativa II (incorreta pela referência imprópria a 'índices de junção de clusteres de tabelas') e exclui a afirmativa III (correta).",
+          "justificativa_correta": "A alternativa correta é a E: apenas as afirmativas I e III estão corretas para os tipos de índices do Oracle 21c.",
+          "assunto_revisao": "Índices B-tree, Bitmap e Domain Indexes no Oracle 21c"
+        },
+        {
+          "label": "E",
+          "content_html": "I e III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A afirmativa I diferencia corretamente índices exclusivos e não exclusivos, e a III enumera corretamente os demais tipos de índices do Oracle 21c, enquanto a II erra ao citar 'índices de junção de clusteres de tabelas' como subtipo B-tree.",
+          "assunto_revisao": "Tipos de índices no Oracle 21c (Unique, B-tree, Bitmap e Domain)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q51",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>A RFC 6749 define a estrutura do protocolo OAuth 2.0.</p><p>Os dois tipos de clientes desse protocolo são conhecidos como clientes</p>",
+      "general_comment_html": "<p>A <strong>RFC 6749</strong> (especificação do <em>OAuth 2.0 Authorization Framework</em>, base do SSO/Keycloak adotado na arquitetura PDPJ-Br) classifica os clientes em exatamente dois tipos, de acordo com sua capacidade de autenticar-se de forma segura e manter a confidencialidade de suas credenciais (<em>client secret</em>): <strong>clientes confidenciais</strong> (ex.: aplicações back-end em servidores seguros) e <strong>clientes públicos</strong> (ex.: SPAs no navegador e aplicativos móveis nativos, onde não é possível guardar segredos de forma inviolável).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Segurança de APIs e Autenticação",
+          "OAuth 2.0 (RFC 6749)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "agent-based e tokenless.",
+          "is_correct": false,
+          "motivo_erro": "'Agent-based' e 'tokenless' não são classificações de clientes previstas na RFC 6749; o OAuth 2.0 baseia-se em emissão de tokens e divide clientes pela capacidade de guardar segredos.",
+          "justificativa_correta": "A alternativa correta é a C: a Seção 2.1 da RFC 6749 define exatamente dois tipos de clientes no OAuth 2.0: confidencial (confidential) e público (public).",
+          "assunto_revisao": "Tipos de clientes no OAuth 2.0 segundo a RFC 6749"
+        },
+        {
+          "label": "B",
+          "content_html": "aberto e criptografado.",
+          "is_correct": false,
+          "motivo_erro": "'Aberto' e 'criptografado' não constituem a terminologia oficial da RFC 6749 para categorizar clientes OAuth 2.0.",
+          "justificativa_correta": "A alternativa correta é a C: a RFC 6749 classifica os clientes OAuth 2.0 em confidenciais e públicos conforme a capacidade de manter a confidencialidade das credenciais.",
+          "assunto_revisao": "RFC 6749 — Clientes confidenciais vs públicos no OAuth 2.0"
+        },
+        {
+          "label": "C",
+          "content_html": "confidencial e público.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Seção 2.1 da RFC 6749 define os dois tipos de clientes do OAuth 2.0 como confidencial (capaz de manter a confidencialidade de suas credenciais) e público (incapaz de mantê-las seguras, como apps mobile e SPAs).",
+          "assunto_revisao": "OAuth 2.0 (RFC 6749): clientes confidenciais e públicos"
+        },
+        {
+          "label": "D",
+          "content_html": "fechado e seguro.",
+          "is_correct": false,
+          "motivo_erro": "'Fechado' e 'seguro' são termos genéricos inexistentes na taxonomia formal de clientes da RFC 6749.",
+          "justificativa_correta": "A alternativa correta é a C: a classificação oficial da RFC 6749 para clientes OAuth 2.0 é confidencial e público.",
+          "assunto_revisao": "Arquitetura e papéis do protocolo OAuth 2.0"
+        },
+        {
+          "label": "E",
+          "content_html": "tsl e ssl.",
+          "is_correct": false,
+          "motivo_erro": "TLS (grafado como 'tsl' na alternativa) e SSL são protocolos criptográficos da camada de transporte para proteger comunicações em rede, não tipos de clientes OAuth 2.0.",
+          "justificativa_correta": "A alternativa correta é a C: enquanto TLS protege o transporte dos tokens, os tipos de clientes definidos pela RFC 6749 são confidencial e público.",
+          "assunto_revisao": "Diferença entre protocolos de transporte (TLS/SSL) e clientes OAuth 2.0"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q52",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q52)",
+      "support_text_html": "",
+      "statement_html": "<p>Carlos necessita instalar o Grafana (versão 11.6) em um servidor de um tribunal para criar dashboards interativos e monitorar métricas de sistemas, aplicações e infraestruturas em tempo real.</p><p>Com relação aos requisitos mínimos de hardware e software para que uma instalação seja bem-sucedida, analise as afirmativas a seguir.</p><p>I. A instalação do Grafana é suportada pelos fabricantes dos seguintes sistemas operacionais: Debian ou Ubuntu, RHEL ou Fedora, SUSE ou openSUSE, Mac OS e Windows.</p><p>II. A recomendação mínima de hardware é de pelo menos 1.204 MB de memória RAM e CPU com nó mínimo 2 núcleos.</p><p>III. O Grafana requer um sistema gerenciador de banco de dados (SGBD) para armazenar os dados de configuração, de usuários e seus dashboards; ele suporta os seguintes SGBDs: SQLite 3, MySQL 8.0 ou superior e PostgreSQL 12 ou superior.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>Grafana</strong> é a principal plataforma open-source de visualização de métricas, logs e dashboards em tempo real. Segundo a documentação oficial do Grafana 11.x, ele suporta oficialmente sistemas <strong>Debian/Ubuntu, RHEL/Fedora, SUSE/openSUSE, macOS e Windows</strong> (item I correto) e utiliza um banco relacional interno para armazenar usuários, configurações e dashboards — suportando <strong>SQLite 3, MySQL 8.0+ e PostgreSQL 12+</strong> (item III correto). O erro está no item II: o requisito mínimo oficial de hardware é bem menor (<strong>512 MB de RAM e 1 CPU</strong>, e não 1.204 MB e 2 núcleos).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Observabilidade e Monitoramento",
+          "Grafana — Requisitos de Instalação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Está incompleta porque exclui o item III, que lista corretamente os SGBDs suportados pelo Grafana 11.6 (SQLite 3, MySQL 8.0+ e PostgreSQL 12+).",
+          "justificativa_correta": "A alternativa correta é a D: os itens I (sistemas operacionais suportados) e III (SGBDs suportados) estão corretos; apenas o II erra os requisitos mínimos de hardware.",
+          "assunto_revisao": "Requisitos de software e SGBDs suportados pelo Grafana"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Valida justamente o único item incorreto (II): a documentação oficial do Grafana especifica mínimo de 512 MB de RAM e 1 núcleo de CPU, e não 1.204 MB e 2 núcleos.",
+          "justificativa_correta": "A alternativa correta é a D: estão corretas as afirmativas I e III, enquanto a II apresenta valores incorretos de hardware mínimo.",
+          "assunto_revisao": "Requisitos mínimos de hardware do Grafana"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Está incompleta por desconsiderar o item I, que relaciona corretamente as famílias de sistemas operacionais oficialmente suportadas pelo Grafana.",
+          "justificativa_correta": "A alternativa correta é a D: tanto o item I quanto o item III estão em conformidade com a documentação oficial do Grafana 11.6.",
+          "assunto_revisao": "Sistemas operacionais suportados pelo Grafana"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Grafana 11.6 suporta Debian/Ubuntu, RHEL/Fedora, SUSE/openSUSE, macOS e Windows (I) e persiste metadados em SQLite 3, MySQL 8.0+ ou PostgreSQL 12+ (III); o item II erra os valores mínimos de RAM e CPU.",
+          "assunto_revisao": "Instalação e requisitos oficiais do Grafana 11.x"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Omite o item I (correto) e valida erroneamente o item II, cujos valores mínimos de hardware (1.204 MB de RAM e 2 núcleos) divergem da documentação oficial do Grafana (512 MB e 1 CPU).",
+          "justificativa_correta": "A alternativa correta é a D: os itens corretos são I e III, pois o item II exagera os requisitos mínimos de memória e processador.",
+          "assunto_revisao": "Grafana: hardware mínimo vs sistemas e bancos suportados"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q35",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q35)",
+      "support_text_html": "",
+      "statement_html": "<p>Analise o código a seguir, que descreve a entidade Departamento:</p><p>Assinale a opção que apresenta as anotações JPA 2.0 que devem ser incluídas na linha 11 para que a JPA utilize o método <code>getNome()</code> como mapeamento para a coluna <code>nome</code> da tabela <code>departamentos</code> nas operações de persistência.</p>",
+      "general_comment_html": "<p>Na especificação <strong>JPA 2.0</strong> (<code>javax.persistence</code>), o nome da coluna mapeada na tabela relacional é definido pelo atributo <code>name</code> da anotação <code>@Column(name=\"nome\")</code>. Para instruir o provedor JPA a utilizar os métodos acessores JavaBeans (como <code>getNome()</code> e <code>setNome()</code>) em vez de acessar diretamente os atributos privados da classe, utiliza-se <code>@Access(AccessType.PROPERTY)</code> (diferentemente de <code>AccessType.FIELD</code>, que faz acesso direto aos campos).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Persistência Java / JPA 2.0",
+          "Anotações @Column e @Access"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "@Column(name=\"nome\") @Access(AccessType.PROPERTY)",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Em JPA 2.0, @Column(name=\"nome\") vincula o mapeamento à coluna 'nome' da tabela e @Access(AccessType.PROPERTY) define que a persistência utilizará os métodos getters/setters (getNome()).",
+          "assunto_revisao": "JPA 2.0: @Column e estratégias @Access (PROPERTY vs FIELD)"
+        },
+        {
+          "label": "B",
+          "content_html": "@Basic(field=\"nome\") @Access(AccessType.PROPERTY)",
+          "is_correct": false,
+          "motivo_erro": "A anotação @Basic em JPA 2.0 não possui atributo 'field' (aceita apenas 'fetch' e 'optional'); o mapeamento explícito do nome da coluna é feito com @Column(name=...).",
+          "justificativa_correta": "A alternativa correta é a A: @Column(name=\"nome\") mapeia o nome da coluna e @Access(AccessType.PROPERTY) indica acesso via método getNome().",
+          "assunto_revisao": "Diferença entre @Column e @Basic na especificação JPA 2.0"
+        },
+        {
+          "label": "C",
+          "content_html": "@Basic(field=\"nome\") @Access(AccessType.FIELD)",
+          "is_correct": false,
+          "motivo_erro": "Contém dois erros: @Basic não possui atributo 'field' para nomear colunas e AccessType.FIELD configura acesso direto ao atributo da classe, ignorando o método getNome().",
+          "justificativa_correta": "A alternativa correta é a A: para mapear a coluna 'nome' usando o método getNome(), empregam-se @Column(name=\"nome\") e @Access(AccessType.PROPERTY).",
+          "assunto_revisao": "Atributos válidos de @Basic e AccessType em JPA 2.0"
+        },
+        {
+          "label": "D",
+          "content_html": "@Column(name=\"nome\") @Access(AccessType.FIELD)",
+          "is_correct": false,
+          "motivo_erro": "Embora @Column(name=\"nome\") esteja correto, @Access(AccessType.FIELD) instrui a JPA a ler/gravar diretamente no campo (atributo) da entidade, e não pelo método getNome().",
+          "justificativa_correta": "A alternativa correta é a A: o acesso por meio do método getNome() exige @Access(AccessType.PROPERTY) combinado a @Column(name=\"nome\").",
+          "assunto_revisao": "AccessType.PROPERTY vs AccessType.FIELD em JPA 2.0"
+        },
+        {
+          "label": "E",
+          "content_html": "@Column(field=\"nome\") @Access(AccessType.FIELD)",
+          "is_correct": false,
+          "motivo_erro": "A anotação @Column não possui atributo 'field' (o correto é 'name') e AccessType.FIELD acessa diretamente o campo da classe em vez do método getNome().",
+          "justificativa_correta": "A alternativa correta é a A: a sintaxe válida em JPA 2.0 para esse mapeamento via getter é @Column(name=\"nome\") @Access(AccessType.PROPERTY).",
+          "assunto_revisao": "Sintaxe das anotações @Column e @Access em JPA 2.0"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q37",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q37)",
+      "support_text_html": "",
+      "statement_html": "<p>No SQL padrão, os comandos para incluir, alterar e remover dados presentes nas linhas de uma tabela relacional são, na ordem,</p>",
+      "general_comment_html": "<p>Na linguagem <strong>SQL padrão</strong>, os comandos da <strong>DML</strong> (<em>Data Manipulation Language</em>) responsáveis pelas operações básicas de escrita sobre linhas (tuplas) de tabelas relacionais são: <code>INSERT</code> (incluir novas linhas), <code>UPDATE</code> (alterar dados de linhas existentes) e <code>DELETE</code> (remover linhas). Já comandos como <code>ALTER</code> pertencem à DDL (alteração da estrutura da tabela) e <code>SELECT</code> realiza consultas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Relacional e SQL",
+          "Comandos DML (INSERT, UPDATE, DELETE)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "ENTER, SUBSTITUTE, TRUNCATE.",
+          "is_correct": false,
+          "motivo_erro": "ENTER e SUBSTITUTE não são comandos do SQL padrão; além disso, TRUNCATE é um comando DDL que esvazia toda a tabela de uma vez, e não o comando DML padrão para remover linhas selecionadas.",
+          "justificativa_correta": "A alternativa correta é a D: no SQL padrão, inclusão, alteração e remoção de linhas são executadas respectivamente por INSERT, UPDATE e DELETE.",
+          "assunto_revisao": "Comandos DML do SQL padrão vs TRUNCATE (DDL)"
+        },
+        {
+          "label": "B",
+          "content_html": "INCLUDE, REWRITE, ERASE.",
+          "is_correct": false,
+          "motivo_erro": "INCLUDE, REWRITE e ERASE não existem como comandos DML no padrão SQL para manipulação de registros em tabelas relacionais.",
+          "justificativa_correta": "A alternativa correta é a D: os comandos padronizados da DML para incluir, alterar e remover linhas são INSERT, UPDATE e DELETE.",
+          "assunto_revisao": "Linguagem de Manipulação de Dados (DML) em SQL"
+        },
+        {
+          "label": "C",
+          "content_html": "INPUT, WRITE, DUMP.",
+          "is_correct": false,
+          "motivo_erro": "INPUT, WRITE e DUMP não são comandos DML do SQL padrão (DUMP é usado em utilitários externos de exportação/backup, não para remover linhas em SQL).",
+          "justificativa_correta": "A alternativa correta é a D: INSERT inclui linhas, UPDATE altera valores existentes e DELETE remove linhas de uma tabela relacional.",
+          "assunto_revisao": "Sintaxe fundamental da DML no SQL padrão"
+        },
+        {
+          "label": "D",
+          "content_html": "INSERT, UPDATE, DELETE.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No SQL padrão, os três comandos DML correspondentes a incluir, alterar e remover registros em tabelas relacionais são exatamente INSERT, UPDATE e DELETE.",
+          "assunto_revisao": "SQL DML: INSERT, UPDATE e DELETE"
+        },
+        {
+          "label": "E",
+          "content_html": "SELECT, ALTER, REMOVE.",
+          "is_correct": false,
+          "motivo_erro": "SELECT apenas consulta dados (não inclui), ALTER pertence à DDL e modifica a estrutura da tabela (não os valores das linhas), e REMOVE não é o comando SQL padrão para exclusão de linhas.",
+          "justificativa_correta": "A alternativa correta é a D: para manipular os dados das linhas (incluir, alterar, remover), o SQL padrão define INSERT, UPDATE e DELETE.",
+          "assunto_revisao": "Diferença entre DDL (ALTER) e DML (INSERT, UPDATE, DELETE)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q39",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q39)",
+      "support_text_html": "",
+      "statement_html": "<p>No âmbito do emprego de cursores no Oracle PL/SQL, assinale o comando que serve para instanciar variáveis com o conteúdo da linha corrente.</p>",
+      "general_comment_html": "<p>O ciclo de vida de um <strong>cursor explícito</strong> em <strong>Oracle PL/SQL</strong> segue quatro etapas bem definidas: <code>DECLARE</code> (define a consulta associada ao cursor), <code>OPEN</code> (executa a consulta e identifica o conjunto ativo), <code>FETCH ... INTO ...</code> (recupera a linha corrente do conjunto ativo, atribui seus valores às variáveis PL/SQL e avança o ponteiro para a próxima linha) e <code>CLOSE</code> (libera os recursos do cursor).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Oracle",
+          "Cursores Explícitos em PL/SQL"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "FETCH",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No Oracle PL/SQL, o comando FETCH (geralmente na forma FETCH nome_cursor INTO var1, var2) carrega os valores da linha corrente do cursor nas variáveis especificadas e avança para o próximo registro.",
+          "assunto_revisao": "Ciclo de vida de cursores explícitos no Oracle PL/SQL (OPEN, FETCH, CLOSE)"
+        },
+        {
+          "label": "B",
+          "content_html": "INPUT",
+          "is_correct": false,
+          "motivo_erro": "INPUT não é um comando de manipulação de cursores no Oracle PL/SQL para recuperar linhas do conjunto ativo.",
+          "justificativa_correta": "A alternativa correta é a A: o comando FETCH é o responsável por extrair a linha corrente do cursor para variáveis em PL/SQL.",
+          "assunto_revisao": "Comandos de cursor explícito no Oracle PL/SQL"
+        },
+        {
+          "label": "C",
+          "content_html": "NEXT",
+          "is_correct": false,
+          "motivo_erro": "NEXT não é o comando PL/SQL que busca e carrega a linha de um cursor em variáveis (em PL/SQL, NEXT é um método de coleções, não o comando de leitura de cursores).",
+          "justificativa_correta": "A alternativa correta é a A: em Oracle PL/SQL, a leitura da linha corrente de um cursor para variáveis é realizada pelo comando FETCH.",
+          "assunto_revisao": "FETCH em cursores vs métodos de coleções no PL/SQL"
+        },
+        {
+          "label": "D",
+          "content_html": "READ",
+          "is_correct": false,
+          "motivo_erro": "READ não existe como instrução de leitura de cursores em Oracle PL/SQL.",
+          "justificativa_correta": "A alternativa correta é a A: o comando padrão do Oracle PL/SQL para popular variáveis com a linha atual de um cursor aberto é FETCH.",
+          "assunto_revisao": "Sintaxe de cursores explícitos no Oracle PL/SQL"
+        },
+        {
+          "label": "E",
+          "content_html": "SELECT",
+          "is_correct": false,
+          "motivo_erro": "SELECT define a consulta na declaração do cursor (ou realiza SELECT INTO diretamente sem cursor explícito), mas não é o comando usado para percorrer e extrair a linha corrente de um cursor aberto.",
+          "justificativa_correta": "A alternativa correta é a A: após declarar com SELECT e abrir com OPEN, usa-se FETCH para instanciar variáveis com a linha corrente do cursor.",
+          "assunto_revisao": "Diferença entre SELECT INTO e cursores explícitos (OPEN/FETCH/CLOSE)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q40",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q40)",
+      "support_text_html": "",
+      "statement_html": "<p>Considere um banco de dados que contém três tabelas, T1, T2 e T3, criadas com os comandos que seguem.</p><pre><code>CREATE TABLE T1 (A int)\nCREATE TABLE T2 (A int UNIQUE)\nCREATE TABLE T3 (A int)</code></pre><p>Dado que as três tabelas contêm 50, 100 e 200 linhas, respectivamente, assinale o mínimo possível de linhas que poderiam ser produzidas pelo comando exibido abaixo.</p><pre><code>SELECT * FROM T1\nUNION SELECT * FROM T1\nUNION SELECT * FROM T1</code></pre>",
+      "general_comment_html": "<p>No SQL padrão, o operador <code>UNION</code> (diferentemente de <code>UNION ALL</code>) <strong>elimina automaticamente linhas duplicadas</strong> do conjunto resultado. Na consulta apresentada, une-se apenas a tabela <code>T1</code> consigo mesma três vezes. Como <code>T1 (A int)</code> <strong>não possui restrição <code>UNIQUE</code></strong> e contém 50 linhas, todas as 50 linhas podem armazenar exatamente o mesmo valor (por exemplo, todas iguais a 1 ou todas <code>NULL</code>). Nesse caso extremo, o <code>UNION</code> reduz todas as ocorrências duplicadas a exatamente <strong>1 linha</strong> — nunca 0, pois <code>T1</code> não está vazia.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Relacional e SQL",
+          "Operador de Conjunto UNION e Duplicatas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "0",
+          "is_correct": false,
+          "motivo_erro": "Como a tabela T1 contém 50 linhas (não está vazia) e não há cláusula WHERE filtrando registros, o resultado da união não pode ter 0 linhas; mesmo que todas sejam idênticas ou NULL, resta 1 linha.",
+          "justificativa_correta": "A alternativa correta é a B: sem restrição UNIQUE em T1, todas as 50 linhas podem ter o mesmo valor, e o operador UNION elimina duplicatas restando no mínimo 1 linha.",
+          "assunto_revisao": "Comportamento do operador UNION em tabelas não vazias"
+        },
+        {
+          "label": "B",
+          "content_html": "1",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Como T1 não tem restrição UNIQUE, todas as suas 50 linhas podem conter o mesmo valor; ao aplicar UNION, todas as duplicatas são descartadas, produzindo o mínimo possível de 1 linha.",
+          "assunto_revisao": "Operadores de conjunto em SQL: UNION vs UNION ALL"
+        },
+        {
+          "label": "C",
+          "content_html": "50",
+          "is_correct": false,
+          "motivo_erro": "50 seria o mínimo apenas se a coluna A de T1 tivesse restrição UNIQUE (garantindo 50 valores distintos), mas apenas T2 possui UNIQUE — em T1 os 50 valores podem se repetir.",
+          "justificativa_correta": "A alternativa correta é a B: como T1 admite valores repetidos em A, todas as 50 linhas podem ser iguais e colapsar para 1 única linha no UNION.",
+          "assunto_revisao": "Impacto da restrição UNIQUE na cardinalidade de UNION"
+        },
+        {
+          "label": "D",
+          "content_html": "100",
+          "is_correct": false,
+          "motivo_erro": "100 é a quantidade de linhas da tabela T2, que nem sequer é referenciada na consulta (que usa exclusivamente T1).",
+          "justificativa_correta": "A alternativa correta é a B: a consulta envolve apenas T1 (sem UNIQUE), permitindo que todas as 50 linhas sejam duplicadas e reduzidas pelo UNION a 1 linha.",
+          "assunto_revisao": "Leitura atenta de consultas SQL com UNION"
+        },
+        {
+          "label": "E",
+          "content_html": "200",
+          "is_correct": false,
+          "motivo_erro": "200 corresponde ao número de linhas da tabela T3, que não participa do comando SQL exibido; além disso, mesmo em T1 o máximo sem duplicatas seria 50 (e o mínimo é 1).",
+          "justificativa_correta": "A alternativa correta é a B: o UNION sobre T1 (que não possui UNIQUE) elimina todas as repetições, podendo retornar no mínimo 1 linha.",
+          "assunto_revisao": "Cardinalidade mínima e máxima de consultas com UNION"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q41",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q41)",
+      "support_text_html": "<p>Nas duas questões a seguir, considere as seguintes tabelas <strong>T1</strong> e <strong>T2</strong> de um banco de dados:</p><table><thead><tr><th colspan=\"2\">T1</th></tr><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>10</td><td>100</td></tr><tr><td>12</td><td>200</td></tr><tr><td>20</td><td>250</td></tr></tbody></table><table><thead><tr><th colspan=\"2\">T2</th></tr><tr><th>A</th><th>C</th></tr></thead><tbody><tr><td>10</td><td>João</td></tr><tr><td>12</td><td>Maria</td></tr><tr><td>18</td><td>Rita</td></tr></tbody></table>",
+      "statement_html": "<p>Com referência às tabelas T1 e T2, considere a execução do comando SQL a seguir.</p><pre><code>select * from T1 full outer join T2 on T1.A = T2.A</code></pre><p>Assinale o número de linhas contendo valores nulos como resultado.</p>",
+      "general_comment_html": "<p>O <code>FULL OUTER JOIN</code> preserva tanto as linhas que encontram correspondência na condição de junção (<code>T1.A = T2.A</code>) quanto as linhas sem correspondência em <strong>ambas</strong> as tabelas, preenchendo com <code>NULL</code> as colunas do lado ausente. Dadas <code>T1 = {(10,100), (12,200), (20,250)}</code> e <code>T2 = {(10,'João'), (12,'Maria'), (18,'Rita')}</code>, obtêm-se 4 linhas: <code>(10,100,10,'João')</code>, <code>(12,200,12,'Maria')</code>, <code>(20,250,NULL,NULL)</code> e <code>(NULL,NULL,18,'Rita')</code>. Portanto, exatamente <strong>duas</strong> linhas contêm valores nulos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Relacional e SQL",
+          "FULL OUTER JOIN e Valores NULL"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Zero.",
+          "is_correct": false,
+          "motivo_erro": "Só haveria zero linhas com NULL se todas as chaves de T1 existissem em T2 e vice-versa (ou em um INNER JOIN), mas A=20 só existe em T1 e A=18 só existe em T2.",
+          "justificativa_correta": "A alternativa correta é a C: no FULL OUTER JOIN, as linhas A=20 (apenas em T1) e A=18 (apenas em T2) não casam e geram duas linhas com valores NULL.",
+          "assunto_revisao": "Diferença entre INNER JOIN e FULL OUTER JOIN em SQL"
+        },
+        {
+          "label": "B",
+          "content_html": "Uma.",
+          "is_correct": false,
+          "motivo_erro": "Uma linha com NULL ocorreria em um LEFT OUTER JOIN (apenas A=20) ou RIGHT OUTER JOIN (apenas A=18), mas o comando usa FULL OUTER JOIN, preservando ambos os lados.",
+          "justificativa_correta": "A alternativa correta é a C: o FULL OUTER JOIN mantém tanto a linha órfã de T1 (A=20) quanto a de T2 (A=18), totalizando duas linhas com valores nulos.",
+          "assunto_revisao": "LEFT, RIGHT e FULL OUTER JOIN em SQL"
+        },
+        {
+          "label": "C",
+          "content_html": "Duas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! As chaves A=10 e A=12 casam sem nulos, enquanto A=20 (só em T1) gera (20, 250, NULL, NULL) e A=18 (só em T2) gera (NULL, NULL, 18, 'Rita'), resultando em exatamente duas linhas com valores nulos.",
+          "assunto_revisao": "SQL: FULL OUTER JOIN e preenchimento com NULL"
+        },
+        {
+          "label": "D",
+          "content_html": "Três.",
+          "is_correct": false,
+          "motivo_erro": "Três é o total de linhas em cada tabela original, não a quantidade de linhas com valores nulos; os registros A=10 e A=12 têm correspondência completa e não geram NULL.",
+          "justificativa_correta": "A alternativa correta é a C: das 4 linhas produzidas pelo FULL OUTER JOIN, duas casam integralmente (A=10 e A=12) e duas apresentam NULL (A=20 e A=18).",
+          "assunto_revisao": "Análise de resultados de junções externas (OUTER JOIN)"
+        },
+        {
+          "label": "E",
+          "content_html": "Quatro.",
+          "is_correct": false,
+          "motivo_erro": "Quatro é o número total de linhas retornadas pela consulta (incluindo A=10 e A=12, que não possuem NULL), mas o enunciado pede apenas quantas linhas contêm valores nulos.",
+          "justificativa_correta": "A alternativa correta é a C: entre as quatro linhas retornadas, apenas duas (correspondentes a A=20 e A=18) possuem campos preenchidos com NULL.",
+          "assunto_revisao": "Contagem de linhas com NULL em FULL OUTER JOIN"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q42",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q42)",
+      "support_text_html": "",
+      "statement_html": "<p>Considere o trecho abaixo.</p><pre><code>&lt;h1 id=\"teste\"&gt;&lt;/h1&gt;\n&lt;script&gt;\n-----\nconst x = JSON.parse(xpto);\ndocument.getElementById(\"teste\").innerHTML =\n  x.alunos[1].nome + \" \" + x.alunos[1].sobreNome;\n&lt;/script&gt;</code></pre><p>Para que o nome Maria Bueno seja exibido no elemento da primeira linha (tag h1), o trecho tracejado deve ser substituído por:</p>",
+      "general_comment_html": "<p>No trecho JavaScript apresentado, <code>JSON.parse(xpto)</code> exige uma variável declarada com o identificador <code>xpto</code> contendo uma string em formato JSON válido (chaves e strings delimitadas por aspas duplas). Como o código acessa <code>x.alunos[1].nome + \" \" + x.alunos[1].sobreNome</code> e arrays em JavaScript são indexados a partir de <strong>0</strong>, o objeto JSON precisa ter a propriedade raiz <code>\"alunos\"</code> com <strong>Maria Bueno</strong> na <strong>segunda posição</strong> (índice <code>1</code>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Desenvolvimento Front-end (JavaScript)",
+          "JSON.parse, Arrays e DOM"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "let '{\"alunos\":[' + '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" },' + '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" }]}';",
+          "is_correct": false,
+          "motivo_erro": "Contém dois erros: falta o nome da variável após a palavra-chave 'let' (erro de sintaxe JS) e 'Maria Bueno' está na posição 0 do array, de modo que alunos[1] retornaria 'Edson Arantes'.",
+          "justificativa_correta": "A alternativa correta é a D: declara corretamente a variável xpto com JSON válido cuja propriedade 'alunos' traz Maria Bueno no índice 1 (segunda posição).",
+          "assunto_revisao": "Declaração de variáveis JavaScript e indexação base-0 de arrays"
+        },
+        {
+          "label": "B",
+          "content_html": "let '{\"xpto\":[' + '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' + '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';",
+          "is_correct": false,
+          "motivo_erro": "Além de omitir o nome da variável após 'let' (erro de sintaxe), utiliza a chave raiz 'xpto' dentro do JSON em vez de 'alunos', fazendo x.alunos resultar em undefined.",
+          "justificativa_correta": "A alternativa correta é a D: atribui a string JSON à variável xpto e usa a chave 'alunos' com Maria Bueno no índice 1.",
+          "assunto_revisao": "Estrutura de objetos JSON e sintaxe de declaração let em JavaScript"
+        },
+        {
+          "label": "C",
+          "content_html": "let alunos = '{\"xpto\":[' + '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' + '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';",
+          "is_correct": false,
+          "motivo_erro": "Inverte os nomes: declara a variável como 'alunos' (causando ReferenceError em JSON.parse(xpto)) e nomeia a propriedade interna do JSON como 'xpto' em vez de 'alunos'.",
+          "justificativa_correta": "A alternativa correta é a D: a variável deve se chamar xpto e a chave do array dentro do JSON deve se chamar 'alunos', com Maria Bueno na posição [1].",
+          "assunto_revisao": "JSON.parse e acesso a propriedades de objetos em JavaScript"
+        },
+        {
+          "label": "D",
+          "content_html": "let xpto = '{\"alunos\":[' + '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' + '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Declara 'let xpto' com uma string JSON válida contendo o array 'alunos', no qual o índice 0 é Edson Arantes e o índice 1 é Maria Bueno, exibindo 'Maria Bueno' na tag h1.",
+          "assunto_revisao": "JavaScript: JSON.parse, manipulação do DOM e arrays base-0"
+        },
+        {
+          "label": "E",
+          "content_html": "let xpto = alunos '{[' + '{nome:\"Edson\",sobreNome:\"Arantes\" },' + '{nome:\"Maria\",sobreNome:\"Bueno\" }]}';",
+          "is_correct": false,
+          "motivo_erro": "Apresenta erro de sintaxe JavaScript ('let xpto = alunos '{[...') e erro de sintaxe JSON, pois as chaves 'nome' e 'sobreNome' não estão entre aspas duplas conforme exigido por JSON.parse.",
+          "justificativa_correta": "A alternativa correta é a D: fornece sintaxe JavaScript e JSON válidas (chaves entre aspas duplas), declarando xpto com 'alunos' e Maria Bueno no índice 1.",
+          "assunto_revisao": "Regras estritas de sintaxe JSON (aspas duplas em chaves)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q42",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q42)",
+      "support_text_html": "<p>Nas duas questões a seguir, considere as seguintes tabelas <strong>T1</strong> e <strong>T2</strong> de um banco de dados:</p><table><thead><tr><th colspan=\"2\">T1</th></tr><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>10</td><td>100</td></tr><tr><td>12</td><td>200</td></tr><tr><td>20</td><td>250</td></tr></tbody></table><table><thead><tr><th colspan=\"2\">T2</th></tr><tr><th>A</th><th>C</th></tr></thead><tbody><tr><td>10</td><td>João</td></tr><tr><td>12</td><td>Maria</td></tr><tr><td>18</td><td>Rita</td></tr></tbody></table>",
+      "statement_html": "<p>Com referência às tabelas T1 e T2, considere a execução do comando SQL a seguir.</p><pre><code>select T2.C, count(*) Contagem\nfrom T1, T2\nwhere T1.A=T2.A\ngroup by T2.C\norder by 2, 1</code></pre><p>Assinale a lista de valores nas linhas e colunas do resultado produzido.</p>",
+      "general_comment_html": "<p>A consulta realiza uma junção interna implícita (<code>from T1, T2 where T1.A = T2.A</code>) entre <code>T1 = {(10,100), (12,200), (20,250)}</code> e <code>T2 = {(10,'João'), (12,'Maria'), (18,'Rita')}</code>. Apenas os pares com <code>A = 10</code> (João) e <code>A = 12</code> (Maria) satisfazem a junção — Rita (<code>A = 18</code>) é descartada. Agrupando por <code>T2.C</code> e aplicando <code>count(*)</code>, cada nome possui contagem <strong>1</strong>. A ordenação <code>order by 2, 1</code> (pela contagem e depois alfabeticamente pelo nome) produz <strong>João/1</strong> seguido de <strong>Maria/1</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Banco de Dados Relacional e SQL",
+          "Junção Interna, GROUP BY e ORDER BY"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "João/1 Maria/1",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A junção T1.A = T2.A casa apenas A=10 (João, 1 ocorrência) e A=12 (Maria, 1 ocorrência), ordenados por contagem (2) e nome (1): João/1 e Maria/1.",
+          "assunto_revisao": "SQL: INNER JOIN implícito, GROUP BY, COUNT(*) e ORDER BY posicional"
+        },
+        {
+          "label": "B",
+          "content_html": "João/2",
+          "is_correct": false,
+          "motivo_erro": "Além de omitir Maria (que também casa em A=12), atribui contagem 2 a João, quando há apenas uma linha com A=10 em T1 e uma em T2.",
+          "justificativa_correta": "A alternativa correta é a A: tanto João (A=10) quanto Maria (A=12) casam uma única vez na junção, gerando João/1 e Maria/1.",
+          "assunto_revisao": "Cardinalidade de junção interna (equijoin) com GROUP BY"
+        },
+        {
+          "label": "C",
+          "content_html": "João/2 Maria/2",
+          "is_correct": false,
+          "motivo_erro": "Duplica incorretamente a contagem para 2 em cada grupo (como se somasse a linha de T1 e a de T2 separadamente), mas uma junção 1:1 produz apenas 1 linha combinada por chave.",
+          "justificativa_correta": "A alternativa correta é a A: cada par correspondente (A=10 e A=12) forma uma única tupla na junção, resultando em COUNT(*) igual a 1 para João e 1 para Maria.",
+          "assunto_revisao": "Contagem de tuplas produzidas por JOIN com COUNT(*)"
+        },
+        {
+          "label": "D",
+          "content_html": "João/3 Maria/3 Rita/3",
+          "is_correct": false,
+          "motivo_erro": "Inclui Rita (que tem A=18 e não existe em T1, sendo excluída pela cláusula WHERE T1.A = T2.A) e atribui contagem 3, correspondente ao produto cartesiano sem filtro.",
+          "justificativa_correta": "A alternativa correta é a A: o filtro WHERE T1.A = T2.A elimina Rita e mantém exatamente uma linha para João e uma para Maria (João/1, Maria/1).",
+          "assunto_revisao": "Produto cartesiano vs junção interna com cláusula WHERE"
+        },
+        {
+          "label": "E",
+          "content_html": "Maria/2",
+          "is_correct": false,
+          "motivo_erro": "Exclui João indevidamente (A=10 existe em ambas as tabelas) e indica contagem 2 para Maria, que possui apenas uma correspondência (A=12).",
+          "justificativa_correta": "A alternativa correta é a A: o resultado contém duas linhas com contagem unitária, ordenadas alfabeticamente em caso de empate: João/1 e Maria/1.",
+          "assunto_revisao": "Agrupamento e ordenação posicional (ORDER BY 2, 1) em SQL"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q43",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q43)",
+      "support_text_html": "",
+      "statement_html": "<p>Analise o código a seguir que descreve a entidade Pessoa:</p><p>A anotação JPA, versão 2.0, que deve ser incluída na linha 10 para indicar que o atributo <code>email</code> da entidade Pessoa deve obrigatoriamente possuir algum valor quando persistido na tabela <code>pessoas</code> é</p>",
+      "general_comment_html": "<p>Na especificação <strong>JPA 2.0</strong> (<code>javax.persistence</code>), para indicar no mapeamento objeto-relacional que determinada coluna de tabela não aceita valores nulos (<code>NOT NULL</code>), utiliza-se <code>@Column(nullable = false)</code>. É pegadinha clássica de prova confundir com <code>@NotNull</code>, que pertence à especificação <strong>Bean Validation</strong> (<code>javax.validation.constraints</code>, JSR 303/380) e não à API da JPA 2.0.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Persistência Java / JPA 2.0",
+          "Mapeamento de Coluna Obrigatória (@Column)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "@Bindable",
+          "is_correct": false,
+          "motivo_erro": "@Bindable não é uma anotação da especificação JPA 2.0 (é associada a frameworks de data binding em UI, como Android Data Binding).",
+          "justificativa_correta": "A alternativa correta é a B: na JPA 2.0, a obrigatoriedade de valor não nulo na coluna persistida é declarada por @Column(nullable = false).",
+          "assunto_revisao": "Anotações oficiais do pacote javax.persistence (JPA 2.0)"
+        },
+        {
+          "label": "B",
+          "content_html": "@Column(nullable = false)",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! @Column(nullable = false) é a anotação da especificação JPA 2.0 usada para definir que a coluna correspondente ao atributo na tabela relacional não pode receber valor NULL.",
+          "assunto_revisao": "JPA 2.0: @Column(nullable = false) e restrições de esquema"
+        },
+        {
+          "label": "C",
+          "content_html": "@NotNull",
+          "is_correct": false,
+          "motivo_erro": "@NotNull pertence à especificação Bean Validation (javax.validation.constraints.NotNull), e não à especificação JPA 2.0 (javax.persistence) solicitada expressamente no enunciado.",
+          "justificativa_correta": "A alternativa correta é a B: especificamente na JPA 2.0, o atributo obrigatório na tabela é mapeado com @Column(nullable = false).",
+          "assunto_revisao": "Diferença entre JPA (@Column(nullable=false)) e Bean Validation (@NotNull)"
+        },
+        {
+          "label": "D",
+          "content_html": "@Temporal(TemporalType.BIND)",
+          "is_correct": false,
+          "motivo_erro": "@Temporal mapeia atributos de data e hora (Date/Calendar) e só aceita os valores DATE, TIME ou TIMESTAMP em TemporalType — não existe TemporalType.BIND.",
+          "justificativa_correta": "A alternativa correta é a B: a anotação JPA 2.0 para impedir valores nulos na coluna email é @Column(nullable = false).",
+          "assunto_revisao": "Uso correto de @Temporal (DATE, TIME, TIMESTAMP) vs @Column em JPA"
+        },
+        {
+          "label": "E",
+          "content_html": "@Transient",
+          "is_correct": false,
+          "motivo_erro": "@Transient produz efeito oposto ao desejado: indica ao provedor JPA que o atributo não deve ser persistido em nenhuma coluna da tabela do banco de dados.",
+          "justificativa_correta": "A alternativa correta é a B: para persistir o atributo email de forma obrigatória (NOT NULL), usa-se @Column(nullable = false).",
+          "assunto_revisao": "JPA 2.0: papel da anotação @Transient vs @Column"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q44",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q44)",
+      "support_text_html": "",
+      "statement_html": "<p>O JUnit 5 é um framework open-source amplamente utilizado na criação de testes unitários automatizados na linguagem de programação Java.</p><p>Pedro quer escrever uma classe que represente um teste unitário usando este framework.</p><p>É correto afirmar que esta classe de teste deve</p>",
+      "general_comment_html": "<p>De acordo com o <em>JUnit 5 User Guide</em> (JUnit Jupiter), uma classe de teste de nível superior (<em>top-level test class</em>) deve obedecer a três requisitos estruturais essenciais: <strong>não</strong> pode ser <code>abstract</code>, <strong>não</strong> pode ser <code>private</code> (pode ser <em>package-private</em> ou <code>public</code>) e <strong>deve possuir um único construtor</strong> (para permitir instanciação inequívoca e injeção de parâmetros pelo JUnit). Os métodos de teste são marcados com <code>@Test</code> (não <code>@TestCase</code>) e dispensam qualquer anotação <code>@Enabled</code> para serem executados.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Testes Automatizados em Java",
+          "Regras de Classes de Teste no JUnit 5"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "ser declarada com o modificador de classe abstract.",
+          "is_correct": false,
+          "motivo_erro": "Classes de teste no JUnit 5 não podem ser declaradas como abstract, pois a engine precisa instanciar a classe para executar seus métodos de teste.",
+          "justificativa_correta": "A alternativa correta é a D: o JUnit 5 exige que a classe de teste tenha um único construtor (além de não ser abstract nem private).",
+          "assunto_revisao": "Requisitos estruturais de classes de teste no JUnit 5"
+        },
+        {
+          "label": "B",
+          "content_html": "ser declarada como private class.",
+          "is_correct": false,
+          "motivo_erro": "No JUnit 5, classes de teste não podem ser private (além de Java não permitir classes top-level private); elas devem ser package-private (padrão) ou public.",
+          "justificativa_correta": "A alternativa correta é a D: uma classe de teste JUnit 5 deve possuir exatamente um único construtor para ser instanciada pela engine.",
+          "assunto_revisao": "Visibilidade de classes e métodos de teste no JUnit 5"
+        },
+        {
+          "label": "C",
+          "content_html": "ter ao menos um método anotado com @TestCase.",
+          "is_correct": false,
+          "motivo_erro": "A anotação padrão para marcar métodos de teste no JUnit 5 é @Test (org.junit.jupiter.api.Test), e não @TestCase (que não existe no JUnit 5).",
+          "justificativa_correta": "A alternativa correta é a D: entre as regras oficiais do JUnit 5 para classes de teste, exige-se que ela possua um único construtor.",
+          "assunto_revisao": "Anotações básicas do JUnit Jupiter (@Test, @BeforeEach, @AfterEach)"
+        },
+        {
+          "label": "D",
+          "content_html": "ter um único construtor.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Segundo a documentação oficial do JUnit 5, toda classe de teste deve ter um único construtor (e não pode ser abstract nem private) para que o framework possa instanciá-la corretamente.",
+          "assunto_revisao": "JUnit 5: ciclo de vida e restrições de classes de teste"
+        },
+        {
+          "label": "E",
+          "content_html": "ser anotada com @Enabled para ser executada.",
+          "is_correct": false,
+          "motivo_erro": "Classes e métodos de teste no JUnit 5 são executados por padrão sem precisar de uma anotação @Enabled (existem apenas anotações condicionais como @EnabledOnOs ou @Disabled para desabilitar).",
+          "justificativa_correta": "A alternativa correta é a D: não há anotação obrigatória @Enabled; o requisito verdadeiro listado é a classe de teste ter um único construtor.",
+          "assunto_revisao": "Execução condicional no JUnit 5 (@Disabled, @EnabledIf*)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q46",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q46)",
+      "support_text_html": "",
+      "statement_html": "<p>Considere o código Java a seguir.</p><pre><code>public class Main {\n  public static void main(String[] args) {\n    int k = 0;\n    while (k &lt; 9) {\n      k++;\n      if (k == 4) {\n        break;\n      } else if (k % 2 == 0) {\n        continue;\n      }\n      System.out.println(k);\n    }\n  }\n}</code></pre><p>Assinale a lista de números exibidos na execução desse código.</p>",
+      "general_comment_html": "<p>Rastreando o laço <code>while (k &lt; 9)</code> iniciando em <code>k = 0</code>: (1) <code>k</code> passa a <strong>1</strong>, não é 4 nem par → imprime <strong>1</strong>; (2) <code>k</code> passa a <strong>2</strong>, é par (<code>2 % 2 == 0</code>) → <code>continue</code> salta a impressão; (3) <code>k</code> passa a <strong>3</strong>, não é 4 nem par → imprime <strong>3</strong>; (4) <code>k</code> passa a <strong>4</strong>, satisfaz <code>k == 4</code> → <code>break</code> encerra imediatamente o laço. Assim, apenas <strong>1 3</strong> são exibidos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Programação Java",
+          "Laços de Repetição (while, break, continue)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "1 3",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Na execução, k=1 é impresso, k=2 aciona continue (não imprime), k=3 é impresso e k=4 aciona break (encerra o while), exibindo apenas 1 e 3.",
+          "assunto_revisao": "Controle de fluxo em Java: while, break e continue"
+        },
+        {
+          "label": "B",
+          "content_html": "1 2 3",
+          "is_correct": false,
+          "motivo_erro": "O número 2 não é impresso porque, quando k == 2, a condição k % 2 == 0 é verdadeira e o comando continue pula diretamente para a próxima iteração, ignorando o println.",
+          "justificativa_correta": "A alternativa correta é a A: continue omite os pares (2) e break interrompe o laço em k == 4, imprimindo apenas 1 e 3.",
+          "assunto_revisao": "Efeito do comando continue dentro de laços em Java"
+        },
+        {
+          "label": "C",
+          "content_html": "1 2 3 4",
+          "is_correct": false,
+          "motivo_erro": "Nem 2 nem 4 são exibidos: k=2 é ignorado pelo continue (par) e k=4 interrompe imediatamente o laço via break antes de chegar ao System.out.println.",
+          "justificativa_correta": "A alternativa correta é a A: somente os valores ímpares anteriores a 4 são impressos, ou seja, 1 e 3.",
+          "assunto_revisao": "Diferença entre break e continue em laços Java"
+        },
+        {
+          "label": "D",
+          "content_html": "1 3 5 7",
+          "is_correct": false,
+          "motivo_erro": "Os valores 5 e 7 nunca são alcançados porque o comando break em if (k == 4) encerra definitivamente o laço while na quarta iteração.",
+          "justificativa_correta": "A alternativa correta é a A: o break encerra o laço ao atingir k == 4, restringindo a saída apenas aos números 1 e 3.",
+          "assunto_revisao": "Interrupção definitiva de laços com break em Java"
+        },
+        {
+          "label": "E",
+          "content_html": "1 3 5 7 9",
+          "is_correct": false,
+          "motivo_erro": "Os valores 5, 7 e 9 jamais são atingidos porque o laço termina em k == 4 devido ao comando break.",
+          "justificativa_correta": "A alternativa correta é a A: com continue pulando k=2 e break parando em k=4, o programa imprime somente 1 e 3.",
+          "assunto_revisao": "Teste de mesa com laço while, módulo (%) e break/continue"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q48",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q48)",
+      "support_text_html": "",
+      "statement_html": "<p>As duas interfaces disponíveis no Framework Spring 5 que oferecem métodos para transformar objetos Java em XML e vice-versa são</p>",
+      "general_comment_html": "<p>No <strong>Spring Framework 5</strong>, o módulo <strong>Spring OXM</strong> (<em>Object/XML Mapping</em>, pacote <code>org.springframework.oxm</code>) abstrai ferramentas de conversão Java↔XML (como JAXB, Castor e JiBX) por meio de duas interfaces centrais: <code>Marshaller</code> (converte um objeto Java em XML — <em>marshalling</em>) e <code>Unmarshaller</code> (converte um documento XML em objeto Java — <em>unmarshalling</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Desenvolvimento Java / Spring Framework",
+          "Spring OXM (Object/XML Mapping)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Biding e Unbiding.",
+          "is_correct": false,
+          "motivo_erro": "'Biding' e 'Unbiding' (além de grafados com erro ortográfico de binding) não são as interfaces do módulo Spring OXM para conversão objeto-XML.",
+          "justificativa_correta": "A alternativa correta é a C: o módulo Spring OXM define as interfaces Marshaller (objeto para XML) e Unmarshaller (XML para objeto).",
+          "assunto_revisao": "Módulo Spring OXM: Marshaller e Unmarshaller"
+        },
+        {
+          "label": "B",
+          "content_html": "CharsetEncoder e CharsetDecoder.",
+          "is_correct": false,
+          "motivo_erro": "CharsetEncoder e CharsetDecoder pertencem ao pacote java.nio.charset da biblioteca padrão Java e servem para codificar/decodificar caracteres e bytes, não objetos Java em XML.",
+          "justificativa_correta": "A alternativa correta é a C: no Spring 5, a transformação bidirecional entre objetos Java e XML é abstraída pelas interfaces Marshaller e Unmarshaller.",
+          "assunto_revisao": "Spring OXM vs java.nio.charset"
+        },
+        {
+          "label": "C",
+          "content_html": "Marshaller e Unmarshaller.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No módulo Spring OXM (org.springframework.oxm) do Spring Framework 5, Marshaller serializa objetos Java para XML e Unmarshaller desserializa XML de volta para objetos Java.",
+          "assunto_revisao": "Spring Framework 5: interfaces Marshaller e Unmarshaller (OXM)"
+        },
+        {
+          "label": "D",
+          "content_html": "Serializable e Deserializable.",
+          "is_correct": false,
+          "motivo_erro": "java.io.Serializable é uma interface marcadora da JDK para serialização binária Java e 'Deserializable' sequer existe no Spring 5 ou na JDK.",
+          "justificativa_correta": "A alternativa correta é a C: para mapeamento objeto-XML (OXM), o Spring 5 disponibiliza as interfaces Marshaller e Unmarshaller.",
+          "assunto_revisao": "Serialização binária Java vs Object/XML Mapping (Spring OXM)"
+        },
+        {
+          "label": "E",
+          "content_html": "Stub e Skeleton.",
+          "is_correct": false,
+          "motivo_erro": "Stub e Skeleton são conceitos clássicos de chamada de procedimento remoto (Java RMI / CORBA), sem relação com as interfaces de mapeamento XML do Spring 5.",
+          "justificativa_correta": "A alternativa correta é a C: as interfaces do Spring 5 destinadas a converter objetos Java em XML e vice-versa são Marshaller e Unmarshaller.",
+          "assunto_revisao": "Spring OXM vs conceitos legados de RMI (Stub/Skeleton)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q48",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q48)",
+      "support_text_html": "",
+      "statement_html": "<p>A porta, configurada por padrão, da console de administração de um servidor Wildfly 26.1 é</p>",
+      "general_comment_html": "<p>O <strong>WildFly</strong> (sucessor comunitário do JBoss AS, amplamente utilizado em ambientes de Tribunais como o PJe legado) utiliza a porta <strong>8080</strong> por padrão para servir requisições HTTP das aplicações implantadas, e a porta <strong>9990</strong> (HTTP) — ou 9993 (HTTPS) — para a <strong>console e interface de administração</strong> (<em>management interface</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Servidores de Aplicação Java",
+          "WildFly — Portas Padrão"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "995.",
+          "is_correct": false,
+          "motivo_erro": "A porta 995 é a porta bem conhecida do protocolo de correio eletrônico POP3 sobre TLS/SSL (POP3S), não tendo relação com o servidor WildFly.",
+          "justificativa_correta": "A alternativa correta é a E: por padrão, a console de administração HTTP do WildFly escuta na porta 9990.",
+          "assunto_revisao": "Portas padrão do WildFly (8080 aplicações vs 9990 administração)"
+        },
+        {
+          "label": "B",
+          "content_html": "1433.",
+          "is_correct": false,
+          "motivo_erro": "A porta 1433 é a porta TCP padrão do banco de dados Microsoft SQL Server, não da console administrativa do WildFly.",
+          "justificativa_correta": "A alternativa correta é a E: o WildFly configura a porta 9990 como padrão para sua console de administração.",
+          "assunto_revisao": "Portas padrão de servidores e serviços corporativos (WildFly vs SGBDs)"
+        },
+        {
+          "label": "C",
+          "content_html": "5672.",
+          "is_correct": false,
+          "motivo_erro": "A porta 5672 é a porta padrão do protocolo AMQP (utilizada por brokers de mensageria como o RabbitMQ), e não do WildFly.",
+          "justificativa_correta": "A alternativa correta é a E: a interface/console administrativa do WildFly utiliza por padrão a porta 9990.",
+          "assunto_revisao": "Portas padrão: WildFly (9990) vs RabbitMQ/AMQP (5672)"
+        },
+        {
+          "label": "D",
+          "content_html": "8080.",
+          "is_correct": false,
+          "motivo_erro": "A porta 8080 é a porta HTTP padrão para as aplicações web implantadas no WildFly, e não a porta dedicada à console de administração.",
+          "justificativa_correta": "A alternativa correta é a E: enquanto 8080 atende às aplicações, a console de administração do WildFly opera por padrão na porta 9990.",
+          "assunto_revisao": "Diferença entre porta de aplicações (8080) e porta management (9990) no WildFly"
+        },
+        {
+          "label": "E",
+          "content_html": "9990.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No WildFly (incluindo a versão 26.1), a porta padrão da interface HTTP da console de administração (management) é 9990.",
+          "assunto_revisao": "Administração e portas padrão do WildFly"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q49",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q49)",
+      "support_text_html": "",
+      "statement_html": "<p>Mockito 4.8.0 é um framework que tem como objetivo fazer testes unitários em aplicações Java.</p><p>O pacote nativo de verificação de erros é o</p>",
+      "general_comment_html": "<p>O <strong>Mockito</strong> é o framework padrão de criação de <em>mocks</em> e verificação de interações em testes unitários Java. Na sua hierarquia de pacotes oficial (sob o prefixo <code>org.mockito</code>), as falhas disparadas por asserções de verificação (como <code>WantedButNotInvoked</code>, <code>TooManyActualInvocations</code> e <code>NeverWantedButInvoked</code>) residem no pacote <code>org.mockito.exceptions.verification</code>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Testes Automatizados em Java",
+          "Mockito — Pacotes de Exceções de Verificação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "org.mockito.configuration.stacktrace.",
+          "is_correct": false,
+          "motivo_erro": "O pacote org.mockito.configuration.stacktrace não existe no Mockito; o pacote org.mockito.configuration trata apenas de configurações globais, e classes de stacktrace ficam em exceptions/internal.",
+          "justificativa_correta": "A alternativa correta é a B: no Mockito 4.8.0, as exceções/erros de verificação estão agrupados no pacote nativo org.mockito.exceptions.verification.",
+          "assunto_revisao": "Estrutura de pacotes da API do Mockito"
+        },
+        {
+          "label": "B",
+          "content_html": "org.mockito.exceptions.verification.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O pacote nativo org.mockito.exceptions.verification concentra as classes de erros de verificação do Mockito (como WantedButNotInvoked e TooManyActualInvocations).",
+          "assunto_revisao": "Mockito: pacote org.mockito.exceptions.verification"
+        },
+        {
+          "label": "C",
+          "content_html": "org.mockito.invocation.listeners.",
+          "is_correct": false,
+          "motivo_erro": "Não existe o pacote org.mockito.invocation.listeners no Mockito; listeners ficam em org.mockito.listeners e metadados de invocação em org.mockito.invocation.",
+          "justificativa_correta": "A alternativa correta é a B: o pacote nativo de erros de verificação do Mockito é org.mockito.exceptions.verification.",
+          "assunto_revisao": "Pacotes nativos do Mockito (exceptions, listeners, invocation)"
+        },
+        {
+          "label": "D",
+          "content_html": "org.mkt.failures.checking.",
+          "is_correct": false,
+          "motivo_erro": "O prefixo 'org.mkt.*' é fictício e não existe no Mockito, cuja raiz de pacotes oficial é sempre 'org.mockito.*'.",
+          "justificativa_correta": "A alternativa correta é a B: todos os pacotes oficiais usam o prefixo org.mockito, sendo org.mockito.exceptions.verification o pacote de erros de verificação.",
+          "assunto_revisao": "Hierarquia de pacotes org.mockito no Mockito 4.x"
+        },
+        {
+          "label": "E",
+          "content_html": "org.mkt.errors.verifing.",
+          "is_correct": false,
+          "motivo_erro": "Além de empregar o prefixo inexistente 'org.mkt.*', contém erro ortográfico ('verifing'), tratando-se de pacote totalmente inventado.",
+          "justificativa_correta": "A alternativa correta é a B: o pacote oficial do Mockito para exceções/erros de verificação é org.mockito.exceptions.verification.",
+          "assunto_revisao": "Mockito: verificação de interações e exceções nativas"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q50",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q50)",
+      "support_text_html": "",
+      "statement_html": "<p>Marcia decidiu padronizar o mecanismo de autenticação de suas APIs RESTful e armazenar com segurança as credenciais de usuários e suas respectivas permissões. Para isso, ela deseja utilizar uma ferramenta de código aberto.</p><p>A ferramenta que tem por principal finalidade o gerenciamento de identidade e acesso que Marcia deve escolher é</p>",
+      "general_comment_html": "<p>O <strong>Keycloak</strong> é a solução open-source de referência para <strong>Gerenciamento de Identidade e Acesso (IAM)</strong> e <em>Single Sign-On (SSO)</em>, adotada inclusive como provedor oficial de autenticação na arquitetura da <strong>PDPJ-Br (CNJ)</strong>. Ele suporta os padrões <strong>OAuth 2.0</strong>, <strong>OpenID Connect (OIDC)</strong> e <strong>SAML 2.0</strong>, centralizando credenciais, papéis (RBAC), federação de usuários e emissão de tokens JWT para APIs RESTful.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Arquitetura PDPJ-Br — SSO e IAM",
+          "Keycloak (Gerenciamento de Identidade e Acesso)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "JBoss.",
+          "is_correct": false,
+          "motivo_erro": "JBoss (JBoss AS / JBoss EAP) é um servidor de aplicações Java EE/Jakarta EE destinado a hospedar aplicações corporativas, não uma ferramenta dedicada de IAM/SSO.",
+          "justificativa_correta": "A alternativa correta é a B: o Keycloak é a ferramenta open-source especializada em gerenciamento de identidade e acesso (IAM/SSO) para APIs RESTful e aplicações.",
+          "assunto_revisao": "Keycloak (IAM/SSO) vs servidores de aplicação Java (JBoss/WildFly)"
+        },
+        {
+          "label": "B",
+          "content_html": "Keycloak.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Keycloak é uma solução open-source dedicada a IAM e SSO (OAuth 2.0, OpenID Connect e SAML 2.0), ideal para padronizar a autenticação de APIs RESTful e gerenciar credenciais e permissões.",
+          "assunto_revisao": "Keycloak e arquitetura de autenticação/SSO na PDPJ-Br"
+        },
+        {
+          "label": "C",
+          "content_html": "Kibana.",
+          "is_correct": false,
+          "motivo_erro": "Kibana é a ferramenta de visualização de dados e dashboards da Elastic Stack (integrada ao Elasticsearch), sem finalidade de gerenciamento de identidade e acesso.",
+          "justificativa_correta": "A alternativa correta é a B: o Keycloak tem como propósito principal o gerenciamento de identidade e acesso (IAM) e autenticação padronizada de APIs.",
+          "assunto_revisao": "Papel do Keycloak vs Kibana em arquiteturas de microsserviços"
+        },
+        {
+          "label": "D",
+          "content_html": "RabbitMQ.",
+          "is_correct": false,
+          "motivo_erro": "RabbitMQ é um broker de mensageria assíncrona baseado em filas (AMQP) — também presente na arquitetura PDPJ-Br para comunicação entre microsserviços —, e não um sistema de IAM.",
+          "justificativa_correta": "A alternativa correta é a B: enquanto o RabbitMQ cuida de mensageria assíncrona, o Keycloak provê gerenciamento de identidade, credenciais e permissões (IAM).",
+          "assunto_revisao": "Componentes da arquitetura PDPJ-Br: Keycloak (SSO) vs RabbitMQ (mensageria)"
+        },
+        {
+          "label": "E",
+          "content_html": "Wildfly.",
+          "is_correct": false,
+          "motivo_erro": "WildFly é o servidor de aplicações Java open-source sucessor do JBoss AS, utilizado para executar aplicações Java, não sendo uma plataforma de IAM.",
+          "justificativa_correta": "A alternativa correta é a B: a ferramenta open-source cujo foco principal é gerenciamento de identidade e acesso (IAM) é o Keycloak.",
+          "assunto_revisao": "Ferramentas de IAM/SSO (Keycloak) vs servidores de aplicação (WildFly)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q50",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q50)",
+      "support_text_html": "",
+      "statement_html": "<p>A plataforma Elasticsearch integra diversos produtos compondo a Elastic Stack, cada um desses produtos possui funcionalidades bem definidas.</p><p>O produto nativo da Stack que permite a visualização de dados é</p>",
+      "general_comment_html": "<p>A <strong>Elastic Stack</strong> (tradicionalmente conhecida como <strong>ELK Stack</strong>: Elasticsearch, Logstash e Kibana, complementada pelo Beats) distribui responsabilidades claras: o <strong>Elasticsearch</strong> atua como motor de busca e armazenamento analítico, <strong>Logstash/Beats</strong> realizam coleta e ingestão de dados, e o <strong>Kibana</strong> é o produto nativo da stack voltado à <strong>visualização, exploração gráfica e criação de dashboards</strong> sobre os índices armazenados.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Arquitetura PDPJ-Br e Desenvolvimento"
+        ],
+        "assunto": [
+          "Observabilidade e Elastic Stack",
+          "Elasticsearch e Kibana"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "dashviewer.",
+          "is_correct": false,
+          "motivo_erro": "'dashviewer' não é um produto da Elastic Stack; trata-se de um nome fictício usado como distrator.",
+          "justificativa_correta": "A alternativa correta é a D: o Kibana é o produto nativo da Elastic Stack responsável pela visualização e análise gráfica de dados do Elasticsearch.",
+          "assunto_revisao": "Componentes da Elastic Stack (Elasticsearch, Logstash, Kibana, Beats)"
+        },
+        {
+          "label": "B",
+          "content_html": "inforgram.",
+          "is_correct": false,
+          "motivo_erro": "'inforgram' (além de grafado incorretamente, remetendo ao serviço SaaS Infogram de infográficos) não pertence à Elastic Stack.",
+          "justificativa_correta": "A alternativa correta é a D: a camada nativa de visualização de dados da plataforma Elasticsearch/Elastic Stack é o Kibana.",
+          "assunto_revisao": "Arquitetura da Elastic Stack (ELK)"
+        },
+        {
+          "label": "C",
+          "content_html": "tableau.",
+          "is_correct": false,
+          "motivo_erro": "Tableau é uma plataforma proprietária de Business Intelligence (BI) da Salesforce, externa à Elastic Stack, não sendo um produto nativo do ecossistema Elasticsearch.",
+          "justificativa_correta": "A alternativa correta é a D: embora ferramentas de BI externas possam se conectar ao Elasticsearch, o produto nativo de visualização da Elastic Stack é o Kibana.",
+          "assunto_revisao": "Kibana vs ferramentas externas de BI (Tableau)"
+        },
+        {
+          "label": "D",
+          "content_html": "kibana.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Kibana é o produto nativo da Elastic Stack projetado para explorar, consultar e visualizar dados armazenados no Elasticsearch por meio de gráficos e dashboards interativos.",
+          "assunto_revisao": "Elastic Stack: papel do Kibana na visualização de dados"
+        },
+        {
+          "label": "E",
+          "content_html": "x-pack.",
+          "is_correct": false,
+          "motivo_erro": "X-Pack era o conjunto de extensões da Elastic Stack para segurança, alertas, monitoramento, relatórios e machine learning (hoje incorporado ao núcleo da stack), não o produto de visualização de dados.",
+          "justificativa_correta": "A alternativa correta é a D: a visualização nativa de dados na Elastic Stack é desempenhada pelo Kibana.",
+          "assunto_revisao": "Diferença entre Kibana e recursos X-Pack na Elastic Stack"
+        }
+      ]
+    }
+  ]
+}

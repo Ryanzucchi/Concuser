@@ -1,0 +1,645 @@
+{
+  "discipline": "Noções dos Direitos das Pessoas com Deficiência",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_tec_ti-q32",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q32)",
+      "support_text_html": "",
+      "statement_html": "<p>João, pessoa com deficiência, é ocupante de cargo de provimento efetivo no âmbito do Tribunal Regional do Trabalho da 24ª Região. Joana, por sua vez, é ocupante exclusiva de cargo em comissão no âmbito da mesma estrutura orgânica. Ambos, por serem muito amigos, decidiram analisar em conjunto a situação previdenciária de cada qual.</p><p>Assinale a opção que apresenta, corretamente, a conclusão a que eles chegaram, ao fim de suas reflexões.</p>",
+      "general_comment_html": "<p>A questão combina regras constitucionais do <strong>Regime Próprio de Previdência Social (RPPS)</strong> com a proteção previdenciária do servidor público com deficiência (<strong>Art. 40 da CF/88</strong>, com redação dada pela EC nº 103/2019). Servidores titulares de cargo efetivo (como João) vinculam-se ao RPPS, enquanto ocupantes exclusivamente de cargo em comissão (como Joana) vinculam-se obrigatoriamente ao RGPS (Art. 40, § 13). Além disso, o Art. 40, § 4º-A, da CF/88 dispõe que idade e tempo de contribuição diferenciados para servidores com deficiência (previamente submetidos a avaliação biopsicossocial por equipe multiprofissional e interdisciplinar) devem ser estabelecidos por <strong>lei complementar</strong> do respectivo ente federativo, não estando seus parâmetros fixados diretamente na Constituição.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Aposentadoria do Servidor com Deficiência",
+          "Regime Próprio de Previdência Social (Art. 40, § 4º-A e § 13, CF/88)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A aposentadoria de ambos observará as regras do regime geral de previdência social.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque apenas Joana (ocupante exclusiva de cargo em comissão) vincula-se ao RGPS (Art. 40, § 13, CF/88); João, por ocupar cargo de provimento efetivo, submete-se ao Regime Próprio de Previdência Social (RPPS).",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: conforme o Art. 40, § 4º-A, da CF/88, eventuais requisitos diferenciados de idade e tempo de contribuição para aposentadoria do servidor com deficiência dependem de lei complementar do ente federativo.",
+          "assunto_revisao": "Vinculação previdenciária: RPPS (efetivos) vs RGPS (exclusivamente comissionados — Art. 40, § 13, CF/88)"
+        },
+        {
+          "label": "B",
+          "content_html": "A aposentadoria de ambos observará as regras do regime próprio de previdência social.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Art. 40, § 13, da CF/88 determina expressamente que ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração aplica-se o RGPS, e não o RPPS.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: os critérios diferenciados de aposentadoria para servidor efetivo com deficiência não constam diretamente na CF/88, devendo ser previstos em lei complementar (Art. 40, § 4º-A, CF/88).",
+          "assunto_revisao": "Art. 40, § 13, da CF/88 — Regime previdenciário do cargo em comissão exclusivo"
+        },
+        {
+          "label": "C",
+          "content_html": "Tanto João como Joana estão sujeitos às regras de aposentadoria compulsória em razão da idade.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a aposentadoria compulsória por idade (75 anos — Art. 40, § 1º, II, CF/88) alcança apenas servidores titulares de cargo efetivo (João), não se aplicando aos ocupantes exclusivamente de cargo em comissão (Joana), conforme jurisprudência do STF.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: o Art. 40, § 4º-A, da CF/88 remete à lei complementar do ente federativo a disciplina de idade e tempo de contribuição diferenciados para servidores com deficiência.",
+          "assunto_revisao": "Aposentadoria compulsória e cargos em comissão (Art. 40, § 1º, II, CF/88 e RE 786.540/STF)"
+        },
+        {
+          "label": "D",
+          "content_html": "Os períodos de férias não gozadas devem ser computados em dobro para fins de contagem do tempo de contribuição.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Art. 40, § 10, da CF/88 veda expressamente que a lei estabeleça qualquer forma de contagem de tempo de contribuição fictício, como o cômputo em dobro de férias não gozadas.",
+          "justificativa_correta": "O gabarito oficial é a alternativa E: qualquer critério diferenciado de idade e tempo de contribuição em favor do servidor efetivo com deficiência deve ser disciplinado por lei complementar (Art. 40, § 4º-A, CF/88).",
+          "assunto_revisao": "Vedação à contagem de tempo de contribuição fictício (Art. 40, § 10, CF/88)"
+        },
+        {
+          "label": "E",
+          "content_html": "Qualquer tratamento diferenciado em prol de João, quanto à idade e ao tempo de contribuição, deve ser estabelecido em lei complementar, não tendo sede constitucional.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do Art. 40, § 4º-A, da CF/88 (incluído pela EC nº 103/2019), o estabelecimento de idade e tempo de contribuição diferenciados para a aposentadoria de servidores com deficiência — submetidos à avaliação biopsicossocial — exige lei complementar do respectivo ente federativo, não tendo critérios próprios fixados em sede constitucional.",
+          "assunto_revisao": "Aposentadoria especial do servidor com deficiência (Art. 40, § 4º-A, CF/88)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q33",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q33)",
+      "support_text_html": "",
+      "statement_html": "<p>Pedro, pessoa com deficiência, após concluir a educação básica, almejava ingressar em uma instituição de ensino superior (IES). Ao se inteirar dos seus direitos, visando à participação no processo seletivo, foi-lhe informado que a Lei nº 13.146/2015 lhe assegurava:</p><p>(1) disponibilização de provas em formatos acessíveis, para atendimento às suas necessidades especiais;</p><p>(2) disponibilização, de ofício, pela IES, de recursos de acessibilidade, permitindo que ele possa escolher, entre essas opções, aquela que mais se aproxima da satisfação de suas necessidades;</p><p>(3) dilação de tempo, em 20%, no exame de seleção, a ser oferecida a todas as pessoas com deficiência, incluindo Pedro; e</p><p>(4) adoção de critérios de avaliação das provas escritas, discursivas ou de redação, que considerem a singularidade linguística de Pedro no domínio da escrita da língua portuguesa.</p><p>À luz das informações fornecidas a Pedro, é correto afirmar que</p>",
+      "general_comment_html": "<p>O <strong>Art. 30 da Lei nº 13.146/2015 (Lei Brasileira de Inclusão — LBI)</strong> disciplina as garantias asseguradas às pessoas com deficiência nos processos seletivos para ingresso e permanência nos cursos oferecidos por instituições de ensino superior e de educação profissional e tecnológica, públicas e privadas. Entre essas medidas constam: provas em formatos acessíveis (inciso II), recursos de acessibilidade e tecnologia assistiva <em>previamente solicitados e escolhidos pelo candidato</em> (inciso III), dilação de tempo <em>conforme demanda apresentada, mediante prévia solicitação e comprovação da necessidade</em> — sem percentual fixo de 20% (inciso V) — e critérios de avaliação que considerem a singularidade linguística no domínio da modalidade escrita da língua portuguesa (inciso VI).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Direito à Educação (LBI — Art. 30)",
+          "Processos Seletivos no Ensino Superior para Pessoas com Deficiência"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "todas estão corretas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque as informações (2) e (3) contrariam o Art. 30 da LBI: os recursos de acessibilidade não são impostos de ofício pela IES, mas previamente solicitados e escolhidos pelo candidato (inciso III), e a dilação de tempo não é fixa em 20% para todos, mas definida conforme demanda solicitada e comprovada (inciso V).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, pois somente os itens (1) e (4) reproduzem fielmente as garantias previstas nos incisos II e VI do Art. 30 da Lei nº 13.146/2015.",
+          "assunto_revisao": "Art. 30, incisos II, III, V e VI, da Lei nº 13.146/2015 (LBI)"
+        },
+        {
+          "label": "B",
+          "content_html": "apenas as informações 1 e 4 estão corretas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O item (1) corresponde ao Art. 30, II, da LBI (provas em formatos acessíveis para necessidades específicas) e o item (4) corresponde ao Art. 30, VI, da LBI (critérios de avaliação que considerem a singularidade linguística na modalidade escrita da língua portuguesa). Já os itens (2) e (3) distorcem os incisos III e V do mesmo artigo.",
+          "assunto_revisao": "Garantias em processos seletivos de IES (Art. 30 da Lei nº 13.146/2015)"
+        },
+        {
+          "label": "C",
+          "content_html": "apenas as informações 2 e 3 estão corretas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque indica exatamente os dois itens errados: o item (2) troca a prévia solicitação e escolha pelo candidato pela oferta 'de ofício' pela IES (Art. 30, III), e o item (3) inventa um percentual fixo de 20% automático para todas as PcD (Art. 30, V).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, uma vez que apenas os itens (1) e (4) estão em conformidade com o Art. 30, incisos II e VI, da Lei nº 13.146/2015.",
+          "assunto_revisao": "Recursos de acessibilidade e dilação de tempo em vestibulares (Art. 30, III e V, LBI)"
+        },
+        {
+          "label": "D",
+          "content_html": "apenas as informações 1, 3 e 4 estão corretas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por incluir o item (3) como verdadeiro: a LBI não estabelece percentual fixo de 20% de dilação de tempo para todas as pessoas com deficiência, exigindo prévia solicitação e comprovação da necessidade conforme a demanda do candidato (Art. 30, V).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: apenas as informações (1) e (4) refletem corretamente as regras do Art. 30 da Lei nº 13.146/2015.",
+          "assunto_revisao": "Dilação de tempo em exames seletivos (Art. 30, V, da LBI)"
+        },
+        {
+          "label": "E",
+          "content_html": "apenas as informações 2, 3 e 4 estão corretas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque exclui o item (1), que é expressamente previsto no Art. 30, II, da LBI, e inclui os itens (2) e (3), que violam respectivamente os incisos III (prévia solicitação/escolha) e V (dilação conforme demanda comprovada) do Art. 30.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, que reconhece corretamente apenas os itens (1) e (4) como compatíveis com o Art. 30 da Lei nº 13.146/2015.",
+          "assunto_revisao": "Processos seletivos acessíveis na Lei Brasileira de Inclusão (Art. 30)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q34",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q34)",
+      "support_text_html": "",
+      "statement_html": "<p>Mário, pessoa muito ativa, ingressou no funcionalismo público em uma das vagas reservadas às pessoas com deficiência. Em razão de suas características físicas, necessitava de certas metodologias de trabalho para assegurar a sua autonomia e permitir a realização de sua atividade funcional. Além disso, para sua tristeza, a atitude de diversos colegas de trabalho prejudicava a formação de laços de amizade e consequente participação social.</p><p>À luz dessa narrativa e da terminologia adotada pela Lei nº 13.146/2015, é correto afirmar que Mário necessita de</p>",
+      "general_comment_html": "<p>O <strong>Art. 3º da Lei nº 13.146/2015 (LBI)</strong> fixa a terminologia legal essencial sobre acessibilidade e inclusão. O inciso III define <strong>tecnologia assistiva ou ajuda técnica</strong> como produtos, equipamentos, dispositivos, recursos, <em>metodologias</em>, estratégias, práticas e serviços que objetivem promover a funcionalidade visando à autonomia, independência, qualidade de vida e inclusão social. Já o inciso IV, alínea <em>e</em>, classifica como <strong>barreiras atitudinais</strong> as atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência em igualdade de condições e oportunidades com as demais pessoas.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Conceitos Legais da LBI (Art. 3º)",
+          "Tecnologia Assistiva e Barreiras Atitudinais"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "tecnologia assistiva e enfrenta uma espécie de barreira.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Segundo o Art. 3º, III, da LBI, as metodologias voltadas à funcionalidade e autonomia constituem 'tecnologia assistiva ou ajuda técnica'. E as atitudes dos colegas que prejudicam a participação social configuram 'barreiras atitudinais', uma das espécies de barreiras previstas no Art. 3º, IV, alínea 'e'.",
+          "assunto_revisao": "Definições legais de tecnologia assistiva e barreiras atitudinais (Art. 3º, III e IV, 'e', LBI)"
+        },
+        {
+          "label": "B",
+          "content_html": "uma adaptação metodológica e enfrenta uma discriminação.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a LBI não adota o conceito técnico de 'adaptação metodológica' para designar metodologias promotoras de autonomia (mas sim 'tecnologia assistiva' — Art. 3º, III), e a atitude de colegas que prejudica a participação social enquadra-se especificamente como 'barreira atitudinal' (Art. 3º, IV, 'e').",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: a terminologia exata da Lei nº 13.146/2015 classifica as metodologias funcionais como tecnologia assistiva e os comportamentos excludentes dos colegas como espécie de barreira (atitudinal).",
+          "assunto_revisao": "Diferença entre tecnologia assistiva, discriminação e barreiras na LBI (Arts. 3º e 4º)"
+        },
+        {
+          "label": "C",
+          "content_html": "um desenho universal e a superação de uma resistência inclusiva.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque 'desenho universal' refere-se à concepção de produtos, ambientes, programas e serviços a serem usados por todas as pessoas sem necessidade de adaptação (Art. 3º, II), e 'resistência inclusiva' não é categoria terminológica da LBI.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: metodologias específicas para autonomia enquadram-se em tecnologia assistiva (Art. 3º, III), e atitudes que dificultam a participação social são barreiras atitudinais (Art. 3º, IV, 'e').",
+          "assunto_revisao": "Desenho universal vs tecnologia assistiva (Art. 3º, II e III, LBI)"
+        },
+        {
+          "label": "D",
+          "content_html": "acessibilidade e da correlata superação de uma limitação integrativa.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque 'acessibilidade' trata da possibilidade e condição de alcance seguro e autônomo a espaços, mobiliários, transportes, informação e sistemas (Art. 3º, I), e a expressão 'limitação integrativa' inexiste na terminologia da Lei nº 13.146/2015.",
+          "justificativa_correta": "O gabarito oficial é a alternativa A, que utiliza a nomenclatura exata do Art. 3º da LBI: tecnologia assistiva (inciso III) e espécie de barreira — barreira atitudinal (inciso IV, 'e').",
+          "assunto_revisao": "Terminologia legal do Art. 3º da Lei nº 13.146/2015 (LBI)"
+        },
+        {
+          "label": "E",
+          "content_html": "uma adaptação razoável e deve receber apoio institucional para a sua integração.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque 'adaptações razoáveis' são modificações e ajustes necessários e adequados que não acarretem ônus desproporcional e indevido (Art. 3º, VI), e o enunciado descreve expressamente 'metodologias' (termo literal de tecnologia assistiva — Art. 3º, III) e 'atitudes que prejudicam a participação social' (barreira atitudinal — Art. 3º, IV, 'e').",
+          "justificativa_correta": "O gabarito oficial é a alternativa A: a situação descrita remete diretamente aos conceitos legais de tecnologia assistiva (Art. 3º, III) e barreiras atitudinais (Art. 3º, IV, 'e') da LBI.",
+          "assunto_revisao": "Adaptações razoáveis vs tecnologia assistiva na LBI (Art. 3º, III e VI)"
+        }
+      ]
+    },
+    {
+      "external_key": "tjsc_2026_tec-q30",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TJ-SC — Técnico Judiciário Auxiliar (Q30)",
+      "support_text_html": "",
+      "statement_html": "<p>No âmbito do Poder Judiciário brasileiro, a promoção efetiva de direitos e a ampliação do acesso à justiça têm sido fortalecidas por políticas voltadas à inclusão e à eliminação de barreiras físicas, comunicacionais e atitudinais. Nesse contexto, destacam-se as iniciativas do Conselho Nacional de Justiça destinadas à proteção das pessoas com deficiência, da população em situação de rua, dos povos indígenas e de outros grupos vulnerabilizados, especialmente por meio das Resoluções nº 401/2021 e nº 425/2021.</p><p>Considerando a legislação e a normatização vigentes, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>A questão cobra dispositivos literais da <strong>Lei Brasileira de Inclusão (Lei nº 13.146/2015)</strong> e da <strong>Resolução CNJ nº 425/2021</strong> (Política Nacional Judicial de Atenção a Pessoas em Situação de Rua) em conjunto com o ECA. Destaca-se o <strong>Art. 47, caput e § 1º, da LBI</strong>, que obriga a reserva de vagas em estacionamentos abertos ao público, de uso público ou privado de uso coletivo, no percentual de <strong>2% do total</strong> (garantida no mínimo 1 vaga), para veículos que transportem pessoas com deficiência com comprometimento de mobilidade.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJ-SC"
+        ],
+        "cargo": [
+          "Técnico Judiciário Auxiliar",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Acessibilidade em Estacionamentos (LBI — Art. 47)",
+          "Direito à Saúde da PcD e Políticas de Inclusão do CNJ"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A constatação de que crianças ou adolescentes se encontram em situação de rua constitui motivo suficiente para a suspensão ou a perda do poder familiar.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque tanto o Art. 23 do ECA quanto a Resolução CNJ nº 425/2021 estabelecem que a falta de recursos materiais ou o fato de crianças e adolescentes encontrarem-se em situação de rua NÃO constitui motivo suficiente para a perda ou a suspensão do poder familiar.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que reproduz a regra do Art. 47, caput e § 1º, da LBI quanto à reserva obrigatória de 2% das vagas em estacionamentos abertos ao público para veículos que transportem pessoas com deficiência.",
+          "assunto_revisao": "Resolução CNJ nº 425/2021 e Art. 23 do ECA (proteção do poder familiar)"
+        },
+        {
+          "label": "B",
+          "content_html": "A gestante em situação de rua que manifeste interesse em entregar o filho para adoção terá o poder familiar extinto por decisão judicial, ainda que indique o genitor da criança.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque, conforme o Art. 19-A do ECA e a Resolução CNJ nº 425/2021, na entrega voluntária de recém-nascido para adoção, se a gestante indicar o genitor, este deve ser ouvido e busca-se a família extensa antes de se falar em extinção do poder familiar, além de assegurar-se o direito de retratação.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: o Art. 47 da Lei nº 13.146/2015 determina a reserva obrigatória de 2% do total de vagas de estacionamento aberto ao público para veículos que transportem PcD.",
+          "assunto_revisao": "Entrega voluntária para adoção e gestante em situação de rua (Art. 19-A do ECA e Res. CNJ 425/2021)"
+        },
+        {
+          "label": "C",
+          "content_html": "Nos estacionamentos abertos ao público, de uso público ou privado de uso coletivo, é obrigatória a reserva de vagas destinadas a veículos que transportem pessoas com deficiência, em percentual equivalente a 2% (dois por cento) do total de vagas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do Art. 47, caput e § 1º, da Lei nº 13.146/2015 (LBI), em todas as áreas de estacionamento aberto ao público, de uso público ou privado de uso coletivo e em vias públicas, devem ser reservadas vagas equivalentes a 2% (dois por cento) do total (garantida, no mínimo, 1 vaga) para veículos que transportem pessoas com deficiência.",
+          "assunto_revisao": "Reserva de vagas em estacionamentos para pessoas com deficiência (Art. 47 da LBI)"
+        },
+        {
+          "label": "D",
+          "content_html": "As ações e os serviços de saúde pública, destinados às pessoas com deficiência, devem garantir atendimento psicológico, inclusive a seus familiares, sem extensão desse atendimento aos atendentes pessoais.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Art. 18, § 4º, inciso V, da Lei nº 13.146/2015 assegura expressamente atendimento psicológico às pessoas com deficiência, inclusive para seus familiares E atendentes pessoais (a alternativa excluiu indevidamente os atendentes pessoais).",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois está em plena conformidade com o percentual legal de 2% de reserva de vagas em estacionamentos fixado no Art. 47, § 1º, da LBI.",
+          "assunto_revisao": "Direito à saúde e atendimento psicológico na LBI (Art. 18, § 4º, V)"
+        },
+        {
+          "label": "E",
+          "content_html": "À pessoa com deficiência é assegurado o direito à atenção sexual e reprodutiva, não abrangendo, contudo, o acesso a técnicas de fertilização assistida.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Art. 18, § 4º, inciso VII, da Lei nº 13.146/2015 garante expressamente à pessoa com deficiência atenção sexual e reprodutiva, 'incluindo o direito à fertilização assistida'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que retrata com fidelidade a obrigatoriedade de reserva de 2% das vagas de estacionamento conforme o Art. 47 da Lei nº 13.146/2015.",
+          "assunto_revisao": "Direitos sexuais e reprodutivos da PcD na LBI (Art. 6º e Art. 18, § 4º, VII)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q22",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q22)",
+      "support_text_html": "",
+      "statement_html": "<p>Determinado estado brasileiro, ao criar lei que dispõe sobre a prioridade de vaga em escola pública para pessoas com deficiência, estabeleceu: (a) o conceito de pessoas com deficiência como aquelas que necessitam de assistência especial, decorrentes de problemas visuais, auditivos, mentais, motores, ou má formação congênita; (b) a caracterização do impedimento de longo prazo exclusivamente por laudo médico; e (c) a exclusão de escolas sem infraestrutura adequada do propósito de ensino inclusivo para pessoas com deficiência.</p><p>Considerando a situação hipotética relatada, analise os itens a seguir de acordo com o Estatuto da Pessoa com Deficiência e demais legislações pertinentes, em conformidade com a jurisprudência do Supremo Tribunal Federal.</p><p>I. A verificação da deficiência restrita a laudo médico-hospitalar contraria o Estatuto da Pessoa com Deficiência, segundo o qual a avaliação da deficiência, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar.</p><p>II. O Estatuto da Pessoa com Deficiência define pessoa com deficiência como aquela que tem impedimento de natureza física ou intelectual, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação na sociedade em igualdade de condições com as demais pessoas.</p><p>III. Há possibilidade de o Estado trazer um conceito distinto e mais restrito de pessoa com deficiência com o fim de assegurar prioridade para vagas em escolas públicas próximas à residência.</p><p>IV. Havendo uma conceituação constitucional para pessoa com deficiência, não cabe à lei estadual restringi-la, reduzindo o grupo de destinatários da proteção.</p><p>V. Sobre a não obrigatoriedade do recebimento de estudantes com deficiência em instituições de ensino consideradas despreparadas, a lei pode excluir peremptoriamente tais unidades de ensino do dever de prestar a educação inclusiva.</p><p>Está correto o que se afirma em:</p>",
+      "general_comment_html": "<p>A questão baseia-se diretamente na jurisprudência do <strong>Supremo Tribunal Federal (ADI 7028 e ADI 5357)</strong> e no <strong>Art. 2º da Lei nº 13.146/2015 (LBI)</strong>. Como a Convenção sobre os Direitos das Pessoas com Deficiência (Decreto nº 6.949/2009) foi incorporada com status de emenda constitucional (Art. 5º, § 3º, CF/88), lei estadual não pode restringir o conceito constitucional de pessoa com deficiência (item IV), nem reduzir a avaliação a mero laudo médico-hospitalar em desacordo com a avaliação biopsicossocial (item I), tampouco excluir escolas do dever constitucional de oferecer educação inclusiva (item V). Atenção ao item II: o Art. 2º da LBI define PcD como aquela com impedimento de <em>longo prazo</em> de natureza física, <em>mental</em>, intelectual ou <em>sensorial</em>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Conceito Constitucional e Biopsicossocial de Deficiência (Art. 2º, LBI)",
+          "Jurisprudência do STF sobre Educação Inclusiva (ADI 7028 e ADI 5357)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I e III, apenas;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque considera verdadeiro o item III: o STF assentou (ADI 7028) que os Estados não têm competência para criar conceito mais restrito de pessoa com deficiência, pois a definição possui estatura constitucional pela CDPD.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, pois apenas os itens I (avaliação biopsicossocial — Art. 2º, § 1º, LBI) e IV (vedação à restrição estadual do conceito constitucional de PcD — STF, ADI 7028) estão corretos.",
+          "assunto_revisao": "Status constitucional da CDPD e competência legislativa estadual (ADI 7028/STF)"
+        },
+        {
+          "label": "B",
+          "content_html": "I e IV, apenas;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O item I reflete o Art. 2º, § 1º, da LBI (avaliação biopsicossocial por equipe multiprofissional e interdisciplinar) e o item IV traduz o entendimento do STF (ADI 7028) de que lei estadual não pode restringir o conceito constitucional de PcD. Os itens II (omitiu 'longo prazo', 'mental' e 'sensorial'), III e V são incorretos.",
+          "assunto_revisao": "Avaliação biopsicossocial (Art. 2º, § 1º, LBI) e jurisprudência do STF (ADI 7028)"
+        },
+        {
+          "label": "C",
+          "content_html": "II e IV, apenas;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque aponta o item II como certo e exclui o item I: o item II está incompleto e incorreto por omitir 'de longo prazo' e as naturezas 'mental' e 'sensorial' previstas no Art. 2º, caput, da LBI, enquanto o item I está plenamente correto.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: apenas os itens I e IV reproduzem com exatidão o Art. 2º, § 1º, da LBI e a jurisprudência do STF na ADI 7028.",
+          "assunto_revisao": "Conceito legal completo de pessoa com deficiência (Art. 2º, caput, da LBI)"
+        },
+        {
+          "label": "D",
+          "content_html": "I, II, III e IV, apenas;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque inclui como verdadeiros os itens II (que suprime indevidamente 'de longo prazo', 'mental' e 'sensorial' do Art. 2º da LBI) e III (que afirma erroneamente poder o Estado adotar conceito mais restrito de PcD, o que contraria o item IV e o STF).",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: somente os itens I e IV harmonizam-se com a Lei nº 13.146/2015 e com a decisão do STF na ADI 7028.",
+          "assunto_revisao": "Conceito biopsicossocial vs modelo médico na LBI e no STF"
+        },
+        {
+          "label": "E",
+          "content_html": "I, II, III, IV e V.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque valida os itens II, III e V; em especial, o item V contraria frontalmente os Arts. 27 e 28 da LBI e a jurisprudência do STF (ADI 5357 e ADI 7028), segundo a qual escolas sem infraestrutura não podem ser excluídas do dever de educação inclusiva, cabendo ao poder público adaptá-las.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, já que apenas os itens I e IV estão de acordo com a LBI e com o entendimento consolidado do STF.",
+          "assunto_revisao": "Obrigatoriedade do ensino inclusivo nas escolas públicas e privadas (ADI 5357 e ADI 7028/STF)"
+        }
+      ]
+    },
+    {
+      "external_key": "tcepe_2025_adm-q27",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TCE-PE — Analista de Gestão – Administração (Q27)",
+      "support_text_html": "",
+      "statement_html": "<p>Maria, pessoa com deficiência de caráter irreversível no Estado de Pernambuco, entendia se encontrar em situação de risco à sua vida e saúde e, por essa razão, deveria ser considerada vulnerável, cabendo às estruturas estatais de poder desse nível federativo adotar medidas para a garantia dos seus direitos.</p><p>Ao analisar os balizamentos estabelecidos pela Lei nº 14.789/2012, que instituiu a Política Estadual da Pessoa com Deficiência, Maria concluiu corretamente que:</p>",
+      "general_comment_html": "<p>A questão trata da disciplina do <strong>laudo médico-pericial que atesta deficiência de caráter irreversível</strong> na Política Estadual da Pessoa com Deficiência de Pernambuco (<strong>Lei Estadual nº 14.789/2012</strong>, com alterações posteriores). A norma estadual, em consonância com a tendência protetiva de desburocratização dos direitos da pessoa com deficiência, estabelece que o laudo que atesta deficiência física, mental, intelectual ou sensorial de caráter irreversível — incluindo o Transtorno do Espectro Autista — pode ser emitido por médico especialista da rede <strong>pública ou privada</strong> e possui <strong>validade por tempo indeterminado</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-PE"
+        ],
+        "cargo": [
+          "Analista de Gestão – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Laudo Médico de Deficiência Irreversível",
+          "Validade por Tempo Indeterminado (Política Estadual da PcD — Lei PE nº 14.789/2012)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "as deficiências devem ser atestadas em laudo pericial com validade bienal.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque não se exige renovação bienal para deficiências de caráter irreversível; a legislação assegura validade por tempo indeterminado ao laudo médico que atesta essa condição permanente.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: o laudo médico que atesta deficiências de caráter irreversível pode ser emitido por especialista da rede pública ou privada e tem validade por tempo indeterminado.",
+          "assunto_revisao": "Validade por tempo indeterminado do laudo de deficiência irreversível"
+        },
+        {
+          "label": "B",
+          "content_html": "o laudo que atesta as deficiências físicas pode ser elaborado por médico especialista, público ou privado, e terá validade por tempo indeterminado.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme a Política Estadual da Pessoa com Deficiência de Pernambuco (Lei nº 14.789/2012 e suas atualizações), o laudo que atesta deficiências físicas ou demais deficiências de caráter irreversível pode ser elaborado por médico especialista, da rede pública ou privada, e terá validade por tempo indeterminado.",
+          "assunto_revisao": "Emissão e prazo de validade de laudo pericial de deficiência permanente (Lei PE nº 14.789/2012)"
+        },
+        {
+          "label": "C",
+          "content_html": "caso a deficiência decorra de enquadramento no Transtorno do Espectro Autista, será observada a regulamentação estabelecida pela legislação federal na emissão do laudo.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a própria legislação estadual (Lei nº 14.789/2012) estende a regra de validade por tempo indeterminado e emissão por especialista público ou privado ao Transtorno do Espectro Autista (TEA), não remetendo exclusivamente à regulamentação federal para emissão do laudo estadual.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, que descreve corretamente a emissão por médico especialista público ou privado e a validade por tempo indeterminado do laudo de deficiência irreversível.",
+          "assunto_revisao": "Tratamento legal do laudo para Transtorno do Espectro Autista (TEA) e deficiências irreversíveis"
+        },
+        {
+          "label": "D",
+          "content_html": "o laudo, emitido apenas pela rede pública, será válido para os serviços públicos e benefícios a serem obtidos pela rede estadual, e para as operadoras de seguro-saúde e planos de saúde.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque restringe indevidamente a emissão do laudo 'apenas pela rede pública', quando a legislação admite que o documento seja emitido por médico especialista tanto da rede pública quanto da rede privada.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B: o laudo médico não é restrito à rede pública, podendo ser expedido por especialista público ou privado com validade indeterminada.",
+          "assunto_revisao": "Competência para emissão de laudo médico de deficiência (rede pública e privada)"
+        },
+        {
+          "label": "E",
+          "content_html": "o laudo terá validade por tempo determinado e somente será válido para os serviços públicos e benefícios a serem obtidos pela rede estadual, não para as operadoras de seguro-saúde e planos de saúde.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque afirma que o laudo teria validade por tempo determinado e exclui sua eficácia perante operadoras de planos e seguros de saúde, contrariando diretamente a validade por tempo indeterminado prevista para deficiências irreversíveis.",
+          "justificativa_correta": "O gabarito oficial é a alternativa B, pois o laudo que comprova deficiência de caráter irreversível possui validade indeterminada e pode ser elaborado por médico especialista público ou privado.",
+          "assunto_revisao": "Eficácia e validade indeterminada do laudo de deficiência irreversível"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_tec_adm-q30",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Técnico do MPU – Administração (Q30)",
+      "support_text_html": "",
+      "statement_html": "<p>Em 2004, o Decreto nº 5.296 foi promulgado para regulamentar a Lei nº 10.048/2000, que confere atendimento prioritário a determinado grupo de pessoas, dentre elas, as pessoas com deficiência e com mobilidade reduzida, e a Lei nº 10.098/2000, que estabelece normas gerais e critérios básicos para a promoção da acessibilidade àquele mesmo grupo de pessoas.</p><p>Com base nesses atos normativos e na legislação pertinente, é correto afirmar que:</p>",
+      "general_comment_html": "<p>O <strong>Decreto nº 5.296/2004</strong> regulamenta as Leis nº 10.048/2000 (atendimento prioritário) e nº 10.098/2000 (acessibilidade). Pontos recorrentes em prova: (i) atendimento imediato ocorre <em>depois</em> de concluído o atendimento em andamento (Art. 6º, § 2º); (ii) nos serviços de emergência de estabelecimentos <em>públicos e privados</em> de saúde, a prioridade sujeita-se à avaliação médica de gravidade (Art. 6º, § 3º); (iii) o tratamento diferenciado traz rol exemplificativo ('dentre outros', Art. 6º, § 1º); (iv) edificações de uso coletivo (Art. 8º, VII) não se confundem com edificações de uso público (Art. 8º, VI); e (v) o <strong>Art. 17</strong> impõe mecanismos sonoros/táteis de orientação em semáforos para pedestres com deficiência visual ou mobilidade reduzida conforme fluxo, periculosidade ou solicitação.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Técnico do MPU – Administração",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Decreto nº 5.296/2004 (Atendimento Prioritário e Acessibilidade)",
+          "Leis nº 10.048/2000 e nº 10.098/2000"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "o Decreto nº 5.296/2004 estabelece que o atendimento imediato é aquele prestado aos seus beneficiários, antes de qualquer outra pessoa e antes mesmo de concluído o atendimento que estiver em andamento;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Art. 6º, § 2º, do Decreto nº 5.296/2004 define atendimento imediato como aquele prestado antes de qualquer outra pessoa, mas DEPOIS de concluído o atendimento que estiver em andamento (e não antes de concluí-lo).",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que reproduz literalmente a regra do Art. 17 do Decreto nº 5.296/2004 sobre a obrigatoriedade de mecanismos de orientação em semáforos para pedestres.",
+          "assunto_revisao": "Conceito de atendimento imediato no Decreto nº 5.296/2004 (Art. 6º, § 2º)"
+        },
+        {
+          "label": "B",
+          "content_html": "a prioridade fica condicionada à avaliação médica, em face da gravidade dos casos a atender, apenas nos serviços de emergência dos estabelecimentos públicos de atendimento à saúde;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Art. 6º, § 3º, do Decreto nº 5.296/2004 aplica a condicionante da avaliação médica de gravidade aos serviços de emergência dos estabelecimentos PÚBLICOS E PRIVADOS de atendimento à saúde, e não apenas aos públicos.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois corresponde exatamente ao comando do Art. 17 do Decreto nº 5.296/2004 acerca dos semáforos acessíveis em vias públicas.",
+          "assunto_revisao": "Atendimento prioritário em serviços de emergência de saúde (Art. 6º, § 3º, Dec. 5.296/2004)"
+        },
+        {
+          "label": "C",
+          "content_html": "os semáforos para pedestres instalados nas vias públicas deverão estar equipados com mecanismo que sirva de guia ou orientação para a travessia de pessoa portadora de deficiência visual ou com mobilidade reduzida em todos os locais onde a intensidade do fluxo de veículos ou de pessoas, ou a periculosidade na via, assim determinarem, bem como mediante solicitação dos interessados;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A afirmativa reproduz fielmente o Art. 17 do Decreto nº 5.296/2004: os semáforos para pedestres em vias públicas devem possuir mecanismo de guia ou orientação para travessia de pessoa com deficiência visual ou mobilidade reduzida nos locais determinados por fluxo ou periculosidade, bem como mediante solicitação dos interessados.",
+          "assunto_revisao": "Acessibilidade em semáforos e vias públicas (Art. 17 do Decreto nº 5.296/2004)"
+        },
+        {
+          "label": "D",
+          "content_html": "o tratamento diferenciado está especificado no Decreto nº 5.296/2004 de forma exaustiva, ou seja, não pode ser interpretado de forma extensiva nem abarca outras hipóteses que porventura surjam;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o Art. 6º, § 1º, do Decreto nº 5.296/2004 utiliza a expressão 'inclui, dentre outros', caracterizando rol exemplificativo (não exaustivo) das medidas de tratamento diferenciado.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que está em exata consonância com o Art. 17 do Decreto nº 5.296/2004 sobre semáforos acessíveis.",
+          "assunto_revisao": "Rol exemplificativo de tratamento diferenciado (Art. 6º, § 1º, Dec. 5.296/2004)"
+        },
+        {
+          "label": "E",
+          "content_html": "o Decreto nº 5.296/2004 conceitua como edificações de uso público aquelas destinadas às atividades de natureza hoteleira, cultural, esportiva, financeira, turística, social, religiosa, educacional, industrial e de saúde, inclusive as edificações de prestação de serviços de atividades da mesma natureza.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a definição descrita (atividades hoteleira, cultural, esportiva, financeira, turística, social, religiosa, educacional, industrial e de saúde) corresponde a 'edificações de uso COLETIVO' (Art. 8º, VII), e não de 'uso público' (Art. 8º, VI — administradas pela Administração Pública ou prestadoras de serviço público).",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, que traduz corretamente o disposto no Art. 17 do Decreto nº 5.296/2004 sobre mecanismos de orientação em semáforos.",
+          "assunto_revisao": "Distinção entre edificações de uso público e de uso coletivo (Art. 8º, VI e VII, Dec. 5.296/2004)"
+        }
+      ]
+    },
+    {
+      "external_key": "mpu_2025_dev-q68",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — MPU — Analista do MPU – Desenvolvimento de Sistemas (Q68)",
+      "support_text_html": "",
+      "statement_html": "<p>Um órgão público está desenvolvendo um sistema Web para apoiar a prestação de serviços aos cidadãos. Objetivando tornar o sistema mais acessível para pessoas com deficiência, a equipe técnica está seguindo as Diretrizes de Acessibilidade para Conteúdo Web (WCAG - Web Content Accessibility Guidelines).</p><p>Um dos cuidados da equipe técnica está relacionado à diretriz que trata da ação de facilitar a operação das funcionalidades pelos usuários, por meio de várias entradas além do teclado.</p><p>Considerando o WCAG, a equipe técnica deve:</p>",
+      "general_comment_html": "<p>A questão relaciona acessibilidade de pessoas com deficiência em sistemas Web às diretrizes <strong>WCAG (Web Content Accessibility Guidelines)</strong>, que fundamentam a exigência de acessibilidade em sítios eletrônicos do poder público (Art. 63 da LBI). A <strong>Diretriz 2.5 — Modalidades de Entrada</strong> visa facilitar a operação por diversas formas de entrada além do teclado (como comandos de voz, toque e apontadores). Dentro dela, o <strong>Critério de Sucesso 2.5.3 (Rótulo no Nome / Label in Name)</strong> exige que o nome acessível de um componente de interface contenha o texto do seu rótulo visual, preferencialmente no início do nome, permitindo que usuários de entrada por voz acionem controles dizendo exatamente o texto visível na tela.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MPU"
+        ],
+        "cargo": [
+          "Analista do MPU – Desenvolvimento de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Acessibilidade Digital e WCAG 2.1/2.2",
+          "Diretriz 2.5 (Modalidades de Entrada) — Critério 2.5.3 (Rótulo no Nome)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "viabilizar a submissão de formulários automaticamente quando o componente que faz a submissão ganhar o foco;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque submeter formulários automaticamente ao receber foco causa mudança inesperada de contexto, violando o Critério de Sucesso 3.2.1 (Em Foco) da WCAG e prejudicando severamente usuários de teclado e leitores de tela.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que corresponde ao Critério de Sucesso 2.5.3 (Rótulo no Nome) da Diretriz 2.5 (Modalidades de Entrada) da WCAG.",
+          "assunto_revisao": "WCAG — Critério 3.2.1 (Em Foco) e previsibilidade de mudanças de contexto"
+        },
+        {
+          "label": "B",
+          "content_html": "dar fluidez ao preenchimento de dados em formulários, submetendo automaticamente dados selecionados em uma lista;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque disparar submissão automática ao selecionar um item em uma lista viola o Critério de Sucesso 3.2.2 (Na Entrada) da WCAG, que proíbe mudanças automáticas de contexto ao alterar valores de componentes sem aviso prévio ao usuário.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D: alinhar o nome acessível ao rótulo visual (preferencialmente iniciando pelo texto do rótulo) é exigência direta da Diretriz 2.5 (Critério 2.5.3) da WCAG.",
+          "assunto_revisao": "WCAG — Critério 3.2.2 (Na Entrada / On Input) em formulários acessíveis"
+        },
+        {
+          "label": "C",
+          "content_html": "substituir componentes do tipo botão por links de dados para submissão de formulários, facilitando o uso por leitores de tela;",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque substituir botões semânticos por links para submissão de formulários viola a semântica HTML e o Critério 4.1.2 (Nome, Função, Valor) da WCAG, confundindo leitores de tela e usuários de teclado (links servem à navegação; botões, a ações).",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que materializa o Critério 2.5.3 (Rótulo no Nome) da Diretriz 2.5 da WCAG para suportar entradas alternativas como reconhecimento de voz.",
+          "assunto_revisao": "WCAG — Semântica HTML e Critério 4.1.2 (Nome, Função, Valor)"
+        },
+        {
+          "label": "D",
+          "content_html": "definir uma correspondência entre os nomes dos componentes da interface do usuário e seus rótulos (labels), possivelmente colocando o texto do rótulo no início do nome;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Critério de Sucesso 2.5.3 (Rótulo no Nome / Label in Name), integrante da Diretriz 2.5 (Modalidades de Entrada) da WCAG 2.1/2.2, determina que o nome acessível de componentes com rótulo textual contenha o texto visual apresentado — recomendando-se colocá-lo no início do nome — para viabilizar acionamento preciso por voz e tecnologias assistivas.",
+          "assunto_revisao": "WCAG 2.1/2.2 — Diretriz 2.5 (Modalidades de Entrada) e Critério 2.5.3 (Rótulo no Nome)"
+        },
+        {
+          "label": "E",
+          "content_html": "evitar o uso de ícones próximos aos rótulos (labels) e campos de entrada de dados, já que a iconografia carrega conceitos culturais que diferem em cada região.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque a WCAG não recomenda evitar ícones junto a rótulos e campos; quando acompanhados de texto claro e texto alternativo adequado (ou marcados como decorativos), ícones auxiliam a compreensão visual e cognitiva sem prejudicar a acessibilidade.",
+          "justificativa_correta": "O gabarito oficial é a alternativa D, que descreve fielmente a recomendação do Critério 2.5.3 da Diretriz 2.5 da WCAG sobre correspondência entre nome acessível e rótulo visual.",
+          "assunto_revisao": "WCAG — Uso acessível de ícones, textos alternativos e rótulos"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q61",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q61)",
+      "support_text_html": "",
+      "statement_html": "<p>Acerca do Art. 112, § 3º, da Lei de Execuções Penais, que dispõe sobre a progressão especial, avalie as afirmativas a seguir.</p><p>I. Estabelece que a mulher gestante, que esteja amamentando ou que for mãe ou responsável por crianças ou pessoas com deficiência poderá progredir de regime, desde que cumpridos os requisitos estabelecidos no supramencionado parágrafo, dentre eles, não ter integrado organização criminosa ou associação criminosa.</p><p>II. Estabelece como requisitos cumulativos para a progressão especial de regime os seguintes: não ter cometido crime com violência ou grave ameaça à pessoa; não ter cometido crime hediondo; não ter cometido o crime contra seu filho ou dependente; ter cumprido ao menos 1/8 (um oitavo) da pena no regime anterior; ser primária e ter bom comportamento carcerário, comprovado pelo diretor do estabelecimento; e não ter integrado organização criminosa ou associação criminosa.</p><p>III. Em função da efetividade da progressão especial para a ressocialização das mulheres, os resultados obtidos por meio do monitoramento e das avaliações periódicas serão utilizados para avaliar eventual desnecessidade do regime fechado de cumprimento de pena para essas mulheres nos casos de crimes cometidos sem violência ou grave ameaça, visto que deverão ser desenvolvidas, dentro do sistema jurídico, opções específicas para mulheres, de medidas despenalizadoras e alternativas à prisão e à prisão cautelar, considerando o histórico de vitimização de diversas mulheres infratoras e suas responsabilidades de cuidado.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>O <strong>Art. 112, § 3º, da Lei de Execução Penal (Lei nº 7.210/1984)</strong>, inserido pela Lei nº 13.769/2018, prevê a <strong>progressão especial</strong> de regime (fração de 1/8) para a mulher gestante ou que for mãe ou responsável por crianças ou <strong>pessoas com deficiência</strong>, desde que preenchidos cinco requisitos cumulativos: (I) não ter cometido crime com violência ou grave ameaça à pessoa; (II) não ter cometido o crime contra seu filho ou dependente; (III) ter cumprido ao menos 1/8 da pena no regime anterior; (IV) ser primária e ter bom comportamento carcerário comprovado pelo diretor do estabelecimento; e (V) não ter integrado <em>organização criminosa</em>. Note que a lei <strong>não</strong> veda crime hediondo sem violência/grave ameaça nem menciona 'associação criminosa' ou 'que esteja amamentando' no texto do § 3º.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções dos Direitos das Pessoas com Deficiência"
+        ],
+        "assunto": [
+          "Proteção da Mulher Responsável por Pessoa com Deficiência",
+          "Progressão Especial na Execução Penal (Art. 112, § 3º, LEP) e Regras de Bangkok"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o item I extrapola o texto literal do Art. 112, § 3º, da LEP ao acrescentar 'que esteja amamentando' ao rol do caput e ao incluir 'ou associação criminosa' no inciso V, que restringe a vedação apenas à integração em organização criminosa.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, pois somente o item III está correto ao refletir as diretrizes das Regras de Bangkok e da política de alternativas penais para mulheres em crimes sem violência ou grave ameaça.",
+          "assunto_revisao": "Requisitos literais da progressão especial (Art. 112, § 3º, da LEP)"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta porque o item II adiciona dois requisitos inexistentes no Art. 112, § 3º, da LEP: 'não ter cometido crime hediondo' (o benefício alcança crimes equiparados a hediondos sem violência/grave ameaça se cumpridos os 5 requisitos) e 'ou associação criminosa' (o inciso V cita apenas organização criminosa).",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: apenas a afirmativa III está correta ao tratar do monitoramento da efetividade da progressão especial e das medidas despenalizadoras sensíveis ao gênero.",
+          "assunto_revisao": "Progressão especial e crimes hediondos sem violência (Art. 112, § 3º, LEP)"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Os itens I e II inserem exigências estranhas ao Art. 112, § 3º, da LEP ('associação criminosa', 'não ter cometido crime hediondo' e 'que esteja amamentando'), ao passo que o item III reproduz corretamente a diretriz das Regras de Bangkok e das políticas judiciárias de monitoramento da progressão especial e desenvolvimento de medidas alternativas à prisão para mulheres em delitos sem violência ou grave ameaça.",
+          "assunto_revisao": "Regras de Bangkok e progressão especial para responsáveis por crianças ou PcD (Art. 112, § 3º, LEP)"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por validar o item I, que distorce a redação legal do Art. 112, § 3º, da LEP ao incluir 'que esteja amamentando' e estender o impedimento do inciso V a 'associação criminosa', quando a norma menciona apenas 'organização criminosa'.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C, visto que apenas o item III está livre de acréscimos indevidos ao texto da Lei de Execução Penal.",
+          "assunto_revisao": "Diferença entre organização criminosa e associação criminosa na LEP (Art. 112, § 3º, V)"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta por considerar verdadeiro o item II, que inclui indevidamente como requisitos cumulativos da progressão especial 'não ter cometido crime hediondo' e 'não ter integrado associação criminosa', ausentes no Art. 112, § 3º, da LEP.",
+          "justificativa_correta": "O gabarito oficial é a alternativa C: somente o item III está correto quanto ao monitoramento da progressão especial e às medidas alternativas para mulheres infratoras com responsabilidades de cuidado.",
+          "assunto_revisao": "Rol taxativo dos cinco requisitos da progressão especial (Art. 112, § 3º, I a V, LEP)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "package": {
+    "code": "seed_inicial_v1",
+    "name": "Seed Inicial Concuser (Concursos Gerais)",
+    "description": "Pacote inicial com 15 questoes multidisciplinares (multipla escolha e certo/errado) com diagnostico completo por alternativa.",
+    "version": "1.0.0",
+    "source": "Concuser Open Seed (autoral/didatico inspirado em bancas brasileiras)"
+  },
+  "questions": [
+    {
+      "external_key": "concuser-seed-001",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo FGV — 2024 — Analista Administrativo / Técnico Judiciário",
+      "support_text_html": "",
+      "statement_html": "<p>Assinale a alternativa em que o emprego do <strong>acento indicativo de crase</strong> está integralmente de acordo com a norma-padrão da língua portuguesa.</p>",
+      "general_comment_html": "<p>A crase ocorre na fusão da preposição <em>a</em> com o artigo definido feminino <em>a(s)</em> ou com o <em>a</em> inicial de pronomes demonstrativos (<em>aquele, aquela, aquilo</em>). Não ocorre diante de verbos, palavras masculinas, pronomes indefinidos ou expressões com palavras repetidas.</p>",
+      "taxonomies": {
+        "banca": ["FGV"],
+        "orgao": ["TRF", "TJ"],
+        "cargo": ["Analista Administrativo", "Técnico Judiciário"],
+        "disciplina": ["Língua Portuguesa"],
+        "assunto": ["Crase", "Sintaxe"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O servidor começou à redigir o parecer técnico logo após a audiência.",
+          "is_correct": false,
+          "motivo_erro": "Você marcou uma frase com crase antes de verbo no infinitivo ('redigir'). Verbos não admitem artigo feminino, portanto nunca ocorre crase antes de verbo.",
+          "justificativa_correta": "A correta é a alternativa C: 'referir-se' exige preposição 'a' e 'normas internas' admite artigo 'as', produzindo a fusão obrigatória ('às normas').",
+          "assunto_revisao": "Casos proibidos de crase (antes de verbos)"
+        },
+        {
+          "label": "B",
+          "content_html": "Os candidatos ficaram frente à frente com a comissão avaliadora.",
+          "is_correct": false,
+          "motivo_erro": "Não se usa crase em locuções formadas por palavras repetidas ('frente a frente', 'dia a dia', 'cara a cara'), pois não há artigo definido entre os termos.",
+          "justificativa_correta": "A correta é a alternativa C: 'referiu-se às normas internas' reúne preposição exigida pelo verbo + artigo definido feminino plural.",
+          "assunto_revisao": "Crase em expressões com palavras repetidas"
+        },
+        {
+          "label": "C",
+          "content_html": "O relatório referiu-se às normas internas aprovadas no trimestre anterior.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O verbo 'referir-se' é transitivo indireto e rege a preposição 'a'. Como 'normas internas' é substantivo feminino plural determinado, recebe o artigo 'as', formando 'às'.",
+          "assunto_revisao": "Regência verbal e crase obrigatória"
+        },
+        {
+          "label": "D",
+          "content_html": "O protocolo foi entregue à qualquer funcionário presente na recepção.",
+          "is_correct": false,
+          "motivo_erro": "Pronomes indefinidos como 'qualquer', 'toda' e 'alguma' repelem artigo definido; logo, o uso de crase antes de 'qualquer' é proibido.",
+          "justificativa_correta": "A correta é a alternativa C, que combina regência verbal ('referir-se a') com substantivo feminino plural determinado ('as normas').",
+          "assunto_revisao": "Crase antes de pronomes indefinidos"
+        },
+        {
+          "label": "E",
+          "content_html": "A equipe analisou o processo à prazo, conforme solicitação da chefia.",
+          "is_correct": false,
+          "motivo_erro": "'Prazo' é substantivo masculino, e não ocorre crase diante de palavras masculinas (salvo quando está subentendida a expressão 'à moda de').",
+          "justificativa_correta": "A correta é a alternativa C: 'referiu-se às normas internas' preenche exatamente as duas exigências da crase (preposição + artigo feminino).",
+          "assunto_revisao": "Crase diante de palavras masculinas"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-002",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "source_reference": "Estilo FCC — 2023 — Analista Judiciário",
+      "support_text_html": "",
+      "statement_html": "<p>Considerando as regras de <strong>concordância verbal</strong> da norma culta, assinale a frase gramaticalmente correta.</p>",
+      "general_comment_html": "<p>O verbo <em>haver</em> no sentido de existir é impessoal (permanece na 3ª pessoa do singular), enquanto <em>existir</em> e <em>ocorrer</em> são pessoais e concordam com o sujeito. Na voz passiva sintética (VTD + se), o verbo concorda com o sujeito paciente.</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT", "TRE"],
+        "cargo": ["Analista Judiciário"],
+        "disciplina": ["Língua Portuguesa"],
+        "assunto": ["Concordância Verbal", "Verbos Impessoais"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Houveram diversas alterações no cronograma oficial do concurso.",
+          "is_correct": false,
+          "motivo_erro": "No sentido de existir/ocorrer, o verbo 'haver' é impessoal e não possui sujeito; deve ficar obrigatoriamente na 3ª pessoa do singular ('Houve diversas alterações').",
+          "justificativa_correta": "A correta é a alternativa D: na voz passiva sintética ('Analisam-se processos'), o verbo transitivo direto concorda com o sujeito paciente plural ('os processos').",
+          "assunto_revisao": "Verbo haver impessoal"
+        },
+        {
+          "label": "B",
+          "content_html": "Fazem três anos que o edital anterior foi publicado pelo órgão.",
+          "is_correct": false,
+          "motivo_erro": "O verbo 'fazer' indicando tempo decorrido é impessoal e permanece no singular: 'Faz três anos'.",
+          "justificativa_correta": "A correta é a alternativa D, em que o verbo transitivo direto acompanhado do pronome apassivador 'se' concorda corretamente com o sujeito plural.",
+          "assunto_revisao": "Verbo fazer indicando tempo decorrido"
+        },
+        {
+          "label": "C",
+          "content_html": "Precisam-se de novos auditores para reforçar a fiscalização estadual.",
+          "is_correct": false,
+          "motivo_erro": "O verbo 'precisar' é transitivo indireto (rege 'de'). Nesse caso, o 'se' é índice de indeterminação do sujeito e o verbo deve ficar na 3ª pessoa do singular ('Precisa-se de novos auditores').",
+          "justificativa_correta": "A correta é a alternativa D: 'Analisam-se os processos administrativos' tem verbo transitivo direto + pronome apassivador, exigindo plural.",
+          "assunto_revisao": "Partícula 'se': pronome apassivador vs. índice de indeterminação do sujeito"
+        },
+        {
+          "label": "D",
+          "content_html": "Analisam-se, diariamente, os processos administrativos enviados pelas regionais.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! 'Analisar' é verbo transitivo direto; o 'se' atua como pronome apassivador e 'os processos administrativos' é o sujeito paciente no plural, levando o verbo corretamente para 'Analisam-se'.",
+          "assunto_revisao": "Concordância na voz passiva sintética"
+        },
+        {
+          "label": "E",
+          "content_html": "Deve existir, naquela repartição, normas específicas para o atendimento.",
+          "is_correct": false,
+          "motivo_erro": "O verbo 'existir' é pessoal (concorda com 'normas específicas'). Na locução verbal com verbo auxiliar, o auxiliar vai para o plural: 'Devem existir normas específicas'.",
+          "justificativa_correta": "A correta é a alternativa D: o sujeito paciente plural ('os processos') leva o verbo para o plural adequadamente.",
+          "assunto_revisao": "Concordância em locuções verbais com existir e haver"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-003",
+      "format": "true_false",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "Estilo Cebraspe — 2024 — Polícia Federal / Agente Administrativo",
+      "support_text_html": "<p><em>Texto de apoio:</em></p><blockquote>“A digitalização de serviços públicos reduziu filas presenciais e acelerou protocolos rotineiros. <strong>Contudo</strong>, sem políticas contínuas de inclusão digital e linguagem simples, a modernização tecnológica pode ampliar o fosso entre o Estado e cidadãos em situação de vulnerabilidade.”</blockquote>",
+      "statement_html": "<p>Com base no texto de apoio, julgue o item a seguir:</p><p>A substituição do conectivo <strong>“Contudo”</strong> por <strong>“Portanto”</strong> manteria a correção gramatical e o sentido original do período, pois ambos introduzem relação de conclusão.</p>",
+      "general_comment_html": "<p><em>Contudo</em> é conjunção coordenativa adversativa (ideia de oposição/ressalva), enquanto <em>Portanto</em> é conclusiva.</p>",
+      "taxonomies": {
+        "banca": ["Cebraspe"],
+        "orgao": ["Polícia Federal", "INSS"],
+        "cargo": ["Agente Administrativo", "Técnico do Seguro Social"],
+        "disciplina": ["Língua Portuguesa"],
+        "assunto": ["Coesão e Coerência", "Conjunções"]
+      },
+      "alternatives": [
+        {
+          "label": "C",
+          "content_html": "Certo",
+          "is_correct": false,
+          "motivo_erro": "Você considerou 'Contudo' e 'Portanto' equivalentes. Embora a frase pudesse permanecer gramaticalmente estruturada, há mudança radical de sentido: 'Contudo' expressa oposição/ressalva (adversativa), não conclusão.",
+          "justificativa_correta": "O gabarito é ERRADO: 'Contudo' tem valor adversativo (equivalente a 'todavia', 'entretanto', 'porém'), enquanto 'Portanto' tem valor conclusivo.",
+          "assunto_revisao": "Classificação semântica das conjunções coordenativas"
+        },
+        {
+          "label": "E",
+          "content_html": "Errado",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correto! 'Contudo' introduz uma ressalva/contraste (conjunção adversativa) frente aos benefícios da digitalização, ao passo que 'Portanto' introduz conclusão, alterando o sentido original do texto.",
+          "assunto_revisao": "Conjunções adversativas vs. conclusivas"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-004",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo FGV — 2024 — Câmara dos Deputados / Analista Legislativo",
+      "support_text_html": "",
+      "statement_html": "<p>Um cidadão teve negado, por órgão público federal, o acesso a informações relativas à sua própria pessoa constantes de banco de dados governamental de caráter público, após esgotar a via administrativa. Qual é o <strong>remédio constitucional</strong> adequado para assegurar o conhecimento dessas informações?</p>",
+      "general_comment_html": "<p>Art. 5º, LXXII, da CF/88: conceder-se-á <em>habeas data</em> para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, bem como para a retificação de dados.</p>",
+      "taxonomies": {
+        "banca": ["FGV"],
+        "orgao": ["Câmara dos Deputados", "Senado Federal"],
+        "cargo": ["Analista Legislativo", "Técnico Legislativo"],
+        "disciplina": ["Direito Constitucional"],
+        "assunto": ["Remédios Constitucionais", "Direitos e Garantias Fundamentais"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Mandado de Segurança",
+          "is_correct": false,
+          "motivo_erro": "O Mandado de Segurança protege direito líquido e certo NÃO amparado por habeas corpus ou habeas data (caráter residual). Quando se trata de dados pessoais do próprio impetrante, o remédio específico é o Habeas Data.",
+          "justificativa_correta": "A correta é a alternativa B (Habeas Data), previsto no art. 5º, LXXII, 'a', da CF/88 para acesso ou retificação de dados pessoais em bancos governamentais ou de caráter público.",
+          "assunto_revisao": "Cabimento do Mandado de Segurança vs. Habeas Data (art. 5º, LXIX e LXXII)"
+        },
+        {
+          "label": "B",
+          "content_html": "Habeas Data",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O Habeas Data (art. 5º, LXXII, CF/88) é o instrumento específico para assegurar o conhecimento ou a retificação de informações pessoais do impetrante em registros de entidades governamentais ou de caráter público, exigindo-se prévia recusa administrativa (Súmula 2 do STJ).",
+          "assunto_revisao": "Habeas Data e Súmula 2 do STJ"
+        },
+        {
+          "label": "C",
+          "content_html": "Mandado de Injunção",
+          "is_correct": false,
+          "motivo_erro": "O Mandado de Injunção serve para suprir a falta de norma regulamentadora que torne inviável o exercício de direitos e liberdades constitucionais, e não para obter acesso a dados pessoais.",
+          "justificativa_correta": "A correta é a alternativa B (Habeas Data), voltado especificamente ao acesso e à retificação de dados pessoais.",
+          "assunto_revisao": "Objeto dos remédios constitucionais (art. 5º, LXVIII a LXXIII)"
+        },
+        {
+          "label": "D",
+          "content_html": "Ação Popular",
+          "is_correct": false,
+          "motivo_erro": "A Ação Popular destina-se a anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, não ao acesso a dados pessoais do autor.",
+          "justificativa_correta": "A correta é a alternativa B (Habeas Data), que tutela especificamente a autodeterminação informativa do impetrante.",
+          "assunto_revisao": "Ação Popular vs. Habeas Data"
+        },
+        {
+          "label": "E",
+          "content_html": "Habeas Corpus",
+          "is_correct": false,
+          "motivo_erro": "O Habeas Corpus protege exclusivamente a liberdade de locomoção (direito de ir, vir e permanecer), não tendo relação com acesso a bancos de dados.",
+          "justificativa_correta": "A correta é a alternativa B (Habeas Data), cabível para conhecimento ou retificação de dados relativos à pessoa do impetrante.",
+          "assunto_revisao": "Diferença entre Habeas Corpus e Habeas Data"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-005",
+      "format": "true_false",
+      "difficulty": "facil",
+      "year": 2023,
+      "source_reference": "Estilo Cebraspe — 2023 — INSS / Técnico do Seguro Social",
+      "support_text_html": "",
+      "statement_html": "<p>À luz da Constituição Federal de 1988, julgue o item seguinte:</p><p>A casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, <strong>durante o dia ou à noite</strong>, por determinação judicial.</p>",
+      "general_comment_html": "<p>Art. 5º, XI, CF/88: o ingresso por determinação judicial somente pode ocorrer <strong>durante o dia</strong>.</p>",
+      "taxonomies": {
+        "banca": ["Cebraspe"],
+        "orgao": ["INSS", "PF", "PRF"],
+        "cargo": ["Técnico do Seguro Social", "Agente de Polícia"],
+        "disciplina": ["Direito Constitucional"],
+        "assunto": ["Direitos e Garantias Fundamentais", "Inviolabilidade Domiciliar"]
+      },
+      "alternatives": [
+        {
+          "label": "C",
+          "content_html": "Certo",
+          "is_correct": false,
+          "motivo_erro": "Atenção à pegadinha clássica de banca: a entrada por determinação judicial só é autorizada DURANTE O DIA. À noite, sem consentimento, apenas em flagrante delito, desastre ou para prestar socorro.",
+          "justificativa_correta": "O gabarito é ERRADO, pois o art. 5º, XI, da CF/88 restringe o cumprimento de determinação judicial ao período diurno.",
+          "assunto_revisao": "Inviolabilidade de domicílio (art. 5º, XI, CF/88)"
+        },
+        {
+          "label": "E",
+          "content_html": "Errado",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correto! Conforme o art. 5º, XI, da CF/88, o ingresso na casa por determinação judicial somente é admitido durante o dia — nunca à noite.",
+          "assunto_revisao": "Exceções à inviolabilidade domiciliar (art. 5º, XI)"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-006",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo FCC — 2024 — TRT / Analista Judiciário",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre os princípios constitucionais expressos da Administração Pública (art. 37, <em>caput</em>, da CF/88) e suas decorrências, assinale a alternativa correta.</p>",
+      "general_comment_html": "<p>Os cinco princípios expressos no caput do art. 37 da CF/88 são Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (LIMPE).</p>",
+      "taxonomies": {
+        "banca": ["FCC"],
+        "orgao": ["TRT", "TRF"],
+        "cargo": ["Analista Judiciário", "Técnico Judiciário"],
+        "disciplina": ["Direito Constitucional", "Direito Administrativo"],
+        "assunto": ["Princípios da Administração Pública", "Art. 37 da CF/88"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Pelo princípio da legalidade administrativa, o gestor público pode fazer tudo o que a lei não proíbe expressamente.",
+          "is_correct": false,
+          "motivo_erro": "Você aplicou o conceito de legalidade privada (autonomia da vontade dos particulares). Na Administração Pública, o agente só pode atuar conforme o que a lei autoriza ou determina.",
+          "justificativa_correta": "A correta é a alternativa C: o art. 37, § 1º, veda nomes, símbolos ou imagens que caracterizem promoção pessoal em publicidade oficial, concretizando o princípio da impessoalidade.",
+          "assunto_revisao": "Legalidade administrativa vs. legalidade privada"
+        },
+        {
+          "label": "B",
+          "content_html": "O princípio da publicidade é absoluto, impedindo qualquer hipótese de sigilo em atos ou processos administrativos.",
+          "is_correct": false,
+          "motivo_erro": "Nenhum princípio constitucional é absoluto. A própria CF/88 admite sigilo quando imprescindível à segurança da sociedade e do Estado ou para defesa da intimidade.",
+          "justificativa_correta": "A correta é a alternativa C, que retrata fielmente a vedação de promoção pessoal ligada ao princípio da impessoalidade.",
+          "assunto_revisao": "Princípio da publicidade e hipóteses constitucionais de sigilo"
+        },
+        {
+          "label": "C",
+          "content_html": "A vedação de constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades em publicidade oficial decorre do princípio da impessoalidade.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O art. 37, § 1º, da CF/88 exige que a publicidade dos atos públicos tenha caráter educativo, informativo ou de orientação social, proibindo promoção pessoal — expressão direta da impessoalidade.",
+          "assunto_revisao": "Princípio da impessoalidade (art. 37, § 1º, CF/88)"
+        },
+        {
+          "label": "D",
+          "content_html": "O princípio da eficiência constava da redação originária da Constituição de 1988, ao lado da moralidade e da publicidade.",
+          "is_correct": false,
+          "motivo_erro": "A eficiência NÃO estava na redação original de 1988: ela foi incluída posteriormente pela Emenda Constitucional nº 19/1998 (Reforma Administrativa).",
+          "justificativa_correta": "A correta é a alternativa C, pois associa corretamente a proibição de promoção pessoal ao princípio da impessoalidade.",
+          "assunto_revisao": "Evolução histórica do art. 37 (EC nº 19/1998)"
+        },
+        {
+          "label": "E",
+          "content_html": "A proporcionalidade e a autotutela são princípios expressos no caput do art. 37 da Constituição Federal.",
+          "is_correct": false,
+          "motivo_erro": "Proporcionalidade e autotutela são princípios reconhecidos (implícitos na CF e previstos na Lei nº 9.784/99), mas NÃO constam expressamente no caput do art. 37 (apenas LIMPE).",
+          "justificativa_correta": "A correta é a alternativa C, pois o art. 37, § 1º, reflete diretamente a impessoalidade na comunicação oficial.",
+          "assunto_revisao": "Princípios expressos vs. princípios implícitos da Administração"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-007",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo Vunesp — 2024 — TJ-SP / Escrevente Técnico Judiciário",
+      "support_text_html": "",
+      "statement_html": "<p>Determinado fiscal municipal, ao constatar mercadorias impróprias para consumo sendo comercializadas em feira livre, procede imediatamente à sua apreensão sem necessidade de prévia autorização judicial. Qual <strong>atributo do ato administrativo</strong> fundamenta essa atuação direta?</p>",
+      "general_comment_html": "<p>A autoexecutoriedade permite à Administração executar diretamente suas decisões utilizando meios coercitivos próprios, sem depender de prévia autorização do Poder Judiciário, quando prevista em lei ou em situações de urgência.</p>",
+      "taxonomies": {
+        "banca": ["Vunesp"],
+        "orgao": ["TJ-SP", "Prefeituras"],
+        "cargo": ["Escrevente Técnico Judiciário", "Fiscal Sanitário"],
+        "disciplina": ["Direito Administrativo"],
+        "assunto": ["Atos Administrativos", "Atributos dos Atos"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Tipicidade",
+          "is_correct": false,
+          "motivo_erro": "Tipicidade significa que o ato administrativo deve corresponder a uma figura previamente definida em lei; ela não explica a execução material sem ordem judicial.",
+          "justificativa_correta": "A correta é a alternativa D (Autoexecutoriedade), que autoriza a execução material imediata pela própria Administração sem necessidade de prévia intervenção judicial.",
+          "assunto_revisao": "Atributos dos atos administrativos (PATI: Presunção, Autoexecutoriedade, Tipicidade, Imperatividade)"
+        },
+        {
+          "label": "B",
+          "content_html": "Presunção de legitimidade",
+          "is_correct": false,
+          "motivo_erro": "Presunção de legitimidade/veracidade indica que o ato se presume conforme a lei e verdadeiro até prova em contrário (inversão do ônus da prova), mas não é o atributo que dispensa ordem judicial para execução forçada.",
+          "justificativa_correta": "A correta é a alternativa D (Autoexecutoriedade), típica do poder de polícia em casos urgentes ou previstos em lei.",
+          "assunto_revisao": "Presunção de legitimidade vs. Autoexecutoriedade"
+        },
+        {
+          "label": "C",
+          "content_html": "Imperatividade",
+          "is_correct": false,
+          "motivo_erro": "Imperatividade permite criar obrigações unilaterais ao particular independentemente da concordância dele, mas não confere por si só o poder de execução material direta sem o Judiciário.",
+          "justificativa_correta": "A correta é a alternativa D (Autoexecutoriedade), pois a apreensão imediata envolve execução material direta pela Administração.",
+          "assunto_revisao": "Diferença entre Imperatividade e Autoexecutoriedade"
+        },
+        {
+          "label": "D",
+          "content_html": "Autoexecutoriedade",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A autoexecutoriedade permite que a própria Administração execute materialmente seus atos de forma imediata, sem precisar recorrer previamente ao Poder Judiciário — clássica em medidas urgentes de polícia sanitária.",
+          "assunto_revisao": "Autoexecutoriedade e seus limites (ex.: cobrança de multa não é autoexecutória)"
+        },
+        {
+          "label": "E",
+          "content_html": "Irrevogabilidade absoluta",
+          "is_correct": false,
+          "motivo_erro": "Irrevogabilidade absoluta sequer é atributo geral do ato administrativo; atos discricionários válidos podem, em regra, ser revogados por conveniência e oportunidade.",
+          "justificativa_correta": "A correta é a alternativa D (Autoexecutoriedade), que autoriza a execução direta pela Administração.",
+          "assunto_revisao": "Atributos e extinção dos atos administrativos"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-008",
+      "format": "true_false",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo Cebraspe — 2024 — TCU / Auditor Federal",
+      "support_text_html": "",
+      "statement_html": "<p>Com base na Súmula 473 do STF e na doutrina de Direito Administrativo, julgue o item:</p><p>A Administração Pública pode <strong>revogar</strong> seus próprios atos quando eivados de vícios que os tornam ilegais, e <strong>anulá-los</strong> por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.</p>",
+      "general_comment_html": "<p>Súmula 473 do STF: a Administração pode <strong>anular</strong> atos ilegais e <strong>revogar</strong> atos válidos por conveniência ou oportunidade.</p>",
+      "taxonomies": {
+        "banca": ["Cebraspe"],
+        "orgao": ["TCU", "CGU"],
+        "cargo": ["Auditor Federal de Controle Externo", "Analista de Finanças"],
+        "disciplina": ["Direito Administrativo"],
+        "assunto": ["Extinção dos Atos Administrativos", "Anulação e Revogação"]
+      },
+      "alternatives": [
+        {
+          "label": "C",
+          "content_html": "Certo",
+          "is_correct": false,
+          "motivo_erro": "O enunciado inverteu propositalmente os conceitos! Ilegalidade gera ANULAÇÃO (efeitos ex tunc), enquanto conveniência e oportunidade geram REVOGAÇÃO (efeitos ex nunc).",
+          "justificativa_correta": "O gabarito é ERRADO: pela Súmula 473 do STF, anula-se por ilegalidade e revoga-se por conveniência ou oportunidade.",
+          "assunto_revisao": "Anulação vs. Revogação (Súmula 473 do STF)"
+        },
+        {
+          "label": "E",
+          "content_html": "Errado",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correto! Houve inversão dos institutos: atos ilegais são ANULADOS (pela Administração ou pelo Judiciário), e atos válidos são REVOGADOS (apenas pela própria Administração) por conveniência ou oportunidade.",
+          "assunto_revisao": "Autotutela administrativa (Súmula 473 do STF e art. 53 da Lei nº 9.784/99)"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-009",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2024,
+      "source_reference": "Estilo FGV — 2024 — SEFAZ / Auditor Fiscal",
+      "support_text_html": "",
+      "statement_html": "<p>À luz da <strong>Lei nº 14.133/2021</strong> (Nova Lei de Licitações e Contratos Administrativos), qual modalidade licitatória destina-se à contratação de obras, serviços e compras em que a Administração realiza diálogos com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades?</p>",
+      "general_comment_html": "<p>A Lei nº 14.133/2021 (art. 28) extinguiu tomada de preços e convite e criou o <strong>diálogo competitivo</strong>, mantendo pregão, concorrência, concurso e leilão.</p>",
+      "taxonomies": {
+        "banca": ["FGV"],
+        "orgao": ["SEFAZ", "CGU"],
+        "cargo": ["Auditor Fiscal", "Analista Administrativo"],
+        "disciplina": ["Direito Administrativo"],
+        "assunto": ["Licitações", "Lei 14.133/2021"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Tomada de preços",
+          "is_correct": false,
+          "motivo_erro": "A tomada de preços (assim como o convite) existia na antiga Lei nº 8.666/93 e foi extinta pela Lei nº 14.133/2021.",
+          "justificativa_correta": "A correta é a alternativa C (Diálogo competitivo), inovação trazida pelo art. 28, V, e art. 32 da Lei nº 14.133/2021.",
+          "assunto_revisao": "Modalidades licitatórias na Lei nº 14.133/2021 (art. 28)"
+        },
+        {
+          "label": "B",
+          "content_html": "Pregão",
+          "is_correct": false,
+          "motivo_erro": "O pregão é obrigatório para bens e serviços comuns, cujos padrões de desempenho e qualidade podem ser objetivamente definidos no edital — o oposto de soluções complexas que demandam diálogo prévio.",
+          "justificativa_correta": "A correta é a alternativa C (Diálogo competitivo), voltado a inovações tecnológicas/técnicas ou impossibilidade de especificação prévia suficiente.",
+          "assunto_revisao": "Pregão vs. Concorrência vs. Diálogo Competitivo"
+        },
+        {
+          "label": "C",
+          "content_html": "Diálogo competitivo",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme o art. 6º, XLII, e o art. 32 da Lei nº 14.133/2021, o diálogo competitivo permite que a Administração dialogue com licitantes pré-selecionados para desenvolver soluções técnicas antes da apresentação das propostas finais.",
+          "assunto_revisao": "Diálogo competitivo (art. 32 da Lei nº 14.133/2021)"
+        },
+        {
+          "label": "D",
+          "content_html": "Concurso",
+          "is_correct": false,
+          "motivo_erro": "O concurso é a modalidade para escolha de trabalho técnico, científico ou artístico, com critério de melhor técnica ou conteúdo artístico, mediante prêmio ou remuneração ao vencedor.",
+          "justificativa_correta": "A correta é a alternativa C (Diálogo competitivo), que envolve rodadas de diálogo com licitantes selecionados para construir a solução.",
+          "assunto_revisao": "Definição legal das modalidades no art. 6º da Lei nº 14.133/2021"
+        },
+        {
+          "label": "E",
+          "content_html": "Leilão",
+          "is_correct": false,
+          "motivo_erro": "O leilão destina-se à alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance.",
+          "justificativa_correta": "A correta é a alternativa C (Diálogo competitivo), instituído pela Lei nº 14.133/2021 para contratações complexas.",
+          "assunto_revisao": "Modalidades de licitação (art. 28 da Lei nº 14.133/2021)"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-010",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "Estilo FGV — 2024 — Banco do Brasil / Escriturário",
+      "support_text_html": "",
+      "statement_html": "<p>Considere a proposição lógica composta:</p><p><em>“Se o servidor revisa o edital, então ele evita surpresas na prova.”</em></p><p>A <strong>negação lógica</strong> dessa proposição é equivalente a:</p>",
+      "general_comment_html": "<p>A negação da condicional <code>P → Q</code> é dada pela conjunção <code>P ∧ ¬Q</code> (regra prática do <em>MANÉ</em>: <strong>MA</strong>ntém a primeira <strong>E</strong> <strong>NE</strong>ga a segunda).</p>",
+      "taxonomies": {
+        "banca": ["FGV", "Cesgranrio"],
+        "orgao": ["Banco do Brasil", "Caixa"],
+        "cargo": ["Escriturário", "Técnico Bancário"],
+        "disciplina": ["Raciocínio Lógico-Matemático"],
+        "assunto": ["Lógica Proposicional", "Negação de Proposições"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Se o servidor não revisa o edital, então ele não evita surpresas na prova.",
+          "is_correct": false,
+          "motivo_erro": "Você apenas negou antecedente e consequente mantendo o 'Se... então...' (¬P → ¬Q). A negação de uma condicional NUNCA é outra condicional, e sim uma conjunção ('e').",
+          "justificativa_correta": "A correta é a alternativa B: ¬(P → Q) ≡ P ∧ ¬Q ('O servidor revisa o edital e não evita surpresas na prova').",
+          "assunto_revisao": "Negação da condicional (regra do MANÉ: P ∧ ¬Q)"
+        },
+        {
+          "label": "B",
+          "content_html": "O servidor revisa o edital e não evita surpresas na prova.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Uma condicional P → Q só é falsa quando o antecedente P é verdadeiro e o consequente Q é falso. Portanto, ¬(P → Q) ≡ P ∧ ¬Q.",
+          "assunto_revisao": "Tabela-verdade e negação da condicional"
+        },
+        {
+          "label": "C",
+          "content_html": "O servidor não revisa o edital ou evita surpresas na prova.",
+          "is_correct": false,
+          "motivo_erro": "Você marcou a EQUIVALÊNCIA da condicional (¬P ∨ Q), e não a sua NEGAÇÃO! Atenção ao comando da questão.",
+          "justificativa_correta": "A correta é a alternativa B (P ∧ ¬Q). A alternativa C equivale à própria proposição original.",
+          "assunto_revisao": "Diferença entre equivalência (¬P ∨ Q) e negação (P ∧ ¬Q) da condicional"
+        },
+        {
+          "label": "D",
+          "content_html": "Se o servidor não evita surpresas na prova, então ele não revisa o edital.",
+          "is_correct": false,
+          "motivo_erro": "Você marcou a contrapositiva (¬Q → ¬P), que é logicamente EQUIVALENTE à proposição original, e não sua negação.",
+          "justificativa_correta": "A correta é a alternativa B (P ∧ ¬Q), único caso em que P → Q assume valor falso.",
+          "assunto_revisao": "Contrapositiva vs. negação da condicional"
+        },
+        {
+          "label": "E",
+          "content_html": "O servidor não revisa o edital e não evita surpresas na prova.",
+          "is_correct": false,
+          "motivo_erro": "Você negou ambas as partes (¬P ∧ ¬Q). Na negação de P → Q, a primeira parte deve ser MANTIDA verdadeira (P), negando-se apenas a segunda (¬Q).",
+          "justificativa_correta": "A correta é a alternativa B: mantém P ('revisa o edital'), troca 'se... então' por 'e' e nega Q ('não evita surpresas').",
+          "assunto_revisao": "Negação de proposições compostas"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-011",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo Vunesp — 2024 — Analista de Planejamento e Orçamento",
+      "support_text_html": "<p><strong>Tabela de distribuição inicial do orçamento de R$ 200.000,00:</strong></p><table border=\"1\" cellspacing=\"0\" cellpadding=\"6\"><thead><tr><th>Área</th><th>Percentual Inicial</th></tr></thead><tbody><tr><td>Tecnologia da Informação (TI)</td><td>35%</td></tr><tr><td>Capacitação</td><td>25%</td></tr><tr><td>Infraestrutura</td><td>15%</td></tr><tr><td>Reserva Técnica</td><td>Restante</td></tr></tbody></table>",
+      "statement_html": "<p>Com base na tabela de apoio, um remanejamento interno transferiu <strong>20% do valor destinado à área de TI</strong> diretamente para a <strong>Reserva Técnica</strong>, sem alterar o orçamento total de R$ 200.000,00.</p><p>Após esse remanejamento, qual percentual do orçamento total passou a corresponder à Reserva Técnica?</p>",
+      "general_comment_html": "<p>TI = 35% de 200.000 = R$ 70.000. Reserva inicial = 100% − (35% + 25% + 15%) = 25% = R$ 50.000. Transferência = 20% de 70.000 = R$ 14.000 (ou 20% de 35% = 7 pontos percentuais). Nova Reserva = 25% + 7% = <strong>32%</strong> (R$ 64.000).</p>",
+      "taxonomies": {
+        "banca": ["Vunesp", "FGV"],
+        "orgao": ["SEFAZ", "MPO"],
+        "cargo": ["Analista de Planejamento", "Técnico Administrativo"],
+        "disciplina": ["Raciocínio Lógico-Matemático"],
+        "assunto": ["Porcentagem", "Interpretação de Tabelas"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "27%",
+          "is_correct": false,
+          "motivo_erro": "Possível erro ao calcular 20% sobre um valor incorreto ou somar apenas 2% à reserva inicial. Note que 20% de 35% corresponde a 0,20 × 35% = 7 pontos percentuais (R$ 14.000).",
+          "justificativa_correta": "A correta é a alternativa C (32%): a Reserva inicial tinha 25% e recebeu 20% de 35% (= 7%), totalizando 32%.",
+          "assunto_revisao": "Porcentagem de porcentagem"
+        },
+        {
+          "label": "B",
+          "content_html": "30%",
+          "is_correct": false,
+          "motivo_erro": "Você provavelmente calculou 20% de 25% (5%) em vez de 20% de 35% (7%). A transferência incide sobre o valor de TI (35%).",
+          "justificativa_correta": "A correta é a alternativa C (32%): 25% + (0,20 × 35%) = 25% + 7% = 32%.",
+          "assunto_revisao": "Identificação da base de cálculo em porcentagem"
+        },
+        {
+          "label": "C",
+          "content_html": "32%",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Reserva Técnica iniciava com 25% (R$ 50.000). Retirando 20% de TI (20% de R$ 70.000 = R$ 14.000, ou 7% do total), a Reserva sobe para R$ 64.000, equivalente a 32% de R$ 200.000.",
+          "assunto_revisao": "Porcentagem aplicada a tabelas e orçamentos"
+        },
+        {
+          "label": "D",
+          "content_html": "40%",
+          "is_correct": false,
+          "motivo_erro": "Atenção para não somar '15%' ou aplicar 20% sobre todo o orçamento. 20% é apenas sobre a fatia de TI (35%), o que representa 7% do total.",
+          "justificativa_correta": "A correta é a alternativa C (32%), obtida por 25% + 7%.",
+          "assunto_revisao": "Diferença entre pontos percentuais e percentual relativo"
+        },
+        {
+          "label": "E",
+          "content_html": "45%",
+          "is_correct": false,
+          "motivo_erro": "Você somou diretamente 20% + 25% = 45%, tratando '20% de TI' como se fosse '20% do orçamento total'.",
+          "justificativa_correta": "A correta é a alternativa C (32%): 20% de 35% vale 7% do total; somando aos 25% iniciais da Reserva, chega-se a 32%.",
+          "assunto_revisao": "Percentual de subconjunto vs. percentual do todo"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-012",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "source_reference": "Estilo Cesgranrio — 2023 — Petrobras / Técnico",
+      "support_text_html": "",
+      "statement_html": "<p>Sobre uma mesa há <strong>12 processos</strong> idênticos por fora: <strong>5</strong> de Licitação, <strong>4</strong> de Pessoal e <strong>3</strong> de Contratos. Um servidor sorteia <strong>2 processos sucessivamente, sem reposição</strong>.</p><p>Qual é a probabilidade de que <strong>ambos</strong> os processos sorteados sejam da área de <strong>Pessoal</strong>?</p>",
+      "general_comment_html": "<p>Sem reposição: P(1º Pessoal e 2º Pessoal) = (4/12) × (3/11) = (1/3) × (3/11) = <strong>1/11</strong>.</p>",
+      "taxonomies": {
+        "banca": ["Cesgranrio"],
+        "orgao": ["Petrobras", "Banco do Brasil"],
+        "cargo": ["Técnico Administrativo", "Escriturário"],
+        "disciplina": ["Raciocínio Lógico-Matemático"],
+        "assunto": ["Probabilidade", "Eventos Dependentes"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "1/9",
+          "is_correct": false,
+          "motivo_erro": "Você calculou COM reposição: (4/12) × (4/12) = (1/3) × (1/3) = 1/9. Como não há reposição, no segundo sorteio restam 3 processos de Pessoal entre 11 totais.",
+          "justificativa_correta": "A correta é a alternativa B (1/11), pois (4/12) × (3/11) = 12/132 = 1/11.",
+          "assunto_revisao": "Probabilidade sem reposição (eventos dependentes)"
+        },
+        {
+          "label": "B",
+          "content_html": "1/11",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! No 1º sorteio há 4/12 (= 1/3) de chance; no 2º, sem reposição, restam 3/11. Multiplicando: (1/3) × (3/11) = 1/11.",
+          "assunto_revisao": "Regra do produto para eventos dependentes"
+        },
+        {
+          "label": "C",
+          "content_html": "4/33",
+          "is_correct": false,
+          "motivo_erro": "Você reduziu o total de 12 para 11, mas esqueceu de reduzir os casos favoráveis de 4 para 3 no segundo sorteio: (4/12) × (4/11) = 4/33.",
+          "justificativa_correta": "A correta é a alternativa B (1/11), pois ambos o numerador e o denominador diminuem em 1 no segundo sorteio.",
+          "assunto_revisao": "Atualização do espaço amostral e dos casos favoráveis sem reposição"
+        },
+        {
+          "label": "D",
+          "content_html": "1/12",
+          "is_correct": false,
+          "motivo_erro": "Valor obtido se usado denominador 12 no segundo sorteio: (4/12) × (3/12) = 1/12. Sem reposição, o espaço amostral passa a ter 11 processos.",
+          "justificativa_correta": "A correta é a alternativa B (1/11): (4/12) × (3/11) = 1/11.",
+          "assunto_revisao": "Espaço amostral em retiradas sucessivas sem reposição"
+        },
+        {
+          "label": "E",
+          "content_html": "7/23",
+          "is_correct": false,
+          "motivo_erro": "Você somou numeradores e denominadores ((4+3)/(12+11)), o que não é válido em probabilidade. Eventos sucessivos ('e') exigem multiplicação de probabilidades.",
+          "justificativa_correta": "A correta é a alternativa B (1/11), pela regra do produto: (4/12) × (3/11).",
+          "assunto_revisao": "Regra do produto vs. regra da soma em probabilidade"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-013",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2024,
+      "source_reference": "Estilo FCC — 2024 — Analista de Sistemas / Técnico em Informática",
+      "support_text_html": "",
+      "statement_html": "<p>No contexto de redes de computadores e segurança na web, o protocolo <strong>HTTPS</strong> garante confidencialidade, integridade e autenticação do servidor ao operar o HTTP sobre qual camada/protocolo criptográfico padrão moderno?</p>",
+      "general_comment_html": "<p>O HTTPS combina o HTTP com o protocolo <strong>TLS</strong> (sucessor do antigo SSL), utilizando por padrão a porta TCP 443.</p>",
+      "taxonomies": {
+        "banca": ["FCC", "FGV"],
+        "orgao": ["TRF", "SERPRO"],
+        "cargo": ["Técnico em Informática", "Analista de TI"],
+        "disciplina": ["Informática"],
+        "assunto": ["Redes de Computadores", "Protocolos Web e Segurança"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "FTP (File Transfer Protocol)",
+          "is_correct": false,
+          "motivo_erro": "FTP é um protocolo de transferência de arquivos (em texto claro por padrão), sem relação com a camada criptográfica do HTTPS.",
+          "justificativa_correta": "A correta é a alternativa D (TLS), que fornece a camada criptográfica usada no HTTPS (porta padrão 443).",
+          "assunto_revisao": "Principais protocolos da camada de aplicação (HTTP, HTTPS, FTP, SMTP)"
+        },
+        {
+          "label": "B",
+          "content_html": "ICMP (Internet Control Message Protocol)",
+          "is_correct": false,
+          "motivo_erro": "ICMP é um protocolo da camada de rede usado para diagnósticos e mensagens de erro (como ping e traceroute), não para criptografia web.",
+          "justificativa_correta": "A correta é a alternativa D (TLS — Transport Layer Security), responsável pela proteção criptográfica do tráfego HTTPS.",
+          "assunto_revisao": "Protocolos por camada no modelo TCP/IP"
+        },
+        {
+          "label": "C",
+          "content_html": "SNMP (Simple Network Management Protocol)",
+          "is_correct": false,
+          "motivo_erro": "SNMP é utilizado para gerenciamento e monitoramento de dispositivos de rede, não para encriptar navegação web.",
+          "justificativa_correta": "A correta é a alternativa D (TLS), que assegura criptografia, integridade e autenticação via certificados digitais no HTTPS.",
+          "assunto_revisao": "SNMP vs. TLS/SSL"
+        },
+        {
+          "label": "D",
+          "content_html": "TLS (Transport Layer Security)",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O HTTPS encapsula o HTTP sobre o protocolo TLS (evolução do SSL), combinando criptografia assimétrica no handshake (com certificado digital) e simétrica na troca de dados.",
+          "assunto_revisao": "Funcionamento do HTTPS e handshake TLS"
+        },
+        {
+          "label": "E",
+          "content_html": "ARP (Address Resolution Protocol)",
+          "is_correct": false,
+          "motivo_erro": "ARP resolve endereços IP em endereços físicos MAC na rede local, não provendo criptografia de tráfego HTTP.",
+          "justificativa_correta": "A correta é a alternativa D (TLS), protocolo criptográfico sobre o qual roda o HTTPS.",
+          "assunto_revisao": "Protocolo ARP e endereçamento na rede local"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-014",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo Vunesp — 2024 — Polícia Civil / Escrivão",
+      "support_text_html": "",
+      "statement_html": "<p>Um servidor recebeu um e-mail aparentemente legítimo do setor de RH solicitando que acessasse um link para atualizar seus dados cadastrais e digitasse sua senha corporativa em uma página falsa idêntica à intranet do órgão. Essa técnica de ataque é classificada como:</p>",
+      "general_comment_html": "<p><em>Phishing</em> é uma técnica de engenharia social que induz a vítima a fornecer dados sensíveis (senhas, dados bancários) por meio de comunicações ou páginas fraudulentas.</p>",
+      "taxonomies": {
+        "banca": ["Vunesp"],
+        "orgao": ["Polícia Civil", "TJ-SP"],
+        "cargo": ["Escrivão", "Escrevente Técnico Judiciário"],
+        "disciplina": ["Informática"],
+        "assunto": ["Segurança da Informação", "Ameaças e Malwares"]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Ransomware",
+          "is_correct": false,
+          "motivo_erro": "Ransomware é o malware que sequestra/criptografa arquivos ou bloqueia o acesso ao sistema exigindo pagamento de resgate, não o golpe de página falsa para capturar senhas.",
+          "justificativa_correta": "A correta é a alternativa C (Phishing), técnica de engenharia social baseada em mensagens e sites fraudulentos para roubo de credenciais.",
+          "assunto_revisao": "Tipos de ameaças: Phishing vs. Ransomware"
+        },
+        {
+          "label": "B",
+          "content_html": "DDoS (Ataque Distribuído de Negação de Serviço)",
+          "is_correct": false,
+          "motivo_erro": "DDoS visa derrubar a disponibilidade de um servidor sobrecarregando-o com tráfego massivo vindo de múltiplas máquinas, não enganar o usuário para roubar senha.",
+          "justificativa_correta": "A correta é a alternativa C (Phishing), caracterizado pelo engano do usuário em página fraudulenta.",
+          "assunto_revisao": "Ataques à disponibilidade (DoS/DDoS) vs. engenharia social"
+        },
+        {
+          "label": "C",
+          "content_html": "Phishing",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O phishing utiliza engenharia social (como e-mails falsos imitando setores confiáveis e páginas clonadas) para induzir a vítima a revelar credenciais ou informações sensíveis.",
+          "assunto_revisao": "Phishing, Spear Phishing e boas práticas de autenticação (MFA)"
+        },
+        {
+          "label": "D",
+          "content_html": "Rootkit",
+          "is_correct": false,
+          "motivo_erro": "Rootkit é um conjunto de ferramentas maliciosas projetado para esconder a presença de invasores e manter acesso privilegiado em um sistema já comprometido.",
+          "justificativa_correta": "A correta é a alternativa C (Phishing), pois o vetor descrito é a indução do usuário via e-mail e página falsa.",
+          "assunto_revisao": "Classificação de malwares (Trojan, Worm, Rootkit, Spyware)"
+        },
+        {
+          "label": "E",
+          "content_html": "Força bruta (Brute Force)",
+          "is_correct": false,
+          "motivo_erro": "Força bruta consiste em testar sistematicamente inúmeras combinações de senhas até acertar, sem depender de enganar o usuário para que ele mesmo digite a credencial.",
+          "justificativa_correta": "A correta é a alternativa C (Phishing), em que a própria vítima entrega a senha em página fraudulenta.",
+          "assunto_revisao": "Ataques de senha vs. Engenharia social"
+        }
+      ]
+    },
+    {
+      "external_key": "concuser-seed-015",
+      "format": "true_false",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "Estilo Cebraspe — 2024 — SERPRO / Analista de TI",
+      "support_text_html": "",
+      "statement_html": "<p>A respeito de bancos de dados relacionais, julgue o item a seguir:</p><p>Em uma tabela relacional, a <strong>chave primária (PRIMARY KEY)</strong> pode conter valores nulos (<code>NULL</code>) em alguns registros, desde que todos os valores não nulos sejam distintos entre si.</p>",
+      "general_comment_html": "<p>Pela regra de <strong>integridade de entidade</strong> do modelo relacional, nenhum atributo componente de uma chave primária pode assumir valor <code>NULL</code>, além de o valor da chave ser único em toda a tabela.</p>",
+      "taxonomies": {
+        "banca": ["Cebraspe"],
+        "orgao": ["SERPRO", "Dataprev", "TCU"],
+        "cargo": ["Analista de TI", "Auditor de TI"],
+        "disciplina": ["Informática"],
+        "assunto": ["Banco de Dados Relacional", "Restrições de Integridade"]
+      },
+      "alternatives": [
+        {
+          "label": "C",
+          "content_html": "Certo",
+          "is_correct": false,
+          "motivo_erro": "Você confundiu PRIMARY KEY com restrição UNIQUE! Enquanto colunas UNIQUE costumam admitir NULL em diversos SGBDs, a chave primária combina unicidade + NOT NULL (integridade de entidade).",
+          "justificativa_correta": "O gabarito é ERRADO: pela integridade de entidade, a chave primária jamais aceita valores NULL.",
+          "assunto_revisao": "Integridade de entidade e diferença entre PRIMARY KEY e UNIQUE"
+        },
+        {
+          "label": "E",
+          "content_html": "Errado",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correto! Pela regra de integridade de entidade do modelo relacional, uma chave primária deve identificar univocamente cada tupla e NÃO pode conter valores nulos (NOT NULL + UNIQUE).",
+          "assunto_revisao": "Chave primária, chave estrangeira e integridade referencial"
+        }
+      ]
+    }
+  ]
+}

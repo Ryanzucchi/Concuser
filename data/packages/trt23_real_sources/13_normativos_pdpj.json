@@ -1,0 +1,1142 @@
+{
+  "discipline": "Normativos da PDPJ-Br",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "trt24_2025_ana_ti-q58",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q58)",
+      "support_text_html": "",
+      "statement_html": "<p>A Portaria 252/2020 do Conselho Nacional de Justiça dispõe sobre o Modelo de Governança e Gestão da Plataforma Digital do Poder Judiciário (PDPJ-Br).</p><p>A respeito das atribuições que competem ao Comitê Gestor Nacional do PDPJ-Br, que exerce a supervisão geral da Plataforma, avalie as afirmativas a seguir.</p><p>I. Homologar e propor ajustes aos projetos de desenvolvimento de microsserviços sugeridos pela Gerência Executiva e pelos Comitês Gestores dos tribunais.</p><p>II. Propor à Presidência, mediante sugestão do Comitê Gestor Nacional da PDPJ, a política de tecnologia da informação a ser seguida pela PDPJ-Br.</p><p>III. Propor normas regulamentadoras à Comissão Permanente de Tecnologia da Informação e Infraestrutura do Conselho Nacional de Justiça.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>A <strong>Portaria CNJ nº 252/2020</strong> estabelece o Modelo de Governança e Gestão da Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br). Ao <strong>Comitê Gestor Nacional da PDPJ-Br</strong>, que exerce a supervisão geral da Plataforma, compete homologar e propor ajustes aos projetos de desenvolvimento de microsserviços sugeridos pela Gerência Executiva e pelos Comitês Gestores dos tribunais (item I) e propor normas regulamentadoras à Comissão Permanente de Tecnologia da Informação e Infraestrutura do CNJ (item III). Já a atribuição de propor à Presidência a política de TI da PDPJ-Br, mediante sugestão do Comitê Gestor Nacional, pertence à própria <strong>Comissão Permanente de Tecnologia da Informação e Infraestrutura</strong>, e não ao Comitê Gestor (item II).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Governança e Gestão da PDPJ-Br (Portaria CNJ nº 252/2020)",
+          "Competências do Comitê Gestor Nacional da PDPJ-Br"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Restringe indevidamente a resposta apenas à afirmativa I, deixando de fora a afirmativa III, que também representa competência expressa do Comitê Gestor Nacional da PDPJ-Br na Portaria CNJ nº 252/2020.",
+          "justificativa_correta": "A alternativa correta é a D: além de homologar e propor ajustes a projetos de microsserviços (I), o Comitê Gestor Nacional também propõe normas regulamentadoras à Comissão Permanente de TI e Infraestrutura do CNJ (III).",
+          "assunto_revisao": "Atribuições do Comitê Gestor Nacional na Portaria CNJ nº 252/2020"
+        },
+        {
+          "label": "B",
+          "content_html": "II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Considera correta apenas a afirmativa II, mas essa competência pertence à Comissão Permanente de Tecnologia da Informação e Infraestrutura do CNJ (que atua mediante sugestão do Comitê Gestor), e não ao Comitê Gestor.",
+          "justificativa_correta": "A alternativa correta é a D: somente os itens I e III listam competências do Comitê Gestor Nacional da PDPJ-Br, pois o item II descreve atribuição da Comissão Permanente de TI e Infraestrutura.",
+          "assunto_revisao": "Divisão de competências: Comissão Permanente vs Comitê Gestor Nacional"
+        },
+        {
+          "label": "C",
+          "content_html": "III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Indica apenas a afirmativa III como correta, desconsiderando a afirmativa I, que trata da competência do Comitê Gestor Nacional para homologar e propor ajustes aos projetos de microsserviços.",
+          "justificativa_correta": "A alternativa correta é a D: tanto o item I (homologação e ajuste de projetos de microsserviços) quanto o item III (proposição de normas regulamentadoras à Comissão Permanente) competem ao Comitê Gestor Nacional.",
+          "assunto_revisao": "Competências de supervisão do Comitê Gestor Nacional da PDPJ-Br"
+        },
+        {
+          "label": "D",
+          "content_html": "I e III, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme a Portaria CNJ nº 252/2020, compete ao Comitê Gestor Nacional da PDPJ-Br homologar e propor ajustes aos projetos de microsserviços (I) e propor normas regulamentadoras à Comissão Permanente de TI e Infraestrutura do CNJ (III), enquanto o item II é atribuição da própria Comissão Permanente.",
+          "assunto_revisao": "Portaria CNJ nº 252/2020 — Comitê Gestor Nacional da PDPJ-Br"
+        },
+        {
+          "label": "E",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui a afirmativa II como correta, confundindo a competência da Comissão Permanente de TI e Infraestrutura (propor a política de TI à Presidência sob sugestão do Comitê Gestor) com a do próprio Comitê Gestor, além de omitir o item I.",
+          "justificativa_correta": "A alternativa correta é a D: os itens corretos são I e III, uma vez que o item II reproduz atribuição da Comissão Permanente de Tecnologia da Informação e Infraestrutura do CNJ.",
+          "assunto_revisao": "Estrutura de governança da PDPJ-Br (Portaria CNJ nº 252/2020)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_ana_ti-q59",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Analista Judiciário – TI (Q59)",
+      "support_text_html": "",
+      "statement_html": "<p>A Resolução 396/2021 do Conselho Nacional de Justiça institui a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ).</p><p>A respeito dos objetivos da ENSEC-PJ, avalie as afirmativas a seguir.</p><p>I. Baratear a execução das atividades do Judiciário no ambiente digital para reduzir o tempo de atendimento e recuperação de falhas.</p><p>II. Aumentar a resiliência às ameaças cibernéticas por meio da gestão ativa de permissões de usuários de sistemas informatizados.</p><p>III. Permitir a manutenção e a continuidade dos serviços, ou o seu restabelecimento em menor tempo possível.</p><p>IV. Estabelecer governança de segurança cibernética e fortalecer a gestão e coordenação integrada de ações de segurança cibernética nos órgãos do Poder Judiciário.</p><p>Está correto o que se afirma em</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 396/2021</strong> instituiu a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ). Entre seus objetivos expressos constam <strong>permitir a manutenção e a continuidade dos serviços, ou o seu restabelecimento em menor tempo possível</strong> (item III) e <strong>estabelecer governança de segurança cibernética e fortalecer a gestão e coordenação integrada</strong> das ações nos órgãos do Poder Judiciário (item IV). O item I está errado porque a norma não tem por objetivo \"baratear\" a execução das atividades digitais, e o item II está incorreto ao restringir indevidamente o aumento da resiliência cibernética à gestão ativa de permissões de usuários.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Segurança Cibernética no Poder Judiciário (Resolução CNJ nº 396/2021)",
+          "Objetivos da ENSEC-PJ"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "I e II, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Reúne exatamente as duas afirmativas incorretas (I e II): a Resolução CNJ nº 396/2021 não traz o objetivo de baratear atividades digitais nem limita o aumento da resiliência cibernética à gestão de permissões de usuários.",
+          "justificativa_correta": "A alternativa correta é a C: apenas os itens III e IV correspondem aos objetivos expressos da ENSEC-PJ na Resolução CNJ nº 396/2021 (continuidade/restabelecimento dos serviços e governança/coordenação integrada).",
+          "assunto_revisao": "Objetivos da ENSEC-PJ na Resolução CNJ nº 396/2021"
+        },
+        {
+          "label": "B",
+          "content_html": "II e III, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Inclui a afirmativa II, que distorce o objetivo de aumentar a resiliência cibernética ao vinculá-lo restritivamente à gestão ativa de permissões de usuários, e omite a afirmativa IV, que é verdadeira.",
+          "justificativa_correta": "A alternativa correta é a C: os objetivos previstos na Resolução CNJ nº 396/2021 são os descritos nos itens III (continuidade e rápido restabelecimento) e IV (governança e coordenação integrada de segurança cibernética).",
+          "assunto_revisao": "Resiliência cibernética vs governança na ENSEC-PJ"
+        },
+        {
+          "label": "C",
+          "content_html": "III e IV, apenas.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Resolução CNJ nº 396/2021 define expressamente como objetivos da ENSEC-PJ permitir a manutenção e continuidade dos serviços ou seu restabelecimento em menor tempo possível (III) e estabelecer governança e coordenação integrada de segurança cibernética nos órgãos do Judiciário (IV).",
+          "assunto_revisao": "Objetivos da ENSEC-PJ (Resolução CNJ nº 396/2021)"
+        },
+        {
+          "label": "D",
+          "content_html": "I, III e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Erroneamente valida a afirmativa I, pois a ENSEC-PJ busca fortalecer a segurança e a continuidade no ambiente digital do Poder Judiciário, e não baratear a execução das atividades para reduzir tempo de atendimento.",
+          "justificativa_correta": "A alternativa correta é a C: somente as afirmativas III e IV reproduzem objetivos legítimos da ENSEC-PJ previstos na Resolução CNJ nº 396/2021.",
+          "assunto_revisao": "Finalidade e objetivos da Resolução CNJ nº 396/2021"
+        },
+        {
+          "label": "E",
+          "content_html": "II, III e IV, apenas.",
+          "is_correct": false,
+          "motivo_erro": "Adiciona a afirmativa II como correta, embora a Resolução CNJ nº 396/2021 trate do aumento de resiliência de forma abrangente e não restrita à gestão ativa de permissões de usuários de sistemas informatizados.",
+          "justificativa_correta": "A alternativa correta é a C: apenas os itens III e IV refletem fielmente os objetivos estabelecidos na Resolução CNJ nº 396/2021 para a ENSEC-PJ.",
+          "assunto_revisao": "Leitura literal dos objetivos da ENSEC-PJ (Resolução CNJ nº 396/2021)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt24_2025_tec_ti-q60",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2025,
+      "source_reference": "FGV — 2025 — TRT-24 — Técnico Judiciário – TI (Q60)",
+      "support_text_html": "",
+      "statement_html": "<p>Como Técnico Judiciário da área de TI, você precisa elaborar um documento formal, detalhando as falhas recorrentes em um dos módulos do sistema PJe (Processo Judicial Eletrônico), analisando seus impactos e registrando evidências técnicas para análise da equipe gestora.</p><p>Assinale a opção que indica o documento mais apropriado para essa solicitação.</p>",
+      "general_comment_html": "<p>No suporte e sustentação do <strong>Processo Judicial Eletrônico (PJe)</strong>, o <strong>relatório técnico</strong> é o instrumento formal apropriado para descrever detalhadamente falhas recorrentes em módulos do sistema, apresentar análise de impactos operacionais e consolidar evidências técnicas (logs, telas, métricas) destinadas à apreciação da equipe gestora.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-24"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Processo Judicial Eletrônico (PJe)",
+          "Documentação e Relatório Técnico de Falhas"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Parecer técnico.",
+          "is_correct": false,
+          "motivo_erro": "O parecer técnico destina-se a emitir uma opinião conclusiva e fundamentada de especialista sobre determinada questão ou alternativa de decisão, não sendo o formato típico para expor detalhadamente falhas e evidências.",
+          "justificativa_correta": "A alternativa correta é a B: o relatório técnico é o documento formal adequado para detalhar falhas recorrentes no PJe, analisar seus impactos e registrar evidências técnicas para a equipe gestora.",
+          "assunto_revisao": "Diferença entre relatório técnico e parecer técnico em TI"
+        },
+        {
+          "label": "B",
+          "content_html": "Relatório técnico.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! O relatório técnico é o documento formal destinado a descrever ocorrências e falhas recorrentes em um módulo do PJe, apresentar a análise de impactos e consolidar evidências técnicas para a gestão.",
+          "assunto_revisao": "Relatório técnico de incidentes e falhas no PJe"
+        },
+        {
+          "label": "C",
+          "content_html": "Documentação de sistemas.",
+          "is_correct": false,
+          "motivo_erro": "A documentação de sistemas descreve arquitetura, requisitos, código-fonte, APIs e operação do software, não servindo para relatar incidentes recorrentes específicos e seus impactos para análise gerencial.",
+          "justificativa_correta": "A alternativa correta é a B: cabe ao relatório técnico consolidar o diagnóstico de falhas recorrentes, impactos e evidências técnicas de um módulo do PJe para a equipe gestora.",
+          "assunto_revisao": "Documentação de sistemas vs relatório técnico de falhas"
+        },
+        {
+          "label": "D",
+          "content_html": "Histórico técnico.",
+          "is_correct": false,
+          "motivo_erro": "Histórico técnico refere-se a uma sequência cronológica de intervenções ou eventos anteriores, sem constituir o documento formal estruturado de análise de impactos e evidências voltado à equipe gestora.",
+          "justificativa_correta": "A alternativa correta é a B: o relatório técnico organiza formalmente o detalhamento das falhas recorrentes, a análise de impactos e as evidências técnicas para subsidiar a gestão.",
+          "assunto_revisao": "Tipos de documentos técnicos no suporte a sistemas judiciais"
+        },
+        {
+          "label": "E",
+          "content_html": "Registro técnico.",
+          "is_correct": false,
+          "motivo_erro": "Registro técnico corresponde a anotações pontuais de chamados, logs ou ocorrências operacionais, carecendo da estrutura formal de análise aprofundada de impactos exigida para apresentação à equipe gestora.",
+          "justificativa_correta": "A alternativa correta é a B: o relatório técnico é o instrumento formal apropriado para detalhar falhas recorrentes no PJe, analisar seus impactos e apresentar evidências à equipe gestora.",
+          "assunto_revisao": "Registro operacional vs relatório técnico formal"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_adm-q51",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – Administrativa (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>Márcia, servidora pública ocupante do cargo efetivo de Técnico Judiciário do Tribunal Regional do Trabalho da Yª Região, ao lançar informações no sistema de processo judicial eletrônico, se distraiu ao receber e ler uma mensagem de WhatsApp em seu telefone celular pessoal, ocasião em que cometeu um erro ao preencher o valor da condenação do reclamado em determinada reclamação trabalhista. O erro causou comprovados danos morais ao reclamante João.</p><p>No caso em tela, eventual ação indenizatória a ser ajuizada por João deverá ser proposta em face</p>",
+      "general_comment_html": "<p>Conforme o <strong>art. 37, § 6º, da Constituição Federal</strong> e a tese de repercussão geral fixada pelo STF (Tema 940), as pessoas jurídicas de direito público respondem <strong>objetivamente</strong> pelos danos que seus agentes, nessa qualidade, causarem a terceiros, devendo a ação indenizatória ser ajuizada contra o ente federativo — no caso de erro de servidora de TRT no sistema PJe, contra a <strong>União</strong> (pois o TRT é órgão desprovido de personalidade jurídica própria) —, assegurado o <strong>direito de regresso</strong> contra o agente responsável nos casos de dolo ou culpa.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Responsabilidade Civil na Operação do PJe",
+          "Responsabilidade Objetiva da União e Direito de Regresso (CF/88, art. 37, § 6º)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "de Márcia, diretamente, com base em sua responsabilidade civil objetiva, pois o ato ilícito foi praticado no exercício das funções e de forma culposa.",
+          "is_correct": false,
+          "motivo_erro": "Segundo o STF (Tema 940), a vítima não pode propor a ação indenizatória diretamente contra o servidor público, e a responsabilidade pessoal do agente público jamais é objetiva, dependendo sempre de dolo ou culpa.",
+          "justificativa_correta": "A alternativa correta é a E: a ação deve ser proposta em face da União com base em responsabilidade civil objetiva, resguardado o direito de regresso contra Márcia mediante comprovação de culpa.",
+          "assunto_revisao": "Tema 940 do STF: ilegitimidade passiva direta do agente público"
+        },
+        {
+          "label": "B",
+          "content_html": "do Tribunal Regional do Trabalho da Yª Região, com base em sua responsabilidade civil objetiva, e não diretamente em face de Márcia, pois o ato ilícito não foi praticado de forma dolosa pela servidora.",
+          "is_correct": false,
+          "motivo_erro": "O Tribunal Regional do Trabalho é órgão integrante do Poder Judiciário da União e não possui personalidade jurídica própria para figurar como réu em ação indenizatória; além disso, o regresso admite tanto dolo quanto culpa.",
+          "justificativa_correta": "A alternativa correta é a E: quem detém personalidade jurídica para responder pela ação indenizatória é a União, de forma objetiva, com direito de regresso contra a servidora por culpa.",
+          "assunto_revisao": "Personalidade jurídica da União vs órgãos do Poder Judiciário"
+        },
+        {
+          "label": "C",
+          "content_html": "do Tribunal Regional do Trabalho da Yª Região, com base em sua responsabilidade civil subjetiva, pois o ato ilícito foi praticado por servidor público, no exercício das funções.",
+          "is_correct": false,
+          "motivo_erro": "Contém dois erros: o TRT não tem personalidade jurídica própria para ser demandado diretamente e a responsabilidade estatal por ação comissiva de agente público no exercício da função é objetiva, não subjetiva.",
+          "justificativa_correta": "A alternativa correta é a E: a demanda deve ser direcionada à União sob responsabilidade civil objetiva (art. 37, § 6º, CF/88), com possibilidade de regresso contra Márcia por conduta culposa.",
+          "assunto_revisao": "Responsabilidade civil objetiva do Estado por atos comissivos"
+        },
+        {
+          "label": "D",
+          "content_html": "da União, com base em sua responsabilidade civil subjetiva, pois o ato ilícito foi praticado por servidor público federal, no exercício das funções, assegurado o direito de regresso contra Márcia, caso se comprove que agiu com dolo.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao classificar a responsabilidade da União como subjetiva (ela é objetiva em atos comissivos) e ao restringir o direito de regresso apenas ao dolo, quando a Constituição admite regresso por dolo ou culpa.",
+          "justificativa_correta": "A alternativa correta é a E: a União responde objetivamente pelo erro praticado no PJe no exercício da função, assegurado o direito de regresso contra a servidora caso comprovada sua culpa.",
+          "assunto_revisao": "Art. 37, § 6º da CF/88: responsabilidade objetiva e regresso por culpa"
+        },
+        {
+          "label": "E",
+          "content_html": "da União, com base em sua responsabilidade civil objetiva, pois o ato ilícito foi praticado por servidor público federal, no exercício das funções, assegurado o direito de regresso contra Márcia, caso se comprove que agiu com culpa.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Por ser o TRT órgão da Justiça Federal do Trabalho sem personalidade jurídica própria, a ação deve ser movida contra a União, cuja responsabilidade é objetiva (art. 37, § 6º, CF/88), com direito de regresso contra a servidora pela conduta culposa (distração ao operar o PJe).",
+          "assunto_revisao": "Responsabilidade civil da União e ação regressiva contra servidor"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q58",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q58)",
+      "support_text_html": "",
+      "statement_html": "<p>A partir de 2006, com a publicação da Lei 11.419, que trata da informatização do processo judicial, os tribunais começaram a criar sistemas próprios de processos eletrônicos. Para ampliar a integração entre os sistemas do poder judiciário, o Conselho Nacional de Justiça (CNJ) criou o Processo Judicial Eletrônico (PJe) com o objetivo de ser o único sistema do Judiciário; no entanto, essa iniciativa acabou gerando sistemas derivados pelos tribunais que fizeram modificações em suas instalações locais.</p><p>Considerando a Resolução CNJ nº 335, de 2020, que institui a Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br), assinale V para a afirmativa verdadeira e F para a falsa.</p><p>I. A PDPJ-Br foi concebido para integração de sistemas públicos (como PJe, eproc e PROJUD) e privados (como o e-SAJ.</p><p>II. O CNJ patrocina o sistema PJe como principal motor da atual política para a gestão de processo judicial eletrônico e integração de todos os tribunais do país com a política de sistema de processos eletrônicos públicos e não onerosos.</p><p>III. A plataforma PDPJ-Br busca solucionar a dificuldade de integração no poder judiciário permitindo que os sistemas públicos sejam conectados e que os sistemas privados possam consumir módulos da PDPJ-Br, sendo descartada a opção do sistema PJe como sistema de Processo Eletrônico prioritário do Conselho Nacional de Justiça.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 335/2020</strong> instituiu a PDPJ-Br para integrar sistemas públicos (como PJe, eproc e PROJUDI) e permitir a conexão e consumo de módulos por sistemas privados (como o e-SAJ) (item I verdadeiro). Ao mesmo tempo, a norma preserva o <strong>PJe</strong> como principal motor e sistema prioritário patrocinado pelo CNJ dentro da política de processos eletrônicos públicos e não onerosos (item II verdadeiro), razão pela qual é falso afirmar que o PJe foi descartado como sistema prioritário (item III falso).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Política Pública da PDPJ-Br (Resolução CNJ nº 335/2020)",
+          "Integração de Sistemas e Papel Prioritário do PJe"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F, F e V.",
+          "is_correct": false,
+          "motivo_erro": "Inverte integralmente o gabarito ao classificar como falsas as afirmativas I e II (que refletem a Resolução CNJ nº 335/2020) e como verdadeira a III, que afirma erroneamente o descarte do PJe como sistema prioritário.",
+          "justificativa_correta": "A alternativa correta é a E (V, V e F): a PDPJ-Br integra sistemas públicos e privados (I), mantém o PJe patrocinado pelo CNJ (II) e não descarta o PJe como sistema prioritário (III falsa).",
+          "assunto_revisao": "Resolução CNJ nº 335/2020: coexistência da PDPJ-Br com o PJe"
+        },
+        {
+          "label": "B",
+          "content_html": "F, V e V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica incorretamente a afirmativa I como falsa (a PDPJ-Br visa justamente integrar sistemas públicos e privados) e valida a III, que contraria o art. 4º da Resolução CNJ nº 335/2020 sobre a prioridade do PJe.",
+          "justificativa_correta": "A alternativa correta é a E (V, V e F): os itens I e II são verdadeiros e o item III é falso porque o PJe permanece como sistema de processo eletrônico prioritário do CNJ.",
+          "assunto_revisao": "Integração de sistemas públicos e privados na PDPJ-Br"
+        },
+        {
+          "label": "C",
+          "content_html": "F, F e F.",
+          "is_correct": false,
+          "motivo_erro": "Considera todas as afirmativas falsas, ignorando que tanto a integração de sistemas públicos e privados (I) quanto o patrocínio do PJe como sistema público e não oneroso pelo CNJ (II) são pilares da Resolução nº 335/2020.",
+          "justificativa_correta": "A alternativa correta é a E (V, V e F): apenas a terceira afirmativa é falsa, pois a criação da PDPJ-Br não descartou o PJe como sistema prioritário do Conselho Nacional de Justiça.",
+          "assunto_revisao": "Política pública de processo eletrônico na Resolução CNJ nº 335/2020"
+        },
+        {
+          "label": "D",
+          "content_html": "V, V e V.",
+          "is_correct": false,
+          "motivo_erro": "Aceita a afirmativa III como verdadeira, porém a Resolução CNJ nº 335/2020 mantém expressamente o PJe como sistema prioritário do CNJ, não o descartando em favor de outros sistemas.",
+          "justificativa_correta": "A alternativa correta é a E (V, V e F): os itens I e II estão corretos, mas o item III erra ao sustentar que a opção pelo PJe como sistema prioritário do CNJ foi descartada.",
+          "assunto_revisao": "Art. 4º da Resolução CNJ nº 335/2020 — PJe como sistema prioritário"
+        },
+        {
+          "label": "E",
+          "content_html": "V, V e F.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sequência é V, V e F: a PDPJ-Br integra sistemas públicos e privados (I — V), o CNJ patrocina o PJe como sistema público e não oneroso motor dessa política (II — V) e o PJe não foi descartado como sistema prioritário do CNJ (III — F).",
+          "assunto_revisao": "Resolução CNJ nº 335/2020 — PDPJ-Br e papel prioritário do PJe"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_tec_ti-q59",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Técnico Judiciário – TI (Q59)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação aos sistemas informatizados do Poder Judiciário, assinale V para a afirmativa verdadeira e F para a falsa.</p><p>I. A aprovação do Modelo de Requisitos para Sistemas Informatizados de Gestão de Processos e Documentos do Poder Judiciário (MoReq-Jus) levou à adesão obrigatória dos sistemas legados que serviam às atividades judiciárias e administrativas do Conselho e dos órgãos integrantes do Poder Judiciário</p><p>II. O Conselho Nacional de Justiça criou a Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) para integração de todos os tribunais do país e estabeleceu a política pública para a governança e gestão de processo judicial eletrônico.</p><p>III. O Modelo de Governança e Gestão da Plataforma Digital do Poder Judiciário (PDPJ-Br) define ser obrigatória a constituição de comitês gestores no âmbito dos tribunais regionais eleitorais e tribunais regionais do trabalho em virtude do modelo de gestão adotado, respectivamente, pelo Tribunal Superior Eleitoral e pelo Conselho Superior da Justiça do Trabalho.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A questão combina três normas do CNJ: (I — V) a <strong>Resolução CNJ nº 91/2009</strong> instituiu o <strong>MoReq-Jus</strong> de observância obrigatória para sistemas de gestão de processos e documentos do Poder Judiciário, alcançando inclusive os sistemas legados; (II — V) a <strong>Resolução CNJ nº 335/2020</strong> criou a PDPJ-Br para integrar todos os tribunais e estabelecer a política pública de governança e gestão do processo judicial eletrônico; (III — F) a <strong>Portaria CNJ nº 252/2020</strong> <strong>dispensa</strong> (não obriga) a constituição de comitês gestores nos TREs e TRTs em virtude do modelo de gestão adotado pelo TSE e pelo CSJT.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Normativos de Sistemas Judiciais (MoReq-Jus, PDPJ-Br e Portaria CNJ nº 252/2020)",
+          "Dispensa de Comitês Gestores nos TREs e TRTs"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F, F e F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente as afirmativas I e II como falsas, desconsiderando a adesão obrigatória ao MoReq-Jus (Resolução CNJ nº 91/2009) e a criação da PDPJ-Br como política pública de integração (Resolução CNJ nº 335/2020).",
+          "justificativa_correta": "A alternativa correta é a D (V, V e F): os itens I e II são verdadeiros e somente o item III é falso, pois a Portaria CNJ nº 252/2020 dispensa comitês gestores próprios nos TREs e TRTs.",
+          "assunto_revisao": "MoReq-Jus (Resolução CNJ nº 91/2009) e PDPJ-Br (Resolução CNJ nº 335/2020)"
+        },
+        {
+          "label": "B",
+          "content_html": "F, V e F.",
+          "is_correct": false,
+          "motivo_erro": "Considera falsa a afirmativa I, porém a aprovação do MoReq-Jus pelo CNJ impôs adesão obrigatória aos órgãos do Poder Judiciário, incluindo a adequação dos sistemas legados judiciários e administrativos.",
+          "justificativa_correta": "A alternativa correta é a D (V, V e F): a afirmativa I é verdadeira conforme a Resolução CNJ nº 91/2009, a II reflete a Resolução CNJ nº 335/2020 e a III é falsa segundo a Portaria CNJ nº 252/2020.",
+          "assunto_revisao": "Obrigatoriedade do MoReq-Jus para sistemas legados"
+        },
+        {
+          "label": "C",
+          "content_html": "F, V e V.",
+          "is_correct": false,
+          "motivo_erro": "Erra tanto na afirmativa I (que é verdadeira sobre o MoReq-Jus) quanto na III (que é falsa, pois a constituição de comitês gestores nos TREs e TRTs é dispensada, e não obrigatória, pela Portaria CNJ nº 252/2020).",
+          "justificativa_correta": "A alternativa correta é a D (V, V e F): I e II são verdadeiras, enquanto III inverte a regra da Portaria CNJ nº 252/2020 ao trocar a dispensa pela obrigatoriedade nos TREs e TRTs.",
+          "assunto_revisao": "Comitês gestores de tribunais na Portaria CNJ nº 252/2020"
+        },
+        {
+          "label": "D",
+          "content_html": "V, V e F",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sequência é V, V e F: o MoReq-Jus determinou adesão obrigatória (I — V), o CNJ criou a PDPJ-Br para integração e política pública do processo eletrônico (II — V) e a Portaria CNJ nº 252/2020 dispensa comitês gestores nos TREs e TRTs devido à gestão do TSE e do CSJT (III — F).",
+          "assunto_revisao": "MoReq-Jus, Resolução CNJ nº 335/2020 e Portaria CNJ nº 252/2020"
+        },
+        {
+          "label": "E",
+          "content_html": "V, F e F.",
+          "is_correct": false,
+          "motivo_erro": "Classifica como falsa a afirmativa II, negando justamente o objeto central da Resolução CNJ nº 335/2020, que instituiu a PDPJ-Br para integrar todos os tribunais e definir a política de governança do processo eletrônico.",
+          "justificativa_correta": "A alternativa correta é a D (V, V e F): tanto I quanto II são verdadeiras, sendo falsa apenas a afirmativa III por afirmar obrigatoriedade onde a Portaria CNJ nº 252/2020 prevê dispensa.",
+          "assunto_revisao": "Objeto da Resolução CNJ nº 335/2020 (PDPJ-Br)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q59",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q59)",
+      "support_text_html": "",
+      "statement_html": "<p>Quanto aos critérios e diretrizes técnicas para o processo de desenvolvimento de módulos e serviços na Plataforma Digital do Poder Judiciário Brasileiro – PDPJ-Br, assinale V para a afirmativa verdadeira e F para a falsa.</p><p>I. Os módulos estruturantes do PDPJ-Br seguem o modelo arquitetural de microsserviços, que deverão ser obrigatoriamente modelados utilizando-se a metodologia Domain Driven Design (DDD).</p><p>II. O controle de versionamento de microserviços poderá empregar como sistema de controle de versões: Git, SVN ou CVS.</p><p>III. O CNJ desenvolveu o UIKit como conjunto de ferramentas de interface gráfica, de adoção opcional, como identidade visual dos módulos desenvolvidos dentro da PDPJ-Br</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A <strong>Portaria CNJ nº 253/2020</strong> estabelece critérios técnicos precisos para o desenvolvimento na PDPJ-Br, e todas as três assertivas contêm pegadinhas normativas: (I — F) a modelagem de microsserviços com <strong>Domain Driven Design (DDD)</strong> é <em>preferencial</em>, e não obrigatória; (II — F) o controle de versionamento deve utilizar exclusivamente <strong>Git</strong> (não se admitindo SVN ou CVS); (III — F) a adoção do <strong>UIKit</strong> fornecido pelo CNJ como padrão de identidade visual dos módulos é <strong>obrigatória</strong>, e não opcional.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Diretrizes Técnicas da PDPJ-Br (Portaria CNJ nº 253/2020)",
+          "Microsserviços, DDD, Versionamento Git e UIKit"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F, F e F.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Todas as afirmativas são falsas (F, F e F) segundo a Portaria CNJ nº 253/2020: DDD é preferencial (não obrigatório), o versionamento adota Git (não SVN/CVS) e o uso do UIKit do CNJ é obrigatório (não opcional).",
+          "assunto_revisao": "Portaria CNJ nº 253/2020: DDD, Git e obrigatoriedade do UIKit"
+        },
+        {
+          "label": "B",
+          "content_html": "F, F e V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica incorretamente a afirmativa III como verdadeira, pois a Portaria CNJ nº 253/2020 determina que o UIKit disponibilizado pelo CNJ é de adoção obrigatória para manter a identidade visual dos módulos da PDPJ-Br.",
+          "justificativa_correta": "A alternativa correta é a A (F, F e F): as três afirmativas contrariam a Portaria CNJ nº 253/2020, inclusive a III ao chamar o UIKit de adoção opcional.",
+          "assunto_revisao": "Identidade visual e UIKit obrigatório na Portaria CNJ nº 253/2020"
+        },
+        {
+          "label": "C",
+          "content_html": "V, V e F.",
+          "is_correct": false,
+          "motivo_erro": "Considera verdadeiras as afirmativas I e II, mas a Portaria CNJ nº 253/2020 indica DDD apenas de forma preferencial (não obrigatória) e padroniza o controle de versões em Git, vedando SVN e CVS.",
+          "justificativa_correta": "A alternativa correta é a A (F, F e F): nenhuma das três assertivas respeita fielmente as diretrizes técnicas da Portaria CNJ nº 253/2020.",
+          "assunto_revisao": "Modelagem DDD e controle de versões Git na PDPJ-Br"
+        },
+        {
+          "label": "D",
+          "content_html": "V, V e V.",
+          "is_correct": false,
+          "motivo_erro": "Aceita todas as três afirmativas como verdadeiras, caindo nas inversões clássicas da banca sobre obrigatoriedade do DDD, aceitação de SVN/CVS e caráter opcional do UIKit.",
+          "justificativa_correta": "A alternativa correta é a A (F, F e F): na Portaria CNJ nº 253/2020, DDD é preferencial, o versionamento exige Git e o UIKit é obrigatório.",
+          "assunto_revisao": "Pegadinhas normativas da Portaria CNJ nº 253/2020"
+        },
+        {
+          "label": "E",
+          "content_html": "F, V e F.",
+          "is_correct": false,
+          "motivo_erro": "Valida a afirmativa II como verdadeira, porém a Portaria CNJ nº 253/2020 exige o uso de Git no repositório da PDPJ-Br, não permitindo controle de versões em SVN ou CVS.",
+          "justificativa_correta": "A alternativa correta é a A (F, F e F): a afirmativa II também é falsa porque SVN e CVS não são admitidos para versionamento de microsserviços da PDPJ-Br.",
+          "assunto_revisao": "Controle de versionamento obrigatório com Git na PDPJ-Br"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q60",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q60)",
+      "support_text_html": "",
+      "statement_html": "<p>A Portaria Nº 253 de 18/11/2020 institui técnicas para o processo de desenvolvimento de módulos e serviços na Plataforma Digital do Poder Judiciário Brasileiro – PDPJ-Br.</p><p>Quanto aos critérios e diretrizes estabelecidos pela norma, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>A <strong>Portaria CNJ nº 253/2020</strong> prevê que os <strong>módulos estruturantes</strong> já disponibilizam APIs comuns ao relacionamento com o processo judicial para evitar a incorporação repetitiva de diversas APIs nos sistemas monolíticos legados (alternativa C). A norma exige ainda padrões <strong>abertos</strong> de mercado (não proprietários), documentação em <strong>OpenAPI 3.0</strong> (não 2.0), evita tecnologias legadas acopladas como JSF/Richfaces/Seam na decomposição de monolitos e não restringe a hospedagem exclusivamente a nuvem contratada.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Diretrizes Técnicas da PDPJ-Br (Portaria CNJ nº 253/2020)",
+          "Módulos Estruturantes, OpenAPI 3.0 e Decomposição de Monolitos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "Os desenvolvedores podem criar, manter e evoluir as aplicações que compõem a Plataforma PDPJ-Br por meio de modelos de dados e domínio, de eventos e mensagens empregando padrões de mercado proprietários de Application Programming Interface (API).",
+          "is_correct": false,
+          "motivo_erro": "Contraria a Portaria CNJ nº 253/2020 ao mencionar padrões proprietários de API, quando a norma exige o emprego de padrões abertos de mercado para interoperabilidade na PDPJ-Br.",
+          "justificativa_correta": "A alternativa correta é a C: os módulos estruturantes da PDPJ-Br já oferecem APIs comuns ao processo judicial para dispensar a incorporação de múltiplas APIs diretamente nos sistemas monolíticos legados.",
+          "assunto_revisao": "Padrões abertos de APIs na Portaria CNJ nº 253/2020"
+        },
+        {
+          "label": "B",
+          "content_html": "Os microsserviços terão que prover documentação técnica referente à API disponibilizada, utilizando o padrão OpenAPI 2.0.",
+          "is_correct": false,
+          "motivo_erro": "Indica versão defasada da especificação: a Portaria CNJ nº 253/2020 exige que a documentação técnica das APIs dos microsserviços siga o padrão OpenAPI 3.0, e não OpenAPI 2.0.",
+          "justificativa_correta": "A alternativa correta é a C: além de a documentação exigida ser OpenAPI 3.0, a norma estabelece que os módulos estruturantes já proveem APIs comuns para evitar sobrecarga nos sistemas monolíticos legados.",
+          "assunto_revisao": "Documentação de APIs em OpenAPI 3.0 na PDPJ-Br"
+        },
+        {
+          "label": "C",
+          "content_html": "Os módulos estruturantes já disporão de diversas APIs comuns ao relacionamento com o processo judicial, com vistas a não ser necessária a incorporação de diversas APIs nos sistemas monolíticos legados.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Reproduz diretriz expressa da Portaria CNJ nº 253/2020: os módulos estruturantes já disponibilizam APIs comuns ao relacionamento com o processo judicial, evitando a necessidade de incorporar diversas APIs nos sistemas monolíticos legados.",
+          "assunto_revisao": "Módulos estruturantes e integração com sistemas legados na PDPJ-Br"
+        },
+        {
+          "label": "D",
+          "content_html": "No caso de necessidade de decomposição da aplicação monolítica existente que se assemelhe a módulo ou microsserviço existente nos sistemas processuais, deverá ser realizada a identificação do domínio a ser extraído e sua modelagem por meio de histórias, seguida da utilização de mecanismos nativos, por exemplo, JSF, Richfaces, componentes Seam.",
+          "is_correct": false,
+          "motivo_erro": "Inverte a diretriz de modernização: ao decompor aplicações monolíticas, a Portaria CNJ nº 253/2020 orienta a abandonar tecnologias acopladas/legadas como JSF, Richfaces e componentes Seam, e não a utilizá-las.",
+          "justificativa_correta": "A alternativa correta é a C: na decomposição para microsserviços evitam-se JSF/Richfaces/Seam, e os módulos estruturantes já proveem APIs comuns para reduzir alterações nos monolitos legados.",
+          "assunto_revisao": "Decomposição de aplicações monolíticas na Portaria CNJ nº 253/2020"
+        },
+        {
+          "label": "E",
+          "content_html": "As soluções da Plataforma PDPJ-Br devem ser realizadas exclusivamente em ambiente contratado em serviço de nuvem computacional, atendendo aos princípios e diretrizes relacionados à Segurança da Informação para o tratamento da informação em ambiente de Computação em Nuvem dispostos na Portaria SGI nº 9/2018.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao restringir a execução exclusivamente a nuvem contratada e ao citar 'Portaria SGI nº 9/2018' (em vez das normas do GSI/PR e da flexibilidade de infraestrutura prevista nas normas da PDPJ-Br).",
+          "justificativa_correta": "A alternativa correta é a C: as soluções da PDPJ-Br não se restringem exclusivamente a nuvem contratada, e a letra C traduz fielmente o papel das APIs dos módulos estruturantes.",
+          "assunto_revisao": "Requisitos de hospedagem e nuvem na PDPJ-Br"
+        }
+      ]
+    },
+    {
+      "external_key": "trt13_2022_ana_ti-q61",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-13 — Analista Judiciário – TI (Q61)",
+      "support_text_html": "",
+      "statement_html": "<p>A Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ) tem sua regulamentação instituída pela Resolução CNJ nº 396/2021 e pela Portaria CNJ nº 162/2021.</p><p>Quanto às definições de eventos Cibernéticos do Poder Judiciário, assinale V para a afirmativa verdadeira e F para a falsa.</p><p>I. Na Prevenção de Incidentes Cibernéticos do Poder Judiciário são princípios críticos que asseguram a construção de sistema de segurança cibernética eficaz: base de conhecimento de vírus, diagnóstico contínuo e automação.</p><p>II. Na Investigação para Ilícitos Cibernéticos do Poder Judiciário o protocolo tem por finalidade estabelecer os procedimentos básicos para coleta e preservação de evidências e para comunicação obrigatória dos fatos penalmente relevantes ao Ministério Público e ao órgão de polícia judiciária com atribuição para o início da persecução penal.</p><p>III. Considerando a Prevenção e Mitigação de Ameaças Cibernéticas e Confiança Digital, na etapa de recuperação espera-se que a organização conte com plano que preveja ações a serem executadas durante ou após um incidente e que incorpore as lições aprendidas, bem como que exista gerenciamento de comunicação com o público e um plano de recuperação de reputação após incidentes.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A <strong>Portaria CNJ nº 162/2021</strong> aprovou os protocolos e manuais da ENSEC-PJ (Resolução CNJ nº 396/2021). No Anexo I (<strong>PPINC-PJ</strong>), os três princípios críticos são <strong>priorização</strong>, <strong>diagnóstico contínuo</strong> e <strong>automação</strong> — e não \"base de conhecimento de vírus\" (item I falso). No Anexo III (<strong>PIIC-PJ</strong>), o protocolo de investigação para ilícitos cibernéticos estabelece procedimentos de coleta e preservação de evidências e comunicação obrigatória de fatos penalmente relevantes ao MP e à polícia judiciária (item II verdadeiro). Na etapa de <strong>recuperação</strong>, exige-se plano com ações durante/após o incidente, lições aprendidas, comunicação com o público e recuperação de reputação (item III verdadeiro).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-13"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Protocolos da ENSEC-PJ (Portaria CNJ nº 162/2021)",
+          "PPINC-PJ, PIIC-PJ e Etapa de Recuperação"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F, V e V.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sequência é F, V e V: no PPINC-PJ os três princípios críticos são priorização, diagnóstico contínuo e automação (I — F), enquanto o PIIC-PJ (II — V) e as diretrizes da etapa de recuperação (III — V) estão exatos.",
+          "assunto_revisao": "Portaria CNJ nº 162/2021: PPINC-PJ, PIIC-PJ e Recuperação"
+        },
+        {
+          "label": "B",
+          "content_html": "F, F e V.",
+          "is_correct": false,
+          "motivo_erro": "Classifica erroneamente a afirmativa II como falsa, embora o Protocolo de Investigação para Ilícitos Cibernéticos (Anexo III da Portaria CNJ nº 162/2021) trate exatamente da coleta/preservação de evidências e comunicação ao MP e à polícia judiciária.",
+          "justificativa_correta": "A alternativa correta é a A (F, V e V): apenas a primeira assertiva é falsa (por trocar 'priorização' por 'base de conhecimento de vírus'), sendo II e III verdadeiras.",
+          "assunto_revisao": "Anexo III da Portaria CNJ nº 162/2021 (PIIC-PJ)"
+        },
+        {
+          "label": "C",
+          "content_html": "V, F e F.",
+          "is_correct": false,
+          "motivo_erro": "Inverte totalmente o gabarito: valida a afirmativa I (que inventa 'base de conhecimento de vírus' no lugar de 'priorização') e rejeita II e III, que reproduzem fielmente a Portaria CNJ nº 162/2021.",
+          "justificativa_correta": "A alternativa correta é a A (F, V e V): I é falsa por adulterar os princípios críticos do PPINC-PJ, enquanto II e III descrevem corretamente o PIIC-PJ e a etapa de recuperação.",
+          "assunto_revisao": "Princípios críticos do PPINC-PJ (Portaria CNJ nº 162/2021)"
+        },
+        {
+          "label": "D",
+          "content_html": "V, V e F.",
+          "is_correct": false,
+          "motivo_erro": "Erra ao validar o item I ('base de conhecimento de vírus' não é princípio crítico do PPINC-PJ) e ao rejeitar o item III, que descreve corretamente a etapa de recuperação com lições aprendidas e gestão de reputação.",
+          "justificativa_correta": "A alternativa correta é a A (F, V e V): o item I é falso e os itens II e III correspondem às diretrizes da Portaria CNJ nº 162/2021.",
+          "assunto_revisao": "Etapa de Recuperação na ENSEC-PJ (Portaria CNJ nº 162/2021)"
+        },
+        {
+          "label": "E",
+          "content_html": "V, F e V.",
+          "is_correct": false,
+          "motivo_erro": "Troca a avaliação dos itens I e II: o item I é falso porque o primeiro princípio crítico do PPINC-PJ é a priorização, e o item II é verdadeiro quanto à finalidade do protocolo de investigação de ilícitos cibernéticos.",
+          "justificativa_correta": "A alternativa correta é a A (F, V e V): somente o item I é falso, enquanto II (PIIC-PJ) e III (etapa de recuperação) estão de acordo com a Portaria CNJ nº 162/2021.",
+          "assunto_revisao": "Anexos da Portaria CNJ nº 162/2021 (PPINC-PJ e PIIC-PJ)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q69",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q69)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com a política pública para a governança e a gestão de processo judicial eletrônico (Resolução CNJ nº 335/2020), a Plataforma Digital do Poder Judiciário Brasileiro hospedada em nuvem pode se valer de serviço de computação em nuvem provido por pessoa jurídica de direito privado, desde que</p>",
+      "general_comment_html": "<p>Nos termos da <strong>Resolução CNJ nº 335/2020</strong> (art. 5º, § 1º), a PDPJ-Br, disponibilizada em modelo de <em>marketplace</em> hospedado em nuvem, pode valer-se de serviço de computação em nuvem provido por pessoa jurídica de direito privado, desde que o <strong>armazenamento dos dados ocorra em datacenter abrigado em território nacional</strong>, resguardando a soberania jurisdicional e a proteção dos dados judiciais.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Hospedagem em Nuvem da PDPJ-Br (Resolução CNJ nº 335/2020)",
+          "Requisitos para Provedor Privado de Computação em Nuvem"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "seja possível mensurar o uso dos recursos da nuvem de forma agregada por unidade federativa.",
+          "is_correct": false,
+          "motivo_erro": "A Resolução CNJ nº 335/2020 não condiciona a contratação de nuvem privada à mensuração agregada de uso de recursos computacionais por unidade federativa.",
+          "justificativa_correta": "A alternativa correta é a D: o requisito normativo expresso na Resolução CNJ nº 335/2020 para nuvem provida por pessoa jurídica de direito privado é o armazenamento dos dados em datacenter em território nacional.",
+          "assunto_revisao": "Art. 5º, § 1º da Resolução CNJ nº 335/2020 — hospedagem em nuvem"
+        },
+        {
+          "label": "B",
+          "content_html": "opere em conformidade com as normas técnica estabelecidas pela PCI DSS.",
+          "is_correct": false,
+          "motivo_erro": "PCI DSS é uma norma de segurança da indústria de cartões de pagamento, sem relação com a condição imposta pela Resolução CNJ nº 335/2020 para hospedagem da PDPJ-Br em nuvem.",
+          "justificativa_correta": "A alternativa correta é a D: a exigência específica da Resolução CNJ nº 335/2020 refere-se à localização física do armazenamento dos dados em datacenter situado em território nacional.",
+          "assunto_revisao": "Requisitos de soberania de dados na PDPJ-Br (Resolução CNJ nº 335/2020)"
+        },
+        {
+          "label": "C",
+          "content_html": "os recursos computacionais utilizados sejam imunes a interrupções que possam ameaçar a operação da plataforma.",
+          "is_correct": false,
+          "motivo_erro": "Nenhum serviço computacional é absolutamente imune a interrupções, e a Resolução CNJ nº 335/2020 não estabelece essa condição tecnicamente impossível como requisito de contratação de nuvem.",
+          "justificativa_correta": "A alternativa correta é a D: a norma exige que o provedor privado de nuvem armazene os dados da PDPJ-Br em datacenter abrigado em território nacional.",
+          "assunto_revisao": "Condições para uso de nuvem privada na PDPJ-Br"
+        },
+        {
+          "label": "D",
+          "content_html": "o armazenamento dos dados seja em datacenter abrigado em território nacional.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme a Resolução CNJ nº 335/2020, a PDPJ-Br pode utilizar serviço de computação em nuvem provido por pessoa jurídica de direito privado, desde que o armazenamento dos dados seja feito em datacenter abrigado em território nacional.",
+          "assunto_revisao": "Resolução CNJ nº 335/2020 — datacenter em território nacional"
+        },
+        {
+          "label": "E",
+          "content_html": "as operações na nuvem sobre dados pessoais coletados sem consentimento do titular fiquem arquivadas por 24 meses.",
+          "is_correct": false,
+          "motivo_erro": "Não existe na Resolução CNJ nº 335/2020 regra de arquivamento por 24 meses de operações sobre dados pessoais coletados sem consentimento do titular como condição para hospedagem em nuvem.",
+          "justificativa_correta": "A alternativa correta é a D: o critério previsto na Resolução CNJ nº 335/2020 para nuvem de provedor privado é o armazenamento dos dados em datacenter em território nacional.",
+          "assunto_revisao": "Hospedagem em nuvem na Resolução CNJ nº 335/2020"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_tec_ti-q70",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q70)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com os critérios e diretrizes técnicas para o processo de desenvolvimento de módulos e serviços na Plataforma Digital do Poder Judiciário Brasileiro, portaria CNJ nº 253/2020, o acesso a microsserviços deve ser protegido com mecanismos de autenticação e autorização baseado em</p>",
+      "general_comment_html": "<p>De acordo com a <strong>Portaria CNJ nº 253/2020</strong>, o acesso aos microsserviços e APIs da PDPJ-Br deve ser protegido por mecanismos de autenticação e autorização baseados no protocolo <strong>OAuth2</strong> (implementado na plataforma por meio do serviço de Single Sign-On / Keycloak com emissão de tokens JWT), garantindo interoperabilidade segura entre serviços distribuídos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Segurança de Microsserviços na PDPJ-Br (Portaria CNJ nº 253/2020)",
+          "Autenticação e Autorização com OAuth2"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "LDAP.",
+          "is_correct": false,
+          "motivo_erro": "LDAP é um protocolo de acesso a serviços de diretório corporativo, não sendo o padrão definido pela Portaria CNJ nº 253/2020 para proteção de acesso a microsserviços REST na PDPJ-Br.",
+          "justificativa_correta": "A alternativa correta é a C: a Portaria CNJ nº 253/2020 estabelece expressamente que a proteção de acesso aos microsserviços da PDPJ-Br deve basear-se em OAuth2.",
+          "assunto_revisao": "OAuth2 vs LDAP na arquitetura de microsserviços da PDPJ-Br"
+        },
+        {
+          "label": "B",
+          "content_html": "Kerberos.",
+          "is_correct": false,
+          "motivo_erro": "Kerberos é um protocolo de autenticação por tickets típico de redes locais corporativas (como Active Directory), não adotado pela Portaria CNJ nº 253/2020 para autorização de APIs de microsserviços.",
+          "justificativa_correta": "A alternativa correta é a C: o padrão especificado na Portaria CNJ nº 253/2020 para autenticação e autorização de acesso aos microsserviços da PDPJ-Br é o OAuth2.",
+          "assunto_revisao": "Autenticação e autorização em microsserviços (OAuth2)"
+        },
+        {
+          "label": "C",
+          "content_html": "OAuth2.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Portaria CNJ nº 253/2020 determina expressamente que o acesso aos microsserviços desenvolvidos na PDPJ-Br deve ser protegido por mecanismos de autenticação e autorização baseados em OAuth2.",
+          "assunto_revisao": "Portaria CNJ nº 253/2020 — proteção de microsserviços com OAuth2"
+        },
+        {
+          "label": "D",
+          "content_html": "SAML.",
+          "is_correct": false,
+          "motivo_erro": "SAML é um protocolo baseado em XML voltado principalmente a federação de identidades em aplicações web corporativas, mas a Portaria CNJ nº 253/2020 especifica OAuth2 para proteção de microsserviços.",
+          "justificativa_correta": "A alternativa correta é a C: conforme a Portaria CNJ nº 253/2020, os microsserviços da PDPJ-Br utilizam mecanismos de autenticação e autorização baseados em OAuth2.",
+          "assunto_revisao": "Diferença entre SAML e OAuth2 em APIs e microsserviços"
+        },
+        {
+          "label": "E",
+          "content_html": "RADIUS.",
+          "is_correct": false,
+          "motivo_erro": "RADIUS é um protocolo AAA voltado ao controle de acesso à rede (switches, Wi-Fi, VPN), sem aplicação como mecanismo padrão de proteção de microsserviços na Portaria CNJ nº 253/2020.",
+          "justificativa_correta": "A alternativa correta é a C: a Portaria CNJ nº 253/2020 define o protocolo OAuth2 como base para autenticação e autorização no acesso aos microsserviços da PDPJ-Br.",
+          "assunto_revisao": "Protocolos de segurança de rede (RADIUS) vs APIs (OAuth2)"
+        }
+      ]
+    },
+    {
+      "external_key": "trt16_2022_ana_ti-q80",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TRT-16 — Analista Judiciário – TI (Q80)",
+      "support_text_html": "",
+      "statement_html": "<p>De acordo com a política pública para a governança e a gestão de processo judicial eletrônico (Resolução CNJ nº 335/2020), a Plataforma Digital do Poder Judiciário Brasileiro tem por objetivo</p>",
+      "general_comment_html": "<p>Conforme o <strong>art. 2º da Resolução CNJ nº 335/2020</strong>, a PDPJ-Br tem por objetivo principal <strong>integrar e consolidar todos os sistemas eletrônicos do Judiciário brasileiro em um ambiente unificado</strong> (alternativa B), adotando o conceito de <em>desenvolvimento comunitário</em> (não isolado/autônomo), promovendo a <em>decomposição funcional</em> de sistemas monolíticos em microsserviços e buscando <em>baixo acoplamento</em> entre seus componentes.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Analista Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Objetivos da PDPJ-Br (Resolução CNJ nº 335/2020)",
+          "Integração e Consolidação dos Sistemas Eletrônicos do Judiciário"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "implantar o conceito de desenvolvimento autônomo, no qual cada tribunal adota as soluções tecnológicas que preferir.",
+          "is_correct": false,
+          "motivo_erro": "Inverte o princípio central da PDPJ-Br: a Resolução CNJ nº 335/2020 adota o conceito de desenvolvimento comunitário e colaborativo, e não o desenvolvimento autônomo e fragmentado por cada tribunal.",
+          "justificativa_correta": "A alternativa correta é a B: a PDPJ-Br busca integrar e consolidar todos os sistemas eletrônicos do Judiciário brasileiro em um ambiente unificado, superando o isolamento tecnológico.",
+          "assunto_revisao": "Desenvolvimento comunitário na Resolução CNJ nº 335/2020"
+        },
+        {
+          "label": "B",
+          "content_html": "integrar e consolidar todos os sistemas eletrônicos do Judiciário brasileiro em um ambiente unificado.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A Resolução CNJ nº 335/2020 estabelece como objetivo primordial da PDPJ-Br integrar e consolidar todos os sistemas eletrônicos do Poder Judiciário brasileiro em um ambiente unificado.",
+          "assunto_revisao": "Art. 2º da Resolução CNJ nº 335/2020 — objetivos da PDPJ-Br"
+        },
+        {
+          "label": "C",
+          "content_html": "instituir padrões de desenvolvimento para reforçar o acoplamento entre os componentes da plataforma digital.",
+          "is_correct": false,
+          "motivo_erro": "Contradiz a arquitetura da PDPJ-Br: os padrões de desenvolvimento por microsserviços visam reduzir o acoplamento (promover desacoplamento) entre os componentes da plataforma, e não reforçá-lo.",
+          "justificativa_correta": "A alternativa correta é a B: além de buscar baixo acoplamento entre microsserviços, a PDPJ-Br tem como objetivo integrar e consolidar os sistemas eletrônicos do Judiciário em ambiente unificado.",
+          "assunto_revisao": "Baixo acoplamento e microsserviços na PDPJ-Br"
+        },
+        {
+          "label": "D",
+          "content_html": "evitar a decomposição funcional de aplicações monolíticas por meio da computação de borda.",
+          "is_correct": false,
+          "motivo_erro": "Inverte a diretriz arquitetural da norma: a PDPJ-Br incentiva justamente a decomposição funcional das aplicações monolíticas em microsserviços na nuvem, não evitando essa decomposição nem usando computação de borda.",
+          "justificativa_correta": "A alternativa correta é a B: o objetivo da PDPJ-Br é integrar e consolidar todos os sistemas eletrônicos do Judiciário brasileiro em um ambiente unificado, com decomposição de monolitos.",
+          "assunto_revisao": "Decomposição funcional de aplicações monolíticas na PDPJ-Br"
+        },
+        {
+          "label": "E",
+          "content_html": "disciplinar a experiência digital dos sites dos tribunais aos princípios de design ibero-americano.",
+          "is_correct": false,
+          "motivo_erro": "Apresenta afirmação inexistente na Resolução CNJ nº 335/2020, que não trata de disciplinar sites de tribunais segundo 'princípios de design ibero-americano'.",
+          "justificativa_correta": "A alternativa correta é a B: o objetivo expresso na Resolução CNJ nº 335/2020 é integrar e consolidar todos os sistemas eletrônicos do Judiciário brasileiro em um ambiente unificado.",
+          "assunto_revisao": "Objetivos previstos no art. 2º da Resolução CNJ nº 335/2020"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_tec_adm-q20",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Técnico Judiciário – Administrativa (Q20)",
+      "support_text_html": "",
+      "statement_html": "<p>O sistema de processamento eletrônico do Tribunal de Justiça do Distrito Federal e dos Territórios é o Processo Judicial Eletrônico (PJe), padronizado pelo Conselho Nacional de Justiça, utilizado como meio eletrônico de tramitação de processos judiciais, comunicação de atos e transmissão de peças processuais, ressalvados outros meios nos casos previstos no provimento próprio.</p><p>Nesse contexto, de acordo com o Provimento Judicial aplicado ao Processo Judicial Eletrônico disponibilizado pelo TJDFT no DJe de 21/08/2017, em matéria de disponibilidade do sistema:</p>",
+      "general_comment_html": "<p>Seguindo a diretriz nacional da <strong>Resolução CNJ nº 185/2013</strong> (reproduzida nos provimentos dos tribunais, como o do TJDFT), o sistema PJe deve permanecer disponível <strong>24 horas por dia, ininterruptamente</strong>, ressalvados os períodos de manutenção programada (alternativa B). A indisponibilidade diz respeito à falta de oferta ao público externo de serviços essenciais do próprio PJe (não do site do CNJ), não abrange falhas de conexão do usuário externo, é aferida por auditoria vinculada ao <strong>CNJ</strong> (não ao CNMP) e deve constar em relatório <strong>público</strong> na internet.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Processo Judicial Eletrônico (PJe)",
+          "Disponibilidade, Indisponibilidade e Relatório de Interrupções"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a indisponibilidade do sistema PJe fica configurada quando ocorrer a falta de acesso ao sítio eletrônico do Conselho Nacional de Justiça;",
+          "is_correct": false,
+          "motivo_erro": "A indisponibilidade do PJe configura-se pela falta de oferta ao público externo de serviços essenciais do próprio PJe no tribunal (consulta, peticionamento, comunicações), e não pela falta de acesso ao site do CNJ.",
+          "justificativa_correta": "A alternativa correta é a B: a regra normativa determina que o sistema PJe estará disponível 24 horas por dia, ininterruptamente, ressalvados os períodos de manutenção.",
+          "assunto_revisao": "Conceito de indisponibilidade do sistema PJe"
+        },
+        {
+          "label": "B",
+          "content_html": "o sistema PJe estará disponível 24 horas por dia, ininterruptamente, ressalvados os períodos de manutenção do sistema;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Tanto a Resolução CNJ nº 185/2013 quanto o provimento do PJe estabelecem que o sistema permanecerá disponível 24 horas por dia, ininterruptamente, ressalvados os períodos de manutenção programada.",
+          "assunto_revisao": "Disponibilidade ininterrupta do PJe (Resolução CNJ nº 185/2013)"
+        },
+        {
+          "label": "C",
+          "content_html": "a indisponibilidade do sistema PJe é caracterizada pelas falhas de transmissão de dados entre as estações de trabalho do público externo e a rede de comunicação pública;",
+          "is_correct": false,
+          "motivo_erro": "Falhas de transmissão de dados entre as estações de trabalho do usuário externo e a rede pública de comunicação (internet) são expressamente excluídas do conceito de indisponibilidade do sistema PJe.",
+          "justificativa_correta": "A alternativa correta é a B: falhas externas do usuário não configuram indisponibilidade, e o PJe opera 24 horas por dia, ininterruptamente, salvo períodos de manutenção.",
+          "assunto_revisao": "Exclusões da indisponibilidade do PJe (falhas de rede do usuário)"
+        },
+        {
+          "label": "D",
+          "content_html": "a indisponibilidade do sistema PJe será aferida por sistema de auditoria fornecido pelo Conselho Nacional do Ministério Público ou por órgão a quem seja atribuída tal responsabilidade;",
+          "is_correct": false,
+          "motivo_erro": "Troca o órgão competente: o sistema de auditoria para aferir indisponibilidade do PJe é fornecido pelo Conselho Nacional de Justiça (CNJ) ou órgão por ele designado, e não pelo CNMP.",
+          "justificativa_correta": "A alternativa correta é a B: compete ao CNJ (não ao CNMP) a auditoria de disponibilidade, e o sistema PJe deve funcionar 24 horas por dia, ininterruptamente, ressalvadas as manutenções.",
+          "assunto_revisao": "Auditoria de disponibilidade do PJe pelo CNJ"
+        },
+        {
+          "label": "E",
+          "content_html": "toda indisponibilidade do sistema PJe será registrada em relatório de interrupções de funcionamento, mantido internamente pelo Poder Judiciário, vedado o acesso ao público pela rede mundial de computadores.",
+          "is_correct": false,
+          "motivo_erro": "O relatório de interrupções de funcionamento não é sigiloso nem restrito ao uso interno; ao contrário, deve ser divulgado ao público na rede mundial de computadores para fins de aferição de prazos processuais.",
+          "justificativa_correta": "A alternativa correta é a B: o relatório de indisponibilidade é público na internet, e a regra de operação garante disponibilidade 24 horas por dia, ininterruptamente, ressalvadas as manutenções.",
+          "assunto_revisao": "Publicidade do relatório de interrupções do PJe"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_seguranca-q48",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Segurança da Informação (Q48)",
+      "support_text_html": "",
+      "statement_html": "<p>O Comitê de Segurança Cibernética do Poder Judiciário instituiu o Protocolo de Prevenção a Incidentes Cibernéticos do Poder Judiciário (PPINC-PJ) com diretrizes para a prevenção a incidentes cibernéticos em seu mais alto nível. O PPINC-PJ baseia-se em um conjunto de boas práticas de segurança cibernéticas para melhor detectar, conter e eliminar ataques cibernéticos, minimizando eventuais impactos na operação das atividades dos órgãos.</p><p>De acordo com o Anexo I, da Portaria CNJ nº 162/2021, o princípio crítico da PPINC-PJ que tem foco na formação, na revisão de controles/acessos, nos processos e na disseminação da cultura de segurança cibernética é:</p>",
+      "general_comment_html": "<p>O <strong>Anexo I da Portaria CNJ nº 162/2021</strong> (Protocolo de Prevenção a Incidentes Cibernéticos do Poder Judiciário — <strong>PPINC-PJ</strong>) estabelece três princípios críticos que asseguram um sistema eficaz de segurança cibernética: <strong>Priorização</strong>, <strong>Diagnóstico Contínuo</strong> e <strong>Automação</strong>. Em especial, o princípio da <strong>priorização</strong> tem foco na formação, na revisão de controles/acessos, nos processos e na disseminação da cultura de segurança cibernética, direcionando esforços às ações de maior impacto na redução de riscos.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Segurança da Informação",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Protocolo de Prevenção a Incidentes Cibernéticos (PPINC-PJ)",
+          "Princípios Críticos no Anexo I da Portaria CNJ nº 162/2021"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "priorização;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! De acordo com o Anexo I da Portaria CNJ nº 162/2021 (PPINC-PJ), o princípio crítico da priorização é justamente o que tem foco na formação, na revisão de controles/acessos, nos processos e na disseminação da cultura de segurança cibernética.",
+          "assunto_revisao": "PPINC-PJ (Portaria CNJ nº 162/2021) — princípio da priorização"
+        },
+        {
+          "label": "B",
+          "content_html": "diagnóstico contínuo;",
+          "is_correct": false,
+          "motivo_erro": "Embora diagnóstico contínuo seja um dos três princípios críticos do PPINC-PJ, seu foco é o monitoramento e avaliação permanente de vulnerabilidades e ameaças, e não a descrição específica trazida no enunciado.",
+          "justificativa_correta": "A alternativa correta é a A: no Anexo I da Portaria CNJ nº 162/2021, o foco na formação, revisão de controles/acessos, processos e cultura de segurança corresponde ao princípio da priorização.",
+          "assunto_revisao": "Os três princípios críticos do PPINC-PJ (priorização, diagnóstico contínuo e automação)"
+        },
+        {
+          "label": "C",
+          "content_html": "formação, capacitação e conscientização;",
+          "is_correct": false,
+          "motivo_erro": "Pegadinha clássica: apesar de repetir a palavra 'formação' do enunciado, 'formação, capacitação e conscientização' não é o nome de nenhum dos três princípios críticos do PPINC-PJ no Anexo I da Portaria nº 162/2021.",
+          "justificativa_correta": "A alternativa correta é a A: os três princípios críticos do PPINC-PJ são priorização, diagnóstico contínuo e automação, cabendo à priorização o foco descrito no enunciado.",
+          "assunto_revisao": "Nomenclatura exata dos princípios críticos do PPINC-PJ"
+        },
+        {
+          "label": "D",
+          "content_html": "automação;",
+          "is_correct": false,
+          "motivo_erro": "A automação é um dos três princípios críticos do PPINC-PJ, mas concentra-se na automatização de controles, detecção e resposta a incidentes para ganhar escala e reduzir erro humano, não na formação e cultura.",
+          "justificativa_correta": "A alternativa correta é a A: enquanto a automação cuida da execução automatizada de defesas, o princípio da priorização concentra o foco em formação, revisão de controles/acessos, processos e cultura de segurança.",
+          "assunto_revisao": "Princípio da automação vs priorização no PPINC-PJ"
+        },
+        {
+          "label": "E",
+          "content_html": "resiliência.",
+          "is_correct": false,
+          "motivo_erro": "Resiliência é um objetivo/atributo da ENSEC-PJ previsto na Resolução CNJ nº 396/2021, não figurando entre os três princípios críticos do PPINC-PJ definidos no Anexo I da Portaria CNJ nº 162/2021.",
+          "justificativa_correta": "A alternativa correta é a A: no Anexo I da Portaria CNJ nº 162/2021, o princípio crítico descrito no enunciado é a priorização.",
+          "assunto_revisao": "Distinção entre objetivos da ENSEC-PJ e princípios do PPINC-PJ"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_suporte-q51",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Suporte em TI (Q51)",
+      "support_text_html": "",
+      "statement_html": "<p>A Estratégia Nacional de Tecnologia da Informação e Comunicação do Poder Judiciário (ENTIC-JUD) visa ao incremento da governança, da gestão e da colaboração tecnológica no âmbito do Poder Judiciário, com o objetivo de maximizar os resultados com otimização de recursos, pautados em eficiência, eficácia, efetividade e economicidade dos órgãos. A fim de cumprir o objetivo da ENTIC-JUD, todos os órgãos do Poder Judiciário devem constituir um Comitê de Governança de Tecnologia da Informação e Comunicação multidisciplinar.</p><p>Uma das atribuições desse comitê, de acordo com a Resolução CNJ nº 370/2021, é:</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 370/2021</strong> instituiu a Estratégia Nacional de Tecnologia da Informação e Comunicação do Poder Judiciário (<strong>ENTIC-JUD</strong>) e distingue claramente as atribuições de <strong>Governança de TIC</strong> (direcionamento, transparência, prestação de contas e alinhamento estratégico à sociedade) das atribuições de <strong>Gestão de TIC</strong> (acompanhamento de iniciativas, planos de ação de curta duração, execução orçamentária/financeira e planos táticos/operacionais). Assim, compete ao Comitê de Governança de TIC promover ações de transparência, responsabilidade e prestação de contas (alternativa E).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Suporte em TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "ESTIC / ENTIC-JUD (Resolução CNJ nº 370/2021)",
+          "Atribuições do Comitê de Governança de TIC"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "acompanhar o andamento das iniciativas estratégicas bem como seus desdobramentos;",
+          "is_correct": false,
+          "motivo_erro": "Acompanhar o andamento das iniciativas estratégicas e seus desdobramentos é atribuição de caráter gerencial ligada ao Comitê de Gestão de TIC, e não a competência específica do Comitê de Governança pedida na questão.",
+          "justificativa_correta": "A alternativa correta é a E: conforme a Resolução CNJ nº 370/2021, compete ao Comitê de Governança de TIC promover transparência, responsabilidade e prestação de contas para convergir interesses com a sociedade.",
+          "assunto_revisao": "Comitê de Governança de TIC vs Comitê de Gestão de TIC (Resolução CNJ nº 370/2021)"
+        },
+        {
+          "label": "B",
+          "content_html": "estabelecer plano de ação para iniciativas de curta duração ou escopo simplificado;",
+          "is_correct": false,
+          "motivo_erro": "Estabelecer planos de ação para iniciativas de curta duração ou escopo simplificado é atividade tático-operacional de gestão de TIC, fora do escopo estratégico do Comitê de Governança de TIC.",
+          "justificativa_correta": "A alternativa correta é a E: o Comitê de Governança de TIC atua no nível de governança, promovendo ações de transparência, responsabilidade e prestação de contas perante a sociedade.",
+          "assunto_revisao": "Papel estratégico do Comitê de Governança de TIC na ENTIC-JUD"
+        },
+        {
+          "label": "C",
+          "content_html": "monitorar a execução orçamentária e financeira de Tecnologia da Informação e Comunicações (TIC);",
+          "is_correct": false,
+          "motivo_erro": "Monitorar a execução orçamentária e financeira de TIC insere-se no conjunto de atribuições gerenciais do Comitê de Gestão de TIC na Resolução CNJ nº 370/2021, não sendo a competência de governança destacada.",
+          "justificativa_correta": "A alternativa correta é a E: a Resolução CNJ nº 370/2021 atribui ao Comitê de Governança de TIC a promoção de transparência, responsabilidade e prestação de contas na governança de TIC.",
+          "assunto_revisao": "Separação entre governança e gestão na Resolução CNJ nº 370/2021"
+        },
+        {
+          "label": "D",
+          "content_html": "aprovar planos táticos e operacionais junto à alta administração, disseminando a importância da área de TIC nos tribunais;",
+          "is_correct": false,
+          "motivo_erro": "A elaboração e condução de planos táticos e operacionais compete à estrutura de gestão de TIC; o Comitê de Governança aprova diretrizes estratégicas, não planos operacionais de rotina junto à alta administração.",
+          "justificativa_correta": "A alternativa correta é a E: a competência expressa do Comitê de Governança de TIC na Resolução CNJ nº 370/2021 é promover ações de transparência, responsabilidade e prestação de contas.",
+          "assunto_revisao": "Atribuições do Comitê de Governança de TIC na ENTIC-JUD"
+        },
+        {
+          "label": "E",
+          "content_html": "promover ações de transparência, responsabilidade e prestação de conta, possibilitando um maior controle e acompanhamento da governança para convergência dos interesses entre Poder Judiciário e a sociedade.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Reproduz atribuição expressa do Comitê de Governança de TIC na Resolução CNJ nº 370/2021 (ENTIC-JUD): promover ações de transparência, responsabilidade e prestação de contas, permitindo maior controle da governança para convergência de interesses entre o Judiciário e a sociedade.",
+          "assunto_revisao": "Resolução CNJ nº 370/2021 — Comitê de Governança de TIC"
+        }
+      ]
+    },
+    {
+      "external_key": "tjdft_2022_ana_sistemas-q58",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Analista Judiciário – Análise de Sistemas (Q58)",
+      "support_text_html": "",
+      "statement_html": "<p>O Poder Judiciário criou a Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) para disponibilizar soluções para uso por todos os sistemas de processo judicial eletrônico do Poder Judiciário nacional. A PDPJ-Br é disponibilizada na forma de um marketplace que pode ser hospedada em nuvem.</p><p>O requisito a ser observado para permitir a hospedagem da PDPJ-Br em um provedor de serviços de nuvem é que a nuvem:</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 335/2020</strong> dispõe que a PDPJ-Br, ofertada na forma de um <em>marketplace</em>, pode ser hospedada em nuvem — inclusive por meio de provedor de serviços de nuvem privado — desde que observada a exigência essencial de que o <strong>armazenamento dos dados ocorra em datacenter situado em território nacional</strong> (alternativa C).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Analista Judiciário – Análise de Sistemas",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Hospedagem em Nuvem da PDPJ-Br (Resolução CNJ nº 335/2020)",
+          "Marketplace da PDPJ-Br e Armazenamento em Território Nacional"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "seja híbrida e exclusiva para o Poder Judiciário;",
+          "is_correct": false,
+          "motivo_erro": "A Resolução CNJ nº 335/2020 não exige que a nuvem seja obrigatoriamente híbrida nem exclusiva do Poder Judiciário, admitindo provedores privados desde que os dados fiquem armazenados no Brasil.",
+          "justificativa_correta": "A alternativa correta é a C: o requisito estabelecido pela Resolução CNJ nº 335/2020 é que o provedor de serviços de nuvem armazene os dados da PDPJ-Br em datacenter em território nacional.",
+          "assunto_revisao": "Modelos de nuvem admitidos na PDPJ-Br (Resolução CNJ nº 335/2020)"
+        },
+        {
+          "label": "B",
+          "content_html": "seja híbrida, podendo ser compartilhada somente outro órgão público;",
+          "is_correct": false,
+          "motivo_erro": "Não há vedação normativa que restrinja a hospedagem a nuvem híbrida compartilhada apenas com outro órgão público; a norma admite serviço de computação em nuvem provido por pessoa jurídica de direito privado.",
+          "justificativa_correta": "A alternativa correta é a C: a condição prevista na Resolução CNJ nº 335/2020 para hospedar a PDPJ-Br em nuvem é que os dados sejam armazenados em datacenter em território nacional.",
+          "assunto_revisao": "Art. 5º, § 1º da Resolução CNJ nº 335/2020 — nuvem privada"
+        },
+        {
+          "label": "C",
+          "content_html": "armazene os dados em um datacenter em território nacional;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme a Resolução CNJ nº 335/2020, a hospedagem da PDPJ-Br em provedor de serviços de nuvem exige que o armazenamento dos dados seja realizado em datacenter abrigado em território nacional.",
+          "assunto_revisao": "Resolução CNJ nº 335/2020 — requisito de datacenter nacional"
+        },
+        {
+          "label": "D",
+          "content_html": "transmita os dados por equipamentos em território nacional;",
+          "is_correct": false,
+          "motivo_erro": "A norma trata do local físico de armazenamento dos dados (datacenter em território nacional), e não da exigência de que todo o tráfego/transmissão ocorra exclusivamente por equipamentos em território nacional.",
+          "justificativa_correta": "A alternativa correta é a C: o requisito expresso na Resolução CNJ nº 335/2020 incide sobre o armazenamento dos dados em datacenter localizado em território nacional.",
+          "assunto_revisao": "Armazenamento vs transmissão de dados na Resolução CNJ nº 335/2020"
+        },
+        {
+          "label": "E",
+          "content_html": "realize o backup dos dados em equipamentos do Poder Judiciário.",
+          "is_correct": false,
+          "motivo_erro": "A Resolução CNJ nº 335/2020 não condiciona a hospedagem em nuvem à realização obrigatória de backup em equipamentos físicos próprios do Poder Judiciário.",
+          "justificativa_correta": "A alternativa correta é a C: para permitir a hospedagem da PDPJ-Br em provedor de nuvem, a norma exige que os dados fiquem armazenados em datacenter situado em território nacional.",
+          "assunto_revisao": "Requisitos de hospedagem do marketplace da PDPJ-Br"
+        }
+      ]
+    }
+  ]
+}
