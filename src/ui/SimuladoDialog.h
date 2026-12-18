@@ -67,6 +67,7 @@ private:
     QSpinBox* m_customCountSpin = nullptr;
     QCheckBox* m_customShuffleCheck = nullptr;
     QCheckBox* m_customOnlyPendingCheck = nullptr;
+    QCheckBox* m_customOnlyBookmarkedCheck = nullptr;
     QListWidget* m_customDiscList = nullptr;
     QLabel* m_customPreviewLabel = nullptr;
 

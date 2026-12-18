@@ -226,7 +226,55 @@ PerformanceDialog::PerformanceDialog(
         tabs->addTab(tab, QStringLiteral("Evolução de Simulados"));
     }
 
-    // Tab 4: Cobertura de Edital (Banco Real)
+    // Tab 4: Histórico de Erros por Alternativa
+    {
+        auto* tab = new QWidget(tabs);
+        auto* lay = new QVBoxLayout(tab);
+        auto* table = new QTableWidget(tab);
+        table->setColumnCount(6);
+        table->setHorizontalHeaderLabels({
+            QStringLiteral("Data"),
+            QStringLiteral("Disciplina"),
+            QStringLiteral("Questão"),
+            QStringLiteral("Marcada / Gabarito"),
+            QStringLiteral("Assunto para Revisão"),
+            QStringLiteral("Por que você errou")
+        });
+        table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::ResizeToContents);
+        table->horizontalHeader()->setSectionResizeMode(1, QHeaderView::ResizeToContents);
+        table->horizontalHeader()->setSectionResizeMode(2, QHeaderView::ResizeToContents);
+        table->horizontalHeader()->setSectionResizeMode(3, QHeaderView::ResizeToContents);
+        table->horizontalHeader()->setSectionResizeMode(4, QHeaderView::ResizeToContents);
+        table->horizontalHeader()->setSectionResizeMode(5, QHeaderView::Stretch);
+        table->setEditTriggers(QAbstractItemView::NoEditTriggers);
+        table->setWordWrap(true);
+        table->verticalHeader()->setVisible(false);
+
+        const auto wrongHistory = db.getWrongAttemptHistory(100);
+        table->setRowCount(wrongHistory.size());
+        for (int i = 0; i < wrongHistory.size(); ++i) {
+            const auto& w = wrongHistory.at(i);
+            table->setItem(i, 0, new QTableWidgetItem(w.answeredAt));
+            table->setItem(i, 1, new QTableWidgetItem(w.discipline));
+            table->setItem(i, 2, new QTableWidgetItem(w.sourceReference));
+            auto* ansItem = new QTableWidgetItem(QStringLiteral("%1 → %2").arg(w.selectedLabel, w.correctLabel));
+            ansItem->setForeground(QColor(QStringLiteral("#dc2626")));
+            table->setItem(i, 3, ansItem);
+            table->setItem(i, 4, new QTableWidgetItem(w.reviewTopic));
+            table->setItem(i, 5, new QTableWidgetItem(w.errorReason));
+        }
+        table->resizeRowsToContents();
+
+        if (wrongHistory.isEmpty()) {
+            auto* empty = new QLabel(QStringLiteral("Nenhum erro registrado até o momento."), tab);
+            empty->setObjectName(QStringLiteral("MutedLabel"));
+            lay->addWidget(empty);
+        }
+        lay->addWidget(table);
+        tabs->addTab(tab, QStringLiteral("Histórico de Erros"));
+    }
+
+    // Tab 5: Cobertura de Edital (Banco Real)
     {
         auto* tab = new QWidget(tabs);
         auto* lay = new QVBoxLayout(tab);
@@ -284,10 +332,23 @@ PerformanceDialog::PerformanceDialog(
 
     root->addWidget(tabs, 1);
 
+    m_wrongQuestions = db.listWrongQuestionSummaries();
+
     auto* closeRow = new QHBoxLayout();
+    if (!m_wrongQuestions.isEmpty()) {
+        auto* drillBtn = new QPushButton(
+            QStringLiteral("Treinar %1 Questão(ões) Errada(s)").arg(m_wrongQuestions.size()),
+            this);
+        drillBtn->setObjectName(QStringLiteral("PrimaryButton"));
+        connect(drillBtn, &QPushButton::clicked, this, [this]() {
+            m_drillRequested = true;
+            accept();
+        });
+        closeRow->addWidget(drillBtn);
+    }
     closeRow->addStretch();
     auto* closeBtn = new QPushButton(QStringLiteral("Fechar"), this);
-    connect(closeBtn, &QPushButton::clicked, this, &QDialog::accept);
+    connect(closeBtn, &QPushButton::clicked, this, &QDialog::reject);
     closeRow->addWidget(closeBtn);
     root->addLayout(closeRow);
 }

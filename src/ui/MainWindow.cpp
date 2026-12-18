@@ -1,16 +1,19 @@
 #include "ui/MainWindow.h"
 
 #include "core/SeedLoader.h"
+#include "ui/PackageManagerDialog.h"
 #include "ui/PerformanceDialog.h"
 #include "ui/SimuladoDialog.h"
+#include "ui/Theme.h"
 
+#include <QApplication>
 #include <QCloseEvent>
-#include <QFileDialog>
 #include <QFrame>
 #include <QHBoxLayout>
 #include <QKeyEvent>
 #include <QMessageBox>
 #include <QPlainTextEdit>
+#include <QSettings>
 #include <QStatusBar>
 #include <QVBoxLayout>
 
@@ -25,26 +28,39 @@ MainWindow::MainWindow(
     setWindowTitle(QStringLiteral("Concuser — Plataforma Local de Questões"));
     resize(1420, 880);
     setupUi();
+    m_homeView->refresh(initialPackageCode);
     reloadPackages(initialPackageCode);
     reloadDisciplines();
     reloadQuestionList();
     refreshStatsBanner();
+    m_stack->setCurrentWidget(m_homeView);
 }
 
 void MainWindow::setupUi() {
-    auto* central = new QWidget(this);
-    setCentralWidget(central);
+    m_stack = new QStackedWidget(this);
+    setCentralWidget(m_stack);
 
-    auto* root = new QVBoxLayout(central);
+    m_homeView = new HomeView(m_db, m_stack);
+    m_workspacePage = new QWidget(m_stack);
+    m_recallView = new ActiveRecallView(m_stack);
+    m_recallReturnPage = m_homeView;
+    m_stack->addWidget(m_homeView);
+    m_stack->addWidget(m_workspacePage);
+    m_stack->addWidget(m_recallView);
+
+    auto* root = new QVBoxLayout(m_workspacePage);
     root->setContentsMargins(0, 0, 0, 0);
     root->setSpacing(0);
 
     // Top Navigation & Filter Bar
-    auto* topBar = new QFrame(central);
+    auto* topBar = new QFrame(m_workspacePage);
     topBar->setObjectName(QStringLiteral("TopBar"));
     auto* topLayout = new QHBoxLayout(topBar);
     topLayout->setContentsMargins(12, 8, 12, 8);
     topLayout->setSpacing(8);
+
+    m_homeBtn = new QPushButton(QStringLiteral("← Início"), topBar);
+    m_homeBtn->setToolTip(QStringLiteral("Voltar à tela inicial"));
 
     auto* brandLabel = new QLabel(QStringLiteral("Concuser"), topBar);
     brandLabel->setObjectName(QStringLiteral("BrandLabel"));
@@ -82,15 +98,25 @@ void MainWindow::setupUi() {
     m_simuladoBtn->setToolTip(QStringLiteral("Montar simulado personalizado ou automático orientado por edital"));
 
     m_perfBtn = new QPushButton(QStringLiteral("Desempenho"), topBar);
-    m_perfBtn->setToolTip(QStringLiteral("Painel de desempenho, erros recorrentes e cobertura do edital"));
+    m_perfBtn->setToolTip(QStringLiteral("Painel de desempenho, erros recorrentes, histórico e cobertura do edital"));
 
-    m_importBtn = new QPushButton(QStringLiteral("Importar JSON"), topBar);
-    m_importBtn->setToolTip(QStringLiteral("Importar pacote de questões em formato JSON"));
+    m_packagesBtn = new QPushButton(QStringLiteral("Pacotes"), topBar);
+    m_packagesBtn->setToolTip(QStringLiteral("Gerenciar pacotes de questões, importar JSON e fazer backup SQLite"));
+
+    m_themeBtn = new QPushButton(QStringLiteral("Escuro"), topBar);
+    m_themeBtn->setCheckable(true);
+    m_themeBtn->setToolTip(QStringLiteral("Alternar tema claro / escuro"));
+    {
+        QSettings settings;
+        const bool dark = settings.value(QStringLiteral("ui/darkMode"), false).toBool();
+        m_themeBtn->setChecked(dark);
+    }
 
     m_toggleScratchpadBtn = new QPushButton(QStringLiteral("Rascunho"), topBar);
     m_toggleScratchpadBtn->setCheckable(true);
     m_toggleScratchpadBtn->setChecked(true);
 
+    topLayout->addWidget(m_homeBtn);
     topLayout->addWidget(brandLabel);
     topLayout->addWidget(m_modePill);
     topLayout->addWidget(m_packageCombo);
@@ -101,12 +127,13 @@ void MainWindow::setupUi() {
     topLayout->addWidget(m_statsLabel);
     topLayout->addWidget(m_simuladoBtn);
     topLayout->addWidget(m_perfBtn);
-    topLayout->addWidget(m_importBtn);
+    topLayout->addWidget(m_packagesBtn);
+    topLayout->addWidget(m_themeBtn);
     topLayout->addWidget(m_toggleScratchpadBtn);
     root->addWidget(topBar);
 
     // Active Simulado / Exam Banner (hidden in free study mode)
-    m_examBar = new QFrame(central);
+    m_examBar = new QFrame(m_workspacePage);
     m_examBar->setStyleSheet(QStringLiteral(
         "QFrame { background-color: #1e293b; color: #f8fafc; border-bottom: 1px solid #0f172a; }"));
     auto* examLayout = new QHBoxLayout(m_examBar);
@@ -137,7 +164,7 @@ void MainWindow::setupUi() {
     connect(m_examClockTimer, &QTimer::timeout, this, &MainWindow::updateExamBanner);
 
     // Main Splitter: Question (Left) | Scratchpad (Right)
-    m_splitter = new QSplitter(Qt::Horizontal, central);
+    m_splitter = new QSplitter(Qt::Horizontal, m_workspacePage);
     m_splitter->setChildrenCollapsible(false);
 
     m_questionView = new QuestionView(m_splitter);
@@ -188,16 +215,40 @@ void MainWindow::setupUi() {
         }
     });
 
+    connect(m_homeBtn, &QPushButton::clicked, this, &MainWindow::goHome);
     connect(m_toggleScratchpadBtn, &QPushButton::toggled, m_scratchpadPanel, &QWidget::setVisible);
-    connect(m_simuladoBtn, &QPushButton::clicked, this, &MainWindow::openSimuladoDialog);
+    connect(m_simuladoBtn, &QPushButton::clicked, this, [this]() { openSimuladoDialog(); });
     connect(m_perfBtn, &QPushButton::clicked, this, &MainWindow::openPerformanceDialog);
-    connect(m_importBtn, &QPushButton::clicked, this, &MainWindow::importPackageDialog);
+    connect(m_packagesBtn, &QPushButton::clicked, this, &MainWindow::openPackageManagerDialog);
+    connect(m_themeBtn, &QPushButton::toggled, this, &MainWindow::toggleDarkMode);
     connect(m_finishExamBtn, &QPushButton::clicked, this, &MainWindow::finalizeExam);
     connect(m_exitExamBtn, &QPushButton::clicked, this, &MainWindow::exitSimuladoToFreeStudy);
 
+    connect(m_homeView, &HomeView::startFreeStudyRequested, this, &MainWindow::openFreeStudy);
+    connect(m_homeView, &HomeView::startOrgaoStudyRequested, this, &MainWindow::openOrgaoSession);
+    connect(m_homeView, &HomeView::startNewSimuladoRequested, this, &MainWindow::openSimuladoDialog);
+    connect(m_homeView, &HomeView::startActiveRecallRequested, this, &MainWindow::openActiveRecallForPackage);
+    connect(m_homeView, &HomeView::startWrongDrillRequested, this, &MainWindow::openWrongDrill);
+    connect(m_homeView, &HomeView::startBookmarksDrillRequested, this, &MainWindow::openBookmarksDrill);
+    connect(m_homeView, &HomeView::openPerformanceRequested, this, &MainWindow::openPerformanceDialog);
+    connect(m_homeView, &HomeView::openPackagesRequested, this, &MainWindow::openPackageManagerDialog);
+    connect(m_homeView, &HomeView::darkModeToggled, this, &MainWindow::toggleDarkMode);
+
     connect(m_questionView, &QuestionView::answerSubmitted, this, &MainWindow::handleAnswerSubmitted);
     connect(m_questionView, &QuestionView::examSelectionChanged, this, &MainWindow::handleExamSelectionChanged);
+    connect(m_questionView, &QuestionView::bookmarkToggled, this, &MainWindow::handleBookmarkToggled);
+    connect(m_questionView, &QuestionView::activeRecallRequested, this, &MainWindow::openActiveRecallForQuestion);
     connect(m_scratchpadPanel, &ScratchpadPanel::saveRequested, this, &MainWindow::handleSaveScratchpad);
+
+    connect(m_recallView, &ActiveRecallView::backRequested, this, [this]() {
+        m_stack->setCurrentWidget(m_recallReturnPage ? m_recallReturnPage : static_cast<QWidget*>(m_homeView));
+    });
+    connect(m_recallView, &ActiveRecallView::levelCompleted, this, [this](int level, double pct) {
+        if (pct >= 65.0) {
+            m_sessionXp += 15 * level;
+            refreshStatsBanner();
+        }
+    });
 }
 
 void MainWindow::reloadPackages(const QString& selectPackageCode) {
@@ -289,10 +340,11 @@ void MainWindow::refreshQuestionSelectorLabels() {
             statusIcon = s.lastAttemptCorrect ? QStringLiteral("✓") : QStringLiteral("✗");
         }
         const QString noteIcon = s.hasScratchpad ? QStringLiteral(" ✎") : QString();
-        const QString label = QStringLiteral("%1 Q%2 · %3%4")
+        const QString starIcon = s.isBookmarked ? QStringLiteral(" ★") : QString();
+        const QString label = QStringLiteral("%1 Q%2 · %3%4%5")
                                   .arg(statusIcon)
                                   .arg(i + 1)
-                                  .arg(s.primaryDiscipline, noteIcon);
+                                  .arg(s.primaryDiscipline, noteIcon, starIcon);
         m_questionCombo->addItem(label, static_cast<qlonglong>(s.id));
     }
 
@@ -325,6 +377,7 @@ void MainWindow::loadQuestionAtIndex(int index) {
         return;
     }
 
+    const bool bookmarked = m_db.isBookmarked(summary.id);
     if (m_examModeActive) {
         const int64_t draftAltId = m_examAnswers.contains(summary.id)
             ? m_examAnswers.value(summary.id).alternativeId
@@ -336,7 +389,8 @@ void MainWindow::loadQuestionAtIndex(int index) {
             std::nullopt,
             0,
             QuestionView::Mode::Exam,
-            draftAltId);
+            draftAltId,
+            bookmarked);
     } else {
         const std::optional<AttemptRecord> latest = m_db.getLatestAttempt(summary.id);
         m_questionView->setQuestion(
@@ -346,7 +400,8 @@ void MainWindow::loadQuestionAtIndex(int index) {
             latest,
             summary.attemptCount,
             QuestionView::Mode::Study,
-            0);
+            0,
+            bookmarked);
     }
 
     const ScratchpadData pad = m_db.loadScratchpad(summary.id);
@@ -363,19 +418,29 @@ void MainWindow::loadQuestionAtIndex(int index) {
 
 void MainWindow::refreshStatsBanner() {
     const StudyStats stats = m_db.getStudyStats();
+    const GamificationStats gs = m_db.getGamificationStats(20);
+    const QString comboText = m_sessionStreak >= 2
+        ? QStringLiteral(" · 🔥 %1x").arg(m_sessionStreak)
+        : QString();
     m_statsLabel->setText(
-        QStringLiteral("%1/%2 · %3%")
+        QStringLiteral("Nv.%1 · %2/%3 (%4%)%5")
+            .arg(gs.level)
             .arg(stats.answeredDistinctQuestions)
             .arg(stats.totalQuestions)
-            .arg(QString::number(stats.accuracyPercent(), 'f', 0)));
+            .arg(QString::number(stats.accuracyPercent(), 'f', 0))
+            .arg(comboText));
     m_statsLabel->setToolTip(
-        QStringLiteral("Questões resolvidas: %1/%2\nTentativas: %3 (%4 acertos, %5 erros · %6%)")
+        QStringLiteral("Nível %1 (%2) · %3 XP\nQuestões resolvidas: %4/%5\nTentativas: %6 (%7 acertos, %8 erros · %9%)\nXP nesta sessão: +%10")
+            .arg(gs.level)
+            .arg(gs.levelTitle)
+            .arg(gs.totalXp)
             .arg(stats.answeredDistinctQuestions)
             .arg(stats.totalQuestions)
             .arg(stats.totalAttempts)
             .arg(stats.correctAttempts)
             .arg(stats.wrongAttempts)
-            .arg(QString::number(stats.accuracyPercent(), 'f', 1)));
+            .arg(QString::number(stats.accuracyPercent(), 'f', 1))
+            .arg(m_sessionXp));
 }
 
 void MainWindow::handleAnswerSubmitted(int64_t questionId, int64_t altId, const QString& label, bool isCorrect) {
@@ -397,11 +462,22 @@ void MainWindow::handleAnswerSubmitted(int64_t questionId, int64_t altId, const 
         refreshQuestionSelectorLabels();
     }
 
+    if (isCorrect) {
+        m_sessionStreak++;
+        m_sessionXp += 30;
+    } else {
+        m_sessionStreak = 0;
+        m_sessionXp += 10;
+    }
+
     refreshStatsBanner();
     statusBar()->showMessage(
         isCorrect
-            ? QStringLiteral("Resposta registrada: Acertou (%1) em %2s").arg(label).arg(elapsedSec)
-            : QStringLiteral("Resposta registrada: Errou (%1) em %2s — confira o diagnóstico abaixo").arg(label).arg(elapsedSec),
+            ? QStringLiteral("✓ Acertou (%1) em %2s · +30 XP%3")
+                  .arg(label)
+                  .arg(elapsedSec)
+                  .arg(m_sessionStreak >= 2 ? QStringLiteral(" · 🔥 Combo %1x!").arg(m_sessionStreak) : QString())
+            : QStringLiteral("✗ Errou (%1) em %2s · +10 XP — confira o diagnóstico abaixo").arg(label).arg(elapsedSec),
         5000);
 }
 
@@ -436,7 +512,7 @@ void MainWindow::handleSaveScratchpad(const ScratchpadData& data) {
     }
 }
 
-void MainWindow::openSimuladoDialog() {
+void MainWindow::openSimuladoDialog(const QString& overridePkgCode) {
     if (m_examModeActive) {
         const auto ans = QMessageBox::question(
             this,
@@ -448,7 +524,10 @@ void MainWindow::openSimuladoDialog() {
     }
 
     m_scratchpadPanel->flushSave();
-    SimuladoDialog dlg(m_db, m_editaisDir, m_packageCombo->currentData().toString(), this);
+    const QString defaultPkg = !overridePkgCode.isEmpty()
+        ? overridePkgCode
+        : m_packageCombo->currentData().toString();
+    SimuladoDialog dlg(m_db, m_editaisDir, defaultPkg, this);
     if (dlg.exec() != QDialog::Accepted) {
         return;
     }
@@ -458,6 +537,7 @@ void MainWindow::openSimuladoDialog() {
         return;
     }
 
+    m_stack->setCurrentWidget(m_workspacePage);
     if (cfg.examMode) {
         startExamMode(cfg.title, cfg.configJson, cfg.questions);
     } else {
@@ -693,44 +773,199 @@ void MainWindow::exitSimuladoToFreeStudy() {
 void MainWindow::openPerformanceDialog() {
     m_scratchpadPanel->flushSave();
     PerformanceDialog dlg(m_db, m_editaisDir, this);
-    dlg.exec();
+    if (dlg.exec() == QDialog::Accepted && dlg.drillWrongRequested()) {
+        const auto wrongQs = dlg.wrongQuestionsForDrill();
+        if (!wrongQs.isEmpty()) {
+            m_stack->setCurrentWidget(m_workspacePage);
+            startCustomStudySession(QStringLiteral("Revisão de Questões Erradas"), wrongQs);
+        }
+    }
 }
 
-void MainWindow::importPackageDialog() {
-    const QString path = QFileDialog::getOpenFileName(
-        this,
-        QStringLiteral("Importar pacote de questões (JSON)"),
-        QString(),
-        QStringLiteral("Pacotes JSON (*.json);;Todos os arquivos (*)"));
-    if (path.isEmpty()) {
+void MainWindow::goHome() {
+    if (m_examModeActive) {
+        const auto confirm = QMessageBox::question(
+            this,
+            QStringLiteral("Sair do Modo Prova"),
+            QStringLiteral("A prova ainda não foi corrigida. Deseja voltar à Tela Inicial sem registrar as respostas marcadas?"));
+        if (confirm != QMessageBox::Yes) {
+            return;
+        }
+        m_examClockTimer->stop();
+        m_examModeActive = false;
+        m_customSessionActive = false;
+        m_examAnswers.clear();
+        m_examBar->setVisible(false);
+        m_packageCombo->setEnabled(true);
+        m_disciplineCombo->setEnabled(true);
+    } else if (m_customSessionActive) {
+        m_customSessionActive = false;
+        m_examBar->setVisible(false);
+        m_packageCombo->setEnabled(true);
+        m_disciplineCombo->setEnabled(true);
+    }
+
+    m_scratchpadPanel->flushSave();
+    m_homeView->refresh(m_packageCombo->currentData().toString());
+    m_stack->setCurrentWidget(m_homeView);
+}
+
+void MainWindow::openFreeStudy(const QString& packageCode, const QString& discipline) {
+    m_scratchpadPanel->flushSave();
+    m_examModeActive = false;
+    m_customSessionActive = false;
+    m_examBar->setVisible(false);
+    m_packageCombo->setEnabled(true);
+    m_disciplineCombo->setEnabled(true);
+    m_modePill->setText(QStringLiteral("Modo Estudo"));
+    m_modePill->setStyleSheet(QStringLiteral(
+        "background-color: #dbeafe; color: #1e40af; padding: 3px 9px; border-radius: 10px; font-size: 12px; font-weight: 700;"));
+
+    m_packageCombo->blockSignals(true);
+    const int pkgIdx = m_packageCombo->findData(packageCode);
+    m_packageCombo->setCurrentIndex(pkgIdx >= 0 ? pkgIdx : 0);
+    m_packageCombo->blockSignals(false);
+
+    reloadDisciplines();
+    m_disciplineCombo->blockSignals(true);
+    const int discIdx = discipline.isEmpty() ? 0 : m_disciplineCombo->findData(discipline);
+    m_disciplineCombo->setCurrentIndex(discIdx >= 0 ? discIdx : 0);
+    m_disciplineCombo->blockSignals(false);
+
+    reloadQuestionList();
+    refreshStatsBanner();
+    m_stack->setCurrentWidget(m_workspacePage);
+}
+
+void MainWindow::openOrgaoSession(const QString& packageCode, const QString& orgao, bool examMode) {
+    ExamFilter f;
+    f.packageCode = packageCode;
+    f.orgao = orgao;
+    f.limit = 0;
+    f.shuffle = examMode;
+    const auto qs = m_db.queryFilteredQuestions(f);
+    if (qs.isEmpty()) {
+        QMessageBox::information(this, QStringLiteral("Prova"), QStringLiteral("Nenhuma questão encontrada para %1.").arg(orgao));
         return;
     }
 
+    m_stack->setCurrentWidget(m_workspacePage);
+    if (examMode) {
+        startExamMode(QStringLiteral("Prova %1 (%2q)").arg(orgao).arg(qs.size()), QStringLiteral("{}"), qs);
+    } else {
+        startCustomStudySession(QStringLiteral("Questões %1 (%2q)").arg(orgao).arg(qs.size()), qs);
+    }
+}
+
+void MainWindow::openWrongDrill() {
+    const auto wrongQs = m_db.listWrongQuestionSummaries();
+    if (wrongQs.isEmpty()) {
+        QMessageBox::information(this, QStringLiteral("Treinar Erradas"), QStringLiteral("Você não tem questões erradas pendentes!"));
+        return;
+    }
+    m_stack->setCurrentWidget(m_workspacePage);
+    startCustomStudySession(QStringLiteral("Treino de Erradas (%1q)").arg(wrongQs.size()), wrongQs);
+}
+
+void MainWindow::openBookmarksDrill() {
+    ExamFilter f;
+    f.onlyBookmarked = true;
+    f.limit = 0;
+    f.shuffle = false;
+    const auto qs = m_db.queryFilteredQuestions(f);
+    if (qs.isEmpty()) {
+        QMessageBox::information(this, QStringLiteral("Favoritas"), QStringLiteral("Nenhuma questão marcada como favorita (★)."));
+        return;
+    }
+    m_stack->setCurrentWidget(m_workspacePage);
+    startCustomStudySession(QStringLiteral("Revisão de Favoritas ★ (%1q)").arg(qs.size()), qs);
+}
+
+void MainWindow::openActiveRecallForPackage(const QString& packageCode) {
+    ExamFilter f;
+    f.packageCode = packageCode;
+    f.limit = 30;
+    f.shuffle = true;
+    const auto summaries = m_db.queryFilteredQuestions(f);
+    QVector<Question> fullQuestions;
+    fullQuestions.reserve(summaries.size());
+    for (const auto& s : summaries) {
+        if (auto q = m_db.getQuestionById(s.id)) {
+            fullQuestions.append(*q);
+        }
+    }
+    if (fullQuestions.isEmpty()) {
+        QMessageBox::information(this, QStringLiteral("Recordação Ativa"), QStringLiteral("Nenhuma questão disponível."));
+        return;
+    }
+    m_recallReturnPage = m_homeView;
+    m_recallView->setQuestionList(fullQuestions, 0);
+    m_stack->setCurrentWidget(m_recallView);
+}
+
+void MainWindow::openActiveRecallForQuestion(const Question& question) {
+    QVector<Question> list;
+    int startIdx = 0;
+    for (int i = 0; i < m_summaries.size(); ++i) {
+        if (m_summaries.at(i).id == question.id) {
+            startIdx = list.size();
+            list.append(question);
+        } else if (list.size() < 25) {
+            if (auto q = m_db.getQuestionById(m_summaries.at(i).id)) {
+                list.append(*q);
+            }
+        }
+    }
+    if (list.isEmpty()) {
+        list.append(question);
+        startIdx = 0;
+    }
+    m_recallReturnPage = m_workspacePage;
+    m_recallView->setQuestionList(list, startIdx);
+    m_stack->setCurrentWidget(m_recallView);
+}
+
+void MainWindow::handleBookmarkToggled(int64_t questionId, bool bookmarked) {
+    QString err;
+    if (!m_db.setBookmarked(questionId, bookmarked, &err)) {
+        statusBar()->showMessage(QStringLiteral("Erro ao salvar favorita: %1").arg(err), 4000);
+        return;
+    }
+    if (m_currentIndex >= 0 && m_currentIndex < m_summaries.size()
+        && m_summaries.at(m_currentIndex).id == questionId) {
+        m_summaries[m_currentIndex].isBookmarked = bookmarked;
+        refreshQuestionSelectorLabels();
+    }
+}
+
+void MainWindow::toggleDarkMode(bool enabled) {
+    QSettings settings;
+    settings.setValue(QStringLiteral("ui/darkMode"), enabled);
+    qApp->setStyleSheet(appStylesheet(enabled));
+    m_themeBtn->blockSignals(true);
+    m_themeBtn->setChecked(enabled);
+    m_themeBtn->blockSignals(false);
+    m_homeView->setDarkToggleChecked(enabled);
+}
+
+void MainWindow::openPackageManagerDialog() {
     m_scratchpadPanel->flushSave();
     const int64_t currentId = (m_currentIndex >= 0 && m_currentIndex < m_summaries.size())
         ? m_summaries.at(m_currentIndex).id
         : 0;
 
-    const PackageImportResult res = SeedLoader::importPackageFile(m_db, path);
-    if (!res.ok) {
-        QMessageBox::critical(this, QStringLiteral("Falha na importação"), res.error);
-        return;
-    }
+    PackageManagerDialog dlg(m_db, this);
+    dlg.exec();
 
-    if (!m_examModeActive && !m_customSessionActive) {
-        reloadPackages(res.packageCode);
-        reloadDisciplines();
-        reloadQuestionList(currentId);
+    if (dlg.packagesChanged()) {
+        if (!m_examModeActive && !m_customSessionActive) {
+            reloadPackages(dlg.lastImportedCode());
+            reloadDisciplines();
+            reloadQuestionList(currentId);
+        }
+        refreshStatsBanner();
+        m_homeView->refresh(dlg.lastImportedCode());
     }
-    refreshStatsBanner();
-
-    QMessageBox::information(
-        this,
-        QStringLiteral("Pacote importado"),
-        QStringLiteral("Pacote '%1' importado com sucesso.\n\nNovas questões: %2\nAtualizadas (histórico preservado): %3")
-            .arg(res.packageCode)
-            .arg(res.insertedQuestions)
-            .arg(res.updatedQuestions));
 }
 
 void MainWindow::closeEvent(QCloseEvent* event) {

@@ -32,8 +32,8 @@ QString formatDisplay(const QString& fmt) {
 
 QString chipHtml(const QString& text, const QString& bg, const QString& fg) {
     return QStringLiteral(
-        "<span style=\"background-color:%1; color:%2; padding:2px 8px; "
-        "border-radius:4px; font-size:12px; font-weight:600;\">&nbsp;%3&nbsp;</span> ")
+        "<span style=\"background-color:%1; color:%2; padding:3px 9px; "
+        "border-radius:6px; font-size:11.5px; font-weight:700;\">&nbsp;%3&nbsp;</span> ")
         .arg(bg, fg, text.toHtmlEscaped());
 }
 
@@ -47,13 +47,16 @@ AlternativeCard::AlternativeCard(const Alternative& alt, QWidget* parent)
     setCursor(Qt::PointingHandCursor);
     setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Minimum);
 
-    auto* layout = new QHBoxLayout(this);
-    layout->setContentsMargins(12, 10, 14, 10);
-    layout->setSpacing(12);
+    auto* cardLayout = new QVBoxLayout(this);
+    cardLayout->setContentsMargins(14, 12, 14, 12);
+    cardLayout->setSpacing(10);
+
+    auto* topRow = new QHBoxLayout();
+    topRow->setSpacing(12);
 
     m_badgeLabel = new QLabel(alt.label, this);
     m_badgeLabel->setAlignment(Qt::AlignCenter);
-    m_badgeLabel->setFixedSize(30, 30);
+    m_badgeLabel->setFixedSize(32, 32);
 
     m_textLabel = new QLabel(this);
     m_textLabel->setTextFormat(Qt::RichText);
@@ -62,8 +65,29 @@ AlternativeCard::AlternativeCard(const Alternative& alt, QWidget* parent)
     m_textLabel->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Minimum);
     m_textLabel->setText(alt.contentHtml);
 
-    layout->addWidget(m_badgeLabel, 0, Qt::AlignTop);
-    layout->addWidget(m_textLabel, 1, Qt::AlignVCenter);
+    m_rolePill = new QLabel(this);
+    m_rolePill->setVisible(false);
+
+    topRow->addWidget(m_badgeLabel, 0, Qt::AlignTop);
+    topRow->addWidget(m_textLabel, 1, Qt::AlignVCenter);
+    topRow->addWidget(m_rolePill, 0, Qt::AlignTop);
+    cardLayout->addLayout(topRow);
+
+    // Inline diagnosis drawer inside the card (shown right below the alternative after answering)
+    m_diagDrawer = new QFrame(this);
+    m_diagDrawer->setObjectName(QStringLiteral("AltDiagDrawer"));
+    m_diagDrawer->setVisible(false);
+    auto* diagLay = new QVBoxLayout(m_diagDrawer);
+    diagLay->setContentsMargins(12, 10, 12, 10);
+    diagLay->setSpacing(4);
+
+    m_diagBodyLabel = new QLabel(m_diagDrawer);
+    m_diagBodyLabel->setTextFormat(Qt::RichText);
+    m_diagBodyLabel->setWordWrap(true);
+    m_diagBodyLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
+    diagLay->addWidget(m_diagBodyLabel);
+
+    cardLayout->addWidget(m_diagDrawer);
 
     refreshStyle();
 }
@@ -81,6 +105,81 @@ void AlternativeCard::setEliminated(bool eliminated) {
 void AlternativeCard::setInteractive(bool interactive) {
     m_interactive = interactive;
     setCursor(interactive ? Qt::PointingHandCursor : Qt::ArrowCursor);
+    m_textLabel->setTextInteractionFlags(interactive ? Qt::NoTextInteraction : Qt::TextSelectableByMouse);
+}
+
+void AlternativeCard::showInlineDiagnosis(bool wasSelected, const QString& generalCommentHtml) {
+    QString html;
+
+    if (m_alt.isCorrect) {
+        m_rolePill->setText(wasSelected ? QStringLiteral("✓ Sua escolha · Gabarito") : QStringLiteral("✓ Gabarito Oficial"));
+        m_rolePill->setStyleSheet(QStringLiteral(
+            "background-color: #16a34a; color: #ffffff; padding: 3px 10px; border-radius: 10px; font-size: 11.5px; font-weight: 700;"));
+        m_rolePill->setVisible(true);
+
+        html += QStringLiteral(
+            "<p style=\"margin:0 0 6px 0; color:#14532d; font-size:13.5px;\">"
+            "<strong>Por que esta alternativa está correta:</strong> %1</p>")
+                    .arg(m_alt.correctJustification.toHtmlEscaped());
+
+        if (!generalCommentHtml.trimmed().isEmpty()) {
+            html += QStringLiteral(
+                "<div style=\"margin:6px 0; padding:8px 10px; background:#ffffff; border-left:3px solid #16a34a; "
+                "border-radius:4px; color:#1e293b; font-size:13px;\">"
+                "<strong>Explicação detalhada / Base teórica:</strong>%1</div>")
+                        .arg(generalCommentHtml);
+        }
+
+        if (!m_alt.reviewTopic.trimmed().isEmpty()) {
+            html += QStringLiteral(
+                "<p style=\"margin:6px 0 0 0; color:#1e40af; font-size:12.5px;\">"
+                "<strong>Conteúdo para consolidar:</strong> %1</p>")
+                        .arg(m_alt.reviewTopic.toHtmlEscaped());
+        }
+
+        m_diagDrawer->setStyleSheet(QStringLiteral(
+            "QFrame#AltDiagDrawer { background-color: #dcfce7; border: 1px solid #86efac; border-radius: 8px; }"));
+    } else {
+        if (wasSelected) {
+            m_rolePill->setText(QStringLiteral("✗ Sua escolha"));
+            m_rolePill->setStyleSheet(QStringLiteral(
+                "background-color: #dc2626; color: #ffffff; padding: 3px 10px; border-radius: 10px; font-size: 11.5px; font-weight: 700;"));
+            m_rolePill->setVisible(true);
+        } else {
+            m_rolePill->setVisible(false);
+        }
+
+        const QString title = wasSelected
+            ? QStringLiteral("Por que você errou ao marcar %1:").arg(m_alt.label.toHtmlEscaped())
+            : QStringLiteral("Por que %1 está incorreta:").arg(m_alt.label.toHtmlEscaped());
+
+        html += QStringLiteral(
+            "<p style=\"margin:0 0 5px 0; color:%1; font-size:13px;\">"
+            "<strong>%2</strong> %3</p>")
+                    .arg(wasSelected ? QStringLiteral("#7f1d1d") : QStringLiteral("#334155"),
+                         title,
+                         m_alt.errorReason.toHtmlEscaped());
+
+        if (!m_alt.reviewTopic.trimmed().isEmpty()) {
+            html += QStringLiteral(
+                "<p style=\"margin:0; color:#1e40af; font-size:12.5px;\">"
+                "<strong>O que estudar para não errar:</strong> %1</p>")
+                        .arg(m_alt.reviewTopic.toHtmlEscaped());
+        }
+
+        m_diagDrawer->setStyleSheet(wasSelected
+            ? QStringLiteral("QFrame#AltDiagDrawer { background-color: #fee2e2; border: 1px solid #fca5a5; border-radius: 8px; }")
+            : QStringLiteral("QFrame#AltDiagDrawer { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }"));
+    }
+
+    m_diagBodyLabel->setText(html);
+    m_diagDrawer->setVisible(true);
+}
+
+void AlternativeCard::hideInlineDiagnosis() {
+    m_rolePill->setVisible(false);
+    m_diagDrawer->setVisible(false);
+    m_diagBodyLabel->clear();
 }
 
 void AlternativeCard::mousePressEvent(QMouseEvent* event) {
@@ -106,22 +205,22 @@ void AlternativeCard::mousePressEvent(QMouseEvent* event) {
 
 void AlternativeCard::refreshStyle() {
     QString cardBg = QStringLiteral("#ffffff");
-    QString cardBorder = QStringLiteral("#d8dee9");
-    QString badgeBg = QStringLiteral("#eef2f6");
+    QString cardBorder = QStringLiteral("#e2e8f0");
+    QString badgeBg = QStringLiteral("#f1f5f9");
     QString badgeFg = QStringLiteral("#334155");
-    QString textColor = QStringLiteral("#1e293b");
+    QString textColor = QStringLiteral("#0f172a");
 
     switch (m_state) {
     case VisualState::Normal:
         break;
     case VisualState::Selected:
-        cardBg = QStringLiteral("#eff6ff");
-        cardBorder = QStringLiteral("#2563eb");
-        badgeBg = QStringLiteral("#2563eb");
+        cardBg = QStringLiteral("#eef2ff");
+        cardBorder = QStringLiteral("#4f46e5");
+        badgeBg = QStringLiteral("#4f46e5");
         badgeFg = QStringLiteral("#ffffff");
         break;
     case VisualState::Correct:
-        cardBg = QStringLiteral("#ecfdf5");
+        cardBg = QStringLiteral("#f0fdf4");
         cardBorder = QStringLiteral("#16a34a");
         badgeBg = QStringLiteral("#16a34a");
         badgeFg = QStringLiteral("#ffffff");
@@ -146,20 +245,27 @@ void AlternativeCard::refreshStyle() {
         badgeFg = QStringLiteral("#94a3b8");
     }
 
+    const QString hoverBorder = (m_interactive && m_state == VisualState::Normal)
+        ? QStringLiteral("#6366f1")
+        : cardBorder;
+
     setStyleSheet(QStringLiteral(
         "QFrame#AlternativeCard {"
         "  background-color: %1;"
         "  border: 2px solid %2;"
-        "  border-radius: 8px;"
+        "  border-radius: 10px;"
+        "}"
+        "QFrame#AlternativeCard:hover {"
+        "  border-color: %3;"
         "}")
-                      .arg(cardBg, cardBorder));
+                      .arg(cardBg, cardBorder, hoverBorder));
 
     m_badgeLabel->setStyleSheet(QStringLiteral(
         "QLabel {"
         "  background-color: %1;"
         "  color: %2;"
-        "  border-radius: 15px;"
-        "  font-weight: 700;"
+        "  border-radius: 16px;"
+        "  font-weight: 800;"
         "  font-size: 13px;"
         "}")
                                     .arg(badgeBg, badgeFg));
@@ -169,7 +275,7 @@ void AlternativeCard::refreshStyle() {
         : QString();
 
     m_textLabel->setStyleSheet(QStringLiteral(
-        "QLabel { color: %1; font-size: 14px; line-height: 1.4; %2 background: transparent; }")
+        "QLabel { color: %1; font-size: 14px; line-height: 1.45; %2 background: transparent; }")
                                    .arg(textColor, strikeCss));
 }
 
@@ -179,6 +285,14 @@ QuestionView::QuestionView(QWidget* parent)
     : QWidget(parent) {
     auto* outerLayout = new QVBoxLayout(this);
     outerLayout->setContentsMargins(0, 0, 0, 0);
+    outerLayout->setSpacing(0);
+
+    m_progressBar = new QProgressBar(this);
+    m_progressBar->setFixedHeight(5);
+    m_progressBar->setTextVisible(false);
+    m_progressBar->setRange(0, 100);
+    m_progressBar->setValue(0);
+    outerLayout->addWidget(m_progressBar);
 
     m_scrollArea = new QScrollArea(this);
     m_scrollArea->setWidgetResizable(true);
@@ -190,10 +304,10 @@ QuestionView::QuestionView(QWidget* parent)
     m_scrollArea->setWidget(content);
 
     auto* root = new QVBoxLayout(content);
-    root->setContentsMargins(20, 16, 20, 24);
+    root->setContentsMargins(22, 16, 22, 24);
     root->setSpacing(14);
 
-    // Header row: Position + Source + Status badge
+    // Header row: Position + Source + Bookmark + Status badge
     auto* headerRow = new QHBoxLayout();
     headerRow->setSpacing(10);
 
@@ -204,11 +318,22 @@ QuestionView::QuestionView(QWidget* parent)
     m_sourceLabel->setObjectName(QStringLiteral("SourceReferenceLabel"));
     m_sourceLabel->setWordWrap(true);
 
+    m_bookmarkBtn = new QPushButton(QStringLiteral("☆ Favoritar"), content);
+    m_bookmarkBtn->setCheckable(true);
+    m_bookmarkBtn->setToolTip(QStringLiteral("Marcar/desmarcar questão para revisão"));
+    connect(m_bookmarkBtn, &QPushButton::clicked, this, [this](bool checked) {
+        m_bookmarkBtn->setText(checked ? QStringLiteral("★ Favorita") : QStringLiteral("☆ Favoritar"));
+        if (m_question.id > 0) {
+            emit bookmarkToggled(m_question.id, checked);
+        }
+    });
+
     m_statusBadge = new QLabel(QStringLiteral("Não respondida"), content);
     m_statusBadge->setObjectName(QStringLiteral("StatusBadge"));
 
     headerRow->addWidget(m_positionLabel);
     headerRow->addWidget(m_sourceLabel, 1);
+    headerRow->addWidget(m_bookmarkBtn);
     headerRow->addWidget(m_statusBadge);
     root->addLayout(headerRow);
 
@@ -216,7 +341,7 @@ QuestionView::QuestionView(QWidget* parent)
     m_tagsLabel = new QLabel(content);
     m_tagsLabel->setTextFormat(Qt::RichText);
     m_tagsLabel->setWordWrap(true);
-    m_tagsLabel->setStyleSheet(QStringLiteral("QLabel { line-height: 1.8; }"));
+    m_tagsLabel->setStyleSheet(QStringLiteral("QLabel { line-height: 1.9; }"));
     root->addWidget(m_tagsLabel);
 
     // Support text / table card
@@ -240,7 +365,7 @@ QuestionView::QuestionView(QWidget* parent)
     m_supportContentLabel->setTextFormat(Qt::RichText);
     m_supportContentLabel->setWordWrap(true);
     m_supportContentLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
-    m_supportContentLabel->setStyleSheet(QStringLiteral("QLabel { font-size: 13.5px; color: #334155; }"));
+    m_supportContentLabel->setStyleSheet(QStringLiteral("QLabel { font-size: 13.5px; line-height: 1.5; }"));
     supportLayout->addWidget(m_supportContentLabel);
     m_supportCard->setVisible(false);
     root->addWidget(m_supportCard);
@@ -255,14 +380,14 @@ QuestionView::QuestionView(QWidget* parent)
     auto* statementFrame = new QFrame(content);
     statementFrame->setObjectName(QStringLiteral("StatementCard"));
     auto* stmtLayout = new QVBoxLayout(statementFrame);
-    stmtLayout->setContentsMargins(16, 14, 16, 14);
+    stmtLayout->setContentsMargins(18, 16, 18, 16);
     stmtLayout->setSpacing(10);
 
     m_statementLabel = new QLabel(statementFrame);
     m_statementLabel->setTextFormat(Qt::RichText);
     m_statementLabel->setWordWrap(true);
     m_statementLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
-    m_statementLabel->setStyleSheet(QStringLiteral("QLabel { font-size: 15px; color: #0f172a; line-height: 1.5; }"));
+    m_statementLabel->setStyleSheet(QStringLiteral("QLabel { font-size: 15px; line-height: 1.55; }"));
     stmtLayout->addWidget(m_statementLabel);
 
     m_mediaLabel = new QLabel(statementFrame);
@@ -272,11 +397,17 @@ QuestionView::QuestionView(QWidget* parent)
 
     root->addWidget(statementFrame);
 
-    // Alternatives list
+    // Compact Verdict Banner (shown right above alternatives after answering)
+    m_verdictBanner = new QLabel(content);
+    m_verdictBanner->setWordWrap(true);
+    m_verdictBanner->setVisible(false);
+    root->addWidget(m_verdictBanner);
+
+    // Alternatives list (each card now displays its own inline diagnosis below its text!)
     m_alternativesContainer = new QWidget(content);
     m_alternativesLayout = new QVBoxLayout(m_alternativesContainer);
     m_alternativesLayout->setContentsMargins(0, 0, 0, 0);
-    m_alternativesLayout->setSpacing(8);
+    m_alternativesLayout->setSpacing(10);
     root->addWidget(m_alternativesContainer);
 
     // Action bar
@@ -290,122 +421,29 @@ QuestionView::QuestionView(QWidget* parent)
     m_retryBtn = new QPushButton(QStringLiteral("Responder novamente"), content);
     m_retryBtn->setVisible(false);
 
+    m_recallBtn = new QPushButton(QStringLiteral("🧠 Praticar Digitação (Recall)"), content);
+    m_recallBtn->setToolTip(QStringLiteral("Treinar fixação digitando a resposta/explicação com simplificação progressiva"));
+
     auto* hintLabel = new QLabel(
-        QStringLiteral("Dica: teclas A–E selecionam · Enter confirma · botão direito risca alternativa"),
+        QStringLiteral("Teclas A–E selecionam · Enter confirma · Botão direito risca"),
         content);
     hintLabel->setObjectName(QStringLiteral("MutedLabel"));
     hintLabel->setWordWrap(true);
 
     actionRow->addWidget(m_submitBtn);
     actionRow->addWidget(m_retryBtn);
+    actionRow->addWidget(m_recallBtn);
     actionRow->addWidget(hintLabel, 1);
     root->addLayout(actionRow);
 
     connect(m_submitBtn, &QPushButton::clicked, this, &QuestionView::triggerSubmit);
     connect(m_retryBtn, &QPushButton::clicked, this, &QuestionView::resetForRetry);
-
-    // Diagnosis Panel (Study mode immediate per-alternative feedback)
-    m_diagnosisCard = new QFrame(content);
-    m_diagnosisCard->setObjectName(QStringLiteral("DiagnosisCard"));
-    m_diagnosisCard->setVisible(false);
-
-    auto* diagLayout = new QVBoxLayout(m_diagnosisCard);
-    diagLayout->setContentsMargins(16, 14, 16, 16);
-    diagLayout->setSpacing(10);
-
-    m_verdictLabel = new QLabel(m_diagnosisCard);
-    m_verdictLabel->setWordWrap(true);
-    diagLayout->addWidget(m_verdictLabel);
-
-    // Block 1: Why you got it wrong
-    m_errorReasonBox = new QFrame(m_diagnosisCard);
-    m_errorReasonBox->setObjectName(QStringLiteral("ErrorReasonBox"));
-    auto* errLayout = new QVBoxLayout(m_errorReasonBox);
-    errLayout->setContentsMargins(12, 10, 12, 10);
-    errLayout->setSpacing(4);
-    auto* errTitle = new QLabel(QStringLiteral("Por que você errou"), m_errorReasonBox);
-    errTitle->setStyleSheet(QStringLiteral("font-weight: 700; color: #991b1b; font-size: 13px;"));
-    m_errorReasonText = new QLabel(m_errorReasonBox);
-    m_errorReasonText->setWordWrap(true);
-    m_errorReasonText->setTextInteractionFlags(Qt::TextSelectableByMouse);
-    m_errorReasonText->setStyleSheet(QStringLiteral("color: #7f1d1d; font-size: 13.5px;"));
-    errLayout->addWidget(errTitle);
-    errLayout->addWidget(m_errorReasonText);
-    diagLayout->addWidget(m_errorReasonBox);
-
-    // Block 2: Correct alternative & why it's right
-    m_correctBox = new QFrame(m_diagnosisCard);
-    m_correctBox->setObjectName(QStringLiteral("CorrectBox"));
-    auto* corrLayout = new QVBoxLayout(m_correctBox);
-    corrLayout->setContentsMargins(12, 10, 12, 10);
-    corrLayout->setSpacing(4);
-    auto* corrTitle = new QLabel(QStringLiteral("Alternativa correta e justificativa"), m_correctBox);
-    corrTitle->setStyleSheet(QStringLiteral("font-weight: 700; color: #166534; font-size: 13px;"));
-    m_correctText = new QLabel(m_correctBox);
-    m_correctText->setTextFormat(Qt::RichText);
-    m_correctText->setWordWrap(true);
-    m_correctText->setTextInteractionFlags(Qt::TextSelectableByMouse);
-    m_correctText->setStyleSheet(QStringLiteral("color: #14532d; font-size: 13.5px;"));
-    corrLayout->addWidget(corrTitle);
-    corrLayout->addWidget(m_correctText);
-    diagLayout->addWidget(m_correctBox);
-
-    // Block 3: What to study to improve
-    m_reviewBox = new QFrame(m_diagnosisCard);
-    m_reviewBox->setObjectName(QStringLiteral("ReviewBox"));
-    auto* revLayout = new QVBoxLayout(m_reviewBox);
-    revLayout->setContentsMargins(12, 10, 12, 10);
-    revLayout->setSpacing(4);
-    auto* revTitle = new QLabel(QStringLiteral("O que estudar para melhorar"), m_reviewBox);
-    revTitle->setStyleSheet(QStringLiteral("font-weight: 700; color: #1e40af; font-size: 13px;"));
-    m_reviewText = new QLabel(m_reviewBox);
-    m_reviewText->setWordWrap(true);
-    m_reviewText->setTextInteractionFlags(Qt::TextSelectableByMouse);
-    m_reviewText->setStyleSheet(QStringLiteral("color: #1e3a8a; font-size: 13.5px;"));
-    revLayout->addWidget(revTitle);
-    revLayout->addWidget(m_reviewText);
-    diagLayout->addWidget(m_reviewBox);
-
-    // Optional general comment
-    m_generalCommentBox = new QFrame(m_diagnosisCard);
-    m_generalCommentBox->setObjectName(QStringLiteral("GeneralCommentBox"));
-    auto* genLayout = new QVBoxLayout(m_generalCommentBox);
-    genLayout->setContentsMargins(12, 10, 12, 10);
-    genLayout->setSpacing(4);
-    auto* genTitle = new QLabel(QStringLiteral("Resumo teórico / Base normativa"), m_generalCommentBox);
-    genTitle->setStyleSheet(QStringLiteral("font-weight: 700; color: #334155; font-size: 13px;"));
-    m_generalCommentText = new QLabel(m_generalCommentBox);
-    m_generalCommentText->setTextFormat(Qt::RichText);
-    m_generalCommentText->setWordWrap(true);
-    m_generalCommentText->setTextInteractionFlags(Qt::TextSelectableByMouse);
-    m_generalCommentText->setStyleSheet(QStringLiteral("color: #334155; font-size: 13.5px;"));
-    genLayout->addWidget(genTitle);
-    genLayout->addWidget(m_generalCommentText);
-    diagLayout->addWidget(m_generalCommentBox);
-
-    // Expandable full diagnosis of all alternatives
-    m_allAltsToggleBtn = new QPushButton(QStringLiteral("Ver diagnóstico de todas as alternativas ▾"), m_diagnosisCard);
-    m_allAltsToggleBtn->setFlat(true);
-    m_allAltsToggleBtn->setStyleSheet(QStringLiteral("QPushButton { text-align: left; color: #2563eb; font-weight: 600; padding: 4px 0; }"));
-    diagLayout->addWidget(m_allAltsToggleBtn);
-
-    m_allAltsLabel = new QLabel(m_diagnosisCard);
-    m_allAltsLabel->setTextFormat(Qt::RichText);
-    m_allAltsLabel->setWordWrap(true);
-    m_allAltsLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
-    m_allAltsLabel->setVisible(false);
-    m_allAltsLabel->setStyleSheet(QStringLiteral("QLabel { font-size: 13px; color: #334155; background: #f8fafc; padding: 10px; border-radius: 6px; border: 1px solid #e2e8f0; }"));
-    diagLayout->addWidget(m_allAltsLabel);
-
-    connect(m_allAltsToggleBtn, &QPushButton::clicked, this, [this]() {
-        const bool next = !m_allAltsLabel->isVisible();
-        m_allAltsLabel->setVisible(next);
-        m_allAltsToggleBtn->setText(next
-            ? QStringLiteral("Ocultar diagnóstico de todas as alternativas ▴")
-            : QStringLiteral("Ver diagnóstico de todas as alternativas ▾"));
+    connect(m_recallBtn, &QPushButton::clicked, this, [this]() {
+        if (m_question.id > 0) {
+            emit activeRecallRequested(m_question);
+        }
     });
 
-    root->addWidget(m_diagnosisCard);
     root->addStretch();
 }
 
@@ -416,14 +454,21 @@ void QuestionView::setQuestion(
     const std::optional<AttemptRecord>& latestAttempt,
     int totalAttemptCount,
     Mode mode,
-    int64_t examSelectedAltId) {
+    int64_t examSelectedAltId,
+    bool isBookmarked) {
     m_question = question;
     m_mode = mode;
     m_selectedAltId = 0;
     m_answered = false;
     m_attemptCount = totalAttemptCount;
 
+    m_bookmarkBtn->blockSignals(true);
+    m_bookmarkBtn->setChecked(isBookmarked);
+    m_bookmarkBtn->setText(isBookmarked ? QStringLiteral("★ Favorita") : QStringLiteral("☆ Favoritar"));
+    m_bookmarkBtn->blockSignals(false);
+
     m_positionLabel->setText(QStringLiteral("Questão %1 de %2").arg(indexOneBased).arg(totalCount));
+    m_progressBar->setValue(totalCount > 0 ? (indexOneBased * 100) / totalCount : 0);
     m_sourceLabel->setText(question.sourceReference.isEmpty() ? question.externalKey : question.sourceReference);
 
     // Build taxonomy chips
@@ -469,9 +514,9 @@ void QuestionView::setQuestion(
     }
 
     rebuildAlternatives();
+    m_verdictBanner->setVisible(false);
 
     if (m_mode == Mode::Exam) {
-        m_diagnosisCard->setVisible(false);
         if (examSelectedAltId > 0) {
             m_selectedAltId = examSelectedAltId;
             QString chosenLbl;
@@ -499,11 +544,8 @@ void QuestionView::setQuestion(
             m_selectedAltId = alt->id;
             m_answered = true;
             showDiagnosisForSelection(*alt, latestAttempt->answeredAt);
-        } else {
-            m_diagnosisCard->setVisible(false);
         }
     } else {
-        m_diagnosisCard->setVisible(false);
         m_statusBadge->setText(QStringLiteral("Não respondida"));
         m_statusBadge->setStyleSheet(QStringLiteral(
             "background-color: #f1f5f9; color: #475569; padding: 4px 10px; border-radius: 12px; font-weight: 600;"));
@@ -553,7 +595,7 @@ void QuestionView::selectAlternative(int64_t alternativeId) {
 }
 
 void QuestionView::selectAlternativeByShortcut(const QString& labelOrDigit) {
-    if (m_answered || m_altCards.isEmpty()) {
+    if ((m_mode == Mode::Study && m_answered) || m_altCards.isEmpty()) {
         return;
     }
     bool isInt = false;
@@ -590,9 +632,38 @@ void QuestionView::triggerSubmit() {
 void QuestionView::showDiagnosisForSelection(const Alternative& selectedAlt, const QString& answeredAt) {
     const Alternative* correctAlt = m_question.correctAlternative();
 
+    if (selectedAlt.isCorrect) {
+        m_statusBadge->setText(QStringLiteral("✓ Acertou (%1x)").arg(std::max(1, m_attemptCount)));
+        m_statusBadge->setStyleSheet(QStringLiteral(
+            "background-color: #dcfce7; color: #166534; padding: 4px 10px; border-radius: 12px; font-weight: 700;"));
+        m_verdictBanner->setText(
+            QStringLiteral("✓ Você acertou! Alternativa %1 — veja a explicação detalhada e a análise de cada alternativa abaixo:")
+                .arg(selectedAlt.label));
+        m_verdictBanner->setStyleSheet(QStringLiteral(
+            "background-color: #dcfce7; color: #166534; padding: 10px 14px; border-radius: 8px; "
+            "border: 1px solid #86efac; font-size: 13.5px; font-weight: 700;"));
+    } else {
+        const QString correctLabel = correctAlt ? correctAlt->label : QStringLiteral("?");
+        m_statusBadge->setText(QStringLiteral("✗ Errou (%1x)").arg(std::max(1, m_attemptCount)));
+        m_statusBadge->setStyleSheet(QStringLiteral(
+            "background-color: #fee2e2; color: #991b1b; padding: 4px 10px; border-radius: 12px; font-weight: 700;"));
+        m_verdictBanner->setText(
+            QStringLiteral("✗ Você marcou %1 · Gabarito oficial: %2 — confira o diagnóstico diretamente em cada alternativa abaixo:")
+                .arg(selectedAlt.label, correctLabel));
+        m_verdictBanner->setStyleSheet(QStringLiteral(
+            "background-color: #fee2e2; color: #991b1b; padding: 10px 14px; border-radius: 8px; "
+            "border: 1px solid #fca5a5; font-size: 13.5px; font-weight: 700;"));
+    }
+    if (!answeredAt.isEmpty()) {
+        m_verdictBanner->setText(m_verdictBanner->text() + QStringLiteral(" (última tentativa: %1)").arg(answeredAt));
+    }
+    m_verdictBanner->setVisible(true);
+
+    // Populate inline diagnosis directly below/inside EVERY AlternativeCard
     for (auto* card : m_altCards) {
         card->setInteractive(false);
-        if (card->alternativeId() == selectedAlt.id) {
+        const bool isSelected = (card->alternativeId() == selectedAlt.id);
+        if (isSelected) {
             card->setVisualState(selectedAlt.isCorrect
                 ? AlternativeCard::VisualState::Correct
                 : AlternativeCard::VisualState::Wrong);
@@ -601,97 +672,21 @@ void QuestionView::showDiagnosisForSelection(const Alternative& selectedAlt, con
         } else {
             card->setVisualState(AlternativeCard::VisualState::Normal);
         }
-    }
 
-    if (selectedAlt.isCorrect) {
-        m_statusBadge->setText(QStringLiteral("✓ Acertou (%1x)").arg(std::max(1, m_attemptCount)));
-        m_statusBadge->setStyleSheet(QStringLiteral(
-            "background-color: #dcfce7; color: #166534; padding: 4px 10px; border-radius: 12px; font-weight: 700;"));
-        m_verdictLabel->setText(QStringLiteral("✓ Você acertou! Alternativa %1").arg(selectedAlt.label));
-        m_verdictLabel->setStyleSheet(QStringLiteral(
-            "background-color: #dcfce7; color: #166534; padding: 10px 12px; border-radius: 6px; "
-            "font-size: 15px; font-weight: 700;"));
-    } else {
-        const QString correctLabel = correctAlt ? correctAlt->label : QStringLiteral("?");
-        m_statusBadge->setText(QStringLiteral("✗ Errou (%1x)").arg(std::max(1, m_attemptCount)));
-        m_statusBadge->setStyleSheet(QStringLiteral(
-            "background-color: #fee2e2; color: #991b1b; padding: 4px 10px; border-radius: 12px; font-weight: 700;"));
-        m_verdictLabel->setText(
-            QStringLiteral("✗ Você errou! Você marcou %1 · Alternativa correta: %2")
-                .arg(selectedAlt.label, correctLabel));
-        m_verdictLabel->setStyleSheet(QStringLiteral(
-            "background-color: #fee2e2; color: #991b1b; padding: 10px 12px; border-radius: 6px; "
-            "font-size: 15px; font-weight: 700;"));
+        card->showInlineDiagnosis(
+            isSelected,
+            card->alternative().isCorrect ? m_question.generalCommentHtml : QString());
     }
-
-    if (!answeredAt.isEmpty()) {
-        m_verdictLabel->setText(m_verdictLabel->text() + QStringLiteral("  (última tentativa: %1)").arg(answeredAt));
-    }
-
-    // 1. Por que você errou
-    const bool showErrorBox = !selectedAlt.isCorrect && !selectedAlt.errorReason.trimmed().isEmpty();
-    m_errorReasonBox->setVisible(showErrorBox);
-    if (showErrorBox) {
-        m_errorReasonText->setText(selectedAlt.errorReason);
-    }
-
-    // 2. Alternativa correta e por que está certa
-    QString correctBlock;
-    if (correctAlt) {
-        correctBlock += QStringLiteral("<p style=\"margin:0 0 6px 0;\"><strong>Gabarito (%1):</strong> %2</p>")
-                            .arg(correctAlt->label.toHtmlEscaped(), correctAlt->contentHtml);
-    }
-    const QString justification = !selectedAlt.correctJustification.trimmed().isEmpty()
-        ? selectedAlt.correctJustification
-        : (correctAlt ? correctAlt->correctJustification : QString());
-    if (!justification.isEmpty()) {
-        correctBlock += QStringLiteral("<p style=\"margin:0;\">%1</p>").arg(justification.toHtmlEscaped());
-    }
-    m_correctText->setText(correctBlock);
-    m_correctBox->setVisible(!correctBlock.isEmpty());
-
-    // 3. O que estudar para melhorar
-    const QString topic = !selectedAlt.reviewTopic.trimmed().isEmpty()
-        ? selectedAlt.reviewTopic
-        : (correctAlt ? correctAlt->reviewTopic : QString());
-    m_reviewBox->setVisible(!topic.isEmpty());
-    if (!topic.isEmpty()) {
-        m_reviewText->setText(topic);
-    }
-
-    // Optional general comment
-    const bool hasGeneral = !m_question.generalCommentHtml.trimmed().isEmpty();
-    m_generalCommentBox->setVisible(hasGeneral);
-    if (hasGeneral) {
-        m_generalCommentText->setText(m_question.generalCommentHtml);
-    }
-
-    // All alternatives breakdown
-    QString allHtml;
-    for (const Alternative& alt : m_question.alternatives) {
-        const QString badge = alt.isCorrect
-            ? QStringLiteral("<span style=\"color:#15803d;font-weight:700;\">[%1 — CORRETA]</span>").arg(alt.label.toHtmlEscaped())
-            : QStringLiteral("<span style=\"color:#b91c1c;font-weight:700;\">[%1 — Incorreta]</span>").arg(alt.label.toHtmlEscaped());
-        const QString detail = alt.isCorrect
-            ? alt.correctJustification.toHtmlEscaped()
-            : alt.errorReason.toHtmlEscaped();
-        allHtml += QStringLiteral("<p style=\"margin:0 0 8px 0;\">%1 %2<br/><span style=\"color:#1e40af;\"><em>Revisar:</em> %3</span></p>")
-                       .arg(badge, detail, alt.reviewTopic.toHtmlEscaped());
-    }
-    m_allAltsLabel->setText(allHtml);
-    m_allAltsLabel->setVisible(false);
-    m_allAltsToggleBtn->setText(QStringLiteral("Ver diagnóstico de todas as alternativas ▾"));
-
-    m_diagnosisCard->setVisible(true);
 }
 
 void QuestionView::resetForRetry() {
     m_answered = false;
     m_selectedAltId = 0;
-    m_diagnosisCard->setVisible(false);
+    m_verdictBanner->setVisible(false);
     for (auto* card : m_altCards) {
         card->setInteractive(true);
         card->setEliminated(false);
+        card->hideInlineDiagnosis();
         card->setVisualState(AlternativeCard::VisualState::Normal);
     }
     updateActionButtons();
@@ -701,11 +696,13 @@ void QuestionView::updateActionButtons() {
     if (m_mode == Mode::Exam) {
         m_submitBtn->setVisible(false);
         m_retryBtn->setVisible(false);
+        m_recallBtn->setVisible(false);
         return;
     }
     m_submitBtn->setVisible(!m_answered);
     m_submitBtn->setEnabled(!m_answered && m_selectedAltId > 0);
     m_retryBtn->setVisible(m_answered);
+    m_recallBtn->setVisible(true);
 }
 
 } // namespace concuser

@@ -1,0 +1,77 @@
+{
+  "discipline": "Noções de Legislação",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "trt16_2022_tec_ti-q31",
+      "source_reference": "FGV — 2022 — TRT-16 — Técnico Judiciário – TI (Q31)",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "support_text_html": "",
+      "statement_html": "<p>Jonas, diretor do setor de licitações e contratos de determinado aquisições de bens e serviços fossem realizadas de maneira conjunta com outras organizações públicas, de modo a alcançar, entre outros objetivos, a eficiência econômica, com ganho de escala, além de fomentar a produção e o consumo sustentáveis. À luz dos parâmetros estabelecidos pelo Conselho Nacional de Justiça, quanto à política de sustentabilidade no âmbito do Poder Judiciário, é correto afirmar que a sugestão de Jonas se mostra</p>",
+      "general_comment_html": "<p>A <strong>Resolução CNJ nº 400/2021</strong> dispõe sobre a política de sustentabilidade no âmbito do Poder Judiciário. Entre suas diretrizes para compras e contratações sustentáveis, incentiva-se a realização de <strong>contratações compartilhadas</strong> entre unidades da mesma organização pública ou com outras organizações públicas (inclusive de diferentes setores), com o objetivo de ampliar o ganho de escala, promover a eficiência econômica e fomentar a produção e o consumo sustentáveis.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TRT-16"
+        ],
+        "cargo": [
+          "Técnico Judiciário – TI",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Legislação"
+        ],
+        "assunto": [
+          "Política de Sustentabilidade no Poder Judiciário (Resolução CNJ nº 400/2021)",
+          "Contratações compartilhadas e consumo sustentável"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>certa, mas apenas se as contratações forem realizadas entre unidades da mesma organização pública, vale dizer, do mesmo Tribunal de Justiça.</p>",
+          "is_correct": false,
+          "motivo_erro": "Incorreta: a política de sustentabilidade do CNJ não restringe as contratações compartilhadas a unidades de um mesmo tribunal; permite a cooperação com outras organizações públicas.",
+          "justificativa_correta": "O gabarito é a letra E, pois as contratações compartilhadas podem ocorrer tanto entre unidades da mesma organização quanto entre organizações públicas de diferentes setores.",
+          "assunto_revisao": "Resolução CNJ nº 400/2021 — Contratações compartilhadas"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>errada, pois o fomento da produção e do consumo sustentáveis deve ser buscado a partir de ações educativas, a serem periodicamente realizadas.</p>",
+          "is_correct": false,
+          "motivo_erro": "Incorreta: embora ações educativas integrem a política de sustentabilidade, o fomento à produção e ao consumo sustentáveis também se realiza diretamente por meio das contratações compartilhadas.",
+          "justificativa_correta": "O gabarito é a letra E, pois a sugestão de Jonas está certa ao utilizar compras conjuntas para fomentar produção e consumo sustentáveis e obter ganho de escala.",
+          "assunto_revisao": "Resolução CNJ nº 400/2021 — Compras sustentáveis"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>errada, pois a realização de contratações compartilhadas afronta a autonomia dos entes envolvidos, o que é incompatível com a ordem constitucional.</p>",
+          "is_correct": false,
+          "motivo_erro": "Incorreta: as contratações compartilhadas são instrumento lícito de cooperação administrativa e não violam a autonomia constitucional dos entes envolvidos.",
+          "justificativa_correta": "O gabarito é a letra E, pois as contratações conjuntas entre órgãos públicos são compatíveis com a ordem constitucional e recomendadas pelo CNJ.",
+          "assunto_revisao": "Contratações compartilhadas e cooperação administrativa"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>errada, pois a eficiência econômica, embora seja um objetivo a ser perseguido pela Administração Pública, não tem correlação com a dimensão cultural da sustentabilidade.</p>",
+          "is_correct": false,
+          "motivo_erro": "Incorreta: a sustentabilidade no Poder Judiciário abrange dimensões ambiental, social, econômica e cultural de forma integrada, não havendo impedimento à busca conjunta de eficiência econômica e sustentabilidade.",
+          "justificativa_correta": "O gabarito é a letra E, pois a sugestão de Jonas alinha eficiência econômica com ganho de escala e fomento à produção e ao consumo sustentáveis.",
+          "assunto_revisao": "Dimensões da sustentabilidade no Poder Judiciário (CNJ)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>certa, pois as contratações compartilhadas se prestam aos objetivos almejados, podendo ser realizadas por organizações públicas de diferentes setores ou entre unidades da mesma organização pública.</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: conforme os parâmetros da Política de Sustentabilidade do Poder Judiciário (Resolução CNJ nº 400/2021), as contratações compartilhadas promovem eficiência econômica, ganho de escala e fomento à produção e ao consumo sustentáveis, podendo ser firmadas entre unidades da mesma organização ou com organizações públicas de diferentes setores.",
+          "assunto_revisao": "Resolução CNJ nº 400/2021 — Contratações compartilhadas"
+        }
+      ]
+    }
+  ]
+}

@@ -173,7 +173,10 @@ def cmd_validate(path: pathlib.Path, expected_discipline: str, min_count: int) -
     return 0
 
 
-def cmd_merge(min_per_file: int) -> int:
+def cmd_merge(min_per_file: int, sources_dir: pathlib.Path = None) -> int:
+    global SOURCES_DIR
+    if sources_dir is not None:
+        SOURCES_DIR = sources_dir
     if not SOURCES_DIR.exists():
         print(f"ERRO: diretorio {SOURCES_DIR} nao existe.", file=sys.stderr)
         return 1
@@ -224,15 +227,14 @@ def cmd_merge(min_per_file: int) -> int:
     merged = {
         "package": {
             "code": "trt23_2026_tec_ti_fcc_v1",
-            "name": "TRT-23 (2026) — Técnico Judiciário TI (FCC)",
+            "name": "TRT-23 (2026) — Técnico Judiciário TI (Questões Reais)",
             "description": (
-                f"Pacote completo com {len(all_questions)} questões no padrão FCC (5 alternativas A–E) "
-                "aderentes ao Edital TRT-23 (15/12/2026), Cargo 09 – Técnico Judiciário – Apoio Especializado – TI "
-                "(30 questões por tema nas 14 disciplinas de Conhecimentos Básicos e Específicos), "
-                "com diagnóstico completo por alternativa."
+                f"{len(all_questions)} questões REAIS de provas oficiais (FGV 2022–2026: TRT-24, TRT-16, TRT-13, "
+                "TJDFT, TJ-MT, TJ-SC, TJ-BA, MPU, MP-RJ, TCE-PE, DATAPREV, CGU, DPE-RO, DPE-PE, MRE) com gabarito "
+                "definitivo oficial, classificadas nos 14 temas do Edital TRT-23 (Cargo 09) e com diagnóstico por alternativa."
             ),
-            "version": "2.0.0",
-            "source": "Baseado no Edital TRT-23 / FCC (Cargo 09 — 15/12/2026)",
+            "version": "4.0.0",
+            "source": "Cadernos e gabaritos definitivos públicos (conhecimento.fgv.br)",
         },
         "questions": all_questions,
     }
@@ -255,12 +257,13 @@ def main() -> int:
     parser.add_argument("--discipline", default="", help="Nome exato da disciplina esperada ao usar --validate.")
     parser.add_argument("--min-count", type=int, default=30, help="Quantidade minima de questoes esperada (padrao: 30).")
     parser.add_argument("--merge", action="store_true", help="Valida todos os arquivos de trt23_sources/ e gera o pacote consolidado.")
+    parser.add_argument("--sources", type=pathlib.Path, default=None, help="Diretorio alternativo de fontes (ex.: data/packages/trt23_real_sources).")
     args = parser.parse_args()
 
     if args.validate:
         return cmd_validate(args.validate, args.discipline, args.min_count)
     if args.merge:
-        return cmd_merge(args.min_count)
+        return cmd_merge(args.min_count, args.sources)
 
     parser.print_help()
     return 1

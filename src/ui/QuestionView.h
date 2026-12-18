@@ -4,6 +4,7 @@
 
 #include <QFrame>
 #include <QLabel>
+#include <QProgressBar>
 #include <QPushButton>
 #include <QScrollArea>
 #include <QVBoxLayout>
@@ -36,6 +37,12 @@ public:
     bool isEliminated() const { return m_eliminated; }
     void setInteractive(bool interactive);
 
+    // Displays inline diagnosis directly inside this card after the question is answered.
+    void showInlineDiagnosis(
+        bool wasSelected,
+        const QString& generalCommentHtml = QString());
+    void hideInlineDiagnosis();
+
 signals:
     void clicked(int64_t alternativeId);
 
@@ -52,6 +59,9 @@ private:
 
     QLabel* m_badgeLabel = nullptr;
     QLabel* m_textLabel = nullptr;
+    QLabel* m_rolePill = nullptr;
+    QFrame* m_diagDrawer = nullptr;
+    QLabel* m_diagBodyLabel = nullptr;
 };
 
 class QuestionView : public QWidget {
@@ -72,7 +82,8 @@ public:
         const std::optional<AttemptRecord>& latestAttempt,
         int totalAttemptCount,
         Mode mode = Mode::Study,
-        int64_t examSelectedAltId = 0);
+        int64_t examSelectedAltId = 0,
+        bool isBookmarked = false);
 
     void selectAlternativeByShortcut(const QString& labelOrDigit);
     void triggerSubmit();
@@ -80,6 +91,8 @@ public:
 signals:
     void answerSubmitted(int64_t questionId, int64_t alternativeId, const QString& label, bool isCorrect);
     void examSelectionChanged(int64_t questionId, int64_t alternativeId, const QString& label);
+    void bookmarkToggled(int64_t questionId, bool bookmarked);
+    void activeRecallRequested(const Question& question);
 
 private:
     void rebuildAlternatives();
@@ -95,8 +108,10 @@ private:
     int m_attemptCount = 0;
 
     QScrollArea* m_scrollArea = nullptr;
+    QProgressBar* m_progressBar = nullptr;
     QLabel* m_positionLabel = nullptr;
     QLabel* m_sourceLabel = nullptr;
+    QPushButton* m_bookmarkBtn = nullptr;
     QLabel* m_statusBadge = nullptr;
     QLabel* m_tagsLabel = nullptr;
 
@@ -113,19 +128,8 @@ private:
 
     QPushButton* m_submitBtn = nullptr;
     QPushButton* m_retryBtn = nullptr;
-
-    QFrame* m_diagnosisCard = nullptr;
-    QLabel* m_verdictLabel = nullptr;
-    QFrame* m_errorReasonBox = nullptr;
-    QLabel* m_errorReasonText = nullptr;
-    QFrame* m_correctBox = nullptr;
-    QLabel* m_correctText = nullptr;
-    QFrame* m_reviewBox = nullptr;
-    QLabel* m_reviewText = nullptr;
-    QFrame* m_generalCommentBox = nullptr;
-    QLabel* m_generalCommentText = nullptr;
-    QPushButton* m_allAltsToggleBtn = nullptr;
-    QLabel* m_allAltsLabel = nullptr;
+    QPushButton* m_recallBtn = nullptr;
+    QLabel* m_verdictBanner = nullptr;
 };
 
 } // namespace concuser

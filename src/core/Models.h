@@ -214,6 +214,41 @@ struct WrongAttemptDetail {
     QString answeredAt;
 };
 
+struct AchievementBadge {
+    QString id;
+    QString icon;
+    QString title;
+    QString description;
+    bool unlocked = false;
+};
+
+struct GamificationStats {
+    int totalXp = 0;
+    int level = 1;
+    QString levelTitle;
+    int currentLevelXp = 0;
+    int nextLevelXp = 250;
+    int streakDays = 0;
+    int todayAnswered = 0;
+    int dailyGoal = 20;
+    int finishedExams = 0;
+    QVector<AchievementBadge> badges;
+
+    int levelProgressPercent() const {
+        if (nextLevelXp <= 0) {
+            return 100;
+        }
+        return std::min(100, (currentLevelXp * 100) / nextLevelXp);
+    }
+
+    int dailyGoalPercent() const {
+        if (dailyGoal <= 0) {
+            return 100;
+        }
+        return std::min(100, (todayAnswered * 100) / dailyGoal);
+    }
+};
+
 struct EditalDisciplineSpec {
     QString blockName;
     QString name;

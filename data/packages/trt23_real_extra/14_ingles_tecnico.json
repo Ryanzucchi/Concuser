@@ -1,0 +1,496 @@
+{
+  "discipline": "Inglês Técnico",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "mre_oficial-q30",
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q30)",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "statement_html": "<p><strong>The correct form of reporting the sentence “‘…musicians create a dialogue and arrive at common policies,’ says analyst Frédéric Ramel” is:</strong></p>",
+      "general_comment_html": "<p>No <strong>Reported Speech</strong> (discurso indireto) em inglês, quando o verbo introdutório (<em>reporting verb</em>) vai para o passado (<em>said</em>), ocorre o recuo temporal (<em>backshift</em>): verbos no <em>Simple Present</em> (<em>create</em>, <em>arrive</em>) passam para o <em>Simple Past</em> (<em>created</em>, <em>arrived</em>). Além disso, mantém-se o paralelismo verbal entre os verbos coordenados da oração subordinada.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Discurso Indireto (Reported Speech)",
+          "Concordância de Tempos Verbais"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>Analyst Frédéric Ramel said that musicians created a dialogue and arrived at common policies;</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: o verbo introdutório 'said' no passado exige o backshift de 'create' e 'arrive' para 'created' e 'arrived' (Simple Past).",
+          "assunto_revisao": "Reported Speech (Backshift)"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>Analyst Frédéric Ramel says that musicians created a dialogue and would arrive at common policies;</p>",
+          "is_correct": false,
+          "motivo_erro": "Incorre em inconsistência temporal: mantém 'says' no presente, mas altera os verbos reportados para passado ('created') e futuro do pretérito ('would arrive').",
+          "justificativa_correta": "A alternativa A está correta porque aplica o recuo temporal adequado ('said' -> 'created' e 'arrived').",
+          "assunto_revisao": "Reported Speech (Backshift)"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>Analyst Frédéric Ramel would say that musicians created a dialogue and would arrive at common policies;</p>",
+          "is_correct": false,
+          "motivo_erro": "Usa 'would say' sem respaldo no enunciado e quebra o paralelismo ao misturar 'created' (Simple Past) com 'would arrive'.",
+          "justificativa_correta": "A alternativa A está correta porque 'says' passa a 'said' e ambos os verbos no presente recuam para o Simple Past.",
+          "assunto_revisao": "Reported Speech (Backshift)"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>Analyst Frédéric Ramel had said that musicians had created a dialogue and arrived at common policies;</p>",
+          "is_correct": false,
+          "motivo_erro": "Aplica recuo excessivo ao usar Past Perfect ('had said' e 'had created') quando o discurso direto original está no Simple Present.",
+          "justificativa_correta": "A alternativa A está correta porque o Simple Present no discurso direto recua apenas um tempo, para o Simple Past.",
+          "assunto_revisao": "Reported Speech (Backshift)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>Analyst Frédéric Ramel has said that musicians are creating a dialogue and arriving at common policies. </p>",
+          "is_correct": false,
+          "motivo_erro": "Altera o aspecto verbal de simples para contínuo ('are creating', 'arriving') e muda o verbo introdutório para Present Perfect ('has said').",
+          "justificativa_correta": "A alternativa A está correta porque preserva o aspecto simples dos verbos ao fazer a transposição para o passado.",
+          "assunto_revisao": "Reported Speech (Backshift)"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q33",
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q33)",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "statement_html": "<p><strong>In “pleasing views” the word “pleasing” is to “pleasure” as:</strong></p>",
+      "general_comment_html": "<p>A questão avalia <strong>relação morfológica e sintática</strong> entre classes de palavras. Em <em>“pleasing views”</em>, <em>pleasing</em> funciona como <strong>adjetivo</strong> (modificando o substantivo <em>views</em>), enquanto <em>pleasure</em> é o <strong>substantivo</strong> correspondente da mesma família lexical. A analogia correta exige outro par formado por <strong>adjetivo → substantivo</strong> da mesma raiz.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Formação de Palavras (Word Formation)",
+          "Classes Gramaticais (Adjetivo e Substantivo)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>“breaking” is to “broken”;</p>",
+          "is_correct": false,
+          "motivo_erro": "Relaciona um particípio presente/adjetivo ('breaking') com um particípio passado ('broken'), não formando um par adjetivo-substantivo.",
+          "justificativa_correta": "A alternativa C está correta porque reproduz a relação adjetivo ('friendly') para substantivo ('friendship').",
+          "assunto_revisao": "Word Formation (Adjective to Noun)"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>“grieve” is to “grievance”;</p>",
+          "is_correct": false,
+          "motivo_erro": "Apresenta o verbo ('grieve') seguido do substantivo ('grievance'), invertendo a classe inicial que deveria ser um adjetivo.",
+          "justificativa_correta": "A alternativa C está correta porque mantém a ordem adjetivo ('friendly') para substantivo ('friendship').",
+          "assunto_revisao": "Word Formation (Adjective to Noun)"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>“friendly” is to “friendship”;</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: assim como 'pleasing' (adjetivo) se relaciona a 'pleasure' (substantivo), 'friendly' (adjetivo) se relaciona a 'friendship' (substantivo).",
+          "assunto_revisao": "Word Formation (Adjective to Noun)"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>“outstanding” is to “outstand”;</p>",
+          "is_correct": false,
+          "motivo_erro": "Coloca o adjetivo ('outstanding') primeiro, mas o segundo termo ('outstand') é um verbo pouco usual, e não um substantivo.",
+          "justificativa_correta": "A alternativa C está correta porque o segundo termo ('friendship') é um substantivo derivado da mesma raiz.",
+          "assunto_revisao": "Word Formation (Adjective to Noun)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>“understand” is to “understandable”.</p>",
+          "is_correct": false,
+          "motivo_erro": "Apresenta um verbo ('understand') seguido de um adjetivo ('understandable'), estrutura oposta à relação adjetivo-substantivo pedida.",
+          "justificativa_correta": "A alternativa C está correta porque segue exatamente a analogia adjetivo para substantivo.",
+          "assunto_revisao": "Word Formation (Adjective to Noun)"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q37",
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q37)",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2023,
+      "statement_html": "<p><strong>The sentence that offers a suggestion is:</strong></p>",
+      "general_comment_html": "<p>Os <strong>Modal Verbs</strong> expressam diferentes atitudes do falante. O modal <em>should</em> é tipicamente empregado para expressar <strong>conselho, recomendação ou sugestão</strong> (<em>“Each sentence should be a wound-up thought”</em>). Já <em>may</em> e <em>can</em> indicam possibilidade, enquanto o presente simples (<em>is</em>) expressa constatação factual.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Verbos Modais (Modal Verbs)",
+          "Funções Comunicativas (Should)"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>“Each sentence should be a wound-up thought”;</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: o verbo modal 'should' expressa recomendação/sugestão sobre como construir frases claras.",
+          "assunto_revisao": "Modal Verbs (Should)"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>“One may leave the impression of being a little confused”;</p>",
+          "is_correct": false,
+          "motivo_erro": "O modal 'may' indica possibilidade ou probabilidade ('pode deixar a impressão'), não uma sugestão ou conselho.",
+          "justificativa_correta": "A alternativa A está correta porque utiliza o modal 'should', marcador clássico de sugestão/conselho.",
+          "assunto_revisao": "Modal Verbs (Should)"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>“A third formula, using interpreters, is also very widely used”;</p>",
+          "is_correct": false,
+          "motivo_erro": "A frase está no presente simples ('is also very widely used') e apenas descreve um fato sobre o uso de intérpretes.",
+          "justificativa_correta": "A alternativa A está correta porque apresenta recomendação explícita por meio de 'should'.",
+          "assunto_revisao": "Modal Verbs (Should)"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>“The term ‘language in diplomacy’ obviously can be interpreted in several ways”;</p>",
+          "is_correct": false,
+          "motivo_erro": "O modal 'can' indica possibilidade ou capacidade de interpretação do termo, sem caráter de sugestão.",
+          "justificativa_correta": "A alternativa A está correta porque 'should' orienta e sugere uma prática de redação.",
+          "assunto_revisao": "Modal Verbs (Should)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>“it is time consuming, costly, and sometimes inadequate or straightforwardly incorrect”.</p>",
+          "is_correct": false,
+          "motivo_erro": "Trata-se de uma afirmação descritiva negativa no presente simples ('it is time consuming...'), sem função de conselho.",
+          "justificativa_correta": "A alternativa A está correta porque contém o verbo modal 'should' com valor de sugestão.",
+          "assunto_revisao": "Modal Verbs (Should)"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q38",
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q38)",
+      "format": "multiple_choice",
+      "difficulty": "dificil",
+      "year": 2023,
+      "statement_html": "<p><strong>The word that forms the plural in the same way as “fora” in “The United States and Brazil are also advancing human rights issues in bilateral and multilateral fora” is:</strong></p>",
+      "general_comment_html": "<p>Em inglês, substantivos eruditos de origem latina e grega frequentemente preservam o plural original. Palavras terminadas em <strong>-um</strong> (latim, como <em>forum → fora</em>, <em>datum → data</em>) e em <strong>-on</strong> (grego, como <em>criterion → criteria</em>, <em>phenomenon → phenomena</em>) formam o plural substituindo a terminação por <strong>-a</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Morfologia Nominal (Plurais Irregulares)",
+          "Plurais de Origem Latina e Grega"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>agenda;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Agenda' já é originalmente a forma plural de 'agendum', mas no inglês moderno funciona como substantivo singular cujo plural regular é 'agendas'.",
+          "justificativa_correta": "A alternativa D está correta porque 'criterion' forma o plural em '-a' ('criteria'), assim como 'forum' forma 'fora'.",
+          "assunto_revisao": "Irregular Plurals (Latin/Greek)"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>nucleus;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Nucleus' termina em '-us' e forma o plural latino substituindo '-us' por '-i' ('nuclei'), não por '-a'.",
+          "justificativa_correta": "A alternativa D está correta porque 'criterion' -> 'criteria' compartilha a terminação plural '-a' de 'fora'.",
+          "assunto_revisao": "Irregular Plurals (Latin/Greek)"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>formula;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Formula' termina em '-a' e forma o plural como 'formulae' (latino) ou 'formulas' (regular), não em '-a'.",
+          "justificativa_correta": "A alternativa D está correta porque 'criterion' substitui o sufixo singular por '-a' ('criteria'), como 'forum' -> 'fora'.",
+          "assunto_revisao": "Irregular Plurals (Latin/Greek)"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>criterion;</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: assim como 'forum' forma o plural 'fora', 'criterion' substitui sua terminação clássica por '-a', resultando em 'criteria'.",
+          "assunto_revisao": "Irregular Plurals (Latin/Greek)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>paralysis.</p>",
+          "is_correct": false,
+          "motivo_erro": "'Paralysis' termina em '-is' e forma o plural grego mudando para '-es' ('paralyses'), não para '-a'.",
+          "justificativa_correta": "A alternativa D está correta porque 'criterion' forma o plural em '-a' ('criteria'), padrão idêntico ao de 'fora'.",
+          "assunto_revisao": "Irregular Plurals (Latin/Greek)"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q35",
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q35)",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "statement_html": "<p>TEXT III</p>\n<p>Use of language in diplomacy</p>\n<p>What language should one use when speaking to diplomats, or what language should diplomats use? Or, to be more precise, what language/languages should a (young) diplomat try to learn to be more successful in his profession?</p>\n<p>The term &quot;language in diplomacy&quot; obviously can be interpreted in several ways. First, as tongue (&quot;mother&quot; tongue or an acquired one), the speech &quot;used by one nation, tribe, or other similar large group of people&quot;; in this sense we can say, for example, that French used to be the predominant diplomatic language in the first half of the 20th century. Second, as a special way of expressing the subtle needs of the diplomatic profession; in this way it can be said, for example, that the delegate of such-and-such a country spoke of the given subject in totally non-diplomatic language. Also, the term can refer to the particular form, style, manner or tone of expression; such as the minister formulated his conditions in unusually strong language. It may mean as well the verbal or non-verbal expression of thoughts or feelings: sending the gunships is a language that everybody understands.</p>\n<p>All of these meanings - and probably several others - can be utilised in both oral and written practice. In any of these senses, the use of language in diplomacy is of major importance, since language is not a simple tool, vehicle for transmission of thoughts, or instrument of communication, but very often the very essence of the diplomatic vocation, and that has been so from the early beginnings of our profession. That is why from early times the first envoys of the Egyptian pharaohs, Roman legates, mediaeval Dubrovnik consuls, etc., had to be educated and trained people, well-spoken and polyglots.</p>\n<p>Let us first look into different aspects of diplomatic language in its basic meaning - that of a tongue. Obviously, the first problem to solve is finding a common tongue. Diplomats only exceptionally find themselves in the situation to be able to communicate in one language, common to all participants. This may be done between, for example, Germans and Austrians, or Portuguese and Brazilians, or representatives of different Arab countries, or British and Americans, etc. Not only are such occasions rare, but very often there is a serious difference between the same language used in one country and another.</p>\n<p>There are several ways to overcome the problem of communication between people who speak different mother tongues. None of these ways is ideal. One solution, obviously, is that one of the interlocutors speaks the language of the other. Problems may arise: the knowledge of the language may not be adequate, one side is making a concession and the other has an immediate and significant advantage, there are possible political implications, it may be difficult to apply in multilateral diplomacy, etc. A second possibility is that both sides use a third, neutral, language. A potential problem may be that neither side possesses full linguistic knowledge and control, leading to possible bad misunderstandings. Nevertheless, this method is frequently applied in international practice because of its political advantages. A third formula, using interpreters, is also very widely used, particularly in multilateral diplomacy or for negotiations at a very high political level - not only for reasons of equity, but because politicians and statesmen often do not speak foreign languages. This method also has disadvantages: it is time consuming, costly, and sometimes inadequate or straightforwardly incorrect. […] Finally, there is the possibility of using one international synthetic, artificial language, such as Esperanto; this solution would have many advantages, but unfortunately is not likely to be implemented soon, mostly because of the opposition of factors that dominate in the international political - and therefore also cultural and linguistic - scene.</p>\n<p>So, which language is the diplomatic one? The answer is not simple at all […].</p>\n<p>Words are bricks from which sentences are made. Each sentence should be a wound-up thought. If one wants to be clear, and particularly when using a language which he does not master perfectly, it is better to use short, simple sentences. On the contrary, if one wishes to camouflage his thoughts or even not say anything specific, it can be well achieved by using a more complicated style, complex sentences, digressions, interrupting one&#x27;s own flow of thought and introducing new topics. One may leave the impression of being a little confused, but the basic purpose of withholding the real answer can be accomplished.</p>\n<p>(adapted from http://www.diplomacy.edu/books/language_and_ diplomacy/texts/pdf/nick.PDF)</p>\n<p><strong>In the second paragraph of Text III the author refers to different meanings the term “language” can carry. When he argues that “sending the gunships is a language that everybody understands”, he means that:</strong></p>",
+      "general_comment_html": "<p>Na compreensão textual em inglês, expressões metafóricas devem ser interpretadas pelo contexto. No segundo parágrafo do Text III, o autor lista acepções de <em>language</em>, culminando na expressão verbal ou não verbal de pensamentos e sentimentos: <em>“sending the gunships is a language that everybody understands”</em> significa que o envio de navios de guerra é uma ação cujo recado é compreendido universalmente, dispensando tradução linguística.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Interpretação de Texto (Reading Comprehension)",
+          "Sentido Figurado e Comunicação Não Verbal"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>threatening language should not be used in diplomatic exchanges;</p>",
+          "is_correct": false,
+          "motivo_erro": "Faz uma recomendação moral sobre o uso de linguagem ameaçadora que não está expressa na passagem citada pelo autor.",
+          "justificativa_correta": "A alternativa D está correta porque explica que a ação não verbal transmite uma mensagem clara por si só.",
+          "assunto_revisao": "Reading Comprehension (Inferência)"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>people understand the sentence because it is written in plain English;</p>",
+          "is_correct": false,
+          "motivo_erro": "Interpreta literalmente a frase como se se referisse à clareza do idioma inglês ('plain English'), ignorando o sentido não verbal.",
+          "justificativa_correta": "A alternativa D está correta porque destaca que o gesto de enviar navios dispensa domínio de idioma.",
+          "assunto_revisao": "Reading Comprehension (Inferência)"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>the language of diplomacy is rather complex so it is better to act first;</p>",
+          "is_correct": false,
+          "motivo_erro": "Conclui equivocadamente que é melhor agir militarmente antes de dialogar por conta da complexidade da diplomacia.",
+          "justificativa_correta": "A alternativa D está correta porque o texto apenas ilustra o conceito de comunicação não verbal.",
+          "assunto_revisao": "Reading Comprehension (Inferência)"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>one does not need to understand the language because this action speaks for itself;</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: o autor ilustra a comunicação não verbal, mostrando que o envio de navios de guerra é uma ação que fala por si mesma.",
+          "assunto_revisao": "Reading Comprehension (Inferência)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>one must learn how to speak many languages to avoid misunderstandings and war. </p>",
+          "is_correct": false,
+          "motivo_erro": "Extrai uma lição prescritiva sobre aprender vários idiomas para evitar guerras, o que não corresponde ao sentido da metáfora.",
+          "justificativa_correta": "A alternativa D está correta porque traduz com precisão o sentido de expressão não verbal na frase citada.",
+          "assunto_revisao": "Reading Comprehension (Inferência)"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q39",
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q39)",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2023,
+      "statement_html": "<p>TEXT III</p>\n<p>Use of language in diplomacy</p>\n<p>What language should one use when speaking to diplomats, or what language should diplomats use? Or, to be more precise, what language/languages should a (young) diplomat try to learn to be more successful in his profession?</p>\n<p>The term &quot;language in diplomacy&quot; obviously can be interpreted in several ways. First, as tongue (&quot;mother&quot; tongue or an acquired one), the speech &quot;used by one nation, tribe, or other similar large group of people&quot;; in this sense we can say, for example, that French used to be the predominant diplomatic language in the first half of the 20th century. Second, as a special way of expressing the subtle needs of the diplomatic profession; in this way it can be said, for example, that the delegate of such-and-such a country spoke of the given subject in totally non-diplomatic language. Also, the term can refer to the particular form, style, manner or tone of expression; such as the minister formulated his conditions in unusually strong language. It may mean as well the verbal or non-verbal expression of thoughts or feelings: sending the gunships is a language that everybody understands.</p>\n<p>All of these meanings - and probably several others - can be utilised in both oral and written practice. In any of these senses, the use of language in diplomacy is of major importance, since language is not a simple tool, vehicle for transmission of thoughts, or instrument of communication, but very often the very essence of the diplomatic vocation, and that has been so from the early beginnings of our profession. That is why from early times the first envoys of the Egyptian pharaohs, Roman legates, mediaeval Dubrovnik consuls, etc., had to be educated and trained people, well-spoken and polyglots.</p>\n<p>Let us first look into different aspects of diplomatic language in its basic meaning - that of a tongue. Obviously, the first problem to solve is finding a common tongue. Diplomats only exceptionally find themselves in the situation to be able to communicate in one language, common to all participants. This may be done between, for example, Germans and Austrians, or Portuguese and Brazilians, or representatives of different Arab countries, or British and Americans, etc. Not only are such occasions rare, but very often there is a serious difference between the same language used in one country and another.</p>\n<p>There are several ways to overcome the problem of communication between people who speak different mother tongues. None of these ways is ideal. One solution, obviously, is that one of the interlocutors speaks the language of the other. Problems may arise: the knowledge of the language may not be adequate, one side is making a concession and the other has an immediate and significant advantage, there are possible political implications, it may be difficult to apply in multilateral diplomacy, etc. A second possibility is that both sides use a third, neutral, language. A potential problem may be that neither side possesses full linguistic knowledge and control, leading to possible bad misunderstandings. Nevertheless, this method is frequently applied in international practice because of its political advantages. A third formula, using interpreters, is also very widely used, particularly in multilateral diplomacy or for negotiations at a very high political level - not only for reasons of equity, but because politicians and statesmen often do not speak foreign languages. This method also has disadvantages: it is time consuming, costly, and sometimes inadequate or straightforwardly incorrect. […] Finally, there is the possibility of using one international synthetic, artificial language, such as Esperanto; this solution would have many advantages, but unfortunately is not likely to be implemented soon, mostly because of the opposition of factors that dominate in the international political - and therefore also cultural and linguistic - scene.</p>\n<p>So, which language is the diplomatic one? The answer is not simple at all […].</p>\n<p>Words are bricks from which sentences are made. Each sentence should be a wound-up thought. If one wants to be clear, and particularly when using a language which he does not master perfectly, it is better to use short, simple sentences. On the contrary, if one wishes to camouflage his thoughts or even not say anything specific, it can be well achieved by using a more complicated style, complex sentences, digressions, interrupting one&#x27;s own flow of thought and introducing new topics. One may leave the impression of being a little confused, but the basic purpose of withholding the real answer can be accomplished.</p>\n<p>(adapted from http://www.diplomacy.edu/books/language_and_ diplomacy/texts/pdf/nick.PDF)</p>\n<p><strong>In the passage “Second, as a special way of expressing the subtle needs of the diplomatic profession; in this way it can be said, for example, that the delegate of such-and-such a country spoke…” the expression “in this way” can be replaced, without change in meaning by:</strong></p>",
+      "general_comment_html": "<p>A questão testa a substituição de conectivos mantendo o sentido original. Na passagem, <em>“in this way”</em> significa “desse modo / portanto / por conseguinte”, introduzindo uma consequência ou exemplificação decorrente da definição apresentada. O advérbio conectivo <strong>hence</strong> tem exatamente esse valor conclusivo/consequencial.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Coesão Textual e Conectivos (Linking Words)",
+          "Semântica Contextual"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>hence;</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: 'hence' significa 'portanto / desse modo / por conseguinte', preservando o nexo explicativo-conclusivo de 'in this way'.",
+          "assunto_revisao": "Linking Words (Hence)"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>though;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Though' tem valor concessivo/adversativo ('embora / contudo'), o que inverteria a relação lógica da frase.",
+          "justificativa_correta": "A alternativa A está correta porque 'hence' mantém o sentido de consequência/modo de 'in this way'.",
+          "assunto_revisao": "Linking Words (Hence)"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>hereby;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Hereby' significa 'por meio deste ato / pelo presente instrumento' (uso jurídico-formal performativo), inadequado ao contexto.",
+          "justificativa_correta": "A alternativa A está correta porque 'hence' expressa adequadamente a ideia de 'desse modo / assim'.",
+          "assunto_revisao": "Linking Words (Hence)"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>hereafter;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Hereafter' indica tempo futuro ('doravante / daqui em diante'), sem relação com o sentido modal-conclusivo da passagem.",
+          "justificativa_correta": "A alternativa A está correta porque 'hence' traduz o encadeamento lógico pretendido por 'in this way'.",
+          "assunto_revisao": "Linking Words (Hence)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>thereabouts.</p>",
+          "is_correct": false,
+          "motivo_erro": "'Thereabouts' indica aproximação espacial ou numérica ('por aí / aproximadamente'), sendo incompatível com o contexto.",
+          "justificativa_correta": "A alternativa A está correta porque 'hence' preserva o sentido de conclusão/exemplificação.",
+          "assunto_revisao": "Linking Words (Hence)"
+        }
+      ]
+    },
+    {
+      "external_key": "mre_oficial-q40",
+      "source_reference": "FGV — 2023 — MRE — Oficial de Chancelaria (Q40)",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2023,
+      "statement_html": "<p>TEXT III</p>\n<p>Use of language in diplomacy</p>\n<p>What language should one use when speaking to diplomats, or what language should diplomats use? Or, to be more precise, what language/languages should a (young) diplomat try to learn to be more successful in his profession?</p>\n<p>The term &quot;language in diplomacy&quot; obviously can be interpreted in several ways. First, as tongue (&quot;mother&quot; tongue or an acquired one), the speech &quot;used by one nation, tribe, or other similar large group of people&quot;; in this sense we can say, for example, that French used to be the predominant diplomatic language in the first half of the 20th century. Second, as a special way of expressing the subtle needs of the diplomatic profession; in this way it can be said, for example, that the delegate of such-and-such a country spoke of the given subject in totally non-diplomatic language. Also, the term can refer to the particular form, style, manner or tone of expression; such as the minister formulated his conditions in unusually strong language. It may mean as well the verbal or non-verbal expression of thoughts or feelings: sending the gunships is a language that everybody understands.</p>\n<p>All of these meanings - and probably several others - can be utilised in both oral and written practice. In any of these senses, the use of language in diplomacy is of major importance, since language is not a simple tool, vehicle for transmission of thoughts, or instrument of communication, but very often the very essence of the diplomatic vocation, and that has been so from the early beginnings of our profession. That is why from early times the first envoys of the Egyptian pharaohs, Roman legates, mediaeval Dubrovnik consuls, etc., had to be educated and trained people, well-spoken and polyglots.</p>\n<p>Let us first look into different aspects of diplomatic language in its basic meaning - that of a tongue. Obviously, the first problem to solve is finding a common tongue. Diplomats only exceptionally find themselves in the situation to be able to communicate in one language, common to all participants. This may be done between, for example, Germans and Austrians, or Portuguese and Brazilians, or representatives of different Arab countries, or British and Americans, etc. Not only are such occasions rare, but very often there is a serious difference between the same language used in one country and another.</p>\n<p>There are several ways to overcome the problem of communication between people who speak different mother tongues. None of these ways is ideal. One solution, obviously, is that one of the interlocutors speaks the language of the other. Problems may arise: the knowledge of the language may not be adequate, one side is making a concession and the other has an immediate and significant advantage, there are possible political implications, it may be difficult to apply in multilateral diplomacy, etc. A second possibility is that both sides use a third, neutral, language. A potential problem may be that neither side possesses full linguistic knowledge and control, leading to possible bad misunderstandings. Nevertheless, this method is frequently applied in international practice because of its political advantages. A third formula, using interpreters, is also very widely used, particularly in multilateral diplomacy or for negotiations at a very high political level - not only for reasons of equity, but because politicians and statesmen often do not speak foreign languages. This method also has disadvantages: it is time consuming, costly, and sometimes inadequate or straightforwardly incorrect. […] Finally, there is the possibility of using one international synthetic, artificial language, such as Esperanto; this solution would have many advantages, but unfortunately is not likely to be implemented soon, mostly because of the opposition of factors that dominate in the international political - and therefore also cultural and linguistic - scene.</p>\n<p>So, which language is the diplomatic one? The answer is not simple at all […].</p>\n<p>Words are bricks from which sentences are made. Each sentence should be a wound-up thought. If one wants to be clear, and particularly when using a language which he does not master perfectly, it is better to use short, simple sentences. On the contrary, if one wishes to camouflage his thoughts or even not say anything specific, it can be well achieved by using a more complicated style, complex sentences, digressions, interrupting one&#x27;s own flow of thought and introducing new topics. One may leave the impression of being a little confused, but the basic purpose of withholding the real answer can be accomplished.</p>\n<p>(adapted from http://www.diplomacy.edu/books/language_and_ diplomacy/texts/pdf/nick.PDF)</p>\n<p><strong>Pronouns are words that take the place of a noun or a noun group. In the passage “The term ‘language in diplomacy’ obviously can be interpreted in several ways. First, as tongue (‘mother’ tongue or an acquired one), the speech ‘used by one nation, tribe, or other similar large group of people’,” the pronoun “one” is replacing:</strong></p>",
+      "general_comment_html": "<p>Em inglês, o pronome <strong>one</strong> é amplamente utilizado para evitar a repetição de um substantivo contável singular já mencionado na oração. Em <em>“First, as tongue (‘mother’ tongue or an acquired one)”</em>, <em>one</em> retoma diretamente o substantivo núcleo <strong>tongue</strong> (ou seja, <em>“an acquired tongue”</em>).</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "MRE"
+        ],
+        "cargo": [
+          "Oficial de Chancelaria",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Inglês Técnico"
+        ],
+        "assunto": [
+          "Coesão Referencial (Pronoun Reference)",
+          "Uso de 'One' como Pronome Substituto"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "<p>nation;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Nation' aparece apenas na definição posterior ('used by one nation, tribe...'), depois do pronome 'one'.",
+          "justificativa_correta": "A alternativa D está correta porque 'one' substitui o substantivo antecedente 'tongue' ('an acquired tongue').",
+          "assunto_revisao": "Pronoun Reference (One)"
+        },
+        {
+          "label": "B",
+          "content_html": "<p>mother;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Mother' funciona como modificador de 'tongue' ('mother tongue'), não sendo o núcleo nominal retomado por 'one'.",
+          "justificativa_correta": "A alternativa D está correta porque 'acquired' contrasta com 'mother', ambos qualificando 'tongue'.",
+          "assunto_revisao": "Pronoun Reference (One)"
+        },
+        {
+          "label": "C",
+          "content_html": "<p>speech;</p>",
+          "is_correct": false,
+          "motivo_erro": "'Speech' aparece como aposto explicativo após a vírgula, posteriormente à ocorrência de 'an acquired one'.",
+          "justificativa_correta": "A alternativa D está correta porque 'one' retoma 'tongue', termo imediatamente anterior dentro dos parênteses.",
+          "assunto_revisao": "Pronoun Reference (One)"
+        },
+        {
+          "label": "D",
+          "content_html": "<p>tongue;</p>",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta: em 'mother tongue or an acquired one', o pronome 'one' evita a repetição de 'tongue' (= 'an acquired tongue').",
+          "assunto_revisao": "Pronoun Reference (One)"
+        },
+        {
+          "label": "E",
+          "content_html": "<p>diplomacy.</p>",
+          "is_correct": false,
+          "motivo_erro": "'Diplomacy' está na frase anterior dentro do sintagma 'language in diplomacy' e não faz sentido como 'acquired diplomacy' nesse contexto.",
+          "justificativa_correta": "A alternativa D está correta porque o paralelo claro é entre 'mother tongue' e 'acquired tongue'.",
+          "assunto_revisao": "Pronoun Reference (One)"
+        }
+      ]
+    }
+  ]
+}

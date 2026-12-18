@@ -172,6 +172,19 @@ PackageImportResult SeedLoader::importPackageFile(Database& db, const QString& j
         return rollback();
     }
 
+    // Deactivate prior questions of this package so removed/replaced items disappear without losing attempt history
+    {
+        Stmt deactStmt(handle, "UPDATE questions SET is_active = 0 WHERE package_id = ?1;", &result.error);
+        if (!deactStmt.valid()) {
+            return rollback();
+        }
+        sqlite3_bind_int64(deactStmt.get(), 1, packageId);
+        if (sqlite3_step(deactStmt.get()) != SQLITE_DONE) {
+            result.error = QString::fromUtf8(sqlite3_errmsg(handle));
+            return rollback();
+        }
+    }
+
     const QStringList validKinds = {
         QStringLiteral("banca"),
         QStringLiteral("orgao"),

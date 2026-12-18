@@ -1,0 +1,290 @@
+{
+  "discipline": "Noções de Direitos Humanos",
+  "bloco": "Conhecimentos Básicos",
+  "questions": [
+    {
+      "external_key": "tjdft_2022_tec_adm-q32",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2022,
+      "source_reference": "FGV — 2022 — TJDFT — Técnico Judiciário – Administrativa (Q32)",
+      "support_text_html": "",
+      "statement_html": "<p>No Estado Alfa, duas dezenas de pessoas, que estavam próximas entre si por circunstâncias meramente factuais, foram vítimas de homicídio praticado por uma organização criminosa. Uma organização internacional considerou o ocorrido uma “grave violação de direitos humanos”.</p><p>Nesse caso, à luz da ordem constitucional, o julgamento dos acusados pelos crimes:</p>",
+      "general_comment_html": "<p>A questão trata do <strong>Incidente de Deslocamento de Competência (IDC)</strong>, previsto no <strong>art. 109, V-A e § 5º, da Constituição Federal</strong> (incluído pela EC nº 45/2004). Nas hipóteses de grave violação de direitos humanos, o <strong>Procurador-Geral da República</strong>, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o <strong>Superior Tribunal de Justiça (STJ)</strong>, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a <strong>Justiça Federal</strong>.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TJDFT"
+        ],
+        "cargo": [
+          "Técnico Judiciário – Administrativa",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Incidente de Deslocamento de Competência (IDC)",
+          "Competência da Justiça Federal e Graves Violações de Direitos Humanos"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "sempre será de competência da Justiça Federal, salvo se o Supremo Tribunal Federal, em razão do potencial conflito federativo, acolher o incidente de declaração de competência da Justiça Estadual;",
+          "is_correct": false,
+          "motivo_erro": "A competência não é automaticamente ('sempre') da Justiça Federal, nem existe incidente no STF para declarar competência da Justiça Estadual; a regra é a Justiça Estadual, deslocável pelo STJ.",
+          "justificativa_correta": "A alternativa correta é a B, pois o art. 109, § 5º, da CF/88 prevê que a competência pode passar à Justiça Federal caso o STJ acolha o incidente de deslocamento de competência.",
+          "assunto_revisao": "Regra geral de competência e IDC (art. 109, § 5º, CF/88)"
+        },
+        {
+          "label": "B",
+          "content_html": "pode ser de competência da Justiça Federal, caso o Superior originária, acolha o incidente de deslocamento de competência;",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do art. 109, V-A e § 5º, da CF/88, nas hipóteses de grave violação de direitos humanos, o julgamento pode ser deslocado para a Justiça Federal caso o Superior Tribunal de Justiça (STJ) acolha o incidente de deslocamento de competência suscitado pelo PGR.",
+          "assunto_revisao": "Incidente de Deslocamento de Competência no STJ (art. 109, § 5º, CF/88)"
+        },
+        {
+          "label": "C",
+          "content_html": "pode ser de competência da Justiça Federal, caso, em sequência, o Tribunal de Justiça processe o incidente de deslocamento de competência e o Supremo Tribunal Federal o acolha;",
+          "is_correct": false,
+          "motivo_erro": "O incidente de deslocamento de competência não é processado previamente pelo Tribunal de Justiça estadual nem julgado pelo STF, sendo suscitado diretamente perante o STJ.",
+          "justificativa_correta": "A alternativa correta é a B, que atribui ao Superior Tribunal de Justiça (STJ) a análise e o acolhimento do incidente de deslocamento de competência para a Justiça Federal.",
+          "assunto_revisao": "Competência originária do STJ no IDC (art. 109, § 5º, CF/88)"
+        },
+        {
+          "label": "D",
+          "content_html": "pode ser de competência da Justiça Federal, caso o Estado Alfa requeira o deslocamento de competência e o Superior",
+          "is_correct": false,
+          "motivo_erro": "O Estado-membro ('Estado Alfa') não possui legitimidade para requerer o deslocamento de competência; a legitimidade ativa é privativa do Procurador-Geral da República.",
+          "justificativa_correta": "A alternativa correta é a B, pois o deslocamento para a Justiça Federal depende do acolhimento do incidente pelo STJ mediante provocação do Procurador-Geral da República.",
+          "assunto_revisao": "Legitimidade ativa exclusiva do PGR no IDC (art. 109, § 5º, CF/88)"
+        },
+        {
+          "label": "E",
+          "content_html": "pode ser de competência da Justiça Federal, caso o Supremo Tribunal Federal acolha o incidente de deslocamento de competência.",
+          "is_correct": false,
+          "motivo_erro": "A competência constitucional para julgar o incidente de deslocamento de competência é do Superior Tribunal de Justiça (STJ), e não do Supremo Tribunal Federal (STF).",
+          "justificativa_correta": "A alternativa correta é a B, conforme o art. 109, § 5º, da CF/88, que confere ao STJ — e não ao STF — a competência para acolher o incidente de deslocamento de competência.",
+          "assunto_revisao": "Distinção entre competência do STJ e do STF no IDC"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q97",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q97)",
+      "support_text_html": "",
+      "statement_html": "<p>Considerando o disposto na Lei Complementar Federal nº 80/1994 e na Lei Complementar Estadual de Pernambuco nº 20/1998, bem como a jurisprudência aplicada dos Tribunais Superiores, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>A questão avalia as <strong>prerrogativas dos membros da Defensoria Pública</strong> previstas na <strong>Lei Complementar Federal nº 80/1994</strong> (arts. 44 e 128). Entre elas destaca-se a prerrogativa de deixar de patrocinar ação manifestamente incabível ou inconveniente aos interesses da parte, com comunicação fundamentada ao Defensor Público-Geral (art. 44, XII, e art. 128, XII). As demais alternativas erram ao alterar a autoridade destinatária da comunicação de prisão, excluir instâncias administrativas da intimação pessoal, estender o poder de requisição a entidades privadas e dispensar procuração mesmo quando a lei exige poderes especiais.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Prerrogativas dos Membros da Defensoria Pública",
+          "Lei Complementar Federal nº 80/1994 e LC Estadual/PE nº 20/1998"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "O Defensor Público possui a prerrogativa de não ser preso, exceto por ordem judicial escrita ou em caso de flagrante de crime inafiançável, hipótese em que a autoridade policial fará imediata comunicação do fato ao Corregedor-Geral da Defensoria Pública.",
+          "is_correct": false,
+          "motivo_erro": "Na hipótese de prisão em flagrante de crime inafiançável, a comunicação imediata pela autoridade policial deve ser feita ao Defensor Público-Geral, e não ao Corregedor-Geral.",
+          "justificativa_correta": "A alternativa correta é a D, que reproduz a prerrogativa do art. 44, XII (e art. 128, XII) da LC 80/1994 quanto à recusa fundamentada de patrocínio de ação incabível.",
+          "assunto_revisao": "Prerrogativa contra prisão e comunicação ao Defensor Público-Geral (LC 80/1994)"
+        },
+        {
+          "label": "B",
+          "content_html": "O Defensor Público possui a prerrogativa de intimação pessoal, que abrange qualquer processo e grau de jurisdição, com exceção das instâncias administrativas.",
+          "is_correct": false,
+          "motivo_erro": "A prerrogativa de intimação pessoal do Defensor Público abrange qualquer processo e grau de jurisdição, incluindo também as instâncias administrativas (art. 44, I, e art. 128, I, LC 80/1994).",
+          "justificativa_correta": "A alternativa correta é a D, pois retrata fielmente a possibilidade de o Defensor Público deixar de patrocinar ação manifestamente incabível ou inconveniente.",
+          "assunto_revisao": "Intimação pessoal em juízo e instâncias administrativas (LC 80/1994)"
+        },
+        {
+          "label": "C",
+          "content_html": "O Defensor Público pode requisitar de autoridade pública ou entidade privada, exames, certidões, diligências, processos, documentos, informações, esclarecimentos e providências necessárias ao exercício de suas atribuições.",
+          "is_correct": false,
+          "motivo_erro": "O poder de requisição do Defensor Público alcança autoridades públicas e seus agentes (art. 44, X, e art. 128, X, LC 80/1994), não abrangendo entidades privadas.",
+          "justificativa_correta": "A alternativa correta é a D, em conformidade com o art. 44, XII, da LC 80/1994, que autoriza o não patrocínio de ação incabível mediante comunicação ao Defensor Público-Geral.",
+          "assunto_revisao": "Limites do poder de requisição da Defensoria Pública (LC 80/1994)"
+        },
+        {
+          "label": "D",
+          "content_html": "O Defensor Público pode deixar de patrocinar ação, quando ela for manifestamente incabível ou inconveniente aos interesses da parte sob seu patrocínio, devendo comunicar o fato ao Defensor Público-Geral.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do art. 44, XII, e do art. 128, XII, da LC 80/1994, o Defensor Público pode deixar de patrocinar ação quando ela for manifestamente incabível ou inconveniente aos interesses da parte, comunicando o fato ao Defensor Público-Geral.",
+          "assunto_revisao": "Autonomia funcional e recusa de patrocínio de ação incabível (LC 80/1994)"
+        },
+        {
+          "label": "E",
+          "content_html": "O Defensor Público pode representar a parte, em feitos administrativos ou judiciais, independentemente de mandato, inclusive nos casos para os quais a lei exija poderes especiais.",
+          "is_correct": false,
+          "motivo_erro": "A representação da parte independe de mandato, porém a lei ressalva expressamente os casos para os quais a legislação exija poderes especiais (art. 44, XI, e art. 128, XI, LC 80/1994).",
+          "justificativa_correta": "A alternativa correta é a D, pois a dispensa de mandato não alcança atos que exijam poderes especiais, ao passo que a recusa de ação incabível está prevista literalmente na LC 80/1994.",
+          "assunto_revisao": "Representação processual sem mandato e poderes especiais (LC 80/1994)"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q98",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q98)",
+      "support_text_html": "",
+      "statement_html": "<p>A respeito das garantias do Defensor Público, segundo Constituição da República, a Constituição do Estado de Pernambuco, a Lei Complementar Federal nº 80/1994 e a Lei Complementar Estadual de Pernambuco nº 20/1998, assinale a afirmativa correta.</p>",
+      "general_comment_html": "<p>A questão aborda as <strong>garantias dos membros da Defensoria Pública</strong> na Constituição Federal e na LC nº 80/1994 (independência funcional, inamovibilidade, estabilidade e irredutibilidade de vencimentos). A <strong>irredutibilidade de vencimentos/subsídios</strong> é garantia constitucional prevista no <strong>art. 37, XV, da CF/88</strong> para os ocupantes de cargos e empregos públicos em geral, alcançando tanto os membros da Defensoria Pública quanto os servidores públicos. Já a estabilidade não se confunde com vitaliciedade, a independência funcional não afasta a hierarquia administrativa e a inamovibilidade admite exceções legais além da promoção e remoção compulsória.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Garantias dos Membros da Defensoria Pública",
+          "Independência Funcional, Inamovibilidade, Estabilidade e Irredutibilidade"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "A garantia da independência funcional assegura aos membros da Defensoria Pública a necessária liberdade de atuação, afastando a submissão a qualquer poder hierárquico interno, seja em questões administrativas ou funcionais.",
+          "is_correct": false,
+          "motivo_erro": "A independência funcional protege a liberdade de atuação finalística do Defensor Público, mas não afasta a submissão à hierarquia administrativa e disciplinar interna da instituição.",
+          "justificativa_correta": "A alternativa correta é a E, pois a irredutibilidade de vencimentos (art. 37, XV, da CF/88) é assegurada tanto aos membros da Defensoria Pública quanto aos servidores públicos.",
+          "assunto_revisao": "Independência funcional versus hierarquia administrativa na Defensoria Pública"
+        },
+        {
+          "label": "B",
+          "content_html": "A inamovibilidade é a única garantia com previsão expressa na Constituição da República Federativa do Brasil de 1988.",
+          "is_correct": false,
+          "motivo_erro": "Além da inamovibilidade (art. 134, § 1º, CF/88), a Constituição também prevê a independência funcional (art. 134, § 4º) e garante aos servidores e membros a estabilidade e a irredutibilidade de vencimentos.",
+          "justificativa_correta": "A alternativa correta é a E, que reconhece corretamente a abrangência constitucional da irredutibilidade de vencimentos aos membros da Defensoria e aos servidores.",
+          "assunto_revisao": "Garantias constitucionais da Defensoria Pública (art. 134, CF/88)"
+        },
+        {
+          "label": "C",
+          "content_html": "A perda do cargo de Defensor Público, por força da garantia da estabilidade, apenas poderá ocorrer em virtude de sentença judicial transitada em julgado.",
+          "is_correct": false,
+          "motivo_erro": "Defensores Públicos possuem estabilidade (e não vitaliciedade), podendo perder o cargo por sentença judicial transitada em julgado ou por processo administrativo disciplinar com ampla defesa.",
+          "justificativa_correta": "A alternativa correta é a E, pois a perda do cargo do Defensor Público não se restringe à sentença judicial transitada em julgado, sendo correta a afirmação sobre irredutibilidade.",
+          "assunto_revisao": "Estabilidade versus vitaliciedade na carreira de Defensor Público"
+        },
+        {
+          "label": "D",
+          "content_html": "A garantia da inamovibilidade apenas pode ser afastada quando aplicada a pena de remoção compulsória ou por força de promoção na carreira, com consequente impossibilidade de permanência no mesmo órgão de atuação.",
+          "is_correct": false,
+          "motivo_erro": "A inamovibilidade também pode ser afastada a pedido do próprio membro (remoção voluntária ou permuta) e nas demais hipóteses legais, não apenas por remoção compulsória ou promoção.",
+          "justificativa_correta": "A alternativa correta é a E, que aplica corretamente o art. 37, XV, da CF/88 quanto à irredutibilidade de vencimentos dos membros e dos servidores públicos.",
+          "assunto_revisao": "Hipóteses de afastamento da garantia da inamovibilidade (LC 80/1994)"
+        },
+        {
+          "label": "E",
+          "content_html": "A irredutibilidade de vencimentos resta assegurada não apenas aos membros da Defensoria Pública, mas também aos servidores públicos.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos do art. 37, XV, da CF/88 e da LC 80/1994, a irredutibilidade de vencimentos/subsídios é garantia assegurada tanto aos membros da Defensoria Pública quanto aos servidores públicos.",
+          "assunto_revisao": "Irredutibilidade de vencimentos na CF/88 (art. 37, XV) e LC 80/1994"
+        }
+      ]
+    },
+    {
+      "external_key": "dpepe_defensor-q99",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2024,
+      "source_reference": "FGV — 2024 — DPE-PE — Defensor Público (Q99)",
+      "support_text_html": "",
+      "statement_html": "<p>Com relação às funções institucionais da Defensoria Pública, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.</p><p>( ) A intervenção da Defensoria Pública como curador especial não exige a prévia comprovação da incapacidade financeira do sujeito, bastando que reste concretamente configurada a hipótese interventiva abstratamente prevista em lei para que seja desencadeada a atuação funcional da Defensoria Pública.</p><p>( ) As funções institucionais da Defensoria Pública poderão ser exercidas contra quaisquer pessoas jurídicas de direito público, não sendo devidos honorários advocatícios quando a atuação da Defensoria Pública ocorrer em face da pessoa jurídica à qual pertença.</p><p>( ) A Defensoria Pública tem legitimidade para a propositura da ação civil pública em ordem a promover a tutela judicial de direitos difusos e coletivos desde que os titulares sejam, em tese, pessoas necessitadas.</p><p>As afirmativas são, respectivamente,</p>",
+      "general_comment_html": "<p>A questão examina três temas clássicos das <strong>funções institucionais da Defensoria Pública</strong>: (1) a atuação na <strong>curadoria especial</strong> e seus pressupostos legais; (2) o exercício das funções institucionais contra quaisquer pessoas jurídicas de direito público, sem pagamento de honorários quando atuar contra a própria pessoa jurídica a que pertence (art. 4º, § 2º, da LC 80/1994 e <strong>Súmula 421 do STJ</strong>); e (3) a legitimidade ampla da Defensoria Pública para propor <strong>Ação Civil Pública (ACP)</strong> em tutela de direitos difusos e coletivos (ADI 3.943/STF), sem exigir que todos os titulares sejam necessitados.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "DPE-PE"
+        ],
+        "cargo": [
+          "Defensor Público",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Noções de Direitos Humanos"
+        ],
+        "assunto": [
+          "Funções Institucionais da Defensoria Pública",
+          "Curadoria Especial, Honorários contra Fazenda Pública e Ação Civil Pública"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "F – V – V.",
+          "is_correct": false,
+          "motivo_erro": "A terceira afirmativa é falsa, pois a legitimidade da Defensoria Pública para propor Ação Civil Pública em direitos difusos e coletivos não exige que todos os titulares sejam necessitados (ADI 3.943/STF).",
+          "justificativa_correta": "A alternativa correta é a B (F – V – F), pois apenas a segunda afirmativa está correta à luz do art. 4º, § 2º, da LC 80/1994 e da Súmula 421 do STJ.",
+          "assunto_revisao": "Legitimidade da Defensoria Pública na Ação Civil Pública (ADI 3.943)"
+        },
+        {
+          "label": "B",
+          "content_html": "F – V – F.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! A sequência F – V – F corresponde ao gabarito oficial: a segunda afirmativa é verdadeira (art. 4º, § 2º, da LC 80/1994 e Súmula 421/STJ), enquanto a terceira é falsa porque a legitimidade para ACP em direitos difusos e coletivos não se restringe a hipóteses em que todos os titulares sejam necessitados.",
+          "assunto_revisao": "Funções institucionais da Defensoria Pública e Súmula 421 do STJ"
+        },
+        {
+          "label": "C",
+          "content_html": "V – V – V.",
+          "is_correct": false,
+          "motivo_erro": "Tanto a primeira quanto a terceira afirmativa foram consideradas falsas no gabarito oficial; em especial, a terceira contraria o entendimento do STF na ADI 3.943 sobre a legitimidade ampla na ACP.",
+          "justificativa_correta": "A alternativa correta é a B (F – V – F), mantendo como verdadeira apenas a segunda assertiva sobre atuação contra entes públicos e Súmula 421 do STJ.",
+          "assunto_revisao": "Funções institucionais da Defensoria Pública (LC 80/1994)"
+        },
+        {
+          "label": "D",
+          "content_html": "V – F – V.",
+          "is_correct": false,
+          "motivo_erro": "A sequência inverte o valor lógico das três assertivas: a segunda afirmativa é verdadeira (Súmula 421 do STJ e art. 4º, § 2º, LC 80/1994), e a terceira é falsa.",
+          "justificativa_correta": "A alternativa correta é a B (F – V – F), que reconhece como verdadeira a atuação contra pessoas jurídicas de direito público sem honorários contra o próprio ente.",
+          "assunto_revisao": "Súmula 421 do STJ e atuação contra pessoas jurídicas de direito público"
+        },
+        {
+          "label": "E",
+          "content_html": "V – F – F.",
+          "is_correct": false,
+          "motivo_erro": "A primeira e a segunda afirmativas estão com os valores trocados em relação ao gabarito oficial (F – V – F), pois a segunda assertiva reproduz corretamente a Súmula 421 do STJ.",
+          "justificativa_correta": "A alternativa correta é a B (F – V – F), pois a segunda assertiva é verdadeira ao afirmar a possibilidade de atuação contra qualquer pessoa jurídica de direito público.",
+          "assunto_revisao": "Honorários advocatícios e Defensoria Pública (Súmula 421/STJ)"
+        }
+      ]
+    }
+  ]
+}

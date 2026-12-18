@@ -754,6 +754,28 @@ def main() -> int:
             "year": 2023,
             "max_q": 60,
         },
+        {
+            "id": "tcesc_2026_ti",
+            "pdf": "tcesc_2026_ti_manha.pdf",
+            "gab": "tcesc_2026_gab.txt",
+            "gab_rx": r"Computa[çc][ãa]o e Engenharia de Software\s*-\s*1\b",
+            "banca": "FGV",
+            "orgao": "TCE-SC",
+            "cargo": "Auditor Fiscal – Ciência da Computação / Eng. de Software",
+            "year": 2026,
+            "max_q": 60,
+        },
+        {
+            "id": "tcesc_2026_adm",
+            "pdf": "tcesc_2026_adm.pdf",
+            "gab": "tcesc_2026_gab.txt",
+            "gab_rx": r"Auditor Fiscal de Controle Externo\s*-\s*Administra[çc][ãa]o\s*-\s*1\b",
+            "banca": "FGV",
+            "orgao": "TCE-SC",
+            "cargo": "Auditor Fiscal – Administração",
+            "year": 2026,
+            "max_q": 60,
+        },
     ]
 
     all_extracted = []

@@ -108,11 +108,13 @@ void SimuladoDialog::setupCustomTab(QWidget* tab) {
     m_customCountSpin->setValue(20);
     m_customShuffleCheck = new QCheckBox(QStringLiteral("Embaralhar questões"), tab);
     m_customShuffleCheck->setChecked(true);
-    m_customOnlyPendingCheck = new QCheckBox(QStringLiteral("Priorizar não respondidas ou erradas"), tab);
+    m_customOnlyPendingCheck = new QCheckBox(QStringLiteral("Não respondidas/erradas"), tab);
+    m_customOnlyBookmarkedCheck = new QCheckBox(QStringLiteral("Apenas favoritas (★)"), tab);
     rowQty->addWidget(m_customCountSpin);
-    rowQty->addSpacing(12);
+    rowQty->addSpacing(10);
     rowQty->addWidget(m_customShuffleCheck);
     rowQty->addWidget(m_customOnlyPendingCheck);
+    rowQty->addWidget(m_customOnlyBookmarkedCheck);
     rowQty->addStretch();
     form->addRow(QStringLiteral("Quantidade:"), rowQty);
 
@@ -147,6 +149,7 @@ void SimuladoDialog::setupCustomTab(QWidget* tab) {
     connect(m_customDiffCombo, &QComboBox::currentIndexChanged, this, &SimuladoDialog::refreshCustomPreview);
     connect(m_customCountSpin, &QSpinBox::valueChanged, this, &SimuladoDialog::refreshCustomPreview);
     connect(m_customOnlyPendingCheck, &QCheckBox::toggled, this, &SimuladoDialog::refreshCustomPreview);
+    connect(m_customOnlyBookmarkedCheck, &QCheckBox::toggled, this, &SimuladoDialog::refreshCustomPreview);
     connect(m_customDiscList, &QListWidget::itemChanged, this, &SimuladoDialog::refreshCustomPreview);
 
     connect(allBtn, &QPushButton::clicked, this, [this]() {
@@ -280,6 +283,7 @@ ExamFilter SimuladoDialog::currentCustomFilter() const {
     f.limit = m_customCountSpin->value();
     f.shuffle = m_customShuffleCheck->isChecked();
     f.onlyUnansweredOrWrong = m_customOnlyPendingCheck->isChecked();
+    f.onlyBookmarked = m_customOnlyBookmarkedCheck->isChecked();
 
     for (int i = 0; i < m_customDiscList->count(); ++i) {
         const auto* item = m_customDiscList->item(i);

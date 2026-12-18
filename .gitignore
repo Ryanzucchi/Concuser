@@ -3,6 +3,10 @@ build/
 cmake-build-*/
 out/
 
+# Python cache
+__pycache__/
+*.pyc
+
 # Local SQLite databases
 *.db
 *.db-shm

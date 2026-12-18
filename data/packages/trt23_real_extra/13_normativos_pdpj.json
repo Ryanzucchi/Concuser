@@ -1,0 +1,148 @@
+{
+  "discipline": "Normativos da PDPJ-Br",
+  "bloco": "Conhecimentos Específicos",
+  "questions": [
+    {
+      "external_key": "tcesc_2026_ti-q24",
+      "format": "multiple_choice",
+      "difficulty": "media",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TCE-SC — Auditor Fiscal – Ciência da Computação / Eng. de Software (Q24)",
+      "support_text_html": "",
+      "statement_html": "<p>Após ser aprovado no concurso de auditor fiscal de controle externo do Tribunal de Contas do Estado de Santa Catarina (TCE/SC), Carlos decidiu rememorar as normas atinentes ao uso responsável das redes sociais e mídias digitais previstas na Resolução nº 252/2024 do TCE-SC, que institui o Código de Conduta Ética dos servidores da aludida Corte de Contas, vindo a concluir corretamente que</p>",
+      "general_comment_html": "<p>A <strong>Resolução nº 252/2024 do TCE-SC</strong> institui o Código de Conduta Ética dos servidores do Tribunal de Contas de Santa Catarina e traz diretrizes específicas para o uso responsável de redes sociais e mídias digitais. Durante o horário de expediente, o uso de mídias sociais deve ser priorizado para finalidades institucionais, como identificar demandas da sociedade e da mídia que possam ser atendidas pelo Tribunal. Além disso, mesmo sem identificação expressa do cargo em perfis pessoais, o servidor deve observar que suas interações podem ser associadas à Instituição; o descumprimento dessas normas pode ensejar responsabilização ética ou disciplinar; não há obrigatoriedade de uso de e-mail institucional para administrar redes sociais pessoais; e é permitido o compartilhamento de pronunciamentos e notícias já publicados oficialmente nos canais do Tribunal.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-SC"
+        ],
+        "cargo": [
+          "Auditor Fiscal – Ciência da Computação / Eng. de Software",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Código de Conduta Ética (Resolução TCE-SC nº 252/2024)",
+          "Uso responsável de redes sociais e mídias digitais"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "a ausência de identificação expressa da qualidade de servidor do Tribunal de Contas em seu perfil pessoal, torna prescindível considerar que suas interações podem ser vinculadas à Instituição em razão da função pública.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, pois a ausência de identificação expressa do cargo no perfil pessoal não afasta o dever de cautela, já que as interações do servidor podem ser vinculadas ao Tribunal em razão da função pública.",
+          "justificativa_correta": "O gabarito é a alternativa B: durante o expediente, o uso de mídias sociais deve priorizar finalidades institucionais, como identificar demandas da sociedade e da mídia.",
+          "assunto_revisao": "Vinculação institucional em perfis pessoais nas redes sociais"
+        },
+        {
+          "label": "B",
+          "content_html": "o uso de mídias sociais durante o horário de expediente deverá ser priorizado para, dentre outras atividades, identificar demandas da sociedade e da mídia que possam ser atendidas pela Instituição.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Conforme a Resolução nº 252/2024 do TCE-SC, o uso de mídias sociais no horário de expediente deve ser priorizado para atividades de interesse institucional, como identificar demandas da sociedade e da mídia que possam ser atendidas pelo Tribunal.",
+          "assunto_revisao": "Uso institucional de mídias sociais durante o expediente"
+        },
+        {
+          "label": "C",
+          "content_html": "o descumprimento das normas relativas ao uso responsável de redes sociais e de comunicação digital pelo servidor não poderá ensejar a instauração de processo disciplinar e/ou ético, considerando serem meras recomendações.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, porque as normas do Código de Conduta Ética sobre redes sociais possuem caráter vinculante e sua inobservância pode, sim, ensejar a instauração de processo ético e/ou disciplinar.",
+          "justificativa_correta": "O gabarito é a alternativa B: a norma estabelece diretriz objetiva de priorização do uso de mídias sociais no expediente para captar demandas da sociedade e da mídia.",
+          "assunto_revisao": "Consequências éticas e disciplinares na comunicação digital"
+        },
+        {
+          "label": "D",
+          "content_html": "o servidor deve utilizar o e-mail institucional para administrar conta de perfil em qualquer rede social, para fins de facilitar a fiscalização quanto ao cumprimento dos deveres éticos impostos no âmbito da comunicação digital por parte do Tribunal de Contas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, pois o Código de Conduta Ética não impõe o uso de e-mail institucional para administrar contas em qualquer rede social nem prevê esse mecanismo de fiscalização sobre perfis pessoais.",
+          "justificativa_correta": "O gabarito é a alternativa B: durante o horário de trabalho, o uso de mídias sociais deve ser direcionado prioritariamente para identificar demandas sociais e midiáticas.",
+          "assunto_revisao": "Limites entre conta pessoal e e-mail institucional"
+        },
+        {
+          "label": "E",
+          "content_html": "o servidor deve evitar compartilhamento de pronunciamentos oficiais sobre casos decorrentes de sua atuação funcional, incluindo publicações veiculadas nos perfis institucionais ou de notícias já publicadas oficialmente na página eletrônica do Tribunal de Contas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, uma vez que não há vedação ao compartilhamento de publicações veiculadas nos perfis institucionais ou de notícias já divulgadas oficialmente na página eletrônica do Tribunal de Contas.",
+          "justificativa_correta": "O gabarito é a alternativa B: o Código prevê a priorização do uso de mídias sociais no expediente para identificar demandas da sociedade e da mídia atendíveis pelo órgão.",
+          "assunto_revisao": "Compartilhamento de conteúdo oficial em redes sociais"
+        }
+      ]
+    },
+    {
+      "external_key": "tcesc_2026_ti-q28",
+      "format": "multiple_choice",
+      "difficulty": "facil",
+      "year": 2026,
+      "source_reference": "FGV — 2026 — TCE-SC — Auditor Fiscal – Ciência da Computação / Eng. de Software (Q28)",
+      "support_text_html": "",
+      "statement_html": "<p>Uma vedação constante do Código de Conduta Ética dos servidores do Tribunal de Contas do Estado de Santa Catarina (Resolução nº 252/2024 do TCE-SC) é</p>",
+      "general_comment_html": "<p>A <strong>Resolução nº 252/2024 do TCE-SC</strong> distingue claramente os <strong>deveres</strong> das <strong>vedações</strong> aplicáveis aos servidores da Corte de Contas. É expressamente <strong>vedado</strong> ao servidor cooperar com qualquer organização que atente contra a dignidade da pessoa humana. Por outro lado, utilizar materiais com economia e sustentabilidade, resistir e denunciar pressões por vantagens indevidas, representar contra atos contrários ao interesse público e manter neutralidade político-partidária e religiosa constituem <strong>deveres éticos</strong> fundamentais do servidor público.</p>",
+      "taxonomies": {
+        "banca": [
+          "FGV"
+        ],
+        "orgao": [
+          "TCE-SC"
+        ],
+        "cargo": [
+          "Auditor Fiscal – Ciência da Computação / Eng. de Software",
+          "Técnico Judiciário – TI (TRT-23)"
+        ],
+        "disciplina": [
+          "Normativos da PDPJ-Br"
+        ],
+        "assunto": [
+          "Código de Conduta Ética (Resolução TCE-SC nº 252/2024)",
+          "Deveres e vedações éticas dos servidores"
+        ]
+      },
+      "alternatives": [
+        {
+          "label": "A",
+          "content_html": "cooperar com qualquer organização que atente contra a dignidade da pessoa humana.",
+          "is_correct": true,
+          "motivo_erro": "",
+          "justificativa_correta": "Correta! Nos termos da Resolução nº 252/2024 do TCE-SC, é expressamente vedado ao servidor cooperar com qualquer organização que atente contra a dignidade da pessoa humana, princípio basilar da ética no serviço público.",
+          "assunto_revisao": "Vedações éticas na Resolução TCE-SC nº 252/2024"
+        },
+        {
+          "label": "B",
+          "content_html": "utilizar os materiais fornecidos para a execução do trabalho com economia e consciência, evitando o desperdício e contribuindo para a sustentabilidade.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, pois utilizar materiais de trabalho com economia, consciência e foco na sustentabilidade configura um dever ético do servidor, e não uma vedação.",
+          "justificativa_correta": "O gabarito é a alternativa A: cooperar com organização que atente contra a dignidade da pessoa humana é conduta expressamente proibida pelo Código de Conduta Ética.",
+          "assunto_revisao": "Deveres éticos: uso econômico e sustentável de recursos"
+        },
+        {
+          "label": "C",
+          "content_html": "resistir e denunciar pressões de superiores hierárquicos, de contratantes, de interessados e de outros que visem a obter quaisquer favores, benesses ou vantagens indevidas em decorrência de ações ou de omissões imorais, ilegais ou antiéticas.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, porque resistir e denunciar pressões que visem a obter favores ou vantagens indevidas constitui um dever funcional e ético do servidor, jamais uma proibição.",
+          "justificativa_correta": "O gabarito é a alternativa A: a única vedação listada entre as opções é cooperar com organização que atente contra a dignidade da pessoa humana.",
+          "assunto_revisao": "Deveres éticos: resistência a pressões e denúncia de ilícitos"
+        },
+        {
+          "label": "D",
+          "content_html": "representar imediatamente à chefia ou à unidade técnica competente todo e qualquer ato ou fato que seja contrário ao interesse público, prejudicial ao Tribunal ou à sua missão institucional, de que tenha tomado conhecimento em razão do cargo ou da função.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, visto que representar à chefia ou unidade competente sobre ato contrário ao interesse público ou prejudicial ao Tribunal é um dever ético expresso do servidor.",
+          "justificativa_correta": "O gabarito é a alternativa A: cooperar com organização que atente contra a dignidade humana é conduta vedada ao servidor pela Resolução nº 252/2024.",
+          "assunto_revisao": "Deveres éticos: representação contra atos contrários ao interesse público"
+        },
+        {
+          "label": "E",
+          "content_html": "manter neutralidade no exercício profissional – tanto a real como a percebida –, conservando sua independência em relação às influências político-partidárias ou religiosas, de modo a evitar que essas venham a afetar – ou parecer afetar – a sua capacidade de desempenhar com imparcialidade suas responsabilidades profissionais.",
+          "is_correct": false,
+          "motivo_erro": "Incorreta, pois manter neutralidade real e percebida em relação a influências político-partidárias ou religiosas é um dever ético essencial à imparcialidade.",
+          "justificativa_correta": "O gabarito é a alternativa A: entre as alternativas apresentadas, apenas cooperar com organização atentatória à dignidade da pessoa humana representa uma vedação.",
+          "assunto_revisao": "Deveres éticos: neutralidade e imparcialidade profissional"
+        }
+      ]
+    }
+  ]
+}

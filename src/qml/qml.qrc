@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file>qmldir</file>
+        <file>Theme.qml</file>
+        <file>Main.qml</file>
+        <file>HomePage.qml</file>
+        <file>StudyPage.qml</file>
+        <file>ScratchpadPanel.qml</file>
+        <file>ActiveRecallPage.qml</file>
+        <file>SimuladoPage.qml</file>
+        <file>PerformancePage.qml</file>
+        <file>PackagesPage.qml</file>
+    </qresource>
+</RCC>

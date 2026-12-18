@@ -35,6 +35,8 @@ public:
     QStringList listTaxonomiesByKind(const QString& kind, const QString& packageCodeFilter = QString()) const;
     QStringList listDisciplines(const QString& packageCodeFilter = QString()) const;
     QVector<QPair<QString, int>> listDisciplinesWithCounts(const QString& packageCodeFilter = QString()) const;
+    QVector<QPair<QString, int>> listOrgaosWithCounts(const QString& packageCodeFilter = QString()) const;
+    int countBookmarkedQuestions() const;
 
     QVector<QuestionSummary> listQuestionSummaries(
         const QString& disciplineFilter = QString(),
@@ -74,6 +76,7 @@ public:
     bool setBookmarked(int64_t questionId, bool bookmarked, QString* errorOut = nullptr);
 
     StudyStats getStudyStats() const;
+    GamificationStats getGamificationStats(int dailyGoal = 20) const;
     QVector<PerformanceBucket> getDisciplinePerformance() const;
     QVector<PerformanceBucket> getTopicPerformance(int limit = 40) const;
     QVector<RecurringWeakness> getRecurringWeaknesses(int minErrors = 2, int limit = 25) const;

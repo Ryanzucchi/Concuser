@@ -1,5 +1,6 @@
 #include "core/Database.h"
 
+#include <QDate>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
@@ -381,6 +382,64 @@ QVector<QPair<QString, int>> Database::listDisciplinesWithCounts(const QString& 
         disciplines.append({colText(stmt.get(), 0), sqlite3_column_int(stmt.get(), 1)});
     }
     return disciplines;
+}
+
+QVector<QPair<QString, int>> Database::listOrgaosWithCounts(const QString& packageCodeFilter) const {
+    QVector<QPair<QString, int>> orgaos;
+    if (!m_db) {
+        return orgaos;
+    }
+
+    const bool hasPkg = !packageCodeFilter.trimmed().isEmpty();
+    const char* sqlAll = R"SQL(
+        SELECT t.name, COUNT(DISTINCT q.id) AS cnt
+        FROM taxonomies t
+        INNER JOIN question_taxonomies qt ON qt.taxonomy_id = t.id
+        INNER JOIN questions q ON q.id = qt.question_id
+        WHERE t.kind = 'orgao' AND q.is_active = 1
+        GROUP BY t.name
+        ORDER BY cnt DESC, t.name COLLATE NOCASE ASC;
+    )SQL";
+
+    const char* sqlByPkg = R"SQL(
+        SELECT t.name, COUNT(DISTINCT q.id) AS cnt
+        FROM taxonomies t
+        INNER JOIN question_taxonomies qt ON qt.taxonomy_id = t.id
+        INNER JOIN questions q ON q.id = qt.question_id
+        INNER JOIN packages p ON p.id = q.package_id
+        WHERE t.kind = 'orgao' AND q.is_active = 1 AND p.code = ?1
+        GROUP BY t.name
+        ORDER BY cnt DESC, t.name COLLATE NOCASE ASC;
+    )SQL";
+
+    StmtGuard stmt(m_db, hasPkg ? sqlByPkg : sqlAll);
+    if (!stmt.valid()) {
+        return orgaos;
+    }
+    if (hasPkg) {
+        bindText(stmt.get(), 1, packageCodeFilter.trimmed());
+    }
+
+    while (sqlite3_step(stmt.get()) == SQLITE_ROW) {
+        orgaos.append({colText(stmt.get(), 0), sqlite3_column_int(stmt.get(), 1)});
+    }
+    return orgaos;
+}
+
+int Database::countBookmarkedQuestions() const {
+    if (!m_db) {
+        return 0;
+    }
+    StmtGuard stmt(
+        m_db,
+        "SELECT COUNT(*) FROM question_bookmarks b INNER JOIN questions q ON q.id = b.question_id WHERE q.is_active = 1;");
+    if (!stmt.valid()) {
+        return 0;
+    }
+    if (sqlite3_step(stmt.get()) == SQLITE_ROW) {
+        return sqlite3_column_int(stmt.get(), 0);
+    }
+    return 0;
 }
 
 QVector<QuestionSummary> Database::listQuestionSummaries(
@@ -789,165 +848,6 @@ bool Database::finishExamSession(int64_t sessionId, QString* errorOut) {
     return true;
 }
 
-bool Database::isBookmarked(int64_t questionId) const {
-    if (!m_db || questionId <= 0) {
-        return false;
-    }
-    StmtGuard stmt(m_db, "SELECT 1 FROM question_bookmarks WHERE question_id = ?1 LIMIT 1;");
-    if (!stmt.valid()) {
-        return false;
-    }
-    sqlite3_bind_int64(stmt.get(), 1, questionId);
-    return sqlite3_step(stmt.get()) == SQLITE_ROW;
-}
-
-bool Database::setBookmarked(int64_t questionId, bool bookmarked, QString* errorOut) {
-    if (!m_db || questionId <= 0) {
-        return false;
-    }
-    const char* sql = bookmarked
-        ? "INSERT OR IGNORE INTO question_bookmarks (question_id) VALUES (?1);"
-        : "DELETE FROM question_bookmarks WHERE question_id = ?1;";
-    StmtGuard stmt(m_db, sql, errorOut);
-    if (!stmt.valid()) {
-        return false;
-    }
-    sqlite3_bind_int64(stmt.get(), 1, questionId);
-    if (sqlite3_step(stmt.get()) != SQLITE_DONE) {
-        if (errorOut) {
-            *errorOut = QString::fromUtf8(sqlite3_errmsg(m_db));
-        }
-        return false;
-    }
-    return true;
-}
-
-QVector<WrongAttemptDetail> Database::getWrongAttemptHistory(int limit) const {
-    QVector<WrongAttemptDetail> list;
-    if (!m_db) {
-        return list;
-    }
-
-    const char* sql = R"SQL(
-        SELECT
-            a.id,
-            a.question_id,
-            COALESCE(q.source_reference, q.external_key),
-            COALESCE((
-                SELECT t.name
-                FROM question_taxonomies qt
-                INNER JOIN taxonomies t ON t.id = qt.taxonomy_id AND t.kind = 'disciplina'
-                WHERE qt.question_id = q.id
-                ORDER BY t.name ASC
-                LIMIT 1
-            ), 'Geral'),
-            a.selected_label,
-            COALESCE((
-                SELECT altc.label
-                FROM alternatives altc
-                WHERE altc.question_id = q.id AND altc.is_correct = 1
-                LIMIT 1
-            ), '?'),
-            COALESCE(alt.error_reason, ''),
-            COALESCE(alt.review_topic, ''),
-            a.answered_at
-        FROM attempts a
-        INNER JOIN questions q ON q.id = a.question_id
-        LEFT JOIN alternatives alt ON alt.id = a.selected_alternative_id
-        WHERE a.is_correct = 0
-        ORDER BY a.id DESC
-        LIMIT ?1;
-    )SQL";
-
-    StmtGuard stmt(m_db, sql);
-    if (!stmt.valid()) {
-        return list;
-    }
-    sqlite3_bind_int(stmt.get(), 1, limit > 0 ? limit : 100);
-
-    while (sqlite3_step(stmt.get()) == SQLITE_ROW) {
-        WrongAttemptDetail d;
-        d.attemptId = sqlite3_column_int64(stmt.get(), 0);
-        d.questionId = sqlite3_column_int64(stmt.get(), 1);
-        d.sourceReference = colText(stmt.get(), 2);
-        d.discipline = colText(stmt.get(), 3);
-        d.selectedLabel = colText(stmt.get(), 4);
-        d.correctLabel = colText(stmt.get(), 5);
-        d.errorReason = colText(stmt.get(), 6);
-        d.reviewTopic = colText(stmt.get(), 7);
-        d.answeredAt = colText(stmt.get(), 8);
-        list.append(std::move(d));
-    }
-    return list;
-}
-
-QVector<QuestionSummary> Database::listWrongQuestionSummaries() const {
-    QVector<QuestionSummary> list;
-    if (!m_db) {
-        return list;
-    }
-
-    const char* sql = R"SQL(
-        SELECT
-            q.id,
-            q.external_key,
-            q.source_reference,
-            COALESCE((
-                SELECT t.name
-                FROM taxonomies t
-                INNER JOIN question_taxonomies qt ON qt.taxonomy_id = t.id
-                WHERE qt.question_id = q.id AND t.kind = 'disciplina'
-                ORDER BY t.name ASC
-                LIMIT 1
-            ), 'Geral'),
-            q.difficulty,
-            q.format,
-            (SELECT COUNT(*) FROM attempts a WHERE a.question_id = q.id) AS attempt_count,
-            0 AS last_correct,
-            CASE WHEN EXISTS (
-                SELECT 1 FROM scratchpads s
-                WHERE s.question_id = q.id
-                  AND (length(trim(s.typed_notes)) > 0 OR (s.strokes_json != '' AND s.strokes_json != '[]'))
-            ) THEN 1 ELSE 0 END AS has_scratchpad,
-            CASE WHEN EXISTS (
-                SELECT 1 FROM question_bookmarks b WHERE b.question_id = q.id
-            ) THEN 1 ELSE 0 END AS is_bookmarked
-        FROM questions q
-        WHERE q.is_active = 1
-          AND EXISTS (SELECT 1 FROM attempts a WHERE a.question_id = q.id)
-          AND COALESCE((
-              SELECT a.is_correct
-              FROM attempts a
-              WHERE a.question_id = q.id
-              ORDER BY a.id DESC
-              LIMIT 1
-          ), 1) = 0
-        ORDER BY (SELECT MAX(a.id) FROM attempts a WHERE a.question_id = q.id) DESC;
-    )SQL";
-
-    StmtGuard stmt(m_db, sql);
-    if (!stmt.valid()) {
-        return list;
-    }
-
-    while (sqlite3_step(stmt.get()) == SQLITE_ROW) {
-        QuestionSummary s;
-        s.id = sqlite3_column_int64(stmt.get(), 0);
-        s.externalKey = colText(stmt.get(), 1);
-        s.sourceReference = colText(stmt.get(), 2);
-        s.primaryDiscipline = colText(stmt.get(), 3);
-        s.difficulty = colText(stmt.get(), 4);
-        s.format = colText(stmt.get(), 5);
-        s.attemptCount = sqlite3_column_int(stmt.get(), 6);
-        s.hasAttempts = true;
-        s.lastAttemptCorrect = false;
-        s.hasScratchpad = sqlite3_column_int(stmt.get(), 8) != 0;
-        s.isBookmarked = sqlite3_column_int(stmt.get(), 9) != 0;
-        list.append(std::move(s));
-    }
-    return list;
-}
-
 QVector<ExamSessionSummary> Database::listExamSessions(int limit) const {
     QVector<ExamSessionSummary> list;
     if (!m_db) {
@@ -1045,165 +945,6 @@ bool Database::recordAttempt(
         return false;
     }
     return true;
-}
-
-bool Database::isBookmarked(int64_t questionId) const {
-    if (!m_db || questionId <= 0) {
-        return false;
-    }
-    StmtGuard stmt(m_db, "SELECT 1 FROM question_bookmarks WHERE question_id = ?1 LIMIT 1;");
-    if (!stmt.valid()) {
-        return false;
-    }
-    sqlite3_bind_int64(stmt.get(), 1, questionId);
-    return sqlite3_step(stmt.get()) == SQLITE_ROW;
-}
-
-bool Database::setBookmarked(int64_t questionId, bool bookmarked, QString* errorOut) {
-    if (!m_db || questionId <= 0) {
-        return false;
-    }
-    const char* sql = bookmarked
-        ? "INSERT OR IGNORE INTO question_bookmarks (question_id) VALUES (?1);"
-        : "DELETE FROM question_bookmarks WHERE question_id = ?1;";
-    StmtGuard stmt(m_db, sql, errorOut);
-    if (!stmt.valid()) {
-        return false;
-    }
-    sqlite3_bind_int64(stmt.get(), 1, questionId);
-    if (sqlite3_step(stmt.get()) != SQLITE_DONE) {
-        if (errorOut) {
-            *errorOut = QString::fromUtf8(sqlite3_errmsg(m_db));
-        }
-        return false;
-    }
-    return true;
-}
-
-QVector<WrongAttemptDetail> Database::getWrongAttemptHistory(int limit) const {
-    QVector<WrongAttemptDetail> list;
-    if (!m_db) {
-        return list;
-    }
-
-    const char* sql = R"SQL(
-        SELECT
-            a.id,
-            a.question_id,
-            COALESCE(q.source_reference, q.external_key),
-            COALESCE((
-                SELECT t.name
-                FROM question_taxonomies qt
-                INNER JOIN taxonomies t ON t.id = qt.taxonomy_id AND t.kind = 'disciplina'
-                WHERE qt.question_id = q.id
-                ORDER BY t.name ASC
-                LIMIT 1
-            ), 'Geral'),
-            a.selected_label,
-            COALESCE((
-                SELECT altc.label
-                FROM alternatives altc
-                WHERE altc.question_id = q.id AND altc.is_correct = 1
-                LIMIT 1
-            ), '?'),
-            COALESCE(alt.error_reason, ''),
-            COALESCE(alt.review_topic, ''),
-            a.answered_at
-        FROM attempts a
-        INNER JOIN questions q ON q.id = a.question_id
-        LEFT JOIN alternatives alt ON alt.id = a.selected_alternative_id
-        WHERE a.is_correct = 0
-        ORDER BY a.id DESC
-        LIMIT ?1;
-    )SQL";
-
-    StmtGuard stmt(m_db, sql);
-    if (!stmt.valid()) {
-        return list;
-    }
-    sqlite3_bind_int(stmt.get(), 1, limit > 0 ? limit : 100);
-
-    while (sqlite3_step(stmt.get()) == SQLITE_ROW) {
-        WrongAttemptDetail d;
-        d.attemptId = sqlite3_column_int64(stmt.get(), 0);
-        d.questionId = sqlite3_column_int64(stmt.get(), 1);
-        d.sourceReference = colText(stmt.get(), 2);
-        d.discipline = colText(stmt.get(), 3);
-        d.selectedLabel = colText(stmt.get(), 4);
-        d.correctLabel = colText(stmt.get(), 5);
-        d.errorReason = colText(stmt.get(), 6);
-        d.reviewTopic = colText(stmt.get(), 7);
-        d.answeredAt = colText(stmt.get(), 8);
-        list.append(std::move(d));
-    }
-    return list;
-}
-
-QVector<QuestionSummary> Database::listWrongQuestionSummaries() const {
-    QVector<QuestionSummary> list;
-    if (!m_db) {
-        return list;
-    }
-
-    const char* sql = R"SQL(
-        SELECT
-            q.id,
-            q.external_key,
-            q.source_reference,
-            COALESCE((
-                SELECT t.name
-                FROM taxonomies t
-                INNER JOIN question_taxonomies qt ON qt.taxonomy_id = t.id
-                WHERE qt.question_id = q.id AND t.kind = 'disciplina'
-                ORDER BY t.name ASC
-                LIMIT 1
-            ), 'Geral'),
-            q.difficulty,
-            q.format,
-            (SELECT COUNT(*) FROM attempts a WHERE a.question_id = q.id) AS attempt_count,
-            0 AS last_correct,
-            CASE WHEN EXISTS (
-                SELECT 1 FROM scratchpads s
-                WHERE s.question_id = q.id
-                  AND (length(trim(s.typed_notes)) > 0 OR (s.strokes_json != '' AND s.strokes_json != '[]'))
-            ) THEN 1 ELSE 0 END AS has_scratchpad,
-            CASE WHEN EXISTS (
-                SELECT 1 FROM question_bookmarks b WHERE b.question_id = q.id
-            ) THEN 1 ELSE 0 END AS is_bookmarked
-        FROM questions q
-        WHERE q.is_active = 1
-          AND EXISTS (SELECT 1 FROM attempts a WHERE a.question_id = q.id)
-          AND COALESCE((
-              SELECT a.is_correct
-              FROM attempts a
-              WHERE a.question_id = q.id
-              ORDER BY a.id DESC
-              LIMIT 1
-          ), 1) = 0
-        ORDER BY (SELECT MAX(a.id) FROM attempts a WHERE a.question_id = q.id) DESC;
-    )SQL";
-
-    StmtGuard stmt(m_db, sql);
-    if (!stmt.valid()) {
-        return list;
-    }
-
-    while (sqlite3_step(stmt.get()) == SQLITE_ROW) {
-        QuestionSummary s;
-        s.id = sqlite3_column_int64(stmt.get(), 0);
-        s.externalKey = colText(stmt.get(), 1);
-        s.sourceReference = colText(stmt.get(), 2);
-        s.primaryDiscipline = colText(stmt.get(), 3);
-        s.difficulty = colText(stmt.get(), 4);
-        s.format = colText(stmt.get(), 5);
-        s.attemptCount = sqlite3_column_int(stmt.get(), 6);
-        s.hasAttempts = true;
-        s.lastAttemptCorrect = false;
-        s.hasScratchpad = sqlite3_column_int(stmt.get(), 8) != 0;
-        s.isBookmarked = sqlite3_column_int(stmt.get(), 9) != 0;
-        list.append(std::move(s));
-    }
-    return list;
 }
 
 std::optional<AttemptRecord> Database::getLatestAttempt(int64_t questionId) const {
@@ -1533,6 +1274,119 @@ StudyStats Database::getStudyStats() const {
         stats.avgElapsedSeconds = sqlite3_column_double(stmt.get(), 5);
     }
     return stats;
+}
+
+GamificationStats Database::getGamificationStats(int dailyGoal) const {
+    GamificationStats gs;
+    gs.dailyGoal = std::max(5, dailyGoal);
+    if (!m_db) {
+        return gs;
+    }
+
+    const StudyStats st = getStudyStats();
+
+    // Count finished exam sessions and distinct study days (local date)
+    int finishedExams = 0;
+    {
+        StmtGuard stmt(m_db, "SELECT COUNT(*) FROM exam_sessions WHERE finished_at IS NOT NULL;");
+        if (stmt.valid() && sqlite3_step(stmt.get()) == SQLITE_ROW) {
+            finishedExams = sqlite3_column_int(stmt.get(), 0);
+        }
+    }
+    gs.finishedExams = finishedExams;
+
+    // XP formula: 10 XP per attempt + 20 XP bonus per correct answer + 50 XP per finished exam
+    gs.totalXp = st.totalAttempts * 10 + st.correctAttempts * 20 + finishedExams * 50;
+
+    // Progressive level thresholds: 250 XP * level
+    int xpPool = gs.totalXp;
+    int lvl = 1;
+    while (xpPool >= lvl * 250) {
+        xpPool -= lvl * 250;
+        ++lvl;
+    }
+    gs.level = lvl;
+    gs.currentLevelXp = xpPool;
+    gs.nextLevelXp = lvl * 250;
+
+    if (lvl <= 1) {
+        gs.levelTitle = QStringLiteral("Iniciante");
+    } else if (lvl == 2) {
+        gs.levelTitle = QStringLiteral("Praticante");
+    } else if (lvl <= 4) {
+        gs.levelTitle = QStringLiteral("Técnico em Formação");
+    } else if (lvl <= 6) {
+        gs.levelTitle = QStringLiteral("Especialista TRT");
+    } else if (lvl <= 9) {
+        gs.levelTitle = QStringLiteral("Estrategista de Banca");
+    } else {
+        gs.levelTitle = QStringLiteral("Mestre dos Concursos");
+    }
+
+    // Today's answered count & consecutive day streak
+    QVector<QDate> activeDays;
+    {
+        StmtGuard stmt(
+            m_db,
+            "SELECT DISTINCT date(answered_at, 'localtime') AS d FROM attempts WHERE answered_at IS NOT NULL ORDER BY d DESC;");
+        if (stmt.valid()) {
+            while (sqlite3_step(stmt.get()) == SQLITE_ROW) {
+                const QDate d = QDate::fromString(colText(stmt.get(), 0), Qt::ISODate);
+                if (d.isValid()) {
+                    activeDays.append(d);
+                }
+            }
+        }
+    }
+
+    {
+        StmtGuard stmt(
+            m_db,
+            "SELECT COUNT(*) FROM attempts WHERE date(answered_at, 'localtime') = date('now', 'localtime');");
+        if (stmt.valid() && sqlite3_step(stmt.get()) == SQLITE_ROW) {
+            gs.todayAnswered = sqlite3_column_int(stmt.get(), 0);
+        }
+    }
+
+    if (!activeDays.isEmpty()) {
+        const QDate today = QDate::currentDate();
+        QDate cursor = activeDays.first();
+        if (cursor == today || cursor == today.addDays(-1)) {
+            int streak = 0;
+            for (const QDate& d : activeDays) {
+                if (d == cursor) {
+                    ++streak;
+                    cursor = cursor.addDays(-1);
+                } else if (d < cursor) {
+                    break;
+                }
+            }
+            gs.streakDays = streak;
+        }
+    }
+
+    const int bookmarked = countBookmarkedQuestions();
+    gs.badges = {
+        {QStringLiteral("first"), QStringLiteral("🚀"), QStringLiteral("Primeiro Passo"),
+         QStringLiteral("Resolva sua primeira questão"), st.totalAttempts >= 1},
+        {QStringLiteral("daily"), QStringLiteral("🎯"), QStringLiteral("Meta Diária"),
+         QStringLiteral("Cumpra a meta de questões em um dia"), gs.todayAnswered >= gs.dailyGoal},
+        {QStringLiteral("streak3"), QStringLiteral("🔥"), QStringLiteral("Foco Total (3d)"),
+         QStringLiteral("Estude 3 dias seguidos"), gs.streakDays >= 3},
+        {QStringLiteral("half_century"), QStringLiteral("⚡"), QStringLiteral("Maratonista 50"),
+         QStringLiteral("Resolva 50 questões"), st.answeredDistinctQuestions >= 50},
+        {QStringLiteral("century"), QStringLiteral("🏆"), QStringLiteral("Centurião 100"),
+         QStringLiteral("Resolva 100 questões"), st.answeredDistinctQuestions >= 100},
+        {QStringLiteral("sniper"), QStringLiteral("🎖️"), QStringLiteral("Precisão 80%+"),
+         QStringLiteral("Mantenha 80%+ de acerto em ≥ 20 tentativas"),
+         st.totalAttempts >= 20 && st.accuracyPercent() >= 80.0},
+        {QStringLiteral("exam"), QStringLiteral("📝"), QStringLiteral("Simulado Fechado"),
+         QStringLiteral("Conclua 1 simulado em Modo Prova"), finishedExams >= 1},
+        {QStringLiteral("curator"), QStringLiteral("★"), QStringLiteral("Curador"),
+         QStringLiteral("Favorite ao menos 5 questões para revisão"), bookmarked >= 5}
+    };
+
+    return gs;
 }
 
 QVector<PerformanceBucket> Database::getDisciplinePerformance() const {

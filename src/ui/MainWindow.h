@@ -2,6 +2,8 @@
 
 #include "core/Database.h"
 #include "core/Models.h"
+#include "ui/ActiveRecallView.h"
+#include "ui/HomeView.h"
 #include "ui/QuestionView.h"
 #include "ui/ScratchpadPanel.h"
 
@@ -13,6 +15,7 @@
 #include <QMainWindow>
 #include <QPushButton>
 #include <QSplitter>
+#include <QStackedWidget>
 #include <QTimer>
 #include <QVector>
 
@@ -50,10 +53,19 @@ private:
     void refreshStatsBanner();
     void handleAnswerSubmitted(int64_t questionId, int64_t altId, const QString& label, bool isCorrect);
     void handleExamSelectionChanged(int64_t questionId, int64_t altId, const QString& label);
+    void handleBookmarkToggled(int64_t questionId, bool bookmarked);
     void handleSaveScratchpad(const ScratchpadData& data);
-    void importPackageDialog();
-    void openSimuladoDialog();
+    void openPackageManagerDialog();
+    void openSimuladoDialog(const QString& overridePkgCode = QString());
     void openPerformanceDialog();
+    void toggleDarkMode(bool enabled);
+    void goHome();
+    void openFreeStudy(const QString& packageCode, const QString& discipline);
+    void openOrgaoSession(const QString& packageCode, const QString& orgao, bool examMode);
+    void openWrongDrill();
+    void openBookmarksDrill();
+    void openActiveRecallForPackage(const QString& packageCode);
+    void openActiveRecallForQuestion(const Question& question);
     void startExamMode(
         const QString& title,
         const QString& configJson,
@@ -77,7 +89,16 @@ private:
     QHash<int64_t, ExamDraftAnswer> m_examAnswers;
     QElapsedTimer m_examTotalTimer;
     QTimer* m_examClockTimer = nullptr;
+    int m_sessionStreak = 0;
+    int m_sessionXp = 0;
 
+    QStackedWidget* m_stack = nullptr;
+    HomeView* m_homeView = nullptr;
+    QWidget* m_workspacePage = nullptr;
+    ActiveRecallView* m_recallView = nullptr;
+    QWidget* m_recallReturnPage = nullptr;
+
+    QPushButton* m_homeBtn = nullptr;
     QLabel* m_modePill = nullptr;
     QComboBox* m_packageCombo = nullptr;
     QComboBox* m_disciplineCombo = nullptr;
@@ -86,7 +107,8 @@ private:
     QPushButton* m_nextBtn = nullptr;
     QPushButton* m_simuladoBtn = nullptr;
     QPushButton* m_perfBtn = nullptr;
-    QPushButton* m_importBtn = nullptr;
+    QPushButton* m_packagesBtn = nullptr;
+    QPushButton* m_themeBtn = nullptr;
     QPushButton* m_toggleScratchpadBtn = nullptr;
     QLabel* m_statsLabel = nullptr;
 

@@ -1,21 +1,32 @@
+#include "app/AppController.h"
 #include "core/Database.h"
 #include "core/SeedLoader.h"
-#include "ui/MainWindow.h"
 
-#include <QApplication>
 #include <QCommandLineParser>
 #include <QDir>
+#include <QEventLoop>
 #include <QFile>
 #include <QFileInfo>
+#include <QGuiApplication>
 #include <QJsonDocument>
 #include <QJsonObject>
-#include <QMessageBox>
+#include <QMetaObject>
+#include <QQmlApplicationEngine>
+#include <QQmlContext>
+#include <QQuickStyle>
+#include <QQuickWindow>
 #include <QStandardPaths>
+#include <QTimer>
+#include <QUrl>
 #include <iostream>
 
 namespace {
 
 QString resolveDataDir() {
+    if (QFileInfo::exists(QStringLiteral(":/data/schema.sql"))) {
+        return QStringLiteral(":/data");
+    }
+
     const QStringList candidates = {
         QDir(QCoreApplication::applicationDirPath()).filePath(QStringLiteral("data")),
         QStringLiteral(CONCUSER_SOURCE_DATA_DIR),
@@ -66,164 +77,14 @@ void autoImportMissingPackages(concuser::Database& db, const QString& dirPath) {
     }
 }
 
-QString appStylesheet() {
-    return QStringLiteral(R"CSS(
-        QMainWindow, QWidget#QuestionContent {
-            background-color: #f8fafc;
-            color: #0f172a;
-        }
-        QFrame#TopBar {
-            background-color: #ffffff;
-            border-bottom: 1px solid #e2e8f0;
-        }
-        QLabel#BrandLabel {
-            font-size: 17px;
-            font-weight: 800;
-            color: #1d4ed8;
-        }
-        QLabel#ModePill {
-            background-color: #dbeafe;
-            color: #1e40af;
-            padding: 3px 9px;
-            border-radius: 10px;
-            font-size: 12px;
-            font-weight: 700;
-        }
-        QLabel#StatsLabel {
-            background-color: #f1f5f9;
-            color: #334155;
-            padding: 5px 10px;
-            border-radius: 6px;
-            font-size: 12.5px;
-            font-weight: 600;
-        }
-        QLabel#QuestionPositionLabel {
-            font-size: 16px;
-            font-weight: 700;
-            color: #0f172a;
-        }
-        QLabel#SourceReferenceLabel {
-            font-size: 13px;
-            color: #64748b;
-        }
-        QLabel#PanelTitle {
-            font-size: 15px;
-            font-weight: 700;
-            color: #0f172a;
-        }
-        QLabel#SectionSubTitle {
-            font-size: 12.5px;
-            font-weight: 700;
-            color: #475569;
-        }
-        QLabel#MutedLabel {
-            font-size: 12px;
-            color: #64748b;
-        }
-        QFrame#SupportCard {
-            background-color: #f8fafc;
-            border: 1px solid #cbd5e1;
-            border-left: 4px solid #3b82f6;
-            border-radius: 6px;
-        }
-        QFrame#StatementCard, QFrame#DiagnosisCard {
-            background-color: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-        }
-        QFrame#ErrorReasonBox {
-            background-color: #fef2f2;
-            border: 1px solid #fecaca;
-            border-radius: 6px;
-        }
-        QFrame#CorrectBox {
-            background-color: #f0fdf4;
-            border: 1px solid #bbf7d0;
-            border-radius: 6px;
-        }
-        QFrame#ReviewBox {
-            background-color: #eff6ff;
-            border: 1px solid #bfdbfe;
-            border-radius: 6px;
-        }
-        QFrame#GeneralCommentBox {
-            background-color: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 6px;
-        }
-        QWidget#ScratchpadPanel {
-            background-color: #f1f5f9;
-            border-left: 1px solid #e2e8f0;
-        }
-        QFrame#CanvasFrame {
-            background-color: #ffffff;
-            border: 1px solid #cbd5e1;
-            border-radius: 6px;
-        }
-        QPlainTextEdit#NotesEdit {
-            background-color: #ffffff;
-            border: 1px solid #cbd5e1;
-            border-radius: 6px;
-            padding: 8px;
-            font-family: monospace;
-            font-size: 13px;
-            color: #0f172a;
-        }
-        QPushButton {
-            background-color: #ffffff;
-            border: 1px solid #cbd5e1;
-            border-radius: 6px;
-            padding: 6px 12px;
-            color: #1e293b;
-            font-weight: 600;
-        }
-        QPushButton:hover {
-            background-color: #f1f5f9;
-            border-color: #94a3b8;
-        }
-        QPushButton:checked {
-            background-color: #dbeafe;
-            border-color: #2563eb;
-            color: #1d4ed8;
-        }
-        QPushButton:disabled {
-            background-color: #f1f5f9;
-            color: #94a3b8;
-            border-color: #e2e8f0;
-        }
-        QPushButton#PrimaryButton {
-            background-color: #2563eb;
-            border-color: #1d4ed8;
-            color: #ffffff;
-            padding: 8px 18px;
-            font-size: 14px;
-        }
-        QPushButton#PrimaryButton:hover {
-            background-color: #1d4ed8;
-        }
-        QPushButton#PrimaryButton:disabled {
-            background-color: #93c5fd;
-            border-color: #93c5fd;
-            color: #eff6ff;
-        }
-        QComboBox {
-            background-color: #ffffff;
-            border: 1px solid #cbd5e1;
-            border-radius: 6px;
-            padding: 5px 10px;
-            color: #0f172a;
-        }
-    )CSS");
-}
-
 } // namespace
 
 int main(int argc, char* argv[]) {
-    QApplication app(argc, argv);
+    QQuickStyle::setStyle(QStringLiteral("Basic"));
+    QGuiApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("Concuser"));
     app.setOrganizationName(QStringLiteral("Concuser"));
-    app.setApplicationVersion(QStringLiteral("0.1.0"));
-    app.setStyleSheet(appStylesheet());
+    app.setApplicationVersion(QStringLiteral("0.3.0"));
 
     QCommandLineParser parser;
     parser.setApplicationDescription(QStringLiteral("Concuser — Plataforma local de resolução de questões para concursos"));
@@ -240,16 +101,21 @@ int main(int argc, char* argv[]) {
         QStringLiteral("path"));
     QCommandLineOption packageOption(
         QStringLiteral("package"),
-        QStringLiteral("Código do pacote a selecionar inicialmente (ex.: trt23_2026_tec_ti_fcc_v1)."),
+        QStringLiteral("Código do pacote a selecionar inicialmente (ex.: trt23_2026_tec_ti)."),
         QStringLiteral("code"));
     QCommandLineOption smokeOption(
         QStringLiteral("smoke-test"),
-        QStringLiteral("Inicializa banco, carrega a janela principal e encerra com código 0 (para testes automatizados)."));
+        QStringLiteral("Inicializa banco, carrega a UI QML e encerra com código 0 (para testes automatizados)."));
+    QCommandLineOption screenshotOption(
+        QStringLiteral("screenshot-dir"),
+        QStringLiteral("Captura screenshots de todas as telas QML para inspeção visual e encerra."),
+        QStringLiteral("dir"));
 
     parser.addOption(dbOption);
     parser.addOption(seedOption);
     parser.addOption(packageOption);
     parser.addOption(smokeOption);
+    parser.addOption(screenshotOption);
     parser.process(app);
 
     QString dbPath = parser.value(dbOption);
@@ -265,17 +131,11 @@ int main(int argc, char* argv[]) {
     QString err;
     if (!db.open(dbPath, &err)) {
         std::cerr << "Erro ao abrir banco SQLite: " << err.toStdString() << std::endl;
-        if (!parser.isSet(smokeOption)) {
-            QMessageBox::critical(nullptr, QStringLiteral("Erro no Banco de Dados"), err);
-        }
         return 1;
     }
 
     if (!db.initializeSchema(schemaPath, &err)) {
         std::cerr << "Erro ao inicializar schema SQLite: " << err.toStdString() << std::endl;
-        if (!parser.isSet(smokeOption)) {
-            QMessageBox::critical(nullptr, QStringLiteral("Erro no Schema"), err);
-        }
         return 1;
     }
 
@@ -296,16 +156,69 @@ int main(int argc, char* argv[]) {
         }
     }
 
-    concuser::MainWindow window(db, dataRoot.filePath(QStringLiteral("editais")), initialPackageCode);
-    if (parser.isSet(smokeOption)) {
-        if (window.loadedQuestionCount() <= 0) {
-            std::cerr << "Smoke test falhou: nenhuma questao carregada." << std::endl;
+    concuser::AppController controller(db, dataRoot.filePath(QStringLiteral("editais")));
+    if (!initialPackageCode.isEmpty()) {
+        controller.startStudySession(initialPackageCode, QString());
+    }
+
+    QQmlApplicationEngine engine;
+    engine.rootContext()->setContextProperty(QStringLiteral("app"), &controller);
+    engine.load(QUrl(QStringLiteral("qrc:/qml/Main.qml")));
+
+    if (engine.rootObjects().isEmpty()) {
+        std::cerr << "Erro: falha ao carregar interface QML (qrc:/qml/Main.qml)." << std::endl;
+        return 1;
+    }
+
+    if (parser.isSet(screenshotOption)) {
+        const QString shotDir = parser.value(screenshotOption);
+        QDir().mkpath(shotDir);
+        QQuickWindow* win = qobject_cast<QQuickWindow*>(engine.rootObjects().first());
+        if (!win) {
+            std::cerr << "Erro: janela QQuickWindow nao encontrada." << std::endl;
             return 1;
         }
-        std::cout << "Smoke test OK: " << window.loadedQuestionCount() << " questoes carregadas." << std::endl;
+        win->show();
+        auto waitMs = [](int ms) {
+            QEventLoop loop;
+            QTimer::singleShot(ms, &loop, &QEventLoop::quit);
+            loop.exec();
+        };
+        const QStringList pageNames = {
+            QStringLiteral("0_home"),
+            QStringLiteral("1_study"),
+            QStringLiteral("2_recall"),
+            QStringLiteral("3_simulado"),
+            QStringLiteral("4_performance"),
+            QStringLiteral("5_packages")
+        };
+        win->resize(1280, 820);
+        waitMs(150);
+        for (int i = 0; i < pageNames.size(); ++i) {
+            QMetaObject::invokeMethod(win, "preparePageForScreenshot", Q_ARG(QVariant, i));
+            waitMs(180);
+            win->grabWindow().save(QDir(shotDir).filePath(pageNames.at(i) + QStringLiteral("_desktop.png")));
+        }
+        win->resize(412, 892);
+        waitMs(150);
+        for (int i : {0, 1}) {
+            QMetaObject::invokeMethod(win, "preparePageForScreenshot", Q_ARG(QVariant, i));
+            waitMs(180);
+            win->grabWindow().save(QDir(shotDir).filePath(pageNames.at(i) + QStringLiteral("_mobile.png")));
+        }
+        std::cout << "Screenshots salvos em: " << shotDir.toStdString() << std::endl;
         return 0;
     }
 
-    window.show();
+    if (parser.isSet(smokeOption)) {
+        const int totalQuestions = controller.stats().value(QStringLiteral("totalQuestions")).toInt();
+        if (totalQuestions <= 0) {
+            std::cerr << "Smoke test falhou: nenhuma questao carregada." << std::endl;
+            return 1;
+        }
+        std::cout << "Smoke test OK: " << totalQuestions << " questoes carregadas (QML UI pronta)." << std::endl;
+        return 0;
+    }
+
     return app.exec();
 }

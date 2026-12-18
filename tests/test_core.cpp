@@ -124,16 +124,18 @@ int main() {
         expect(db.loadScratchpad(q1->id).typedNotes == pad.typedNotes, "Reimportacao deve preservar rascunho salvo");
     }
 
-    // 7. Importar e validar pacote TRT-23 2026 (Tecnico Judiciario TI - FCC)
+    // 7. Importar e validar pacote TRT-23 2026 (646 Questoes Reais)
     const QString trt23Path = dataDir.filePath(QStringLiteral("packages/trt23_2026_tec_ti.json"));
     const PackageImportResult trt23Import = SeedLoader::importPackageFile(db, trt23Path);
     expect(trt23Import.ok, "Importar pacote trt23_2026_tec_ti.json com sucesso");
-    expect(trt23Import.insertedQuestions == 30, "Pacote TRT-23 deve inserir 30 questoes");
+    expect(trt23Import.insertedQuestions == 646, "Pacote TRT-23 deve inserir 646 questoes reais");
     expect(db.hasPackage(QStringLiteral("trt23_2026_tec_ti_fcc_v1")), "hasPackage deve reconhecer TRT-23");
+    expect(db.hasPackageVersion(QStringLiteral("trt23_2026_tec_ti_fcc_v1"), QStringLiteral("4.0.0")),
+           "hasPackageVersion deve reconhecer versao 4.0.0");
     expect(db.listPackages().size() == 2, "Banco deve listar 2 pacotes instalados");
 
     const auto trt23Summaries = db.listQuestionSummaries(QString(), QStringLiteral("trt23_2026_tec_ti_fcc_v1"));
-    expect(trt23Summaries.size() == 30, "Filtro por pacote TRT-23 deve retornar 30 questoes");
+    expect(trt23Summaries.size() == 646, "Filtro por pacote TRT-23 deve retornar 646 questoes reais");
 
     for (const auto& s : trt23Summaries) {
         const auto qOpt = db.getQuestionById(s.id);
@@ -188,6 +190,10 @@ int main() {
         const auto recurring = db.getRecurringWeaknesses(2, 10);
         expect(!recurring.isEmpty() && recurring.first().wrongCount >= 2,
                "getRecurringWeaknesses(2) deve detectar assunto com >= 2 erros");
+
+        const GamificationStats gs = db.getGamificationStats(20);
+        expect(gs.totalXp > 0 && gs.level >= 1 && !gs.badges.isEmpty(),
+               "getGamificationStats deve calcular XP, nivel e conquistas");
     }
 
     const QString editalPath = dataDir.filePath(QStringLiteral("editais/trt23_2026_tec_ti.json"));
@@ -198,6 +204,37 @@ int main() {
         expect(cov.items.size() == 14, "Coverage report deve listar todas as 14 disciplinas");
         expect(cov.totalTarget == 60, "Meta total do simulado de edital == 60");
         expect(cov.totalSelected + cov.totalMissing == cov.totalTarget, "Selecionadas + Lacunas == Meta (sem inventar questoes)");
+    }
+
+    // 9. Validar Favoritas, Historico de Erros, Remocao de Pacote preservando historico e Backup
+    if (q1.has_value()) {
+        expect(db.setBookmarked(q1->id, true, &err), "Marcar questao como favorita");
+        expect(db.isBookmarked(q1->id), "isBookmarked deve retornar true");
+
+        ExamFilter bf;
+        bf.onlyBookmarked = true;
+        bf.shuffle = false;
+        const auto bookmarkedList = db.queryFilteredQuestions(bf);
+        expect(bookmarkedList.size() == 1 && bookmarkedList.first().id == q1->id,
+               "queryFilteredQuestions(onlyBookmarked) deve retornar apenas a favorita");
+
+        const auto wrongHist = db.getWrongAttemptHistory(20);
+        expect(wrongHist.size() >= 2, "getWrongAttemptHistory deve listar tentativas incorretas");
+
+        const auto wrongSummaries = db.listWrongQuestionSummaries();
+        expect(!wrongSummaries.isEmpty(), "listWrongQuestionSummaries deve listar questoes cujo ultimo erro permanece");
+
+        const QString backupPath = QDir::temp().filePath(QStringLiteral("concuser_test_backup.db"));
+        QFile::remove(backupPath);
+        expect(db.backupToFile(backupPath, &err), "backupToFile deve criar copia valida do SQLite");
+        expect(QFile::exists(backupPath), "Arquivo de backup deve existir");
+        QFile::remove(backupPath);
+
+        expect(db.removePackagePreservingHistory(QStringLiteral("seed_inicial_v1"), &err),
+               "removePackagePreservingHistory deve remover seed inicial");
+        expect(!db.hasPackage(QStringLiteral("seed_inicial_v1")), "Pacote removido nao deve constar em hasPackage");
+        expect(db.getAttemptHistory(q1->id).size() == 3, "Historico de tentativas da Q1 deve permanecer intacto");
+        expect(!db.loadScratchpad(q1->id).typedNotes.isEmpty(), "Rascunho da Q1 deve permanecer intacto");
     }
 
     if (g_failures > 0) {

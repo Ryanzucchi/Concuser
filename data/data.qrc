@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/data">
+        <file>schema.sql</file>
+        <file>seeds/seed_inicial.json</file>
+        <file>packages/trt23_2026_tec_ti.json</file>
+        <file>editais/trt23_2026_tec_ti.json</file>
+    </qresource>
+</RCC>
