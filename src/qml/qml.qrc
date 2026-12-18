@@ -2,6 +2,8 @@
     <qresource prefix="/qml">
         <file>qmldir</file>
         <file>Theme.qml</file>
+        <file>AppButton.qml</file>
+        <file>AppComboBox.qml</file>
         <file>Main.qml</file>
         <file>HomePage.qml</file>
         <file>StudyPage.qml</file>

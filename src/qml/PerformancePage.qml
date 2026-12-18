@@ -1,9 +1,10 @@
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls.Basic
 import QtQuick.Layouts
 
 Item {
     id: root
+
     signal backRequested()
     signal openStudyRequested()
 
@@ -27,46 +28,27 @@ Item {
     Component.onCompleted: reload()
 
     ColumnLayout {
-        anchors.fill: parent
-        anchors.margins: width < 700 ? 14 : 24
+        anchors {
+            fill: parent
+            margins: root.width < 700 ? 16 : 28
+        }
         spacing: 16
 
-        // Top Bar
+        // Header Row
         RowLayout {
             Layout.fillWidth: true
             spacing: 12
 
-            Button {
-                text: "← Início"
-                onClicked: root.backRequested()
-                background: Rectangle {
-                    radius: Theme.radiusPill
-                    color: Theme.cardBg
-                    border.color: Theme.cardBorder
-                    border.width: 1
-                }
-                contentItem: Text {
-                    text: parent.text
-                    color: Theme.textPrimary
-                    font.pixelSize: 13
-                    font.weight: Font.Medium
-                    horizontalAlignment: Text.AlignHCenter
-                    verticalAlignment: Text.AlignVCenter
-                    leftPadding: 12
-                    rightPadding: 12
-                }
-            }
-
             ColumnLayout {
                 Layout.fillWidth: true
                 spacing: 2
-                Text {
+                Label {
                     text: "Painel de Desempenho"
                     color: Theme.textPrimary
                     font.pixelSize: 20
                     font.weight: Font.Bold
                 }
-                Text {
+                Label {
                     text: "Métricas de evolução, fraquezas recorrentes e histórico de erros"
                     color: Theme.textSecondary
                     font.pixelSize: 12
@@ -75,32 +57,14 @@ Item {
                 }
             }
 
-            Button {
+            AppButton {
                 text: "Treinar Erradas (" + (app.stats.wrongPending || 0) + ")"
+                variant: "primary"
                 enabled: (app.stats.wrongPending || 0) > 0
                 onClicked: {
                     if (app.startWrongDrill()) {
                         root.openStudyRequested()
                     }
-                }
-                background: Rectangle {
-                    radius: Theme.radiusPill
-                    gradient: Gradient {
-                        orientation: Gradient.Horizontal
-                        GradientStop { position: 0.0; color: parent.enabled ? Theme.accentIndigo : Theme.cardBg }
-                        GradientStop { position: 1.0; color: parent.enabled ? Theme.accentViolet : Theme.cardBg }
-                    }
-                    border.color: parent.enabled ? "transparent" : Theme.cardBorder
-                }
-                contentItem: Text {
-                    text: parent.text
-                    color: parent.enabled ? "#FFFFFF" : Theme.textMuted
-                    font.pixelSize: 13
-                    font.weight: Font.DemiBold
-                    horizontalAlignment: Text.AlignHCenter
-                    verticalAlignment: Text.AlignVCenter
-                    leftPadding: 14
-                    rightPadding: 14
                 }
             }
         }
@@ -120,7 +84,8 @@ Item {
                     { label: "Tempo Médio", value: Math.round(app.stats.avgElapsedSeconds || 0) + "s / q", accent: Theme.accentAmber }
                 ]
 
-                delegate: Rectangle {
+                Rectangle {
+                    required property var modelData
                     Layout.fillWidth: true
                     implicitHeight: 82
                     radius: Theme.radiusMd
@@ -129,17 +94,16 @@ Item {
                     border.width: 1
 
                     ColumnLayout {
-                        anchors.fill: parent
-                        anchors.margins: 14
+                        anchors { fill: parent; margins: 14 }
                         spacing: 4
-                        Text {
+                        Label {
                             text: modelData.label
                             color: Theme.textSecondary
                             font.pixelSize: 12
                             elide: Text.ElideRight
                             Layout.fillWidth: true
                         }
-                        Text {
+                        Label {
                             text: modelData.value
                             color: modelData.accent
                             font.pixelSize: 22
@@ -151,37 +115,26 @@ Item {
         }
 
         // Tab Pills
-        RowLayout {
+        Flow {
             Layout.fillWidth: true
             spacing: 8
 
             Repeater {
                 model: [
-                    "Disciplinas (" + disciplineRows.length + ")",
-                    "Fraquezas (" + weaknessRows.length + ")",
-                    "Simulados (" + sessionRows.length + ")",
-                    "Erros Recentes (" + errorRows.length + ")"
+                    "Disciplinas (" + root.disciplineRows.length + ")",
+                    "Fraquezas (" + root.weaknessRows.length + ")",
+                    "Simulados (" + root.sessionRows.length + ")",
+                    "Erros Recentes (" + root.errorRows.length + ")"
                 ]
 
-                delegate: Button {
+                AppButton {
+                    required property int index
+                    required property string modelData
                     text: modelData
+                    variant: "tab"
+                    active: root.activeTab === index
+                    implicitHeight: 34
                     onClicked: root.activeTab = index
-                    background: Rectangle {
-                        radius: Theme.radiusPill
-                        color: root.activeTab === index ? Theme.accentIndigo : Theme.cardBg
-                        border.color: root.activeTab === index ? Theme.accentIndigo : Theme.cardBorder
-                        border.width: 1
-                    }
-                    contentItem: Text {
-                        text: parent.text
-                        color: root.activeTab === index ? "#FFFFFF" : Theme.textSecondary
-                        font.pixelSize: 12
-                        font.weight: Font.DemiBold
-                        horizontalAlignment: Text.AlignHCenter
-                        verticalAlignment: Text.AlignVCenter
-                        leftPadding: 12
-                        rightPadding: 12
-                    }
                 }
             }
         }
@@ -198,30 +151,29 @@ Item {
 
             // Tab 0: Disciplines
             ListView {
-                anchors.fill: parent
-                anchors.margins: 12
+                anchors { fill: parent; margins: 14 }
                 visible: root.activeTab === 0
                 spacing: 8
                 clip: true
                 model: root.disciplineRows
 
                 delegate: Rectangle {
+                    required property var modelData
                     width: ListView.view.width
                     height: 64
                     radius: Theme.radiusMd
-                    color: Theme.cardBgElevated
+                    color: Theme.bgPrimary
                     border.color: Theme.cardBorder
                     border.width: 1
 
                     RowLayout {
-                        anchors.fill: parent
-                        anchors.margins: 12
+                        anchors { fill: parent; margins: 12 }
                         spacing: 12
 
                         ColumnLayout {
                             Layout.fillWidth: true
                             spacing: 4
-                            Text {
+                            Label {
                                 text: modelData.name || ""
                                 color: Theme.textPrimary
                                 font.pixelSize: 14
@@ -229,8 +181,8 @@ Item {
                                 elide: Text.ElideRight
                                 Layout.fillWidth: true
                             }
-                            Text {
-                                text: modelData.total + " tentativas • " + modelData.correct + " acertos • " + modelData.wrong + " erros • " + Math.round(modelData.avgSeconds || 0) + "s"
+                            Label {
+                                text: modelData.total + " tentativas · " + modelData.correct + " acertos · " + modelData.wrong + " erros · " + Math.round(modelData.avgSeconds || 0) + "s"
                                 color: Theme.textSecondary
                                 font.pixelSize: 12
                                 elide: Text.ElideRight
@@ -239,12 +191,12 @@ Item {
                         }
 
                         Rectangle {
-                            width: 68
-                            height: 30
+                            Layout.preferredWidth: 68
+                            Layout.preferredHeight: 30
                             radius: Theme.radiusPill
                             color: (modelData.accuracy || 0) >= 70 ? Theme.successBg : Theme.errorBg
                             border.color: (modelData.accuracy || 0) >= 70 ? Theme.successBorder : Theme.errorBorder
-                            Text {
+                            Label {
                                 anchors.centerIn: parent
                                 text: Math.round(modelData.accuracy || 0) + "%"
                                 color: (modelData.accuracy || 0) >= 70 ? Theme.successText : Theme.errorText
@@ -255,7 +207,7 @@ Item {
                     }
                 }
 
-                Text {
+                Label {
                     anchors.centerIn: parent
                     visible: root.disciplineRows.length === 0
                     text: "Responda questões para visualizar estatísticas por disciplina."
@@ -266,30 +218,29 @@ Item {
 
             // Tab 1: Recurring Weaknesses
             ListView {
-                anchors.fill: parent
-                anchors.margins: 12
+                anchors { fill: parent; margins: 14 }
                 visible: root.activeTab === 1
                 spacing: 8
                 clip: true
                 model: root.weaknessRows
 
                 delegate: Rectangle {
+                    required property var modelData
                     width: ListView.view.width
                     implicitHeight: colWeak.implicitHeight + 24
                     radius: Theme.radiusMd
-                    color: Theme.cardBgElevated
+                    color: Theme.bgPrimary
                     border.color: Theme.errorBorder
                     border.width: 1
 
                     ColumnLayout {
                         id: colWeak
-                        anchors.fill: parent
-                        anchors.margins: 12
+                        anchors { fill: parent; margins: 12 }
                         spacing: 4
 
                         RowLayout {
                             Layout.fillWidth: true
-                            Text {
+                            Label {
                                 text: modelData.topic || "Assunto geral"
                                 color: Theme.textPrimary
                                 font.pixelSize: 14
@@ -298,11 +249,11 @@ Item {
                                 wrapMode: Text.WordWrap
                             }
                             Rectangle {
-                                width: 88
-                                height: 24
+                                Layout.preferredWidth: 88
+                                Layout.preferredHeight: 24
                                 radius: Theme.radiusPill
                                 color: Theme.errorBg
-                                Text {
+                                Label {
                                     anchors.centerIn: parent
                                     text: modelData.wrongCount + " erros"
                                     color: Theme.errorText
@@ -312,13 +263,13 @@ Item {
                             }
                         }
 
-                        Text {
-                            text: (modelData.discipline || "") + " • " + modelData.totalAttempts + " tentativas"
+                        Label {
+                            text: (modelData.discipline || "") + " · " + modelData.totalAttempts + " tentativas"
                             color: Theme.accentCyan
                             font.pixelSize: 12
                         }
 
-                        Text {
+                        Label {
                             visible: (modelData.sampleErrorReason || "").length > 0
                             text: modelData.sampleErrorReason || ""
                             color: Theme.textSecondary
@@ -329,7 +280,7 @@ Item {
                     }
                 }
 
-                Text {
+                Label {
                     anchors.centerIn: parent
                     visible: root.weaknessRows.length === 0
                     text: "Nenhuma fraqueza recorrente (>= 2 erros no mesmo assunto) identificada ainda."
@@ -341,30 +292,29 @@ Item {
 
             // Tab 2: Exam Sessions
             ListView {
-                anchors.fill: parent
-                anchors.margins: 12
+                anchors { fill: parent; margins: 14 }
                 visible: root.activeTab === 2
                 spacing: 8
                 clip: true
                 model: root.sessionRows
 
                 delegate: Rectangle {
+                    required property var modelData
                     width: ListView.view.width
                     height: 64
                     radius: Theme.radiusMd
-                    color: Theme.cardBgElevated
+                    color: Theme.bgPrimary
                     border.color: Theme.cardBorder
                     border.width: 1
 
                     RowLayout {
-                        anchors.fill: parent
-                        anchors.margins: 12
+                        anchors { fill: parent; margins: 12 }
                         spacing: 12
 
                         ColumnLayout {
                             Layout.fillWidth: true
                             spacing: 4
-                            Text {
+                            Label {
                                 text: modelData.title || "Simulado"
                                 color: Theme.textPrimary
                                 font.pixelSize: 14
@@ -372,19 +322,19 @@ Item {
                                 elide: Text.ElideRight
                                 Layout.fillWidth: true
                             }
-                            Text {
-                                text: (modelData.startedAt || "") + " • " + modelData.correct + "/" + modelData.totalAnswered + " acertos • " + modelData.elapsedSeconds + "s"
+                            Label {
+                                text: (modelData.startedAt || "") + " · " + modelData.correct + "/" + modelData.totalAnswered + " acertos · " + modelData.elapsedSeconds + "s"
                                 color: Theme.textSecondary
                                 font.pixelSize: 12
                             }
                         }
 
                         Rectangle {
-                            width: 68
-                            height: 30
+                            Layout.preferredWidth: 68
+                            Layout.preferredHeight: 30
                             radius: Theme.radiusPill
                             color: (modelData.accuracy || 0) >= 70 ? Theme.successBg : Theme.errorBg
-                            Text {
+                            Label {
                                 anchors.centerIn: parent
                                 text: Math.round(modelData.accuracy || 0) + "%"
                                 color: (modelData.accuracy || 0) >= 70 ? Theme.successText : Theme.errorText
@@ -395,7 +345,7 @@ Item {
                     }
                 }
 
-                Text {
+                Label {
                     anchors.centerIn: parent
                     visible: root.sessionRows.length === 0
                     text: "Nenhum simulado finalizado ainda."
@@ -406,38 +356,37 @@ Item {
 
             // Tab 3: Wrong Attempt History
             ListView {
-                anchors.fill: parent
-                anchors.margins: 12
+                anchors { fill: parent; margins: 14 }
                 visible: root.activeTab === 3
                 spacing: 8
                 clip: true
                 model: root.errorRows
 
                 delegate: Rectangle {
+                    required property var modelData
                     width: ListView.view.width
                     implicitHeight: errCol.implicitHeight + 22
                     radius: Theme.radiusMd
-                    color: Theme.cardBgElevated
+                    color: Theme.bgPrimary
                     border.color: Theme.cardBorder
                     border.width: 1
 
                     ColumnLayout {
                         id: errCol
-                        anchors.fill: parent
-                        anchors.margins: 11
+                        anchors { fill: parent; margins: 11 }
                         spacing: 4
 
                         RowLayout {
                             Layout.fillWidth: true
-                            Text {
-                                text: (modelData.discipline || "") + " • " + (modelData.sourceReference || "")
+                            Label {
+                                text: (modelData.discipline || "") + " · " + (modelData.sourceReference || "")
                                 color: Theme.textPrimary
                                 font.pixelSize: 13
                                 font.weight: Font.Bold
                                 elide: Text.ElideRight
                                 Layout.fillWidth: true
                             }
-                            Text {
+                            Label {
                                 text: "Marcou " + modelData.selectedLabel + " | Correta " + modelData.correctLabel
                                 color: Theme.errorText
                                 font.pixelSize: 12
@@ -445,7 +394,7 @@ Item {
                             }
                         }
 
-                        Text {
+                        Label {
                             visible: (modelData.reviewTopic || "").length > 0
                             text: "Estudar: " + (modelData.reviewTopic || "")
                             color: Theme.accentCyan
@@ -454,7 +403,7 @@ Item {
                             Layout.fillWidth: true
                         }
 
-                        Text {
+                        Label {
                             visible: (modelData.errorReason || "").length > 0
                             text: modelData.errorReason || ""
                             color: Theme.textSecondary
@@ -465,7 +414,7 @@ Item {
                     }
                 }
 
-                Text {
+                Label {
                     anchors.centerIn: parent
                     visible: root.errorRows.length === 0
                     text: "Nenhum erro registrado até o momento."

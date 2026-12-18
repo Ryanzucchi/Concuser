@@ -1,5 +1,5 @@
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls.Basic
 import QtQuick.Layouts
 
 Item {
@@ -18,6 +18,18 @@ Item {
     readonly property bool isCompact: width < 920
     readonly property var q: app.currentQuestion
     readonly property bool isAnsweredStudy: !app.examMode && q.hasAttempt === true
+
+    focus: true
+    Keys.onLeftPressed: if (app.currentIndex > 0) app.prevQuestion()
+    Keys.onRightPressed: if (app.currentIndex + 1 < app.questionCount) app.nextQuestion()
+    Keys.onReturnPressed: {
+        if (!app.examMode && !root.isAnsweredStudy && root.selectedAltId > 0) {
+            root.lastResult = app.submitStudyAnswer(root.selectedAltId, root.questionSeconds)
+            root.questionSeconds = 0
+        } else if (app.currentIndex + 1 < app.questionCount) {
+            app.nextQuestion()
+        }
+    }
 
     function formatClock(sec) {
         var h = Math.floor(sec / 3600)
@@ -62,33 +74,36 @@ Item {
         anchors.fill: parent
         spacing: 0
 
-        // Top Navigation Bar
+        // Session Sub-Bar
         Rectangle {
             Layout.fillWidth: true
-            implicitHeight: topStudyFlow.implicitHeight + 20
+            implicitHeight: topStudyFlow.implicitHeight + 16
             color: Theme.bgSecondary
             Rectangle { anchors.bottom: parent.bottom; width: parent.width; height: 1; color: Theme.cardBorder }
 
             Flow {
                 id: topStudyFlow
-                anchors.left: parent.left
-                anchors.right: parent.right
-                anchors.verticalCenter: parent.verticalCenter
-                anchors.margins: 10
+                anchors {
+                    left: parent.left
+                    right: parent.right
+                    verticalCenter: parent.verticalCenter
+                    leftMargin: isCompact ? 12 : 20
+                    rightMargin: isCompact ? 12 : 20
+                }
                 spacing: 8
 
-                Button {
+                AppButton {
+                    visible: root.isCompact
                     text: "← Início"
-                    implicitHeight: 36
+                    variant: "secondary"
+                    implicitHeight: 34
                     onClicked: { scratchpad.flushSave(); root.backHome() }
-                    background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }
-                    contentItem: Label { text: parent.text; color: Theme.textPrimary; font.pixelSize: 13; font.bold: true; leftPadding: 8; rightPadding: 8; verticalAlignment: Text.AlignVCenter }
                 }
 
                 Rectangle {
                     radius: Theme.radiusPill
                     implicitWidth: modeLbl.implicitWidth + 20
-                    implicitHeight: 36
+                    implicitHeight: 34
                     color: app.examMode ? Theme.warningBg : (app.examFinished ? Theme.successBg : Theme.infoBg)
                     border.color: app.examMode ? Theme.warningBorder : (app.examFinished ? Theme.successBorder : Theme.infoBorder)
                     Label {
@@ -101,64 +116,50 @@ Item {
                     }
                 }
 
-                Button {
-                    text: "←"
-                    enabled: app.currentIndex > 0
-                    implicitWidth: 36; implicitHeight: 36
-                    onClicked: app.prevQuestion()
-                    background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }
-                    contentItem: Label { text: parent.text; color: parent.enabled ? Theme.textPrimary : Theme.textMuted; font.bold: true; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
-                }
-
-                Label {
-                    text: "Q " + (app.currentIndex + 1) + " / " + app.questionCount
-                    color: Theme.textPrimary; font.pixelSize: 13; font.bold: true
-                    verticalAlignment: Text.AlignVCenter
-                    height: 36
-                }
-
-                Button {
-                    text: "→"
-                    enabled: app.currentIndex + 1 < app.questionCount
-                    implicitWidth: 36; implicitHeight: 36
-                    onClicked: app.nextQuestion()
-                    background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }
-                    contentItem: Label { text: parent.text; color: parent.enabled ? Theme.textPrimary : Theme.textMuted; font.bold: true; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                AppButton {
+                    text: "Q " + (app.currentIndex + 1) + " / " + app.questionCount + " ▾"
+                    variant: "secondary"
+                    implicitHeight: 34
+                    onClicked: {
+                        jumpSpin.to = Math.max(1, app.questionCount)
+                        jumpSpin.value = app.currentIndex + 1
+                        jumpPopup.open()
+                    }
                 }
 
                 Rectangle {
-                    radius: 8; implicitHeight: 32; implicitWidth: comboLbl.implicitWidth + 16
-                    color: Theme.cardBg
+                    radius: Theme.radiusPill
+                    implicitHeight: 34
+                    implicitWidth: comboLbl.implicitWidth + 18
+                    color: Theme.cardBgElevated
                     border.color: Theme.cardBorder
                     Label {
                         id: comboLbl
                         anchors.centerIn: parent
-                        text: "Nv." + app.gamification.level + " · " + app.gamification.totalXp + " XP" + (app.sessionStreak >= 2 ? (" · 🔥 " + app.sessionStreak + "x") : "")
+                        text: "Nv." + app.gamification.level + " · " + app.gamification.totalXp + " XP" + (app.sessionStreak >= 2 ? (" · " + app.sessionStreak + "x") : "")
                         color: Theme.accentCyan; font.pixelSize: 12; font.bold: true
                     }
                 }
 
-                Button {
+                AppButton {
                     visible: app.examMode && !app.examFinished
-                    text: "✓ Finalizar Prova (" + app.examAnsweredCount + "/" + app.questionCount + ")"
-                    implicitHeight: 36
+                    text: "Finalizar Prova (" + app.examAnsweredCount + "/" + app.questionCount + ")"
+                    variant: "primary"
+                    implicitHeight: 34
                     onClicked: {
                         scratchpad.flushSave()
-                        var res = app.finalizeExam()
+                        const res = app.finalizeExam()
                         examResultDialog.resultData = res
                         examResultDialog.open()
                     }
-                    background: Rectangle { radius: 8; color: Theme.accentEmerald }
-                    contentItem: Label { text: parent.text; color: "#FFFFFF"; font.pixelSize: 13; font.bold: true; leftPadding: 10; rightPadding: 10; verticalAlignment: Text.AlignVCenter }
                 }
 
-                Button {
+                AppButton {
                     visible: !isCompact
                     text: root.showScratchpadDesktop ? "Ocultar Rascunho" : "Mostrar Rascunho"
-                    implicitHeight: 36
+                    variant: "secondary"
+                    implicitHeight: 34
                     onClicked: root.showScratchpadDesktop = !root.showScratchpadDesktop
-                    background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }
-                    contentItem: Label { text: parent.text; color: Theme.textPrimary; font.pixelSize: 12; font.bold: true; leftPadding: 8; rightPadding: 8; verticalAlignment: Text.AlignVCenter }
                 }
             }
         }
@@ -293,19 +294,20 @@ Item {
                         }
                     }
 
-                    // Statement Card
+                    // Statement Sheet
                     Rectangle {
                         Layout.fillWidth: true
-                        implicitHeight: stmtLbl.implicitHeight + 32
+                        implicitHeight: stmtLbl.implicitHeight + 36
                         radius: Theme.radiusLg
                         color: Theme.cardBg
                         border.color: Theme.cardBorder
                         Label {
                             id: stmtLbl
-                            anchors.fill: parent; anchors.margins: 16
+                            anchors { fill: parent; margins: 18 }
                             text: q.statementHtml || ""
                             textFormat: Text.RichText; wrapMode: Text.WordWrap
-                            color: Theme.textPrimary; font.pixelSize: 15
+                            lineHeight: 1.38
+                            color: Theme.textPrimary; font.pixelSize: 16
                         }
                     }
 
@@ -470,46 +472,8 @@ Item {
                         }
                     }
 
-                    // Action Buttons Row
-                    Flow {
-                        Layout.fillWidth: true
-                        spacing: 10
-
-                        Button {
-                            id: studySubmitBtn
-                            visible: !app.examMode && !root.isAnsweredStudy
-                            enabled: root.selectedAltId > 0
-                            text: "Responder (Modo Estudo)"
-                            implicitHeight: 42
-                            onClicked: {
-                                root.lastResult = app.submitStudyAnswer(root.selectedAltId, root.questionSeconds)
-                                root.questionSeconds = 0
-                            }
-                            background: Rectangle {
-                                radius: 10
-                                border.color: studySubmitBtn.enabled ? "transparent" : Theme.cardBorder
-                                gradient: Gradient {
-                                    orientation: Gradient.Horizontal
-                                    GradientStop { position: 0.0; color: studySubmitBtn.enabled ? Theme.accentIndigo : Theme.cardBgElevated }
-                                    GradientStop { position: 1.0; color: studySubmitBtn.enabled ? Theme.accentViolet : Theme.cardBgElevated }
-                                }
-                            }
-                            contentItem: Label {
-                                text: parent.text
-                                color: studySubmitBtn.enabled ? "#FFFFFF" : Theme.textMuted
-                                font.pixelSize: 14; font.bold: true; leftPadding: 16; rightPadding: 16; verticalAlignment: Text.AlignVCenter
-                            }
-                        }
-
-                        Button {
-                            visible: !app.examMode
-                            text: "🧠 Praticar Digitação (Recall)"
-                            implicitHeight: 42
-                            onClicked: root.openRecallFromSession()
-                            background: Rectangle { radius: 10; color: Theme.cardBgElevated; border.color: Theme.accentViolet }
-                            contentItem: Label { text: parent.text; color: Theme.textPrimary; font.pixelSize: 13; font.bold: true; leftPadding: 12; rightPadding: 12; verticalAlignment: Text.AlignVCenter }
-                        }
-                    }
+                    // Bottom padding spacer inside scroll area
+                    Item { Layout.fillWidth: true; Layout.preferredHeight: 8 }
                 }
             }
 
@@ -522,6 +486,97 @@ Item {
                 Layout.fillHeight: true
                 onSaveRequested: function(qid, sJson, notes) {
                     app.saveScratchpad(qid, sJson, notes)
+                }
+            }
+        }
+
+        // Sticky Bottom Question Navigation & Action Bar (always visible without scrolling!)
+        Rectangle {
+            Layout.fillWidth: true
+            Layout.preferredHeight: 62
+            color: Theme.bgSecondary
+
+            Rectangle {
+                anchors { left: parent.left; right: parent.right; top: parent.top }
+                height: 1
+                color: Theme.cardBorder
+            }
+
+            RowLayout {
+                anchors {
+                    fill: parent
+                    leftMargin: isCompact ? 12 : 20
+                    rightMargin: isCompact ? 12 : 20
+                }
+                spacing: 10
+
+                AppButton {
+                    text: "← Anterior"
+                    variant: "secondary"
+                    enabled: app.currentIndex > 0
+                    Layout.preferredHeight: 40
+                    onClicked: app.prevQuestion()
+                }
+
+                Item { Layout.fillWidth: true }
+
+                AppButton {
+                    visible: !app.examMode && !isCompact
+                    text: "Praticar Recall"
+                    variant: "outline"
+                    Layout.preferredHeight: 40
+                    onClicked: root.openRecallFromSession()
+                }
+
+                // Primary CTA: Submit in Study Mode when unanswered; otherwise Next Question!
+                AppButton {
+                    id: studySubmitBtn
+                    visible: !app.examMode && !root.isAnsweredStudy
+                    enabled: root.selectedAltId > 0
+                    text: "Responder Questão"
+                    variant: "primary"
+                    Layout.preferredHeight: 42
+                    onClicked: {
+                        root.lastResult = app.submitStudyAnswer(root.selectedAltId, root.questionSeconds)
+                        root.questionSeconds = 0
+                    }
+                }
+
+                AppButton {
+                    visible: app.examMode || root.isAnsweredStudy
+                    enabled: app.currentIndex + 1 < app.questionCount
+                    text: (app.currentIndex + 1 < app.questionCount) ? "Próxima Questão →" : "Última Questão"
+                    variant: "primary"
+                    Layout.preferredHeight: 42
+                    onClicked: app.nextQuestion()
+                }
+            }
+        }
+    }
+
+    Popup {
+        id: jumpPopup
+        modal: true
+        anchors.centerIn: Overlay.overlay
+        width: Math.min(300, root.width - 32)
+        padding: 16
+        background: Rectangle { radius: Theme.radiusMd; color: Theme.cardBg; border.color: Theme.cardBorder; border.width: 1 }
+        contentItem: ColumnLayout {
+            spacing: 12
+            Label { text: "Ir para questão"; color: Theme.textPrimary; font.pixelSize: 15; font.bold: true }
+            SpinBox { id: jumpSpin; from: 1; to: Math.max(1, app.questionCount); editable: true; Layout.fillWidth: true }
+            RowLayout {
+                Layout.fillWidth: true
+                spacing: 8
+                AppButton { text: "Cancelar"; variant: "secondary"; Layout.fillWidth: true; onClicked: jumpPopup.close() }
+                AppButton {
+                    text: "Ir"
+                    variant: "primary"
+                    Layout.fillWidth: true
+                    onClicked: {
+                        app.goToQuestion(jumpSpin.value - 1)
+                        jumpPopup.close()
+                    }
                 }
             }
         }

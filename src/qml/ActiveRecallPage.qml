@@ -1,5 +1,5 @@
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls.Basic
 import QtQuick.Layouts
 
 Item {
@@ -57,30 +57,25 @@ Item {
         // Header
         Rectangle {
             Layout.fillWidth: true
-            implicitHeight: root.width < 820 ? 96 : 62
+            implicitHeight: recallTopFlow.implicitHeight + 20
             color: Theme.bgSecondary
             Rectangle { anchors.bottom: parent.bottom; width: parent.width; height: 1; color: Theme.cardBorder }
 
             Flow {
-                anchors.fill: parent; anchors.margins: 10; spacing: 10
-
-                Button {
-                    text: "← Voltar"
-                    implicitHeight: 36
-                    onClicked: root.backRequested()
-                    background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }
-                    contentItem: Label { text: parent.text; color: Theme.textPrimary; font.bold: true; leftPadding: 8; rightPadding: 8; verticalAlignment: Text.AlignVCenter }
-                }
+                id: recallTopFlow
+                anchors { left: parent.left; right: parent.right; verticalCenter: parent.verticalCenter; margins: 10 }
+                spacing: 10
 
                 Label {
-                    text: "🧠 Recordação Ativa"
-                    color: Theme.accentCyan; font.pixelSize: 16; font.bold: true
-                    height: 36; verticalAlignment: Text.AlignVCenter
+                    text: "Recordação Ativa"
+                    color: Theme.textPrimary; font.pixelSize: 16; font.bold: true
+                    height: 38; verticalAlignment: Text.AlignVCenter
                 }
 
-                ComboBox {
+                AppComboBox {
                     id: sourceCombo
                     implicitWidth: 265
+                    implicitHeight: 38
                     model: [
                         "Pergunta + Resposta Correta",
                         "Explicação Detalhada",
@@ -93,30 +88,28 @@ Item {
                 }
 
                 Rectangle {
-                    radius: Theme.radiusPill; implicitWidth: lvLbl.implicitWidth + 18; implicitHeight: 32
+                    radius: Theme.radiusPill; implicitWidth: lvLbl.implicitWidth + 18; implicitHeight: 34
                     color: Theme.infoBg; border.color: Theme.infoBorder
-                    Label { id: lvLbl; anchors.centerIn: parent; text: root.levelTitle(root.level); color: Theme.textPrimary; font.pixelSize: 12; font.bold: true }
+                    Label { id: lvLbl; anchors.centerIn: parent; text: root.levelTitle(root.level); color: Theme.infoText; font.pixelSize: 12; font.bold: true }
                 }
 
-                Button {
+                AppButton {
                     text: "←"
+                    variant: "secondary"
                     enabled: root.currentIndex > 0
-                    implicitWidth: 36; implicitHeight: 36
+                    implicitWidth: 38; implicitHeight: 38
                     onClicked: { root.currentIndex--; root.level = 1; root.evalResult = null; typingEdit.text = "" }
-                    background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }
-                    contentItem: Label { text: parent.text; color: parent.enabled ? Theme.textPrimary : Theme.textMuted; font.bold: true; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                 }
                 Label {
-                    text: (root.currentIndex + 1) + "/" + root.questions.length
-                    color: Theme.textPrimary; font.bold: true; height: 36; verticalAlignment: Text.AlignVCenter
+                    text: (root.currentIndex + 1) + " / " + root.questions.length
+                    color: Theme.textPrimary; font.bold: true; height: 38; verticalAlignment: Text.AlignVCenter
                 }
-                Button {
+                AppButton {
                     text: "→"
+                    variant: "secondary"
                     enabled: root.currentIndex + 1 < root.questions.length
-                    implicitWidth: 36; implicitHeight: 36
+                    implicitWidth: 38; implicitHeight: 38
                     onClicked: { root.currentIndex++; root.level = 1; root.evalResult = null; typingEdit.text = "" }
-                    background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }
-                    contentItem: Label { text: parent.text; color: parent.enabled ? Theme.textPrimary : Theme.textMuted; font.bold: true; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                 }
             }
         }
@@ -168,7 +161,7 @@ Item {
                                 Label { text: "Texto-Guia (simplifica a cada nível)"; color: Theme.textSecondary; font.pixelSize: 13; font.bold: true }
                                 Item { Layout.fillWidth: true }
                                 Button {
-                                    text: root.peekMode ? "Ocultar Completo" : "👁 Espiar Completo"
+                                    text: root.peekMode ? "Ocultar Completo" : "Espiar Completo"
                                     implicitHeight: 30
                                     onClicked: root.peekMode = !root.peekMode
                                     background: Rectangle { radius: 8; color: Theme.cardBgElevated; border.color: Theme.cardBorder }

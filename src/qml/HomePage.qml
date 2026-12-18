@@ -1,11 +1,9 @@
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls.Basic
 import QtQuick.Layouts
 
 Item {
     id: root
-    property string discFilter: ""
-    property string orgaoFilter: ""
 
     signal openStudy(string pkgCode, string discipline)
     signal openOrgao(string pkgCode, string orgao, bool examMode)
@@ -13,6 +11,9 @@ Item {
     signal openRecall()
     signal openPerformance()
     signal openPackages()
+
+    property string discFilter: ""
+    property string orgaoFilter: ""
 
     readonly property bool isCompact: width < 860
 
@@ -23,530 +24,209 @@ Item {
 
         ColumnLayout {
             width: parent.width
-            spacing: 22
+            spacing: 0
 
-            // Clean Editorial Top Navigation Bar
-            Rectangle {
+            ColumnLayout {
                 Layout.fillWidth: true
-                implicitHeight: topFlow.implicitHeight + 24
-                color: Theme.bgSecondary
-                Rectangle { anchors.bottom: parent.bottom; width: parent.width; height: 1; color: Theme.cardBorder }
+                Layout.maximumWidth: 1320
+                Layout.alignment: Qt.AlignHCenter
+                Layout.leftMargin: root.isCompact ? 16 : 32
+                Layout.rightMargin: root.isCompact ? 16 : 32
+                Layout.topMargin: root.isCompact ? 18 : 28
+                Layout.bottomMargin: 32
+                spacing: 22
 
-                Flow {
-                    id: topFlow
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    anchors.verticalCenter: parent.verticalCenter
-                    anchors.leftMargin: isCompact ? 16 : 28
-                    anchors.rightMargin: isCompact ? 16 : 28
-                    spacing: 12
+                // Open Editorial Workspace Header (no generic hero card wrapper)
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    spacing: 16
 
-                    // Brand Mark (pure vector QML)
                     RowLayout {
-                        height: 40
-                        spacing: 10
-                        Rectangle {
-                            width: 34; height: 34; radius: 9
-                            gradient: Gradient {
-                                GradientStop { position: 0.0; color: Theme.accentIndigo }
-                                GradientStop { position: 1.0; color: Theme.accentCyan }
+                        Layout.fillWidth: true
+                        spacing: 16
+
+                        ColumnLayout {
+                            Layout.fillWidth: true
+                            spacing: 4
+                            Label {
+                                text: "Caderno de Estudos"
+                                color: Theme.textPrimary
+                                font.pixelSize: root.isCompact ? 22 : 26
+                                font.weight: Font.Bold
+                                font.letterSpacing: -0.4
                             }
-                            Rectangle {
-                                anchors.centerIn: parent
-                                width: 12; height: 12; radius: 3
-                                rotation: 45
-                                color: "#FFFFFF"
+                            Label {
+                                text: "Escolha uma matéria, uma prova anterior ou retome de onde parou"
+                                color: Theme.textSecondary
+                                font.pixelSize: 13
+                                wrapMode: Text.WordWrap
+                                Layout.fillWidth: true
                             }
                         }
-                        Column {
-                            spacing: 1
-                            Label {
-                                text: "Concuser"
-                                color: Theme.textPrimary
-                                font.pixelSize: 16
-                                font.weight: Font.Bold
+
+                        AppComboBox {
+                            id: pkgCombo
+                            visible: !root.isCompact
+                            Layout.preferredWidth: 300
+                            Layout.preferredHeight: 38
+                            model: {
+                                const arr = [{ code: "", label: "Pacote: Todos" }]
+                                const pkgs = app.packages
+                                for (let i = 0; i < pkgs.length; i++) {
+                                    arr.push({ code: pkgs[i].code, label: pkgs[i].name + " (" + pkgs[i].questionCount + ")" })
+                                }
+                                return arr
                             }
-                            Label {
-                                text: "Plataforma de Questões"
-                                color: Theme.textMuted
-                                font.pixelSize: 11
+                            textRole: "label"
+                            valueRole: "code"
+                            Component.onCompleted: {
+                                const cur = app.homePackageFilter()
+                                for (let i = 0; i < model.length; i++) {
+                                    if (model[i].code === cur) { currentIndex = i; break }
+                                }
                             }
+                            onActivated: app.setHomePackageFilter(currentValue)
                         }
                     }
 
-                    ComboBox {
-                        id: pkgCombo
-                        height: 38
-                        implicitHeight: 38
-                        implicitWidth: isCompact ? Math.min(280, root.width - 32) : 290
-                        model: {
-                            var arr = [{ code: "", label: "Pacote: Todos" }]
-                            var pkgs = app.packages
-                            for (var i = 0; i < pkgs.length; i++) {
-                                arr.push({ code: pkgs[i].code, label: pkgs[i].name + " (" + pkgs[i].questionCount + ")" })
-                            }
-                            return arr
-                        }
+                    AppComboBox {
+                        visible: root.isCompact
+                        Layout.fillWidth: true
+                        Layout.preferredHeight: 38
+                        model: pkgCombo.model
                         textRole: "label"
                         valueRole: "code"
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: Theme.cardBgElevated
-                            border.color: Theme.cardBorder
-                            border.width: 1
-                        }
-                        contentItem: Label {
-                            leftPadding: 12
-                            rightPadding: 28
-                            text: pkgCombo.displayText
-                            color: Theme.textPrimary
-                            font.pixelSize: 13
-                            font.weight: Font.Medium
-                            verticalAlignment: Text.AlignVCenter
-                            elide: Text.ElideRight
-                        }
-                        Component.onCompleted: {
-                            var cur = app.homePackageFilter()
-                            for (var i = 0; i < model.length; i++) {
-                                if (model[i].code === cur) { currentIndex = i; break }
-                            }
-                        }
+                        currentIndex: pkgCombo.currentIndex
                         onActivated: app.setHomePackageFilter(currentValue)
                     }
 
-                    Button {
-                        text: "Desempenho"
-                        height: 38
-                        implicitHeight: 38
-                        onClicked: root.openPerformance()
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: parent.hovered ? Theme.cardBgElevated : Theme.cardBg
-                            border.color: Theme.cardBorder
-                            border.width: 1
-                        }
-                        contentItem: Label {
-                            text: parent.text
-                            color: Theme.textPrimary
-                            font.pixelSize: 13
-                            font.weight: Font.DemiBold
-                            leftPadding: 14; rightPadding: 14
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                        }
-                    }
+                    // Primary Study Actions + Compact Inline Progress
+                    Flow {
+                        Layout.fillWidth: true
+                        spacing: 10
 
-                    Button {
-                        text: "Pacotes"
-                        height: 38
-                        implicitHeight: 38
-                        onClicked: root.openPackages()
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: parent.hovered ? Theme.cardBgElevated : Theme.cardBg
-                            border.color: Theme.cardBorder
-                            border.width: 1
+                        AppButton {
+                            text: "Continuar Estudo Livre"
+                            variant: "primary"
+                            implicitHeight: 40
+                            onClicked: root.openStudy(app.homePackageFilter(), "")
                         }
-                        contentItem: Label {
-                            text: parent.text
-                            color: Theme.textPrimary
-                            font.pixelSize: 13
-                            font.weight: Font.DemiBold
-                            leftPadding: 14; rightPadding: 14
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                        }
-                    }
 
-                    Button {
-                        text: Theme.dark ? "Tema Claro" : "Tema Escuro"
-                        height: 38
-                        implicitHeight: 38
-                        onClicked: app.darkMode = !app.darkMode
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: parent.hovered ? Theme.cardBgElevated : Theme.cardBg
-                            border.color: Theme.cardBorder
-                            border.width: 1
+                        AppButton {
+                            text: "Treinar Erradas (" + app.stats.wrongPending + ")"
+                            variant: "danger"
+                            enabled: app.stats.wrongPending > 0
+                            implicitHeight: 40
+                            onClicked: if (app.startWrongDrill()) root.openStudy("", "__ACTIVE__")
                         }
-                        contentItem: Label {
-                            text: parent.text
-                            color: Theme.textSecondary
-                            font.pixelSize: 13
-                            font.weight: Font.Medium
-                            leftPadding: 14; rightPadding: 14
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
+
+                        AppButton {
+                            text: "Favoritas (" + app.stats.bookmarkedCount + ")"
+                            variant: "secondary"
+                            enabled: app.stats.bookmarkedCount > 0
+                            implicitHeight: 40
+                            onClicked: if (app.startBookmarksDrill()) root.openStudy("", "__ACTIVE__")
                         }
                     }
                 }
-            }
 
-            // Main Content Container (centered max-width on wide screens)
-            ColumnLayout {
-                Layout.fillWidth: true
-                Layout.maximumWidth: 1360
-                Layout.alignment: Qt.AlignHCenter
-                Layout.leftMargin: isCompact ? 16 : 28
-                Layout.rightMargin: isCompact ? 16 : 28
-                Layout.bottomMargin: 28
-                spacing: 20
-
-                // Glax Editorial Hero Summary Card (pure typography & vector progress, zero raster images)
+                // Single Unified Metrics & Progress Strip (replaces 5 separate KPI boxes + hero box)
                 Rectangle {
                     Layout.fillWidth: true
-                    implicitHeight: heroCol.implicitHeight + 36
+                    implicitHeight: metricsGrid.implicitHeight + 28
                     radius: Theme.radiusLg
                     color: Theme.cardBg
                     border.color: Theme.cardBorder
                     border.width: 1
 
-                    // Left subtle accent stripe
-                    Rectangle {
-                        width: 4
-                        height: parent.height - 24
-                        anchors.left: parent.left
-                        anchors.leftMargin: 0
-                        anchors.verticalCenter: parent.verticalCenter
-                        radius: 2
-                        gradient: Gradient {
-                            GradientStop { position: 0.0; color: Theme.accentIndigo }
-                            GradientStop { position: 1.0; color: Theme.accentCyan }
-                        }
-                    }
+                    GridLayout {
+                        id: metricsGrid
+                        anchors { fill: parent; margins: 16 }
+                        columns: root.isCompact ? 2 : 5
+                        columnSpacing: 20
+                        rowSpacing: 14
 
-                    ColumnLayout {
-                        id: heroCol
-                        anchors.fill: parent
-                        anchors.margins: isCompact ? 16 : 22
-                        spacing: 14
-
-                        RowLayout {
+                        // Col 1: Questões
+                        ColumnLayout {
                             Layout.fillWidth: true
-                            spacing: 10
+                            spacing: 2
+                            Label { text: "Banco ativo"; color: Theme.textSecondary; font.pixelSize: 12 }
+                            Label { text: String(app.stats.totalQuestions) + " questões"; color: Theme.textPrimary; font.pixelSize: 18; font.weight: Font.Bold }
+                        }
 
-                            Rectangle {
-                                radius: Theme.radiusPill
-                                implicitWidth: lvlLbl.implicitWidth + 22
-                                implicitHeight: 28
-                                color: Theme.infoBg
-                                border.color: Theme.infoBorder
-                                Label {
-                                    id: lvlLbl
-                                    anchors.centerIn: parent
-                                    text: "Nível " + app.gamification.level + " · " + app.gamification.levelTitle
-                                    color: Theme.infoText
-                                    font.pixelSize: 12
-                                    font.weight: Font.Bold
-                                }
+                        // Col 2: Resolvidas
+                        ColumnLayout {
+                            Layout.fillWidth: true
+                            spacing: 2
+                            Label { text: "Resolvidas"; color: Theme.textSecondary; font.pixelSize: 12 }
+                            Label { text: app.stats.answeredDistinct + " / " + app.stats.totalQuestions; color: Theme.textPrimary; font.pixelSize: 18; font.weight: Font.Bold }
+                        }
+
+                        // Col 3: Aproveitamento
+                        ColumnLayout {
+                            Layout.fillWidth: true
+                            spacing: 2
+                            Label { text: "Aproveitamento"; color: Theme.textSecondary; font.pixelSize: 12 }
+                            Label {
+                                text: app.stats.totalAttempts > 0 ? (app.stats.accuracy.toFixed(1) + "%") : "0%"
+                                color: app.stats.accuracy >= 70 ? Theme.accentEmerald : Theme.textPrimary
+                                font.pixelSize: 18
+                                font.weight: Font.Bold
                             }
-
-                            Rectangle {
-                                radius: Theme.radiusPill
-                                implicitWidth: streakLbl.implicitWidth + 20
-                                implicitHeight: 28
-                                color: Theme.warningBg
-                                border.color: Theme.warningBorder
-                                Label {
-                                    id: streakLbl
-                                    anchors.centerIn: parent
-                                    text: app.gamification.streakDays > 0
-                                          ? ("Sequência: " + app.gamification.streakDays + " dias")
-                                          : "Sequência: Comece hoje"
-                                    color: Theme.warningText
-                                    font.pixelSize: 12
-                                    font.weight: Font.DemiBold
-                                }
-                            }
-
-                            Item { Layout.fillWidth: true }
                         }
 
-                        Label {
-                            text: "Estude com diagnóstico por alternativa e recordação ativa"
-                            color: Theme.textPrimary
-                            font.pixelSize: isCompact ? 19 : 24
-                            font.weight: Font.Bold
-                            wrapMode: Text.WordWrap
+                        // Col 4: Meta Diária with thin bar
+                        ColumnLayout {
                             Layout.fillWidth: true
-                        }
-
-                        // Progress Bars Grid (XP + Daily Goal)
-                        GridLayout {
-                            Layout.fillWidth: true
-                            columns: isCompact ? 1 : 2
-                            columnSpacing: 24
-                            rowSpacing: 10
-
-                            ColumnLayout {
+                            spacing: 5
+                            RowLayout {
                                 Layout.fillWidth: true
-                                spacing: 6
-                                RowLayout {
-                                    Layout.fillWidth: true
-                                    Label { text: "Experiência"; color: Theme.textSecondary; font.pixelSize: 12; font.weight: Font.DemiBold }
-                                    Item { Layout.fillWidth: true }
-                                    Label {
-                                        text: app.gamification.totalXp + " XP (" + app.gamification.currentLevelXp + "/" + app.gamification.nextLevelXp + ")"
-                                        color: Theme.accentIndigo
-                                        font.pixelSize: 12
-                                        font.weight: Font.Bold
-                                    }
-                                }
-                                Rectangle {
-                                    Layout.fillWidth: true; height: 8; radius: 4; color: Theme.cardBgElevated
-                                    Rectangle {
-                                        width: parent.width * Math.min(1.0, app.gamification.levelProgress / 100.0)
-                                        height: parent.height; radius: 4
-                                        gradient: Gradient {
-                                            orientation: Gradient.Horizontal
-                                            GradientStop { position: 0.0; color: Theme.accentIndigo }
-                                            GradientStop { position: 1.0; color: Theme.accentCyan }
-                                        }
-                                    }
-                                }
+                                Label { text: "Meta diária"; color: Theme.textSecondary; font.pixelSize: 12 }
+                                Item { Layout.fillWidth: true }
+                                Label { text: app.gamification.todayAnswered + "/" + app.gamification.dailyGoal; color: Theme.accentEmerald; font.pixelSize: 12; font.weight: Font.DemiBold }
                             }
-
-                            ColumnLayout {
-                                Layout.fillWidth: true
-                                spacing: 6
-                                RowLayout {
-                                    Layout.fillWidth: true
-                                    Label { text: "Meta Diária"; color: Theme.textSecondary; font.pixelSize: 12; font.weight: Font.DemiBold }
-                                    Item { Layout.fillWidth: true }
-                                    Label {
-                                        text: app.gamification.todayAnswered + " / " + app.gamification.dailyGoal + " questões"
-                                        color: Theme.accentEmerald
-                                        font.pixelSize: 12
-                                        font.weight: Font.Bold
-                                    }
-                                }
+                            Rectangle {
+                                Layout.fillWidth: true; Layout.preferredHeight: 5; radius: 3; color: Theme.cardBgElevated
                                 Rectangle {
-                                    Layout.fillWidth: true; height: 8; radius: 4; color: Theme.cardBgElevated
-                                    Rectangle {
-                                        width: parent.width * Math.min(1.0, app.gamification.dailyProgress / 100.0)
-                                        height: parent.height; radius: 4; color: Theme.accentEmerald
-                                    }
+                                    width: parent.width * Math.min(1.0, app.gamification.dailyProgress / 100.0)
+                                    height: parent.height; radius: 3; color: Theme.accentEmerald
                                 }
                             }
                         }
 
-                        // Badges Strip
-                        Flow {
+                        // Col 5: Nível & Sequência with thin bar
+                        ColumnLayout {
                             Layout.fillWidth: true
-                            spacing: 8
-                            Repeater {
-                                model: app.gamification.badges
+                            Layout.columnSpan: root.isCompact ? 2 : 1
+                            spacing: 5
+                            RowLayout {
+                                Layout.fillWidth: true
+                                Label { text: "Nível " + app.gamification.level + " (" + app.gamification.streakDays + "d)"; color: Theme.textSecondary; font.pixelSize: 12 }
+                                Item { Layout.fillWidth: true }
+                                Label { text: app.gamification.totalXp + " XP"; color: Theme.accentIndigo; font.pixelSize: 12; font.weight: Font.DemiBold }
+                            }
+                            Rectangle {
+                                Layout.fillWidth: true; Layout.preferredHeight: 5; radius: 3; color: Theme.cardBgElevated
                                 Rectangle {
-                                    radius: Theme.radiusPill
-                                    implicitWidth: bRow.implicitWidth + 18
-                                    implicitHeight: 26
-                                    color: modelData.unlocked ? Theme.infoBg : Theme.cardBgElevated
-                                    border.color: modelData.unlocked ? Theme.infoBorder : Theme.cardBorder
-                                    RowLayout {
-                                        id: bRow
-                                        anchors.centerIn: parent
-                                        spacing: 6
-                                        Rectangle {
-                                            width: 7; height: 7; radius: 4
-                                            color: modelData.unlocked ? Theme.accentIndigo : Theme.textMuted
-                                        }
-                                        Label {
-                                            text: modelData.title
-                                            color: modelData.unlocked ? Theme.infoText : Theme.textMuted
-                                            font.pixelSize: 11
-                                            font.weight: modelData.unlocked ? Font.DemiBold : Font.Normal
-                                        }
-                                    }
-                                    ToolTip.visible: ma.containsMouse
-                                    ToolTip.text: modelData.description
-                                    MouseArea { id: ma; anchors.fill: parent; hoverEnabled: true }
+                                    width: parent.width * Math.min(1.0, app.gamification.levelProgress / 100.0)
+                                    height: parent.height; radius: 3; color: Theme.accentIndigo
                                 }
                             }
                         }
                     }
                 }
 
-                // KPI Cards Strip
+                // Dual Editorial Sheets: Por Matéria & Por Prova / Órgão (clean hairline rows, no nested boxes)
                 GridLayout {
                     Layout.fillWidth: true
-                    columns: isCompact ? 2 : 5
-                    columnSpacing: 12
-                    rowSpacing: 12
+                    columns: root.isCompact ? 1 : 2
+                    columnSpacing: 18
+                    rowSpacing: 18
 
-                    Repeater {
-                        model: [
-                            { title: "Banco Ativo", val: String(app.stats.totalQuestions), acc: Theme.accentIndigo },
-                            { title: "Resolvidas", val: app.stats.answeredDistinct + " / " + app.stats.totalQuestions, acc: Theme.accentCyan },
-                            { title: "Aproveitamento", val: app.stats.totalAttempts > 0 ? (app.stats.accuracy.toFixed(1) + "%") : "—", acc: Theme.accentEmerald },
-                            { title: "Erradas Pendentes", val: String(app.stats.wrongPending), acc: Theme.accentCoral },
-                            { title: "Favoritas", val: String(app.stats.bookmarkedCount), acc: Theme.accentAmber }
-                        ]
-                        Rectangle {
-                            Layout.fillWidth: true
-                            implicitHeight: 78
-                            radius: Theme.radiusMd
-                            color: Theme.cardBg
-                            border.color: Theme.cardBorder
-                            border.width: 1
-
-                            ColumnLayout {
-                                anchors.fill: parent
-                                anchors.margins: 14
-                                spacing: 4
-                                RowLayout {
-                                    spacing: 6
-                                    Rectangle { width: 8; height: 8; radius: 4; color: modelData.acc }
-                                    Label {
-                                        text: modelData.title
-                                        color: Theme.textSecondary
-                                        font.pixelSize: 12
-                                        font.weight: Font.Medium
-                                        elide: Text.ElideRight
-                                        Layout.fillWidth: true
-                                    }
-                                }
-                                Label {
-                                    text: modelData.val
-                                    color: Theme.textPrimary
-                                    font.pixelSize: 20
-                                    font.weight: Font.Bold
-                                }
-                            }
-                        }
-                    }
-                }
-
-                // Primary Actions Row
-                Flow {
-                    Layout.fillWidth: true
-                    spacing: 10
-
-                    Button {
-                        text: "Estudo Livre"
-                        height: 42
-                        implicitHeight: 42
-                        onClicked: root.openStudy(app.homePackageFilter(), "")
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            gradient: Gradient {
-                                orientation: Gradient.Horizontal
-                                GradientStop { position: 0.0; color: Theme.accentIndigo }
-                                GradientStop { position: 1.0; color: Theme.accentViolet }
-                            }
-                        }
-                        contentItem: Label {
-                            text: parent.text
-                            color: "#FFFFFF"
-                            font.pixelSize: 13
-                            font.weight: Font.Bold
-                            leftPadding: 18; rightPadding: 18
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                        }
-                    }
-
-                    Button {
-                        text: "Novo Simulado (Prova / Edital)"
-                        height: 42
-                        implicitHeight: 42
-                        onClicked: root.openSimulado()
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: parent.hovered ? Theme.infoBg : Theme.cardBg
-                            border.color: Theme.accentIndigo
-                            border.width: 1.5
-                        }
-                        contentItem: Label {
-                            text: parent.text
-                            color: Theme.accentIndigo
-                            font.pixelSize: 13
-                            font.weight: Font.DemiBold
-                            leftPadding: 16; rightPadding: 16
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                        }
-                    }
-
-                    Button {
-                        text: "Recordação Ativa (Digitação)"
-                        height: 42
-                        implicitHeight: 42
-                        onClicked: root.openRecall()
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: parent.hovered ? Theme.cardBgElevated : Theme.cardBg
-                            border.color: Theme.accentViolet
-                            border.width: 1.5
-                        }
-                        contentItem: Label {
-                            text: parent.text
-                            color: Theme.accentViolet
-                            font.pixelSize: 13
-                            font.weight: Font.DemiBold
-                            leftPadding: 16; rightPadding: 16
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                        }
-                    }
-
-                    Button {
-                        text: "Treinar Erradas (" + app.stats.wrongPending + ")"
-                        enabled: app.stats.wrongPending > 0
-                        height: 42
-                        implicitHeight: 42
-                        onClicked: if (app.startWrongDrill()) root.openStudy("", "__ACTIVE__")
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: parent.enabled ? Theme.errorBg : Theme.cardBg
-                            border.color: parent.enabled ? Theme.errorBorder : Theme.cardBorder
-                            border.width: 1
-                        }
-                        contentItem: Label {
-                            text: parent.text
-                            color: parent.enabled ? Theme.errorText : Theme.textMuted
-                            font.pixelSize: 13
-                            font.weight: Font.DemiBold
-                            leftPadding: 16; rightPadding: 16
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                        }
-                    }
-
-                    Button {
-                        text: "Favoritas (" + app.stats.bookmarkedCount + ")"
-                        enabled: app.stats.bookmarkedCount > 0
-                        height: 42
-                        implicitHeight: 42
-                        onClicked: if (app.startBookmarksDrill()) root.openStudy("", "__ACTIVE__")
-                        background: Rectangle {
-                            radius: Theme.radiusSm
-                            color: parent.enabled ? Theme.warningBg : Theme.cardBg
-                            border.color: parent.enabled ? Theme.warningBorder : Theme.cardBorder
-                            border.width: 1
-                        }
-                        contentItem: Label {
-                            text: parent.text
-                            color: parent.enabled ? Theme.warningText : Theme.textMuted
-                            font.pixelSize: 13
-                            font.weight: Font.DemiBold
-                            leftPadding: 16; rightPadding: 16
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                        }
-                    }
-                }
-
-                // Dual Browser: Matérias & Provas/Órgãos
-                GridLayout {
-                    Layout.fillWidth: true
-                    columns: isCompact ? 1 : 2
-                    columnSpacing: 16
-                    rowSpacing: 16
-
-                    // Left Card: Matérias
+                    // Left Sheet: Matérias
                     Rectangle {
                         Layout.fillWidth: true
-                        implicitHeight: 440
+                        implicitHeight: 466
                         radius: Theme.radiusLg
                         color: Theme.cardBg
                         border.color: Theme.cardBorder
@@ -554,27 +234,28 @@ Item {
 
                         ColumnLayout {
                             anchors.fill: parent
-                            anchors.margins: 18
-                            spacing: 12
+                            spacing: 0
 
                             RowLayout {
                                 Layout.fillWidth: true
+                                Layout.margins: 18
+                                Layout.bottomMargin: 12
                                 spacing: 10
                                 Label {
-                                    text: "Estudar por Matéria"
+                                    text: "Por Matéria"
                                     color: Theme.textPrimary
-                                    font.pixelSize: 16
+                                    font.pixelSize: 15
                                     font.weight: Font.Bold
                                     Layout.fillWidth: true
                                     elide: Text.ElideRight
                                 }
                                 TextField {
-                                    placeholderText: "Filtrar matéria..."
+                                    placeholderText: "Filtrar..."
                                     placeholderTextColor: Theme.textMuted
                                     color: Theme.textPrimary
                                     font.pixelSize: 13
-                                    implicitWidth: 180
-                                    implicitHeight: 36
+                                    Layout.preferredWidth: 160
+                                    Layout.preferredHeight: 34
                                     leftPadding: 10; rightPadding: 10
                                     background: Rectangle {
                                         radius: Theme.radiusSm
@@ -586,27 +267,27 @@ Item {
                                 }
                             }
 
+                            Rectangle { Layout.fillWidth: true; Layout.preferredHeight: 1; color: Theme.cardBorder }
+
                             ListView {
                                 Layout.fillWidth: true
                                 Layout.fillHeight: true
                                 clip: true
-                                spacing: 8
                                 model: app.disciplines
+                                ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
+
                                 delegate: Rectangle {
+                                    required property int index
+                                    required property var modelData
                                     readonly property bool visibleMatch: root.discFilter === "" || modelData.name.toLowerCase().indexOf(root.discFilter) >= 0
                                     visible: visibleMatch
                                     width: ListView.view.width
-                                    height: visibleMatch ? 56 : 0
-                                    radius: Theme.radiusSm
-                                    color: discMa.containsMouse ? Theme.cardBgElevated : Theme.bgPrimary
-                                    border.color: discMa.containsMouse ? Theme.accentIndigo : Theme.cardBorder
-                                    border.width: 1
+                                    height: visibleMatch ? 58 : 0
+                                    color: discMa.containsMouse ? Theme.bgPrimary : Theme.cardBg
 
                                     RowLayout {
-                                        anchors.fill: parent
-                                        anchors.leftMargin: 14
-                                        anchors.rightMargin: 12
-                                        spacing: 10
+                                        anchors { fill: parent; leftMargin: 18; rightMargin: 18 }
+                                        spacing: 12
 
                                         ColumnLayout {
                                             Layout.fillWidth: true
@@ -620,39 +301,36 @@ Item {
                                                 Layout.fillWidth: true
                                             }
                                             Label {
-                                                text: modelData.count + " questões" + (modelData.hasAccuracy ? (" · " + modelData.accuracy.toFixed(0) + "% acerto") : "")
+                                                text: modelData.count + " questões" + (modelData.hasAccuracy ? ("  ·  " + modelData.accuracy.toFixed(0) + "% acerto") : "")
                                                 color: modelData.hasAccuracy ? (modelData.accuracy >= 70 ? Theme.accentEmerald : Theme.accentAmber) : Theme.textSecondary
                                                 font.pixelSize: 12
                                             }
                                         }
 
-                                        Button {
+                                        AppButton {
                                             text: "Estudar"
-                                            height: 32
-                                            implicitHeight: 32
+                                            variant: discMa.containsMouse ? "primary" : "secondary"
+                                            Layout.preferredHeight: 32
                                             onClicked: root.openStudy(app.homePackageFilter(), modelData.name)
-                                            background: Rectangle { radius: Theme.radiusSm; color: Theme.accentIndigo }
-                                            contentItem: Label {
-                                                text: parent.text
-                                                color: "#FFFFFF"
-                                                font.pixelSize: 12
-                                                font.weight: Font.DemiBold
-                                                leftPadding: 12; rightPadding: 12
-                                                horizontalAlignment: Text.AlignHCenter
-                                                verticalAlignment: Text.AlignVCenter
-                                            }
                                         }
                                     }
+
+                                    Rectangle {
+                                        anchors { left: parent.left; right: parent.right; bottom: parent.bottom; leftMargin: 18; rightMargin: 18 }
+                                        height: 1
+                                        color: Theme.hairline
+                                    }
+
                                     MouseArea { id: discMa; anchors.fill: parent; hoverEnabled: true; acceptedButtons: Qt.NoButton }
                                 }
                             }
                         }
                     }
 
-                    // Right Card: Provas / Órgãos
+                    // Right Sheet: Provas / Órgãos
                     Rectangle {
                         Layout.fillWidth: true
-                        implicitHeight: 440
+                        implicitHeight: 466
                         radius: Theme.radiusLg
                         color: Theme.cardBg
                         border.color: Theme.cardBorder
@@ -660,27 +338,28 @@ Item {
 
                         ColumnLayout {
                             anchors.fill: parent
-                            anchors.margins: 18
-                            spacing: 12
+                            spacing: 0
 
                             RowLayout {
                                 Layout.fillWidth: true
+                                Layout.margins: 18
+                                Layout.bottomMargin: 12
                                 spacing: 10
                                 Label {
-                                    text: "Estudar por Prova / Órgão"
+                                    text: "Por Prova / Órgão"
                                     color: Theme.textPrimary
-                                    font.pixelSize: 16
+                                    font.pixelSize: 15
                                     font.weight: Font.Bold
                                     Layout.fillWidth: true
                                     elide: Text.ElideRight
                                 }
                                 TextField {
-                                    placeholderText: "Filtrar órgão..."
+                                    placeholderText: "Filtrar..."
                                     placeholderTextColor: Theme.textMuted
                                     color: Theme.textPrimary
                                     font.pixelSize: 13
-                                    implicitWidth: 180
-                                    implicitHeight: 36
+                                    Layout.preferredWidth: 160
+                                    Layout.preferredHeight: 34
                                     leftPadding: 10; rightPadding: 10
                                     background: Rectangle {
                                         radius: Theme.radiusSm
@@ -692,26 +371,26 @@ Item {
                                 }
                             }
 
+                            Rectangle { Layout.fillWidth: true; Layout.preferredHeight: 1; color: Theme.cardBorder }
+
                             ListView {
                                 Layout.fillWidth: true
                                 Layout.fillHeight: true
                                 clip: true
-                                spacing: 8
                                 model: app.orgaos
+                                ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
+
                                 delegate: Rectangle {
+                                    required property int index
+                                    required property var modelData
                                     readonly property bool visibleMatch: root.orgaoFilter === "" || modelData.name.toLowerCase().indexOf(root.orgaoFilter) >= 0
                                     visible: visibleMatch
                                     width: ListView.view.width
-                                    height: visibleMatch ? 56 : 0
-                                    radius: Theme.radiusSm
-                                    color: orgMa.containsMouse ? Theme.cardBgElevated : Theme.bgPrimary
-                                    border.color: orgMa.containsMouse ? Theme.accentCyan : Theme.cardBorder
-                                    border.width: 1
+                                    height: visibleMatch ? 58 : 0
+                                    color: orgMa.containsMouse ? Theme.bgPrimary : Theme.cardBg
 
                                     RowLayout {
-                                        anchors.fill: parent
-                                        anchors.leftMargin: 14
-                                        anchors.rightMargin: 12
+                                        anchors { fill: parent; leftMargin: 18; rightMargin: 18 }
                                         spacing: 8
 
                                         ColumnLayout {
@@ -732,40 +411,27 @@ Item {
                                             }
                                         }
 
-                                        Button {
+                                        AppButton {
                                             text: "Estudo"
-                                            height: 32
-                                            implicitHeight: 32
+                                            variant: "outline"
+                                            Layout.preferredHeight: 32
                                             onClicked: root.openOrgao(app.homePackageFilter(), modelData.name, false)
-                                            background: Rectangle { radius: Theme.radiusSm; color: Theme.cardBg; border.color: Theme.accentIndigo; border.width: 1 }
-                                            contentItem: Label {
-                                                text: parent.text
-                                                color: Theme.accentIndigo
-                                                font.pixelSize: 12
-                                                font.weight: Font.DemiBold
-                                                leftPadding: 10; rightPadding: 10
-                                                horizontalAlignment: Text.AlignHCenter
-                                                verticalAlignment: Text.AlignVCenter
-                                            }
                                         }
 
-                                        Button {
+                                        AppButton {
                                             text: "Prova"
-                                            height: 32
-                                            implicitHeight: 32
+                                            variant: "secondary"
+                                            Layout.preferredHeight: 32
                                             onClicked: root.openOrgao(app.homePackageFilter(), modelData.name, true)
-                                            background: Rectangle { radius: Theme.radiusSm; color: Theme.infoBg; border.color: Theme.infoBorder; border.width: 1 }
-                                            contentItem: Label {
-                                                text: parent.text
-                                                color: Theme.accentCyan
-                                                font.pixelSize: 12
-                                                font.weight: Font.DemiBold
-                                                leftPadding: 10; rightPadding: 10
-                                                horizontalAlignment: Text.AlignHCenter
-                                                verticalAlignment: Text.AlignVCenter
-                                            }
                                         }
                                     }
+
+                                    Rectangle {
+                                        anchors { left: parent.left; right: parent.right; bottom: parent.bottom; leftMargin: 18; rightMargin: 18 }
+                                        height: 1
+                                        color: Theme.hairline
+                                    }
+
                                     MouseArea { id: orgMa; anchors.fill: parent; hoverEnabled: true; acceptedButtons: Qt.NoButton }
                                 }
                             }

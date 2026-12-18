@@ -1,5 +1,5 @@
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls.Basic
 import QtQuick.Layouts
 
 Rectangle {
@@ -75,7 +75,7 @@ Rectangle {
         RowLayout {
             Layout.fillWidth: true
             Label {
-                text: "✏️ Quadro de Rascunho"
+                text: "Quadro de Rascunho"
                 color: Theme.textPrimary
                 font.pixelSize: 14
                 font.bold: true
